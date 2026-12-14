@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find Your Roast: start with the cup</title>
+<meta name="description" content="Name the drink you want. See who makes it near you, best rated first.">
+<meta name="claude:search" content="Find Your Roast demo with real metro Atlanta coffee shops: search a drink and a place, like a pour-over in Decatur, and see the shops that make it, best rated first, with the roast dot, photos and drinks served.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="home" id="home">
+  <div class="homein">
+    <div class="biglogo">f<span class="i">ı<b></b></span>nd<br>your<br>roast</div>
+    <form class="search big" id="search" autocomplete="off">
+      <input id="q" type="text" aria-label="What and where" placeholder="A pour-over in Decatur">
+      <button type="submit">Search</button>
+    </form>
+    <button type="button" class="nearme" id="nearMe"><span class="pin"></span>Use my location</button>
+    <p class="locmsg" id="locmsg"></p>
+    <div class="chips" id="drinkChips" aria-label="Drinks"></div>
+    <p class="homeline">Start with the cup. Name a drink and a place; see who makes it.</p>
+  </div>
+  <footer class="homefoot"><a href="#for-shops" id="shopsLink">For coffee shops</a><span>Built in public by OWDiscovery</span></footer>
+</div>
+
+<div class="rview" id="rview" hidden>
+  <header class="top">
+    <a class="logo" href="#" id="homeLink" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a>
+    <form class="search small" id="search2" autocomplete="off">
+      <input id="q2" type="text" aria-label="What and where">
+      <button type="submit">Search</button>
+    </form>
+  </header>
+  <main class="wrap" id="results">
+    <div class="rhead">
+      <h2 id="rtitle"></h2>
+      <div class="filters"><label>Where <select id="city"></select></label><label id="distWrap" hidden>Within <select id="dist"><option value="0">Any distance</option><option value="1">1 mile</option><option value="3">3 miles</option><option value="5">5 miles</option><option value="10">10 miles</option><option value="25">25 miles</option></select></label><button type="button" class="nearme small" id="nearMe2"><span class="pin"></span>Near me</button></div>
+    </div>
+    <div class="chips dark" id="drinkChips2" aria-label="Drinks"></div>
+    <p class="rnote" id="rnote"></p>
+    <div class="grid" id="grid"></div>
+  </main>
+  <footer class="wrap foot">
+    <span>Demo: real metro Atlanta shops, drinks checked on each shop's own menu on Dec 14, 2026. Photos are stock.</span>
+    <span>Built in public by OWDiscovery</span>
+  </footer>
+</div>
+
+<div class="shopsview" id="shopsview" hidden>
+  <header class="top"><a class="logo" href="#" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a></header>
+  <section class="wrap shops"><h2>Own a coffee shop?</h2><p>Tell us what you serve and we'll keep your listing right. Free.</p><a class="btn" href="#">Claim your shop (coming soon)</a></section>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
