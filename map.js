@@ -90,9 +90,9 @@
       setTimeout(() => { lmap.invalidateSize(); draw(); }, 30);
     }).catch(() => { $("#map").innerHTML = '<p class="meta" style="padding:20px">The map could not load. Try again in a moment.</p>'; });
   }
-  // Computer: the map sits beside the list. Phone: the floating Map button swaps the list for the map.
+  // The map stays closed until the Map button is pressed. Phone: it swaps the list for the map. Computer: it opens beside the list.
   const desk = window.matchMedia("(min-width: 1024px)");
-  const visible = () => !$("#rview").hidden && (desk.matches || document.body.classList.contains("mapon"));
+  const visible = () => !$("#rview").hidden && document.body.classList.contains("mapon");
   let built = false;
   function update(){
     if (!visible()) return;
@@ -102,11 +102,13 @@
   }
   function setPhoneMap(m){
     document.body.classList.toggle("mapon", m);
-    $("#vMapLbl").textContent = m ? "List" : "Map"; $("#vMap").setAttribute("aria-pressed", String(m));
-    window.scrollTo(0, 0); update();
+    label(); $("#vMap").setAttribute("aria-pressed", String(m));
+    if (!desk.matches) window.scrollTo(0, 0);
+    update();
   }
   $("#vMap").addEventListener("click", () => setPhoneMap(!document.body.classList.contains("mapon")));
-  desk.addEventListener("change", () => { if (desk.matches) document.body.classList.remove("mapon"), $("#vMapLbl").textContent = "Map"; update(); });
+  function label(){ const on = document.body.classList.contains("mapon"); $("#vMapLbl").textContent = on ? (desk.matches ? "Hide map" : "List") : "Map"; }
+  desk.addEventListener("change", () => { label(); update(); });
   window.addEventListener("hashchange", () => { if (document.body.classList.contains("mapon")) setPhoneMap(false); });
   window.FYRmap = { update, list: () => setPhoneMap(false) };
 })();
