@@ -214,3 +214,4 @@ h1,h2,h3,.serif{font-family:"Young Serif",Georgia,serif;font-weight:400;letter-s
 .leaflet-popup-content{font:14px/1.45 'Schibsted Grotesk',Arial,sans-serif}
 .leaflet-popup-content a{color:var(--ink)}
 .leaflet-tile-pane{filter:grayscale(1) contrast(.92) brightness(1.04)}
+.gpop{font:14px/1.45 'Schibsted Grotesk',Arial,sans-serif;color:var(--ink);padding:2px 4px}.gpop a{color:var(--ink)}
