@@ -294,7 +294,8 @@ window.FYR = {
   "lng": -84.34366,
   "place": "places/ChIJgQyl6r8B9YgRHKDGhjG0k-o",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": []
  },
  {
   "id": "r10",
@@ -335,7 +336,8 @@ window.FYR = {
    "cappuccino",
    "latte",
    "drip",
-   "cold-brew"
+   "cold-brew",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
@@ -347,7 +349,10 @@ window.FYR = {
   "lng": -84.4304,
   "place": "places/ChIJ42f6OcsP9YgRKgWhS9P-xSw",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "decaf"
+  ]
  },
  {
   "id": "r12",
@@ -360,7 +365,9 @@ window.FYR = {
    "espresso",
    "cappuccino",
    "latte",
-   "drip"
+   "drip",
+   "cortado",
+   "cold-brew"
   ],
   "visited": {},
   "brew_methods": [],
@@ -372,7 +379,11 @@ window.FYR = {
   "lng": -84.3826,
   "place": "places/ChIJlUqRKDcP9YgRu7hD8mDaxMc",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "cortado",
+   "cold-brew"
+  ]
  },
  {
   "id": "r13",
@@ -387,6 +398,7 @@ window.FYR = {
    "pour-over",
    "espresso",
    "cortado",
+   "cold-brew",
    "drip"
   ],
   "visited": {},
@@ -399,7 +411,10 @@ window.FYR = {
   "lng": -84.32395,
   "place": "places/ChIJf3sUcjIB9YgRKkVdGSDG-t0",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "cold-brew"
+  ]
  },
  {
   "id": "r14",
@@ -409,10 +424,12 @@ window.FYR = {
   "website": "https://opocoffee.com/",
   "menu_url": "https://opo-coffee.square.site/",
   "drinks": [
+   "pour-over",
    "espresso",
    "cortado",
    "cappuccino",
    "latte",
+   "cold-brew",
    "drip"
   ],
   "visited": {},
@@ -425,7 +442,11 @@ window.FYR = {
   "lng": -84.2925,
   "place": "places/ChIJIRwlIA8H9YgRJWGp7wFaVbs",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "pour-over",
+   "cold-brew"
+  ]
  },
  {
   "id": "r15",
@@ -448,7 +469,8 @@ window.FYR = {
   "lng": -84.28515,
   "place": "places/ChIJv7ytaAAJ9YgRAe5TNfDtYGM",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": []
  },
  {
   "id": "r16",
@@ -457,7 +479,14 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://brashcoffee.com/",
   "menu_url": "https://brashcoffee.com/pages/atlanta-history-center",
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
@@ -468,7 +497,15 @@ window.FYR = {
   "lng": -84.38755,
   "place": "places/ChIJq7CBqogF9YgRXpJq-4fSQ54",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ]
  },
  {
   "id": "r17",
@@ -479,6 +516,7 @@ window.FYR = {
   "menu_url": "https://gillybrewbar.square.site/s/order",
   "drinks": [
    "cortado",
+   "cappuccino",
    "latte",
    "cold-brew"
   ],
@@ -492,7 +530,10 @@ window.FYR = {
   "lng": -84.17087,
   "place": "places/ChIJAbi5azuv9YgRHAB_BFzo0TE",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "cappuccino"
+  ]
  },
  {
   "id": "r18",
@@ -501,7 +542,14 @@ window.FYR = {
   "city": "Avondale Estates",
   "website": "https://banjocoffee.com/",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
@@ -512,7 +560,15 @@ window.FYR = {
   "lng": -84.27142,
   "place": "places/ChIJHwPHDGAH9YgR0ggS3b5rhd0",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ]
  },
  {
   "id": "r19",
@@ -521,7 +577,13 @@ window.FYR = {
   "city": "Decatur",
   "website": "https://mychocolatecoffee.com/",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
@@ -532,7 +594,14 @@ window.FYR = {
   "lng": -84.30611,
   "place": "places/ChIJj19CjQQH9YgRSusW5DgFPhU",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "drip"
+  ]
  },
  {
   "id": "r20",
@@ -547,7 +616,8 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "drip"
+   "drip",
+   "cold-brew"
   ],
   "visited": {},
   "brew_methods": [],
@@ -559,7 +629,10 @@ window.FYR = {
   "lng": -84.37045,
   "place": "places/ChIJLwAzPwoE9YgR6sHCuP90Y0g",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "cold-brew"
+  ]
  },
  {
   "id": "r21",
@@ -574,7 +647,8 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "drip"
+   "drip",
+   "cold-brew"
   ],
   "visited": {},
   "brew_methods": [],
@@ -586,7 +660,10 @@ window.FYR = {
   "lng": -84.36849,
   "place": "places/ChIJ0UiBTuUD9YgRYlOneaT5JzA",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "cold-brew"
+  ]
  },
  {
   "id": "r22",
@@ -600,6 +677,7 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
+   "cold-brew",
    "drip"
   ],
   "visited": {},
@@ -612,7 +690,10 @@ window.FYR = {
   "lng": -84.37122,
   "place": "places/ChIJ-yzpL4wF9YgR4gopjocMzl4",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "cold-brew"
+  ]
  },
  {
   "id": "r23",
@@ -638,7 +719,8 @@ window.FYR = {
   "lng": -84.36589,
   "place": "places/ChIJ9zP3-ngF9YgR-YYUY0GWkzM",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": []
  },
  {
   "id": "r24",
@@ -647,7 +729,15 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.brashcoffee.com",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
@@ -658,7 +748,16 @@ window.FYR = {
   "lng": -84.41173,
   "place": "places/ChIJ__5mduwE9YgR5qBPCMdD2Z0",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ]
  },
  {
   "id": "r25",
@@ -667,7 +766,12 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.brashcoffee.com",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
@@ -678,7 +782,13 @@ window.FYR = {
   "lng": -84.42689,
   "place": "places/ChIJKXFM_fEF9YgR0lFTZLimcfc",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte"
+  ]
  },
  {
   "id": "r26",
@@ -687,7 +797,13 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.brashcoffee.com",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
@@ -698,7 +814,14 @@ window.FYR = {
   "lng": -84.36617,
   "place": "places/ChIJJa8VGBAD9YgRfVI1drjgKNY",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "drip"
+  ]
  },
  {
   "id": "r27",
@@ -724,7 +847,8 @@ window.FYR = {
   "lng": -84.36519,
   "place": "places/ChIJEw-gvRAE9YgRVl7KYHBW9pE",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": []
  },
  {
   "id": "r28",
@@ -750,7 +874,8 @@ window.FYR = {
   "lng": -84.38395,
   "place": "places/ChIJYUb6404F9YgRFzKI2rs9B4U",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": []
  },
  {
   "id": "r29",
@@ -776,7 +901,8 @@ window.FYR = {
   "lng": -84.39475,
   "place": "places/ChIJq3USBWUD9YgRC_I9kFs9HyA",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": []
  },
  {
   "id": "r30",
@@ -785,7 +911,15 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://eastpole.coffee",
   "menu_url": "https://eastpole.coffee/pages/bar",
-  "drinks": [],
+  "drinks": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
@@ -796,7 +930,16 @@ window.FYR = {
   "lng": -84.35259,
   "place": "places/ChIJx16lFpIH9YgRt6rb9tZviYU",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ]
  },
  {
   "id": "r31",
@@ -823,7 +966,8 @@ window.FYR = {
   "lng": -84.36501,
   "place": "places/ChIJG6geABEE9YgRwtlJO55xc44",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": []
  },
  {
   "id": "r32",
@@ -837,7 +981,8 @@ window.FYR = {
    "espresso",
    "cappuccino",
    "cold-brew",
-   "drip"
+   "drip",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
@@ -849,7 +994,10 @@ window.FYR = {
   "lng": -84.38449,
   "place": "places/ChIJsZEJ9mcE9YgRDTcnhgVcVaI",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "decaf"
+  ]
  },
  {
   "id": "r33",
@@ -859,7 +1007,12 @@ window.FYR = {
   "website": "https://portrait.coffee",
   "menu_url": "https://portrait.coffee/pages/cafe",
   "drinks": [
-   "latte"
+   "latte",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "cold-brew",
+   "drip"
   ],
   "visited": {},
   "brew_methods": [],
@@ -871,7 +1024,14 @@ window.FYR = {
   "lng": -84.42278,
   "place": "places/ChIJ1bWy9eQD9YgRcOiOw0GAZZw",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "cold-brew",
+   "drip"
+  ]
  },
  {
   "id": "r34",
@@ -880,7 +1040,13 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://stereoatl.com",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
@@ -891,7 +1057,14 @@ window.FYR = {
   "lng": -84.35789,
   "place": "places/ChIJOVIxDmgD9YgR0ihSC3iSfzE",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "drip"
+  ]
  },
  {
   "id": "r35",
@@ -901,7 +1074,11 @@ window.FYR = {
   "website": "https://perccoffee.com",
   "menu_url": "https://perccoffee.com/pages/grant-park",
   "drinks": [
-   "latte"
+   "latte",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
@@ -913,7 +1090,13 @@ window.FYR = {
   "lng": -84.36935,
   "place": "places/ChIJBTF9AtkD9YgRAhUpzp8DzI0",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "decaf"
+  ]
  },
  {
   "id": "r36",
@@ -940,7 +1123,8 @@ window.FYR = {
   "lng": -84.41186,
   "place": "places/ChIJCWZUPj0F9YgRTgfa9Hqb4xI",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": []
  },
  {
   "id": "r37",
@@ -949,7 +1133,9 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://notableroasting.com",
   "menu_url": "https://wildheavenbeer.com/west-end",
-  "drinks": [],
+  "drinks": [
+   "cappuccino"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
@@ -960,7 +1146,10 @@ window.FYR = {
   "lng": -84.42057,
   "place": "places/ChIJce9FQwAD9YgRI5MfeAC495Y",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "cappuccino"
+  ]
  },
  {
   "id": "r38",
@@ -969,7 +1158,15 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.landofathousandhills.com",
   "menu_url": "https://www.landofathousandhills.com/pages/locations-old-fourth-ward-atlanta-georgia",
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip",
+   "decaf"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
@@ -980,7 +1177,16 @@ window.FYR = {
   "lng": -84.36997,
   "place": "places/ChIJKXk1j4YF9YgRO0TxGpdcRuY",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip",
+   "decaf"
+  ]
  },
  {
   "id": "r39",
@@ -1008,7 +1214,8 @@ window.FYR = {
   "lng": -84.38466,
   "place": "places/ChIJZ5k4OW8E9YgROS1uk1fIHfE",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": []
  },
  {
   "id": "r40",
@@ -1024,7 +1231,8 @@ window.FYR = {
    "cappuccino",
    "latte",
    "cold-brew",
-   "drip"
+   "drip",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
@@ -1036,7 +1244,10 @@ window.FYR = {
   "lng": null,
   "place": "places/ChIJ4aUwh0QF9YgR8uynEos2m9k",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "decaf"
+  ]
  },
  {
   "id": "r41",
@@ -1045,7 +1256,14 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.landofathousandhills.com",
   "menu_url": "https://www.landofathousandhills.com/pages/location-191-peachtree",
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
@@ -1056,7 +1274,15 @@ window.FYR = {
   "lng": -84.38752,
   "place": "places/ChIJb8zwAAAF9YgRMb2FRAUmufo",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ]
  },
  {
   "id": "r42",
@@ -1069,7 +1295,8 @@ window.FYR = {
    "drip",
    "espresso",
    "latte",
-   "cappuccino"
+   "cappuccino",
+   "cortado"
   ],
   "visited": {},
   "brew_methods": [],
@@ -1081,7 +1308,10 @@ window.FYR = {
   "lng": -84.34893,
   "place": "places/ChIJ8cOFXVAH9YgRfKubBFlCDec",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "cortado"
+  ]
  },
  {
   "id": "r43",
@@ -1090,7 +1320,14 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://harborcoffeeatl.com",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
@@ -1101,7 +1338,15 @@ window.FYR = {
   "lng": -84.35825,
   "place": "places/ChIJJQJuVNgF9YgRtbcOd_tOr6k",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ]
  },
  {
   "id": "r44",
@@ -1127,7 +1372,8 @@ window.FYR = {
   "lng": -84.38446,
   "place": "places/ChIJ2bYfNVAF9YgRZrq9lzwTmD8",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": []
  },
  {
   "id": "r45",
@@ -1143,7 +1389,8 @@ window.FYR = {
    "cappuccino",
    "latte",
    "cold-brew",
-   "decaf"
+   "decaf",
+   "pour-over"
   ],
   "visited": {},
   "brew_methods": [],
@@ -1155,7 +1402,10 @@ window.FYR = {
   "lng": -84.29596,
   "place": "places/ChIJW4UxMCh9X4gRsCdux2ZKFZ4",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "pour-over"
+  ]
  },
  {
   "id": "r46",
@@ -1171,7 +1421,8 @@ window.FYR = {
    "cappuccino",
    "latte",
    "cold-brew",
-   "decaf"
+   "decaf",
+   "pour-over"
   ],
   "visited": {},
   "brew_methods": [],
@@ -1183,7 +1434,10 @@ window.FYR = {
   "lng": -84.33584,
   "place": "places/ChIJxcJCHi4L9YgRS3JJyrVlxH0",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "pour-over"
+  ]
  },
  {
   "id": "r47",
@@ -1197,7 +1451,8 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew"
+   "cold-brew",
+   "pour-over"
   ],
   "visited": {},
   "brew_methods": [],
@@ -1209,7 +1464,10 @@ window.FYR = {
   "lng": -84.35812,
   "place": "places/ChIJK7cC-XFz9YgRn_nQ8wZ0L1I",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "pour-over"
+  ]
  },
  {
   "id": "r48",
@@ -1225,7 +1483,8 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew"
+   "cold-brew",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
@@ -1237,7 +1496,10 @@ window.FYR = {
   "lng": -84.22218,
   "place": "places/ChIJP0U0uJef9YgRItwooXqfu9c",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "decaf"
+  ]
  },
  {
   "id": "r49",
@@ -1272,7 +1534,8 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew"
+   "cold-brew",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
@@ -1284,7 +1547,10 @@ window.FYR = {
   "lng": -84.35846,
   "place": "places/ChIJYRGi9FJz9YgRIQ9XQHnlB_U",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "decaf"
+  ]
  },
  {
   "id": "r51",
@@ -1299,7 +1565,8 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew"
+   "cold-brew",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
@@ -1311,7 +1578,10 @@ window.FYR = {
   "lng": -84.36104,
   "place": "places/ChIJM-FdL9QN9YgRTu5fvjDMj04",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "decaf"
+  ]
  },
  {
   "id": "r52",
@@ -1326,7 +1596,8 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew"
+   "cold-brew",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
@@ -1338,7 +1609,10 @@ window.FYR = {
   "lng": -84.14604,
   "place": "places/ChIJt5QVXM6j9YgRVn73gMkySMo",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "decaf"
+  ]
  },
  {
   "id": "r53",
@@ -1445,7 +1719,8 @@ window.FYR = {
   "lng": -84.32695,
   "place": "places/ChIJH4Tz37R19YgRMb1rXwvp8EA",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": []
  },
  {
   "id": "r57",
@@ -1539,7 +1814,8 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew"
+   "cold-brew",
+   "pour-over"
   ],
   "visited": {},
   "brew_methods": [],
@@ -1551,7 +1827,10 @@ window.FYR = {
   "lng": null,
   "place": "places/ChIJ24aPl7-F9YgRgm3JuOLHLeI",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "pour-over"
+  ]
  },
  {
   "id": "r61",
@@ -1566,7 +1845,8 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew"
+   "cold-brew",
+   "pour-over"
   ],
   "visited": {},
   "brew_methods": [],
@@ -1578,7 +1858,10 @@ window.FYR = {
   "lng": null,
   "place": "places/ChIJ32mtN7-Z9YgRXBrwWz_5Rhs",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "pour-over"
+  ]
  },
  {
   "id": "r62",
@@ -1589,7 +1872,11 @@ window.FYR = {
   "menu_url": null,
   "drinks": [
    "pour-over",
-   "espresso"
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew"
   ],
   "visited": {},
   "brew_methods": [],
@@ -1601,7 +1888,13 @@ window.FYR = {
   "lng": -83.97259,
   "place": "places/ChIJx0OOzEqU9YgR3t9VxlMXUK0",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew"
+  ]
  },
  {
   "id": "r63",
@@ -1805,7 +2098,8 @@ window.FYR = {
    "espresso",
    "cappuccino",
    "latte",
-   "drip"
+   "drip",
+   "pour-over"
   ],
   "visited": {},
   "brew_methods": [],
@@ -1817,7 +2111,10 @@ window.FYR = {
   "lng": null,
   "place": "places/ChIJo4s42LMX9YgRQPTdc6BHU0A",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "pour-over"
+  ]
  },
  {
   "id": "r71",
@@ -1826,7 +2123,12 @@ window.FYR = {
   "city": "Marietta",
   "website": "https://coolbeanscoffeeroasters.com/",
   "menu_url": "https://coolbeanscoffeeroasters.com/coffees/",
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cappuccino",
+   "latte",
+   "cold-brew"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
@@ -1837,7 +2139,13 @@ window.FYR = {
   "lng": -84.55159,
   "place": "places/ChIJY6T74yQU9YgRxJGHa_pLOcE",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "espresso",
+   "cappuccino",
+   "latte",
+   "cold-brew"
+  ]
  },
  {
   "id": "r72",
@@ -1846,7 +2154,12 @@ window.FYR = {
   "city": "Marietta",
   "website": "https://cafeclement.com/",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
@@ -1857,7 +2170,13 @@ window.FYR = {
   "lng": null,
   "place": "places/ChIJ2z9QfnkV9YgRzZS7cIjD10A",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte"
+  ]
  },
  {
   "id": "r73",
@@ -1884,7 +2203,8 @@ window.FYR = {
   "lng": -84.61261,
   "place": "places/ChIJPX6Ob_8_9YgRhppL7FZTovs",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": []
  },
  {
   "id": "r74",
@@ -1908,7 +2228,8 @@ window.FYR = {
   "lng": -84.6656,
   "place": "places/ChIJo0YCMa1B9YgRc85_ncHy9pY",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": []
  },
  {
   "id": "r75",
@@ -1935,7 +2256,8 @@ window.FYR = {
   "lng": -84.51904,
   "place": "places/ChIJm0FGOfZt9YgReaBktgMPa70",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": []
  },
  {
   "id": "r76",
@@ -1950,7 +2272,8 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "cold-brew",
-   "drip"
+   "drip",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
@@ -1962,7 +2285,10 @@ window.FYR = {
   "lng": -84.48992,
   "place": "places/ChIJNaZOyk1l9YgRhgOBTpQ9y2Q",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "decaf"
+  ]
  },
  {
   "id": "r77",
@@ -1976,7 +2302,8 @@ window.FYR = {
    "cappuccino",
    "latte",
    "cold-brew",
-   "drip"
+   "drip",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
@@ -1988,7 +2315,10 @@ window.FYR = {
   "lng": -84.50629,
   "place": "places/ChIJg8q-aCRv9YgR2jDqvhGhKbA",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "decaf"
+  ]
  },
  {
   "id": "r78",
@@ -1997,7 +2327,15 @@ window.FYR = {
   "city": "McDonough",
   "website": "https://queenbeecoffee.com/",
   "menu_url": "https://queenbeecoffee.com/pages/locations",
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip",
+   "decaf"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
@@ -2008,7 +2346,16 @@ window.FYR = {
   "lng": -84.14717,
   "place": "places/ChIJtYtpoDFQ9IgRxnUNZJ9hc6g",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip",
+   "decaf"
+  ]
  },
  {
   "id": "r79",
@@ -2017,7 +2364,11 @@ window.FYR = {
   "city": "Hapeville",
   "website": "https://drinkcoffeeman.com/",
   "menu_url": "https://drinkcoffeeman.com/pages/locations",
-  "drinks": [],
+  "drinks": [
+   "cortado",
+   "latte",
+   "cold-brew"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
@@ -2028,7 +2379,12 @@ window.FYR = {
   "lng": -84.40873,
   "place": "places/ChIJNeb9Wv799IgREKKVj2O1IWY",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "cortado",
+   "latte",
+   "cold-brew"
+  ]
  },
  {
   "id": "r80",
@@ -2063,12 +2419,14 @@ window.FYR = {
   "website": "https://www.atlcafecomma.com/",
   "menu_url": "https://www.atlcafecomma.com/menu-vinings",
   "drinks": [
+   "pour-over",
    "espresso",
    "cortado",
    "cappuccino",
    "latte",
    "cold-brew",
-   "drip"
+   "drip",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
@@ -2080,7 +2438,11 @@ window.FYR = {
   "lng": -84.47274,
   "place": "places/ChIJtWWRVnsR9YgRE_zC67k-1Ts",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "pour-over",
+   "decaf"
+  ]
  },
  {
   "id": "r82",
@@ -2090,7 +2452,8 @@ window.FYR = {
   "website": "https://www.bluedonkeycoffee.com/",
   "menu_url": "https://www.bluedonkeycoffee.com/roaster-location",
   "drinks": [
-   "cold-brew"
+   "cold-brew",
+   "drip"
   ],
   "visited": {},
   "brew_methods": [],
@@ -2102,7 +2465,10 @@ window.FYR = {
   "lng": -84.45306,
   "place": "places/ChIJy82leFvl9IgR4eYSuaN0Ymk",
   "rating": null,
-  "reviews": null
+  "reviews": null,
+  "srcMaps": [
+   "drip"
+  ]
  },
  {
   "id": "r83",

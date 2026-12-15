@@ -69,7 +69,7 @@
       .filter(s => !state.me || !state.dist || (miles(s) !== null && miles(s) <= state.dist))
       .sort((a,b) => origin() ? ((miles(a) ?? 1e9) - (miles(b) ?? 1e9)) : ((score(b) - score(a)) || a.name.localeCompare(b.name)));
     $("#rnote").textContent = list.length
-      ? `${list.length} ${list.length===1?"shop makes":"shops make"} it, checked on each shop's own menu. ` + (state.me ? "Closest first." : origin() ? `Within ${NEAR} miles of ${state.city}, closest first.` : (gFail ? "Ratings could not load here; listed A to Z." : "Best rated first, weighted by number of Google reviews."))
+      ? `${list.length} ${list.length===1?"shop makes":"shops make"} it. Source named on each shop. ` + (state.me ? "Closest first." : origin() ? `Within ${NEAR} miles of ${state.city}, closest first.` : (gFail ? "Ratings could not load here; listed A to Z." : "Best rated first, weighted by number of Google reviews."))
       : "";
     // Few shops list a flat white by name; show lattes nearby as a separate, labeled section (never counted as flat whites).
     const lattes = state.drink === "flat-white" ? D.shops.filter(s => s.drinks.includes("latte") && !s.drinks.includes("flat-white") && inArea(s))
@@ -106,7 +106,7 @@
           ${r ? `<div class="roast"><span class="dot" style="background:${r.color}"></span>${r.label} roast</div>` : ""}
           <div class="served"><em>${dl}</em>${(s.brew_methods||[]).length && state.drink==="pour-over" ? " ("+s.brew_methods.join(", ")+")" : ""}${others.length ? ", also "+others.slice(0,4).join(", ").toLowerCase() : ""}</div>
           ${(window.FYRpoured||{})[s.id] ? `<p class="meta" style="margin:2px 0 0">Coffee: ${esc(window.FYRpoured[s.id])}</p>` : ""}
-          <p class="meta" style="margin:2px 0 0"><a href="${esc(s.menu_url||s.website)}" target="_blank" rel="noopener">See their menu</a> · checked ${s.checkedLabel}</p>
+          <p class="meta" style="margin:2px 0 0">${(s.srcMaps||[]).includes(state.drink) ? `Source: their Google Maps menu · checked Dec 14, 2026` : `Source: <a href="${esc(s.menu_url||s.website)}" target="_blank" rel="noopener">their own menu</a> · checked ${s.checkedLabel}`}</p>
           <div class="fn" data-fn="${esc(s.id)}"></div>
           <div class="still">Still serving ${dl.toLowerCase()}? <button type="button" data-v="yes">Yes</button><button type="button" data-v="no">No</button></div>
         </div></article>`;
