@@ -7,9 +7,9 @@
   function loadPhoto(n) {
     if (!n || n in PH || !D.api) return; PH[n] = null;
     fetch(D.api, {method:"POST", headers:{"content-type":"application/json"}, body: JSON.stringify({mode:"photo", name:n})})
-      .then(r => r.json()).then(d => { PH[n] = d.photo || ""; document.querySelectorAll(`[data-photo="${CSS.escape(n)}"]`).forEach(el => { if (PH[n]) { el.style.backgroundImage = `url("${PH[n]}")`; el.querySelector(".stock").textContent = el.dataset.by; } }); }).catch(() => {});
+      .then(r => r.json()).then(d => { PH[n] = d.photo || ""; document.querySelectorAll(`[data-photo="${CSS.escape(n)}"]`).forEach(el => { if (PH[n]) { el.style.backgroundImage = `url("${PH[n]}")`; const st = el.querySelector(".stock"); if (st) st.textContent = el.dataset.by; } }); }).catch(() => {});
   }
-  const state = {drink: "pour-over", city: "all", me: null, dist: 0, focus: null, own: false, notice: "", q: null};
+  const state = {drink: "any", city: "all", me: null, place: null, dist: 10, sort: "near", focus: null, own: false, notice: "", q: null};
   const plural = {"pour-over":"Pour-overs","espresso":"Espresso","cortado":"Cortados","cappuccino":"Cappuccinos","latte":"Lattes","flat-white":"Flat whites","cold-brew":"Cold brew","drip":"Drip coffee","decaf":"Decaf","any":"Coffee shops"};
 
   // Town centers (approximate) so a town search also shows shops nearby, not only that exact town.
@@ -122,30 +122,118 @@
   const geocode = q => fetch("https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&bounded=1&viewbox=-85.3,34.7,-83.5,33.1&q=" + encodeURIComponent(q))
     .then(r => r.ok ? r.json() : []).then(a => a && a[0] ? {lat: +a[0].lat, lng: +a[0].lon, name: a[0].name || a[0].display_name.split(",")[0]} : null).catch(() => null);
 
-  function chips(){
-    const html = (sel) => [...D.drinks.filter(d=>d.id==="any"), ...D.drinks.filter(d=>d.id!=="any")].map(d =>
-      `<button type="button" class="chip${sel && d.id===state.drink?" on":""}" data-d="${d.id}">${d.label}</button>`).join("");
-    $("#drinkChips").innerHTML = html(false);
-    $("#drinkChips2").innerHTML = html(true);
+  // ---------- Interface: the order sentence, sheets, compact rows ----------
+  const lab = id => (D.drinks.find(x => x.id === id) || {}).label || "";
+  const DESC = {"any":"Every independent shop","pour-over":"Brewed by hand, one cup at a time","espresso":"A short, strong shot","cortado":"Espresso cut with a little warm milk","cappuccino":"Espresso, milk and thick foam","latte":"Espresso with lots of steamed milk","flat-white":"Velvety milk, stronger than a latte","cold-brew":"Steeped cold for hours","drip":"The house batch coffee","decaf":"All the taste, none of the buzz"};
+  const ORDER = ["any", ...D.drinks.filter(d => d.id !== "any").map(d => d.id)];
+  const word = id => id === "any" ? "coffee" : id === "drip" ? "drip coffee" : lab(id).toLowerCase();
+  const CHECK = '<svg class="ck" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor"/><path d="M6 10.3 8.7 13 14 7.5" stroke="#F7F6F2" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  const PIN = '<span class="pin" aria-hidden="true"></span>';
+  const CHEV = '<svg width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="M2 2l6 6-6 6" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>';
+  const MAG = '<svg class="mag" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M12.2 12.2 16 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
+  const HEART = on => `<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9-8.6C1.6 8.3 3.6 5 7 5c2 0 3.3 1.1 5 3 1.7-1.9 3-3 5-3 3.4 0 5.4 3.3 4 6.4C19 15.6 12 20 12 20z" fill="${on ? "#C4462B" : "none"}" stroke="${on ? "#C4462B" : "currentColor"}" stroke-width="1.8"/></svg>`;
+  window.FYRicons = {CHECK, CHEV, HEART, MAG};
+  const keepUrl = () => location.pathname + location.search;
+
+  // Sheets: bottom sheet on a phone, a centered panel on a computer.
+  const sheet = $("#sheet"), sbody = $("#sheetBody"); let sheetClose = null, lastFocus = null;
+  function openSheet(html, onClose, cls){
+    if (!sheet.hidden) { const c = sheetClose; sheetClose = null; if (c) c(); }
+    lastFocus = document.activeElement; sbody.innerHTML = html; sheet.className = "sheet" + (cls ? " " + cls : "");
+    sheet.hidden = false; document.body.classList.add("noscroll"); sheetClose = onClose || null;
+    sheet.querySelector(".panel").scrollTop = 0;
+    requestAnimationFrame(() => requestAnimationFrame(() => sheet.classList.add("open")));
+    sheet.querySelector(".panel").focus({preventScroll: true});
   }
+  function closeSheet(){
+    if (sheet.hidden) return;
+    sheet.classList.remove("open"); sheet.hidden = true; document.body.classList.remove("noscroll"); sbody.innerHTML = "";
+    const c = sheetClose; sheetClose = null; if (c) c();
+    if (lastFocus && lastFocus.focus && document.contains(lastFocus)) lastFocus.focus({preventScroll: true});
+  }
+  sheet.addEventListener("click", e => { if (e.target.closest("[data-close]")) closeSheet(); });
+  window.FYRsheet = {open: openSheet, close: closeSheet};
+
+  function optSheet(title, opts, cur, cb){
+    openSheet(`<h3 class="sh" id="sheetTitle">${esc(title)}</h3><ul class="opts">${opts.map(([v, l, d]) => `<li><button type="button" class="opt${String(v) === String(cur) ? " on" : ""}" data-v="${esc(v)}"><span class="ot"><span class="ol">${esc(l)}</span>${d ? `<span class="od">${esc(d)}</span>` : ""}</span>${String(v) === String(cur) ? CHECK : ""}</button></li>`).join("")}</ul>`);
+    sbody.querySelector(".opts").addEventListener("click", e => { const b = e.target.closest("[data-v]"); if (!b) return; const v = b.dataset.v; closeSheet(); cb(v); });
+  }
+  const drinkSheet = (cur, cb) => optSheet("What are you drinking?", ORDER.map(id => [id, id === "any" ? "Any coffee" : lab(id), DESC[id]]), cur, cb);
+  window.FYRdrinkSheet = drinkSheet;
+  // Where: my location, a town from the list, or anything typed (ZIP, address, neighborhood, landmark).
+  function placeSheet(cur, cb){
+    const items = f => { const n = norm(f); return [["all", "All metro Atlanta"], ...D.cities.map(c => [c, c])].filter(([, l]) => !n || norm(l).includes(n))
+      .map(([v, l]) => `<li><button type="button" class="opt${cur.type === "city" && cur.city === v ? " on" : ""}" data-city="${esc(v)}"><span class="ot"><span class="ol">${esc(l)}</span></span>${cur.type === "city" && cur.city === v ? CHECK : ""}</button></li>`).join(""); };
+    openSheet(`<h3 class="sh" id="sheetTitle">Where?</h3>
+      <button type="button" class="opt mine${cur.type === "me" ? " on" : ""}" data-me>${PIN}<span class="ot"><span class="ol">Use my location</span></span>${cur.type === "me" ? CHECK : ""}</button>
+      <form class="field sm" id="plForm" autocomplete="off">${MAG}<input id="plQ" type="search" enterkeyhint="go" aria-label="A town, a ZIP or an address" placeholder="A town, a ZIP or an address"><button type="submit" class="vh">Go</button></form>
+      <ul class="opts cities" id="plList">${items("")}</ul>`);
+    const q = $("#plQ"), list = $("#plList");
+    q.addEventListener("input", () => { list.innerHTML = items(q.value); });
+    $("#plForm").addEventListener("submit", e => { e.preventDefault(); const v = q.value.trim(); if (!v) return;
+      const hit = [...list.querySelectorAll("[data-city]")]; const exact = hit.find(b => norm(b.dataset.city) === norm(v));
+      closeSheet(); cb(exact ? {type: "city", city: exact.dataset.city} : (hit.length === 1 && !/\d/.test(v) ? {type: "city", city: hit[0].dataset.city} : {type: "text", q: v})); });
+    sbody.addEventListener("click", e => {
+      if (e.target.closest("[data-me]")) { closeSheet(); cb({type: "me"}); return; }
+      const b = e.target.closest("[data-city]"); if (b) { const c = b.dataset.city; closeSheet(); cb({type: "city", city: c}); }
+    });
+  }
+
   function show(view){
+    closeSheet(); closeMenu();
     document.querySelectorAll("[data-view]").forEach(el => el.hidden = el.dataset.view !== view);
-    window.scrollTo(0,0);
+    document.body.dataset.v = view;
+    if (view === "home" || view === "results") lastMain = view;
+    window.scrollTo(0, 0);
+    if (view === "results" && window.FYRmap) window.FYRmap.update();
   }
+  let lastMain = "home";
   window.FYRshow = show;
-  function go(){ render(); show("results"); const w = state.city==="all"?(state.place?` near ${state.place.split(" (")[0]}`:""):` in ${state.city}`; $("#q2").value = state.q || (state.drink==="any" ? "coffee" : D.drinks.find(d=>d.id===state.drink).label.toLowerCase())+w; }
+  function go(){
+    if (location.hash) history.pushState("", "", keepUrl());
+    show("results"); render(); $("#q2").value = state.q || "";
+  }
   const fresh = () => { state.focus = null; state.q = null; state.notice = ""; };
-  function citySelect(){
-    $("#city").innerHTML = `<option value="all">All metro Atlanta</option>` + D.cities.map(c =>
-      `<option${c===state.city?" selected":""}>${c}</option>`).join("");
-    if (state.city === "all") $("#city").value = "all";
-  }
 
+  // ---------- Home: "I'd like a coffee near me." ----------
+  const H = {drink: "any", place: {type: "me"}};
+  const plLabel = p => p.type === "me" ? "me" : p.type === "city" ? (p.city === "all" ? "metro Atlanta" : p.city) : p.q;
+  function homeWords(){
+    const w = word(H.drink);
+    $("#hDrink").textContent = w; $("#hArt").textContent = /^[aeiou]/.test(w) ? "an" : "a";
+    $("#hPlace").textContent = plLabel(H.place); $("#hPrep").textContent = H.place.type === "city" && H.place.city === "all" ? "in" : "near";
+  }
+  function applyPlace(p){
+    if (p.type === "me") { locate(null); return; }
+    if (p.type === "city") { state.city = p.city; state.me = null; state.place = null; state.dist = 10; go(); return; }
+    submit([state.drink === "any" ? "" : lab(state.drink), state.own ? "roasts its own" : "", p.q].filter(Boolean).join(" "));
+  }
+  $("#order").addEventListener("click", e => {
+    const b = e.target.closest("[data-pick]"); if (!b) return;
+    if (b.dataset.pick === "drink") drinkSheet(H.drink, id => { H.drink = id; homeWords(); });
+    else placeSheet(H.place, p => { H.place = p; homeWords(); });
+  });
+  $("#findIt").addEventListener("click", () => { fresh(); state.own = false; state.drink = H.drink; applyPlace(H.place); });
+  const FAV = [
+    {k: "own", t: "Roasts its own", img: "roaster-scoop", n: D.shops.filter(s => s.roastsOwn).length},
+    {k: "pour-over", t: "Pour-over bars", img: "pourover-bar", n: D.shops.filter(s => s.drinks.includes("pour-over")).length},
+    {k: "flat-white", t: "Flat whites", img: "barista-smile", n: D.shops.filter(s => s.drinks.includes("flat-white")).length}];
+  $("#favs").innerHTML = FAV.map(f => `<button type="button" class="fav" data-fav="${f.k}"><span class="fimg" style="background-image:url('photos/${f.img}.jpg')"></span><span class="ft"><b>${esc(f.t)}</b><span>${f.n} shops</span></span></button>`).join("");
+  $("#favs").addEventListener("click", e => { const b = e.target.closest("[data-fav]"); if (!b) return; const k = b.dataset.fav;
+    fresh(); state.own = k === "own"; state.drink = k === "own" ? H.drink : k; applyPlace(H.place); });
+  $("#homeline").textContent = `${D.shops.length} independent specialty shops. No chains. Every drink sourced.`;
+  homeWords();
+  window.FYRhome = {setDrink: id => { if (ORDER.includes(id)) { H.drink = id; homeWords(); } }};
+
+  // ---------- Results ----------
+  // Stock photos, spread so neighbors rarely repeat (shop photos from Google show on the full card, with their credit).
+  const POOL = ["cafe-counter","barista-smile","espresso-machine","mug-sunlight","pourover-bar","espresso-pour","cafe-bright","portafilters","pour-mug","v60","roaster-scoop"];
+  const hsh = v => [...String(v)].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
   function photo(shop, drink, i){
-    const list = D.photoFor[drink] || D.photoFor._;
-    return `photos/${list[(i + shop.id.length) % list.length]}.jpg`;
+    const pref = D.photoFor[drink] || [];
+    if (pref.length && i === -1) return `photos/${pref[0]}.jpg`;
+    return `photos/${POOL[(hsh(shop.id) + i) % POOL.length]}.jpg`;
   }
-
   const place = s => [s.neighborhood, s.city].filter(Boolean).filter((v, k, a) => a.indexOf(v) === k).join(", ");
   const want = list => {
     const need = list.map(s => s.place).filter(p => p && !(p in G));
@@ -153,82 +241,136 @@
     need.forEach(p => G[p] = G[p] || null);
     for (let k = 0; k < need.length; k += 24) {
       fetch(D.api, {method:"POST", headers:{"content-type":"application/json"}, body: JSON.stringify({mode:"details", ids: need.slice(k, k+24)})})
-        .then(r => r.json()).then(d => { Object.assign(G, d.places || {}); render(); }).catch(() => { if (!gFail) { gFail = true; render(); } });
+        .then(r => r.json()).then(d => { Object.assign(G, d.places || {}); if (!state.focus && state.sort === "rated" || !origin()) rerender(); }).catch(() => { if (!gFail) { gFail = true; rerender(); } });
     }
   };
-  // One shop card. o.mode: a drink id or "any"; o.from: {lat,lng,name} for the distance line; o.ask: say whether the searched drink is on the menu.
-  function card(s, i, o){
-    const r = s.roast ? D.roasts[s.roast] : null, any = o.mode === "any";
-    const lab = id => D.drinks.find(x => x.id === id).label;
-    const others = s.drinks.filter(d => any || d !== o.mode).map(lab);
-    const dl = any ? "" : lab(o.mode), ask = o.ask && state.drink !== "any" ? lab(state.drink) : null;
+  let rt0 = 0; const rerender = () => { clearTimeout(rt0); rt0 = setTimeout(() => { if (!$("#rview").hidden && sheet.hidden) render(); }, 120); };
+  const srcLine = (s, sel) => !s.drinks.length ? (s.website ? `<a href="${esc(s.website)}" target="_blank" rel="noopener">Website</a>` : "")
+    : ((s.srcMaps||[]).length === s.drinks.length || (sel && (s.srcMaps||[]).includes(sel))) ? `Source: their Google Maps menu · checked ${esc(s.mapsChecked || s.checkedLabel)}`
+    : `Source: <a href="${esc(s.menu_url||s.website)}" target="_blank" rel="noopener">their own menu</a>${(s.srcMaps||[]).length && !sel ? " and Google Maps" : ""} · checked ${esc(s.checkedLabel)}`;
+  let ROWS = [];
+  const selOf = o => o.mode === "any" ? (o.ask && state.drink !== "any" ? state.drink : null) : o.mode;
+  function distOf(s, o){
     const m = o.from ? (s.lat ? hav(o.from, s) : null) : miles(s);
-    const dist = m === null ? "" : o.from ? (m < 0.1 ? "Right here" : m.toFixed(1) + " mi from " + esc(o.from.name)) : state.me ? (m < 0.1 ? "Right here" : m.toFixed(1)+" mi away") : (s.city === state.city && m < 3 ? "In " + esc(state.city) : m.toFixed(1)+" mi from " + esc(state.city));
-    const g = G[s.place] || {}, n = g.photoName, by = g.photoBy ? "Photo: " + g.photoBy + " on Google" : "Photo on Google", ok = n && PH[n];
-    return `<article class="card" data-shop="${esc(s.id)}" data-name="${esc(s.name)}" data-drink="${esc(o.mode)}">
-      <div class="ph"${n ? ` data-photo="${esc(n)}" data-by="${esc(by)}"` : ""} style="background-image:url(${ok ? `'${esc(PH[n])}'` : photo(s, any ? (ask ? state.drink : "_") : o.mode, i)})"><span class="rank">${i+1}</span><span class="stock">${ok ? esc(by) : "Stock photo"}</span></div>
+    if (m === null) return {t: "", long: false};
+    if (o.from) return {t: m < 0.1 ? "Right here" : m.toFixed(1) + " mi from " + o.from.name, long: true};
+    if (state.me) return {t: m < 0.1 ? "Right here" : m.toFixed(1) + " mi", long: false};
+    return {t: state.city !== "all" && s.city === state.city && m < 3 ? "In " + state.city : m.toFixed(1) + " mi", long: false};
+  }
+  // One compact row. o.mode: a drink id or "any"; o.from: {lat,lng,name} for the distance; o.ask: say whether the searched drink is on the menu.
+  function row(s, i, o){
+    ROWS[i] = {s, o};
+    const sel = selOf(o), d = distOf(s, o);
+    const ds = s.drinks.slice().sort((a, b) => (b === sel) - (a === sel)).map((x, k) => k ? lab(x).toLowerCase() : lab(x));
+    const ask = o.ask && state.drink !== "any" && s.drinks.length ? (s.drinks.includes(state.drink) ? `${lab(state.drink)} is on their menu` : `No ${lab(state.drink).toLowerCase()} on their menu`) : "";
+    const right = !d.long ? (d.t || s.city || "") : "";
+    return `<article class="card" data-shop="${esc(s.id)}" data-name="${esc(s.name)}" data-drink="${esc(o.mode)}" data-i="${i}" tabindex="0" aria-label="${esc(s.name)}: details">
+      <span class="num" aria-hidden="true">${i + 1}</span>
+      <div class="ph" style="background-image:url('${photo(s, sel || "_", i)}')"></div>
       <div class="body">
-        <h3>${esc(s.name)}</h3>
-        ${dist ? `<div class="dist">${dist}</div>` : ""}
-        <div class="meta">${esc(place(s))}</div>
-        ${rt(s) ? `<div class="rate"><b>${rt(s).toFixed(1)}</b> ★ · ${rc(s).toLocaleString()} reviews on <a href="${esc(G[s.place].maps)}" target="_blank" rel="noopener">Google</a></div>` : (D.hasRatings && !gFail && G[s.place] === null ? `<div class="rate meta">Loading rating...</div>` : "")}
-        ${r ? `<div class="roast"><span class="dot" style="background:${r.color}"></span>${r.label} roast</div>` : ""}
-        ${s.roastsOwn ? `<div class="own">Roasts its own coffee</div>` : ""}
-        ${ask ? `<div class="served">${s.drinks.length ? (s.drinks.includes(state.drink) ? `<em>${ask}</em> is on their menu` : `No ${ask.toLowerCase()} on their menu`) : "Menu not online yet"}</div>` : ""}
-        ${any ? `<div class="served">${s.drinks.length ? (ask ? "Menu: " : "") + others.slice(0,6).join(", ") : (ask ? "" : "Menu not online yet")}</div>` : `<div class="served"><em>${dl}</em>${(s.brew_methods||[]).length && o.mode==="pour-over" ? " ("+s.brew_methods.join(", ")+")" : ""}${others.length ? ", also "+others.slice(0,4).join(", ").toLowerCase() : ""}</div>`}
-        ${!s.roastsOwn && (window.FYRpoured||{})[s.id] ? `<p class="meta" style="margin:2px 0 0">Coffee: ${esc(window.FYRpoured[s.id])}</p>` : ""}
-        ${any ? (s.drinks.length ? `<p class="meta" style="margin:2px 0 0">Source: ${(s.srcMaps||[]).length === s.drinks.length ? "their Google Maps menu · checked " + (s.mapsChecked || s.checkedLabel) : `<a href="${esc(s.menu_url||s.website)}" target="_blank" rel="noopener">their own menu</a>${(s.srcMaps||[]).length ? " and Google Maps" : ""} · checked ${s.checkedLabel}`}</p>` : `<p class="meta" style="margin:2px 0 0"><a href="${esc(s.website)}" target="_blank" rel="noopener">Website</a></p>`) : `<p class="meta" style="margin:2px 0 0">${(s.srcMaps||[]).includes(o.mode) ? `Source: their Google Maps menu · checked ${s.mapsChecked || s.checkedLabel}` : `Source: <a href="${esc(s.menu_url||s.website)}" target="_blank" rel="noopener">their own menu</a> · checked ${s.checkedLabel}`}</p>`}
-        <div class="fn" data-fn="${esc(s.id)}"></div>
-        ${any ? "" : `<div class="still">Still serving ${dl.toLowerCase()}? <button type="button" data-v="yes">Yes</button><button type="button" data-v="no">No</button></div>`}
+        <div class="rt"><h3>${esc(s.name)}</h3>${right ? `<span class="dist">${esc(right)}</span>` : ""}</div>
+        ${d.long ? `<div class="dist far">${esc(d.t)}</div>` : ""}
+        <div class="served">${ds.length ? esc(ds.slice(0, 5).join(", ")) : "Menu not online yet"}</div>
+        ${ask ? `<div class="served ask">${esc(ask)}</div>` : ""}
+        ${s.roastsOwn ? `<div class="own">Roasts its own</div>` : ""}
+        <div class="src">${srcLine(s, sel)}</div>
       </div></article>`;
   }
-  const photosIn = () => document.querySelectorAll("#grid [data-photo]").forEach(el => { const n = el.dataset.photo; if (PH[n] === undefined) (io ? io.observe(el) : loadPhoto(n)); });
   const noteHTML = t => (state.notice ? `<b>${esc(state.notice)}</b> ` : "") + esc(t) + (state.own && !state.focus ? ` <a href="#" id="ownOff">Show all shops</a>` : "");
+  const mapList = (list, o, label) => { window.FYRlist = {list, origin: o || null, label, drink: state.drink}; if (window.FYRmap) window.FYRmap.update(); };
 
   function renderFocus(){
     const F = state.focus, all = F.groups.flatMap(g => g.list);
-    $("#rtitle").textContent = F.title;
-    $("#rnote").innerHTML = noteHTML(F.note || "");
-    want(all);
-    window.FYRlist = {list: all, origin: F.origin || null, label: plural[state.drink], near: null, drink: state.drink};
-    if (window.FYRmap) window.FYRmap.update();
+    $("#rtitle").textContent = F.title; $("#rrow").classList.add("focus");
+    $("#rcount").textContent = ""; $("#rnote").innerHTML = noteHTML(F.note || "");
+    want(all); ROWS = [];
     let n = 0;
     $("#grid").innerHTML = F.groups.filter(g => g.list.length || g.empty).map(g =>
-      (g.h ? `<div class="more ghead"><h3 class="serif">${esc(g.h)}</h3>${g.sub ? `<p class="meta">${esc(g.sub)}</p>` : ""}</div>` : "") +
-      (g.list.length ? g.list.map(s => card(s, n++, g)).join("") : `<div class="empty"><p class="meta">${esc(g.empty)}</p></div>`)).join("");
-    photosIn();
+      (g.h ? `<div class="ghead"><h3 class="serif">${esc(g.h)}</h3>${g.sub ? `<p class="meta">${esc(g.sub)}</p>` : ""}</div>` : "") +
+      (g.list.length ? g.list.map(s => row(s, n++, g)).join("") : `<div class="empty"><p class="meta">${esc(g.empty)}</p></div>`)).join("");
+    mapList(all, F.origin, plural[state.drink]);
   }
 
   function render(){
-    chips(); citySelect();
-    $("#distWrap").hidden = !state.me; $("#nearMe2").classList.toggle("on", !!state.me && !state.place);
     if (state.focus) return renderFocus();
-    const where = state.me && state.city === "all" ? (state.place ? "near " + state.place : "near you") : (state.city === "all" ? "metro Atlanta" : state.city);
-    const label = state.own ? (state.drink === "any" ? "Shops that roast their own" : plural[state.drink] + " at shops that roast their own") : plural[state.drink];
-    $("#rtitle").textContent = where.startsWith("near ") ? `${label} ${where}` : (state.city !== "all" && CENTER[state.city] ? `${label} in and near ${where}` : `${label} in ${where}`);
-    const list = D.shops
-      .filter(s => (state.drink === "any" || s.drinks.includes(state.drink)) && (!state.own || s.roastsOwn) && inArea(s))
-      .filter(s => !state.me || (state.dist ? (miles(s) !== null && miles(s) <= state.dist) : (state.drink !== "any" || (miles(s) !== null && miles(s) <= NEAR))))
-      .sort((a,b) => origin() ? ((miles(a) ?? 1e9) - (miles(b) ?? 1e9)) : ((score(b) - score(a)) || a.name.localeCompare(b.name)));
-    $("#rnote").innerHTML = noteHTML(list.length
-      ? (state.drink === "any" ? `${list.length} independent ${list.length===1?"shop":"shops"}. ` : `${list.length} ${list.length===1?"shop makes":"shops make"} it. Source named on each shop. `) + (state.me ? (state.drink === "any" && !state.dist ? `Within ${NEAR} miles, closest first.` : "Closest first.") : origin() ? `Within ${NEAR} miles of ${state.city}, closest first.` : (gFail ? "Ratings could not load here; listed A to Z." : "Best rated first, weighted by number of Google reviews."))
-      : "");
+    $("#rrow").classList.remove("focus");
+    const o = origin(), any = state.drink === "any";
+    const dw = any ? "Coffee shops" : plural[state.drink];
+    const pw = state.me ? (state.place ? state.place.split(" (")[0] : "you") : state.city === "all" ? "metro Atlanta" : state.city;
+    $("#rtitle").innerHTML = `<button type="button" class="tw" data-pick="drink" aria-haspopup="dialog">${esc(dw)}</button> ${!state.me && state.city === "all" ? "in" : "near"} <button type="button" class="tw" data-pick="place" aria-haspopup="dialog">${esc(pw)}</button>`;
+    const inR = s => { if (!o) return state.city === "all" || s.city === state.city; if (!state.me && s.city === state.city) return true; const m = miles(s); return state.dist ? m !== null && m <= state.dist : true; };
+    const byNear = (a, b) => (miles(a) ?? 1e9) - (miles(b) ?? 1e9), byRate = (a, b) => (score(b) - score(a)) || a.name.localeCompare(b.name);
+    const sorter = o && state.sort === "near" ? byNear : byRate;
+    const list = D.shops.filter(s => (any || s.drinks.includes(state.drink)) && (!state.own || s.roastsOwn) && inR(s)).sort(sorter);
+    $("#distBtn").hidden = !o; $("#distLbl").textContent = state.dist ? `Within ${state.dist} mi` : "Any distance";
+    $("#sortBtn").hidden = !o; $("#sortLbl").textContent = state.sort === "near" ? "Closest first" : "Best rated first";
+    $("#ownChk").checked = state.own;
+    $("#rcount").textContent = `${list.length} ${list.length === 1 ? "shop" : "shops"}`;
+    $("#rnote").innerHTML = noteHTML(list.length ? (any ? "" : "Source named on each shop. ") + (o ? "" : (gFail ? "Listed A to Z." : "Best rated first, weighted by number of Google reviews.")) : "");
     // Few shops list a flat white by name; show lattes nearby as a separate, labeled section (never counted as flat whites).
-    const lattes = state.drink === "flat-white" ? D.shops.filter(s => s.drinks.includes("latte") && !s.drinks.includes("flat-white") && (!state.own || s.roastsOwn) && inArea(s))
-      .sort((a,b) => origin() ? ((miles(a) ?? 1e9) - (miles(b) ?? 1e9)) : a.name.localeCompare(b.name)).slice(0, 12) : [];
-    const latteSec = lattes.length ? `<div class="more"><h3 class="serif">Lattes nearby</h3><p class="meta">These menus list a latte but not a flat white by name. Ask the barista.</p><ul>${lattes.map(s=>`<li><b>${esc(s.name)}</b> <span class="meta">${esc(place(s))}${miles(s)!==null?" · "+miles(s).toFixed(1)+" mi":""}</span> <a href="${esc(s.menu_url||s.website)}" target="_blank" rel="noopener">Menu</a></li>`).join("")}</ul></div>` : "";
-    const unchecked = state.drink === "any" ? [] : D.shops.filter(s => !s.drinks.length && (!state.own || s.roastsOwn) && inArea(s));
-    const more = unchecked.length ? `<div class="more"><h3 class="serif">Also in ${esc(where)}, menu not online yet</h3><p class="meta">These shops don't post their drinks online, so we can't confirm ${plural[state.drink].toLowerCase()} yet.</p><ul>${unchecked.map(s=>`<li><b>${esc(s.name)}</b> <span class="meta">${esc(place(s))}</span> <a href="${esc(s.website)}" target="_blank" rel="noopener">Website</a></li>`).join("")}</ul></div>` : "";
-    want(list);
-    window.FYRlist = {list, origin: origin(), label, near: state.me ? "you" : (state.city !== "all" ? state.city : null), drink: state.drink};
-    if (window.FYRmap) window.FYRmap.update();
-    if (!list.length){
-      $("#grid").innerHTML = `<div class="empty"><h3 class="serif">No ${esc(label.toLowerCase())} ${where.startsWith("near ")?(state.dist?"within "+state.dist+" miles":"")+(state.place?" near "+esc(state.place):" near you"):(CENTER[state.city]?"within "+NEAR+" miles of "+esc(where):"in "+esc(where))} yet.</h3><p class="meta">Try a wider distance, all of metro Atlanta, or another drink.</p></div>` + latteSec + more;
+    const lattes = state.drink === "flat-white" ? D.shops.filter(s => s.drinks.includes("latte") && !s.drinks.includes("flat-white") && (!state.own || s.roastsOwn) && inR(s)).sort(o ? byNear : (a, b) => a.name.localeCompare(b.name)).slice(0, 12) : [];
+    const mi = s => miles(s) !== null ? " · " + miles(s).toFixed(1) + " mi" : "";
+    const latteSec = lattes.length ? `<div class="more"><h3 class="serif">Lattes nearby</h3><p class="meta">These menus list a latte but not a flat white by name. Ask the barista.</p><ul>${lattes.map(s => `<li><b>${esc(s.name)}</b> <span class="meta">${esc(place(s))}${mi(s)}</span> <a href="${esc(s.menu_url||s.website)}" target="_blank" rel="noopener">Menu</a></li>`).join("")}</ul></div>` : "";
+    const unchecked = any ? [] : D.shops.filter(s => !s.drinks.length && (!state.own || s.roastsOwn) && inR(s)).sort(o ? byNear : (a, b) => a.name.localeCompare(b.name));
+    const more = unchecked.length ? `<div class="more"><h3 class="serif">Also ${!state.me && state.city === "all" ? "in" : "near"} ${esc(pw)}, menu not online yet</h3><p class="meta">These shops don't post their drinks online, so we can't confirm ${esc(plural[state.drink].toLowerCase())} yet.</p><ul>${unchecked.map(s => `<li><b>${esc(s.name)}</b> <span class="meta">${esc(place(s))}${mi(s)}</span> ${s.website ? `<a href="${esc(s.website)}" target="_blank" rel="noopener">Website</a>` : ""}</li>`).join("")}</ul></div>` : "";
+    want(list); ROWS = [];
+    mapList(list, o, dw);
+    if (!list.length) {
+      $("#grid").innerHTML = `<div class="empty"><h3 class="serif">No ${esc(dw.toLowerCase())} ${o ? (state.dist ? `within ${state.dist} miles of ${esc(pw)}` : `near ${esc(pw)}`) : `in ${esc(pw)}`} yet.</h3><p class="meta">Try a wider distance, another place, or another drink.</p>${o && state.dist && state.dist < 25 ? `<button type="button" class="tlink" data-widen>Show within 25 miles</button>` : ""}</div>` + latteSec + more;
       return;
     }
-    $("#grid").innerHTML = list.map((s, i) => card(s, i, {mode: state.drink})).join("") + latteSec + more;
-    photosIn();
+    $("#grid").innerHTML = list.map((s, i) => row(s, i, {mode: state.drink})).join("") + latteSec + more;
   }
+
+  // Full shop card, opened from a row or a map pin.
+  function openShop(k){
+    const R = ROWS[k]; if (!R) return; const {s, o} = R, sel = selOf(o), d = distOf(s, o);
+    const g = G[s.place] || {}, n = g.photoName, by = g.photoBy ? "Photo: " + g.photoBy + " on Google" : "Photo on Google", ok = n && PH[n];
+    const items = s.drinks.slice().sort((a, b) => (b === sel) - (a === sel)).map(x => `<span class="nw">${x === sel ? `<b>${esc(lab(x))}</b>` : esc(lab(x))}</span>`).join(" · ");
+    const poured = !s.roastsOwn && (window.FYRpoured || {})[s.id];
+    const A = window.FYRauth, saved = A && A.enabled && A.isSaved(s.id);
+    const ownerNote = A && A.enabled && A.ownerNote ? A.ownerNote(s.id) : "";
+    const dir = s.lat ? `https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}` : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.name + " " + (s.city || ""))}`;
+    openSheet(`<div class="shph"${n ? ` data-photo="${esc(n)}" data-by="${esc(by)}"` : ""} style="background-image:url('${ok ? esc(PH[n]) : photo(s, sel || "_", k)}')"><span class="stock">${ok ? esc(by) : "Stock photo"}</span></div>
+      <div class="shbody">
+        <div class="shhead"><h3 id="sheetTitle">${esc(s.name)}</h3>${A && A.enabled ? `<button type="button" class="heart${saved ? " on" : ""}" data-save aria-pressed="${saved}" aria-label="${saved ? "Saved" : "Save"}">${HEART(saved)}</button>` : ""}</div>
+        <div class="meta">${esc(place(s))}${d.t && !d.long && !d.t.startsWith("In ") ? " · " + esc(d.t) : ""}</div>
+        ${d.long ? `<div class="meta">${esc(d.t)}</div>` : ""}
+        ${s.roastsOwn ? `<div class="own">Roasts its own</div>` : poured ? `<div class="meta">Coffee: ${esc(poured)}</div>` : ""}
+        ${rt(s) ? `<div class="rate"><b>${rt(s).toFixed(1)}</b> ★ · ${rc(s).toLocaleString()} reviews on <a href="${esc(G[s.place].maps)}" target="_blank" rel="noopener">Google</a></div>` : ""}
+        <h4>On the menu</h4>
+        <p class="onmenu">${items || "Their menu isn't online yet."}${(s.brew_methods || []).length && s.drinks.includes("pour-over") ? `<span class="meta">Pour-over on ${esc(s.brew_methods.join(", "))}</span>` : ""}</p>
+        <p class="meta src">${srcLine(s, sel)}</p>
+        ${ownerNote ? `<p class="fromowner"><span>From the owner</span>${esc(ownerNote)}</p>` : ""}
+        <div class="acts"><a class="btn" href="${dir}" target="_blank" rel="noopener">Directions</a>${s.menu_url || s.website ? `<a class="btn ghost" href="${esc(s.menu_url || s.website)}" target="_blank" rel="noopener">${s.menu_url ? "See their menu" : "Their website"}</a>` : ""}</div>
+        <div class="fn" data-fn="${esc(s.id)}"></div>
+        ${sel ? `<div class="still">Still serving ${esc(lab(sel).toLowerCase())}? <button type="button" data-v="yes">Yes</button><button type="button" data-v="no">No</button></div>` : ""}
+        <a class="claim" href="#for-shops"><span><b>Own this shop?</b><span>Claim it free and keep your menu, photos and coffee up to date.</span></span>${CHEV}</a>
+      </div>`, null, "shop");
+    if (n && PH[n] === undefined) loadPhoto(n);
+    if (window.FYRnotes && window.FYRnotes.decorate) window.FYRnotes.decorate();
+    sbody.querySelector(".shbody").addEventListener("click", e => {
+      const v = e.target.closest(".still button");
+      if (v) { v.parentElement.querySelectorAll("button").forEach(x => x.classList.remove("on")); v.classList.add("on"); v.parentElement.firstChild.textContent = "Thanks. ";
+        if (window.FYRnotes) window.FYRnotes.vote(s.id, s.name, sel, v.dataset.v); return; }
+      if (e.target.closest("[data-save]") && window.FYRaccounts) window.FYRaccounts.save(s, () => { const on = A.isSaved(s.id), b = sbody.querySelector("[data-save]"); if (b) { b.classList.toggle("on", on); b.innerHTML = HEART(on); b.setAttribute("aria-pressed", on); } });
+    });
+  }
+  window.FYRopenShop = openShop;
+  $("#grid").addEventListener("click", e => {
+    if (e.target.closest("a")) return;
+    if (e.target.closest("[data-widen]")) { state.dist = 25; render(); return; }
+    const c = e.target.closest(".card"); if (c) openShop(+c.dataset.i);
+  });
+  $("#grid").addEventListener("keydown", e => { if (e.key !== "Enter" && e.key !== " ") return; const c = e.target.closest(".card"); if (c && e.target === c) { e.preventDefault(); openShop(+c.dataset.i); } });
+  $("#rtitle").addEventListener("click", e => {
+    const b = e.target.closest("[data-pick]"); if (!b) return;
+    if (b.dataset.pick === "drink") drinkSheet(state.drink, id => { state.drink = id; state.focus = null; state.q = null; state.notice = ""; H.drink = id; homeWords(); go(); });
+    else placeSheet(state.me ? {type: state.place ? "text" : "me"} : {type: "city", city: state.city}, p => { fresh(); H.place = p; homeWords(); applyPlace(p); });
+  });
+  $("#distBtn").addEventListener("click", () => optSheet("How far?", [[1, "Within 1 mile"], [3, "Within 3 miles"], [5, "Within 5 miles"], [10, "Within 10 miles"], [25, "Within 25 miles"], [0, "Any distance"]], state.dist, v => { state.dist = +v; render(); }));
+  $("#sortBtn").addEventListener("click", () => optSheet("Sort", [["near", "Closest first"], ["rated", "Best rated first", "Google rating, weighted by number of reviews"]], state.sort, v => { state.sort = v; render(); }));
+  $("#ownChk").addEventListener("change", e => { state.own = e.target.checked; render(); });
 
   // A shop name or a roaster: show that shop (every location), then what's nearby.
   function buildFocus(r, raw){
@@ -257,8 +399,9 @@
     state.focus = {title, groups, note};
   }
 
-  function submit(input){
-    const raw = input.value.trim(); if (!raw) { go(); return; }
+  // Anything typed: drinks, towns, neighborhoods, ZIPs, addresses, landmarks, shop names, roasters.
+  function submit(raw){
+    raw = String(raw || "").trim(); if (!raw) { go(); return; }
     const low = raw.toLowerCase(), r = understand(raw);
     state.focus = null; state.own = r.own; state.q = raw;
     state.drink = r.drink || "any";
@@ -266,11 +409,10 @@
     if (r.unl) notes.push(r.drink ? `We don't list ${r.unl.p} by name, so these list ${plural[r.drink].toLowerCase()}.` : `We don't list ${r.unl.p} yet${r.unl.strict ? ", and we don't count it as a cortado or a latte" : ""}.`);
     if (r.chain) notes.push(`We only list independent shops, so no ${r.chain.n}.`);
     if (r.feats.length) notes.push(`We don't track ${r.feats.slice(0, -1).join(", ")}${r.feats.length > 1 ? " or " : ""}${r.feats[r.feats.length - 1]} yet.`);
-    state.notice = notes.join(" ") + (notes.length && !r.drink && !r.shops.length && !r.roaster ? " Here is every independent shop that matches the rest." : notes.length ? " " : "");
-    state.notice = state.notice.trim();
-    const near = (p, label) => { state.me = {lat: p.lat, lng: p.lng}; state.place = label; state.city = "all"; state.dist = 0; $("#dist").value = "0"; };
+    state.notice = (notes.join(" ") + (notes.length && !r.drink && !r.shops.length && !r.roaster ? " Here is every independent shop that matches the rest." : "")).trim();
+    const near = (p, label) => { state.me = {lat: p.lat, lng: p.lng}; state.place = label; state.city = "all"; state.dist = 10; };
     const finish = () => { if (r.shops.length || r.roaster) buildFocus(r, raw); go(); };
-    const wait = () => { show("results"); $("#rtitle").textContent = "Searching..."; $("#rnote").textContent = ""; $("#grid").innerHTML = ""; };
+    const wait = () => { show("results"); $("#rtitle").textContent = "Searching..."; $("#rnote").textContent = ""; $("#rcount").textContent = ""; $("#grid").innerHTML = ""; };
     const zip = (raw.match(/\b(3\d{4})\b/) || [])[1];
     if (zip) {
       // ZIP code: free lookup (zippopotam.us), then search around it.
@@ -289,8 +431,8 @@
       geocode(addr).then(p => { if (p) near(p, addr.replace(/,?\s*(atlanta|georgia|ga)\b.*$/i, "").trim() || addr); else { state.notice = "We couldn't place that address. Try a town or ZIP."; state.me = null; state.city = r.place && r.place.city || "all"; } finish(); });
       return;
     }
-    if (!r.place && /near me|nearby|close to me|around me|closest|nearest/.test(low) && !r.shops.length) { state.place = null; locate(input.id === "q" ? $("#nearMe") : $("#nearMe2"), () => { if (r.roaster) buildFocus(r, raw); }); return; }
-    if (r.place && r.place.city) { state.city = r.place.city; state.me = null; state.place = null; finish(); return; }
+    if (!r.place && /near me|nearby|close to me|around me|closest|nearest/.test(low) && !r.shops.length) { state.place = null; locate(null, () => { if (r.roaster) buildFocus(r, raw); }); return; }
+    if (r.place && r.place.city) { state.city = r.place.city; state.me = null; state.place = null; state.dist = 10; finish(); return; }
     if (r.place && r.place.hood) { near(HOOD[r.place.hood], r.place.hood); finish(); return; }
     if (r.shops.length || r.roaster) { state.city = "all"; state.me = null; state.place = null; finish(); return; }
     if (r.left.length) {
@@ -306,39 +448,43 @@
     if (!state.me) state.city = "all";
     go();
   }
-  $("#search").addEventListener("submit", e => { e.preventDefault(); submit($("#q")); });
-  $("#search2").addEventListener("submit", e => { e.preventDefault(); submit($("#q2")); });
-  const pick = e => { const b = e.target.closest("[data-d]"); if (!b) return; state.drink = b.dataset.d; fresh(); go(); };
+  window.FYRsubmit = submit;
+  $("#search").addEventListener("submit", e => { e.preventDefault(); $("#q").blur(); submit($("#q").value); });
+  $("#search2").addEventListener("submit", e => { e.preventDefault(); $("#q2").blur(); $("#top").classList.remove("searching"); $("#sBtn").setAttribute("aria-expanded", "false"); submit($("#q2").value); });
   $("#rnote").addEventListener("click", e => { if (e.target.id !== "ownOff") return; e.preventDefault(); state.own = false; state.q = null; state.notice = ""; go(); });
-  $("#drinkChips").addEventListener("click", pick);
-  $("#drinkChips2").addEventListener("click", pick);
-  document.querySelectorAll('a.logo').forEach(l => l.addEventListener("click", e => { e.preventDefault(); if (location.hash) history.pushState("", "", location.pathname); show("home"); }));
-  window.FYRrender = () => { if (!$("#rview").hidden) render(); };
-  window.FYRsearch = (drink) => { if (drink) state.drink = drink; fresh(); state.own = false; state.city = "all"; state.me = null; if (location.hash) history.pushState("", "", location.pathname); go(); };
-  $("#shopsLink").addEventListener("click", e => { e.preventDefault(); show("shops"); });
+  // Location: on refusal, Atlanta, and say so.
   function locate(btn, cb){
-    const msg = t => { const m = document.getElementById(btn.id === "nearMe" ? "locmsg" : "rnote"); if (m) m.textContent = t; };
-    if (!navigator.geolocation) { msg("Your browser can't share location. Type a city instead."); return; }
-    btn.textContent = "Finding you...";
-    navigator.geolocation.getCurrentPosition(p => {
-      state.me = {lat: p.coords.latitude, lng: p.coords.longitude}; state.place = null; state.city = "all"; state.dist = 0; $("#dist").value = "0";
-      btn.innerHTML = '<span class="pin"></span>' + (btn.id === "nearMe" ? "Use my location" : "Near me");
-      if (cb) cb(); go();
-    }, () => {
-      btn.innerHTML = '<span class="pin"></span>' + (btn.id === "nearMe" ? "Use my location" : "Near me");
-      msg("We couldn't get your location here. Type a city instead, like \"a cortado in Roswell\".");
-    }, {timeout: 10000, maximumAge: 600000});
+    const lbl = btn && btn.textContent, done = () => { if (btn) btn.textContent = lbl; };
+    const no = () => { done(); state.me = null; state.place = null; state.city = "Atlanta"; state.dist = 10;
+      state.notice = ((state.notice ? state.notice + " " : "") + "We couldn't get your location, so here is Atlanta. Tap the place to change it.").trim(); if (cb) cb(); go(); };
+    if (!navigator.geolocation) return no();
+    if (btn) btn.textContent = "Finding you...";
+    $("#findIt").textContent = "Finding you...";
+    let over = false; const t = setTimeout(() => { over = true; $("#findIt").textContent = "Find it"; no(); }, 12000);
+    navigator.geolocation.getCurrentPosition(p => { if (over) return; clearTimeout(t); $("#findIt").textContent = "Find it"; done();
+      state.me = {lat: p.coords.latitude, lng: p.coords.longitude}; state.place = null; state.city = "all"; state.dist = 10; if (cb) cb(); go();
+    }, () => { if (over) return; clearTimeout(t); $("#findIt").textContent = "Find it"; no(); }, {timeout: 10000, maximumAge: 600000});
   }
-  $("#nearMe").addEventListener("click", e => { fresh(); locate(e.currentTarget); });
-  $("#nearMe2").addEventListener("click", e => { fresh(); if (state.me) { state.me = null; render(); } else locate(e.currentTarget); });
-  $("#dist").addEventListener("change", e => { state.dist = +e.target.value; render(); });
-  $("#city").addEventListener("change", e => { fresh(); state.city = e.target.value || "all"; if (state.city !== "all") { state.me = null; state.place = null; } go(); });
-  $("#grid").addEventListener("click", e => {
-    const b = e.target.closest(".still button"); if (!b) return;
-    b.parentElement.querySelectorAll("button").forEach(x => x.classList.remove("on"));
-    b.classList.add("on");
-    b.parentElement.firstChild.textContent = "Thanks. ";
-    const c = b.closest(".card"); if (c && window.FYRnotes) window.FYRnotes.vote(c.dataset.shop, c.dataset.name, c.dataset.drink, b.dataset.v);
-  });
-  chips();
+
+  // ---------- Header: search icon, menu ----------
+  const menu = $("#menu");
+  function closeMenu(){ if (menu.hidden) return; menu.hidden = true; $("#mBtn").setAttribute("aria-expanded", "false"); }
+  $("#mBtn").addEventListener("click", e => { e.stopPropagation(); const open = menu.hidden; menu.hidden = !open; $("#mBtn").setAttribute("aria-expanded", String(open));
+    if (open) { $("#top").classList.remove("searching"); $("#sBtn").setAttribute("aria-expanded", "false"); } });
+  $("#sBtn").addEventListener("click", () => { const on = !$("#top").classList.contains("searching"); $("#top").classList.toggle("searching", on); $("#sBtn").setAttribute("aria-expanded", String(on)); closeMenu(); if (on) $("#q2").focus(); });
+  document.addEventListener("click", e => { if (!menu.hidden && !e.target.closest("#menu,#mBtn")) closeMenu(); });
+  menu.addEventListener("click", e => { if (e.target.closest("a")) closeMenu(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") { closeSheet(); closeMenu(); $("#top").classList.remove("searching"); } });
+  $("#homeLink").addEventListener("click", e => { e.preventDefault(); if (location.hash) history.pushState("", "", keepUrl()); show("home"); });
+  window.FYRrender = () => { if (!$("#rview").hidden) render(); };
+  window.FYRsearch = (drink) => { if (drink) state.drink = drink; fresh(); state.own = false; state.city = "all"; state.me = null; state.place = null; go(); };
+  // Routes app.js owns: home/results (no hash) and #for-shops.
+  function route(){
+    const h = location.hash.slice(1);
+    closeSheet(); closeMenu();
+    if (h === "for-shops") show("shops");
+    else if (!h) show(lastMain === "results" && $("#grid").innerHTML ? "results" : "home");
+  }
+  window.addEventListener("hashchange", route);
+  if (location.hash === "#for-shops") show("shops");
 })();

@@ -57,7 +57,7 @@
       if (!s.lat) return;
       const m = new google.maps.Marker({map, position: {lat: s.lat, lng: s.lng}, icon: dot(i + 1), title: s.name, zIndex: 500 - i,
         label: {text: String(i + 1), color: "#F6F1E8", fontSize: "12px", fontWeight: "600", fontFamily: "Schibsted Grotesk, Arial, sans-serif"}});
-      m.addListener("click", () => { info.setContent(popup(s)); info.open({map, anchor: m}); });
+      m.addListener("click", () => { if (window.FYRopenShop) window.FYRopenShop(i); else { info.setContent(popup(s)); info.open({map, anchor: m}); } });
       marks.push(m);
       if (!R.origin || n < 9) { b.extend(m.getPosition()); n++; }
     });
@@ -69,7 +69,7 @@
     llayer.clearLayers(); const pts = [];
     const pin = (n, cls) => L.divIcon({className: "fpin" + (cls ? " " + cls : ""), html: `<span>${n}</span>`, iconSize: [30, 30], iconAnchor: [15, 15], popupAnchor: [0, -14]});
     if (R.origin) { llayer.addLayer(L.marker([R.origin.lat, R.origin.lng], {icon: pin("", "me"), interactive: false})); pts.push([R.origin.lat, R.origin.lng]); }
-    R.list.forEach((s, i) => { if (!s.lat) return; llayer.addLayer(L.marker([s.lat, s.lng], {icon: pin(i + 1)}).bindPopup(popup(s))); pts.push([s.lat, s.lng]); });
+    R.list.forEach((s, i) => { if (!s.lat) return; const mk = L.marker([s.lat, s.lng], {icon: pin(i + 1)}); if (window.FYRopenShop) mk.on("click", () => window.FYRopenShop(i)); else mk.bindPopup(popup(s)); llayer.addLayer(mk); pts.push([s.lat, s.lng]); });
     const fit = R.origin ? pts.slice(0, 9) : pts;
     if (fit.length > 1) lmap.fitBounds(fit, {padding: [30, 30], maxZoom: 14}); else if (pts.length) lmap.setView(pts[0], 13); else lmap.setView([33.85, -84.4], 9);
   }
@@ -79,7 +79,7 @@
       return loadGoogle().then(() => {
         if (mode === "osm") return;
         mode = "google";
-        if (!map) { map = new google.maps.Map($("#map"), {center: {lat: 33.85, lng: -84.4}, zoom: 9, styles: STYLE, mapTypeControl: false, streetViewControl: false, fullscreenControl: false, clickableIcons: false, gestureHandling: "cooperative"}); info = new google.maps.InfoWindow(); }
+        if (!map) { map = new google.maps.Map($("#map"), {center: {lat: 33.85, lng: -84.4}, zoom: 9, styles: STYLE, mapTypeControl: false, streetViewControl: false, fullscreenControl: false, clickableIcons: false, gestureHandling: desk.matches ? "greedy" : "cooperative"}); info = new google.maps.InfoWindow(); }
         draw();
       }).catch(() => { mode = "osm"; build(); });
     }
@@ -90,14 +90,23 @@
       setTimeout(() => { lmap.invalidateSize(); draw(); }, 30);
     }).catch(() => { $("#map").innerHTML = '<p class="meta" style="padding:20px">The map could not load. Try again in a moment.</p>'; });
   }
-  function setView(m){
-    on = m;
-    $("#vMap").classList.toggle("on", on); $("#vList").classList.toggle("on", !on);
-    $("#vMap").setAttribute("aria-pressed", on); $("#vList").setAttribute("aria-pressed", !on);
-    $("#mapbox").hidden = !on; $("#grid").hidden = on;
-    if (on) build();
+  // Computer: the map sits beside the list. Phone: the floating Map button swaps the list for the map.
+  const desk = window.matchMedia("(min-width: 1024px)");
+  const visible = () => !$("#rview").hidden && (desk.matches || document.body.classList.contains("mapon"));
+  let built = false;
+  function update(){
+    if (!visible()) return;
+    if (!built) { built = true; build(); }
+    else if (mode === "google" && map) { google.maps.event.trigger(map, "resize"); draw(); }
+    else if (mode === "osm" && lmap) { lmap.invalidateSize(); draw(); }
   }
-  $("#vList").addEventListener("click", () => setView(false));
-  $("#vMap").addEventListener("click", () => setView(true));
-  window.FYRmap = { update(){ if (on) draw(); } };
+  function setPhoneMap(m){
+    document.body.classList.toggle("mapon", m);
+    $("#vMapLbl").textContent = m ? "List" : "Map"; $("#vMap").setAttribute("aria-pressed", String(m));
+    window.scrollTo(0, 0); update();
+  }
+  $("#vMap").addEventListener("click", () => setPhoneMap(!document.body.classList.contains("mapon")));
+  desk.addEventListener("change", () => { if (desk.matches) document.body.classList.remove("mapon"), $("#vMapLbl").textContent = "Map"; update(); });
+  window.addEventListener("hashchange", () => { if (document.body.classList.contains("mapon")) setPhoneMap(false); });
+  window.FYRmap = { update, list: () => setPhoneMap(false) };
 })();

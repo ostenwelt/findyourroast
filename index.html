@@ -2,64 +2,82 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Find Your Roast: start with the cup</title>
-<meta name="description" content="Name the drink you want. See who makes it near you, best rated first.">
-<meta name="claude:search" content="Find Your Roast demo with real metro Atlanta coffee shops: search a drink and a place, like a pour-over in Decatur, and see the shops that make it, best rated first, with the roast dot, photos and drinks served.">
+<meta name="description" content="Name the drink you want. See who makes it near you, in independent specialty coffee shops across metro Atlanta.">
+<meta name="claude:search" content="Find Your Roast demo with real metro Atlanta coffee shops: say the drink and the place, like a cortado near Woodstock, and see the independent shops that make it, closest first, with the source named for every drink.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-v="home">
+<header class="top" id="top">
+  <a class="logo" href="#" id="homeLink" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a>
+  <form class="hsearch" id="search2" role="search" autocomplete="off">
+    <svg class="mag" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M12.2 12.2 16 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <input id="q2" type="search" enterkeyhint="search" aria-label="Search a drink, a place, a shop or a ZIP" placeholder="A drink, a place, a shop, a ZIP">
+    <button type="submit" class="vh">Search</button>
+  </form>
+  <nav class="mainnav" aria-label="Main"><a href="#roast">Beans</a><a href="#setup">Setup</a><a href="#notes">Field notes</a><a href="#journal">Journal</a><a href="#signin" data-acct data-acctlink hidden>Sign in</a></nav>
+  <button type="button" class="ibtn" id="sBtn" aria-label="Search" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 18 18" aria-hidden="true"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M12.2 12.2 16 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  <button type="button" class="ibtn" id="mBtn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 7h16M3 15h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  <nav class="menu" id="menu" aria-label="Menu" hidden>
+    <a href="#roast">Beans</a><a href="#setup">Setup</a><a href="#notes">Field notes</a><a href="#journal">Journal</a><a href="#for-shops">For coffee shops</a><a href="#signin" data-acct data-acctlink hidden>Sign in</a>
+  </nav>
+</header>
+
 <div class="home" id="home" data-view="home">
-  <nav class="homenav"><a href="#roast">Beans</a><a href="#setup">Setup</a><a href="#notes">Field notes</a><a href="#journal">Journal</a></nav>
-  <div class="homein">
-    <div class="biglogo">f<span class="i">ı<b></b></span>nd<br>your<br>roast</div>
-    <form class="search big" id="search" autocomplete="off">
-      <input id="q" type="text" aria-label="What and where" placeholder="A pour-over in Decatur">
-      <button type="submit">Search</button>
+  <main class="homein">
+    <h1 class="order" id="order">I'd like <span id="hArt">a</span> <button type="button" class="tw" id="hDrink" data-pick="drink" aria-haspopup="dialog">coffee</button> <span id="hPrep">near</span> <button type="button" class="tw" id="hPlace" data-pick="place" aria-haspopup="dialog">me</button>.</h1>
+    <p class="hint">Tap the red words to choose your drink and place.</p>
+    <button type="button" class="btn wide" id="findIt">Find it</button>
+    <p class="locmsg" id="locmsg" role="status"></p>
+    <div class="or"><span>Know the shop?</span></div>
+    <form class="field" id="search" role="search" autocomplete="off">
+      <svg class="mag" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M12.2 12.2 16 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input id="q" type="search" enterkeyhint="search" aria-label="Search a shop or a roaster" placeholder="Search a shop or a roaster">
+      <button type="submit" class="vh">Search</button>
     </form>
-    <button type="button" class="nearme" id="nearMe"><span class="pin"></span>Use my location</button>
-    <p class="locmsg" id="locmsg"></p>
-    <div class="chips" id="drinkChips" aria-label="Drinks"></div>
-    <p class="homeline">Independent specialty coffee shops in metro Atlanta, no chains. Type a drink, a place, a ZIP or a shop name.</p>
-  </div>
-  <footer class="homefoot"><a href="#for-shops" id="shopsLink">For coffee shops</a><span>Built in public by OWDiscovery</span></footer>
+    <h2 class="favh">Or start with a favorite</h2>
+    <div class="favs" id="favs"></div>
+    <p class="homeline" id="homeline"></p>
+  </main>
+  <footer class="homefoot"><a href="#for-shops">For coffee shops</a><span>Built in public by OWDiscovery</span></footer>
 </div>
 
 <div class="rview" id="rview" data-view="results" hidden>
-  <header class="top">
-    <a class="logo" href="#" id="homeLink" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a>
-    <form class="search small" id="search2" autocomplete="off">
-      <input id="q2" type="text" aria-label="What and where">
-      <button type="submit">Search</button>
-    </form>
-    <nav class="mainnav"><a href="#roast">Beans</a><a href="#setup">Setup</a><a href="#notes">Field notes</a><a href="#journal">Journal</a></nav>
-  </header>
-  <main class="wrap" id="results">
-    <div class="rhead">
-      <h2 id="rtitle"></h2>
-      <div class="filters"><label>Where <select id="city"></select></label><label id="distWrap" hidden>Within <select id="dist"><option value="0">Any distance</option><option value="1">1 mile</option><option value="3">3 miles</option><option value="5">5 miles</option><option value="10">10 miles</option><option value="25">25 miles</option></select></label><button type="button" class="nearme small" id="nearMe2"><span class="pin"></span>Near me</button></div>
-    </div>
-    <div class="chips dark" id="drinkChips2" aria-label="Drinks"></div>
-    <div class="rbar"><p class="rnote" id="rnote"></p><div class="seg" role="tablist" aria-label="View"><button type="button" id="vList" class="on" aria-pressed="true">List</button><button type="button" id="vMap" aria-pressed="false">Map</button></div></div>
-    <div class="mapbox" id="mapbox" hidden><div id="map"></div></div>
-    <div class="grid" id="grid"></div>
+  <main class="res" id="results">
+    <section class="rlist">
+      <h2 class="rtitle" id="rtitle"></h2>
+      <div class="rrow" id="rrow">
+        <button type="button" class="tctl" id="distBtn" aria-haspopup="dialog"><span id="distLbl">Within 10 mi</span><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></button>
+        <label class="tchk"><input type="checkbox" id="ownChk"><span class="box" aria-hidden="true"></span>Roasts its own</label>
+        <button type="button" class="tctl dsk" id="sortBtn" aria-haspopup="dialog"><span id="sortLbl">Closest first</span><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></button>
+        <span class="rcount" id="rcount"></span>
+      </div>
+      <p class="rnote" id="rnote"></p>
+      <div class="grid" id="grid"></div>
+      <footer class="foot">
+        <span>Independent specialty coffee shops, no chains. Drinks from each shop's own menu or its Google Maps menu, with the source named. Photos are stock unless marked Google.</span>
+        <span>Built in public by OWDiscovery</span>
+      </footer>
+    </section>
+    <aside class="mapbox" id="mapbox" aria-label="Map"><div id="map"></div></aside>
   </main>
-  <footer class="wrap foot">
-    <span>Independent specialty coffee shops, no chains. Drinks from each shop's own menu or its Google Maps menu, with the source named. Photos are stock.</span>
-    <span>Built in public by OWDiscovery</span>
-  </footer>
+  <button type="button" class="mappill" id="vMap" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3.5 5.5 2l5 1.5 4-1.5v10.5l-4 1.5-5-1.5-4 1.5z M5.5 2v10.5 M10.5 3.5V14" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linejoin="round"/></svg><span id="vMapLbl">Map</span></button>
 </div>
 
-<div class="shopsview" id="shopsview" data-view="shops" hidden>
-  <header class="top"><a class="logo" href="#" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a></header>
-  <section class="wrap shops"><h2>Own a coffee shop?</h2><p>Tell us what you serve and we'll keep your listing right. Free.</p><a class="btn" href="#">Claim your shop (coming soon)</a></section>
+<div class="xview" id="shopsview" data-view="shops" hidden>
+  <main class="wrap page narrow">
+    <h2>Own a coffee shop?</h2>
+    <p class="lede">Claim your listing for free and keep your drinks, photos and coffee up to date. Your changes show on your listing as "From the owner".</p>
+    <a class="btn" href="#owner" id="claimBtn" data-acct hidden>Claim your shop</a>
+    <p class="small" id="claimSoon">Claiming opens soon. Until then, write to us from your shop's own email and we'll fix your listing.</p>
+  </main>
 </div>
 
 <div class="xview" id="roastview" data-view="roast" hidden>
-  <header class="top"><a class="logo" href="#" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a><nav class="mainnav"><a href="#roast">Beans</a><a href="#setup">Setup</a><a href="#notes">Field notes</a><a href="#journal">Journal</a></nav></header>
   <main class="wrap page">
     <h2>Find your roast</h2>
     <p class="lede">Tell us what you like in a coffee. Flavors, roast, how you brew it. We'll match beans you can buy, using each roaster's own tasting notes.</p>
@@ -74,7 +92,6 @@
   <footer class="wrap foot"><span>Built in public by OWDiscovery</span><a href="#">Find a cup</a></footer>
 </div>
 <div class="xview" id="setupview" data-view="setup" hidden>
-  <header class="top"><a class="logo" href="#" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a><nav class="mainnav"><a href="#roast">Beans</a><a href="#setup">Setup</a><a href="#notes">Field notes</a><a href="#journal">Journal</a></nav></header>
   <main class="wrap page">
     <h2>Build your setup</h2>
     <p class="lede">Pick the drink you want to make at home and your budget. We'll show the least you need to start, the best value, and the top of the line.</p>
@@ -88,7 +105,6 @@
   <footer class="wrap foot"><span>Built in public by OWDiscovery</span><a href="#">Find a cup</a></footer>
 </div>
 <div class="xview" id="notesview" data-view="notes" hidden>
-  <header class="top"><a class="logo" href="#" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a><nav class="mainnav"><a href="#roast">Beans</a><a href="#setup">Setup</a><a href="#notes">Field notes</a><a href="#journal">Journal</a></nav></header>
   <main class="wrap page">
     <h2>Field notes</h2>
     <p class="lede">What did you order, and was it good? Leave a note for the next person looking for that cup.</p>
@@ -125,10 +141,30 @@
   <footer class="wrap foot"><span>Built in public by OWDiscovery</span><a href="#">Find a cup</a></footer>
 </div>
 <div class="xview" id="journalview" data-view="journal" hidden>
-  <header class="top"><a class="logo" href="#" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a><nav class="mainnav"><a href="#roast">Beans</a><a href="#setup">Setup</a><a href="#notes">Field notes</a><a href="#journal">Journal</a></nav></header>
   <main class="wrap page" id="journalMain"></main>
   <footer class="wrap foot"><span>Built in public by OWDiscovery</span><a href="#">Find a cup</a></footer>
 </div>
+
+<!-- Accounts: built, hidden until launch (shown only with ?accounts=1). -->
+<div class="xview acct" id="signinview" data-view="signin" hidden>
+  <main class="wrap page narrow" id="signinMain"></main>
+</div>
+<div class="xview acct" id="meview" data-view="me" hidden>
+  <main class="wrap page narrow" id="meMain"></main>
+</div>
+<div class="xview acct" id="ownerview" data-view="owner" hidden>
+  <main class="wrap page narrow" id="ownerMain"></main>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="scrim" data-close></div>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" tabindex="-1">
+    <div class="grab" aria-hidden="true"></div>
+    <button type="button" class="xbtn" data-close aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2 2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <div id="sheetBody"></div>
+  </div>
+</div>
+
 <script src="data.js"></script>
 <script src="app.js"></script>
 <script src="extras.js"></script>

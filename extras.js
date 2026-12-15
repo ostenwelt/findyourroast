@@ -69,7 +69,7 @@
   new MutationObserver(decorate).observe($("#grid"), {childList:true});
   document.addEventListener("click", e => {
     const a = e.target.closest("[data-addnote]"); if (!a) return;
-    const card = a.closest(".card"); setTimeout(() => { $("#nShop").value = a.dataset.addnote; if (card) $("#nDrink").value = card.dataset.drink || ""; $("#nBody").focus(); }, 50);
+    const card = a.closest(".card"), dr = card ? card.dataset.drink : ""; setTimeout(() => { $("#nShop").value = a.dataset.addnote; $("#nDrink").value = dr && dr !== "any" ? dr : ""; $("#nBody").focus(); }, 50);
   });
   $("#noteList").addEventListener("click", e => {
     const b = e.target.closest("[data-flag]"); if (!b) return;
@@ -90,7 +90,7 @@
       .then(d => { if (d.error) { m.textContent = d.error; return; } m.textContent = "Sent. A person will look at it."; $("#rWhat").value = ""; $("#rReply").value = ""; })
       .catch(() => m.textContent = "Couldn't send. Try again.");
   });
-  window.FYRnotes = { vote: (shop, name, drink, v) => call({mode:"post", shop, shopName:name, drink, kind: v==="yes"?"yes":"no"}).then(d => { if (d.ok && !d.dup && v==="yes") { (COUNTS[shop] ||= {note:0,yes:0,no:0}).yes++; decorate(); } }).catch(() => {}) };
+  window.FYRnotes = { decorate: () => decorate(), vote: (shop, name, drink, v) => call({mode:"post", shop, shopName:name, drink, kind: v==="yes"?"yes":"no"}).then(d => { if (d.ok && !d.dup && v==="yes") { (COUNTS[shop] ||= {note:0,yes:0,no:0}).yes++; decorate(); } }).catch(() => {}) };
   load();
 
   /* ---------- Journal ---------- */
