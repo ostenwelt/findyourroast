@@ -36,9 +36,10 @@
     $("#drinkChips2").innerHTML = html(true);
   }
   function show(view){
-    $("#home").hidden = view!=="home"; $("#rview").hidden = view!=="results"; $("#shopsview").hidden = view!=="shops";
+    document.querySelectorAll("[data-view]").forEach(el => el.hidden = el.dataset.view !== view);
     window.scrollTo(0,0);
   }
+  window.FYRshow = show;
   function go(){ render(); show("results"); const w = state.city==="all"?"":` in ${state.city}`; $("#q2").value = D.drinks.find(d=>d.id===state.drink).label.toLowerCase()+w; }
   function citySelect(){
     $("#city").innerHTML = `<option value="all">All metro Atlanta</option>` + D.cities.map(c =>
@@ -82,7 +83,7 @@
       const r = s.roast ? D.roasts[s.roast] : null;
       const others = s.drinks.filter(d => d !== state.drink).map(d => D.drinks.find(x=>x.id===d).label);
       const dl = D.drinks.find(x=>x.id===state.drink).label;
-      return `<article class="card">
+      return `<article class="card" data-shop="${esc(s.id)}" data-name="${esc(s.name)}" data-drink="${esc(state.drink)}">
         ${(() => { const g = G[s.place] || {}, n = g.photoName, by = g.photoBy ? "Photo: " + g.photoBy + " on Google" : "Photo on Google", ok = n && PH[n];
             return `<div class="ph"${n ? ` data-photo="${esc(n)}" data-by="${esc(by)}"` : ""} style="background-image:url(${ok ? `'${esc(PH[n])}'` : photo(s,state.drink,i)})"><span class="rank">${i+1}</span><span class="stock">${ok ? esc(by) : "Stock photo"}</span></div>`; })()}
         <div class="body">
@@ -92,8 +93,9 @@
           ${rt(s) ? `<div class="rate"><b>${rt(s).toFixed(1)}</b> ★ · ${rc(s).toLocaleString()} reviews on <a href="${esc(G[s.place].maps)}" target="_blank" rel="noopener">Google</a></div>` : (D.hasRatings && !gFail && G[s.place] === null ? `<div class="rate meta">Loading rating...</div>` : "")}
           ${r ? `<div class="roast"><span class="dot" style="background:${r.color}"></span>${r.label} roast</div>` : ""}
           <div class="served"><em>${dl}</em>${(s.brew_methods||[]).length && state.drink==="pour-over" ? " ("+s.brew_methods.join(", ")+")" : ""}${others.length ? ", also "+others.slice(0,4).join(", ").toLowerCase() : ""}</div>
-          ${s.roaster ? `<p class="meta" style="margin:2px 0 0">Coffee: ${esc(s.roaster)}</p>` : ""}
+          ${(window.FYRpoured||{})[s.id] ? `<p class="meta" style="margin:2px 0 0">Coffee: ${esc(window.FYRpoured[s.id])}</p>` : ""}
           <p class="meta" style="margin:2px 0 0">${(s.fromMaps||[]).includes(state.drink) ? `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.name)}&query_place_id=${esc((s.place||"").replace("places/",""))}" target="_blank" rel="noopener">See their menu on Google Maps</a> · checked ${s.checkedLabel}` : `<a href="${esc(s.menu_url||s.website)}" target="_blank" rel="noopener">See their menu</a> · checked ${s.checkedLabel}`}</p>
+          <div class="fn" data-fn="${esc(s.id)}"></div>
           <div class="still">Still serving ${dl.toLowerCase()}? <button type="button" data-v="yes">Yes</button><button type="button" data-v="no">No</button></div>
         </div></article>`;
     }).join("") + more;
@@ -112,7 +114,9 @@
   const pick = e => { const b = e.target.closest("[data-d]"); if (!b) return; state.drink = b.dataset.d; go(); };
   $("#drinkChips").addEventListener("click", pick);
   $("#drinkChips2").addEventListener("click", pick);
-  document.querySelectorAll('a.logo').forEach(l => l.addEventListener("click", e => { e.preventDefault(); show("home"); }));
+  document.querySelectorAll('a.logo').forEach(l => l.addEventListener("click", e => { e.preventDefault(); if (location.hash) history.pushState("", "", location.pathname); show("home"); }));
+  window.FYRrender = () => { if (!$("#rview").hidden) render(); };
+  window.FYRsearch = (drink) => { if (drink) state.drink = drink; state.city = "all"; state.me = null; if (location.hash) history.pushState("", "", location.pathname); go(); };
   $("#shopsLink").addEventListener("click", e => { e.preventDefault(); show("shops"); });
   function locate(btn){
     const msg = t => { const m = document.getElementById(btn.id === "nearMe" ? "locmsg" : "rnote"); if (m) m.textContent = t; };
@@ -136,6 +140,7 @@
     b.parentElement.querySelectorAll("button").forEach(x => x.classList.remove("on"));
     b.classList.add("on");
     b.parentElement.firstChild.textContent = "Thanks. ";
+    const c = b.closest(".card"); if (c && window.FYRnotes) window.FYRnotes.vote(c.dataset.shop, c.dataset.name, c.dataset.drink, b.dataset.v);
   });
   chips();
 })();

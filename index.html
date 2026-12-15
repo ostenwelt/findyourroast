@@ -13,7 +13,8 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="home" id="home">
+<div class="home" id="home" data-view="home">
+  <nav class="homenav"><a href="#roast">Beans</a><a href="#setup">Setup</a><a href="#notes">Field notes</a><a href="#journal">Journal</a></nav>
   <div class="homein">
     <div class="biglogo">f<span class="i">ı<b></b></span>nd<br>your<br>roast</div>
     <form class="search big" id="search" autocomplete="off">
@@ -28,13 +29,14 @@
   <footer class="homefoot"><a href="#for-shops" id="shopsLink">For coffee shops</a><span>Built in public by OWDiscovery</span></footer>
 </div>
 
-<div class="rview" id="rview" hidden>
+<div class="rview" id="rview" data-view="results" hidden>
   <header class="top">
     <a class="logo" href="#" id="homeLink" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a>
     <form class="search small" id="search2" autocomplete="off">
       <input id="q2" type="text" aria-label="What and where">
       <button type="submit">Search</button>
     </form>
+    <nav class="mainnav"><a href="#roast">Beans</a><a href="#setup">Setup</a><a href="#notes">Field notes</a><a href="#journal">Journal</a></nav>
   </header>
   <main class="wrap" id="results">
     <div class="rhead">
@@ -51,12 +53,85 @@
   </footer>
 </div>
 
-<div class="shopsview" id="shopsview" hidden>
+<div class="shopsview" id="shopsview" data-view="shops" hidden>
   <header class="top"><a class="logo" href="#" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a></header>
   <section class="wrap shops"><h2>Own a coffee shop?</h2><p>Tell us what you serve and we'll keep your listing right. Free.</p><a class="btn" href="#">Claim your shop (coming soon)</a></section>
 </div>
 
+<div class="xview" id="roastview" data-view="roast" hidden>
+  <header class="top"><a class="logo" href="#" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a><nav class="mainnav"><a href="#roast">Beans</a><a href="#setup">Setup</a><a href="#notes">Field notes</a><a href="#journal">Journal</a></nav></header>
+  <main class="wrap page">
+    <h2>Find your roast</h2>
+    <p class="lede">Tell us what you like in a coffee. Flavors, roast, how you brew it. We'll match beans you can buy, using each roaster's own tasting notes.</p>
+    <form class="search big roastq" id="beanForm" autocomplete="off">
+      <input id="beanQ" type="text" aria-label="What you like in a coffee" placeholder="Blueberry, bright, a light roast">
+      <button type="submit">Find beans</button>
+    </form>
+    <div class="chips dark" id="beanChips" aria-label="Flavor ideas"></div>
+    <p class="rnote" id="beanNote"></p>
+    <div class="beans" id="beanOut"></div>
+  </main>
+  <footer class="wrap foot"><span>Built in public by OWDiscovery</span><a href="#">Find a cup</a></footer>
+</div>
+<div class="xview" id="setupview" data-view="setup" hidden>
+  <header class="top"><a class="logo" href="#" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a><nav class="mainnav"><a href="#roast">Beans</a><a href="#setup">Setup</a><a href="#notes">Field notes</a><a href="#journal">Journal</a></nav></header>
+  <main class="wrap page">
+    <h2>Build your setup</h2>
+    <p class="lede">Pick the drink you want to make at home and your budget. We'll show the least you need to start, the best value, and the top of the line.</p>
+    <form class="setupform" id="setupForm">
+      <div class="chips dark" id="setupDrinks" aria-label="Drink"></div>
+      <label class="budget">Budget <span>$</span><input id="budget" type="number" inputmode="numeric" min="0" step="10" placeholder="500"></label>
+      <button class="btn" type="submit">Show my setup</button>
+    </form>
+    <div id="setupOut"></div>
+  </main>
+  <footer class="wrap foot"><span>Built in public by OWDiscovery</span><a href="#">Find a cup</a></footer>
+</div>
+<div class="xview" id="notesview" data-view="notes" hidden>
+  <header class="top"><a class="logo" href="#" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a><nav class="mainnav"><a href="#roast">Beans</a><a href="#setup">Setup</a><a href="#notes">Field notes</a><a href="#journal">Journal</a></nav></header>
+  <main class="wrap page">
+    <h2>Field notes</h2>
+    <p class="lede">What did you order, and was it good? Leave a note for the next person looking for that cup.</p>
+    <form class="noteform" id="noteForm">
+      <label>Shop <select id="nShop" required></select></label>
+      <label>Drink <select id="nDrink"></select></label>
+      <label class="wide">Your note <textarea id="nBody" maxlength="400" rows="3" placeholder="Natural Ethiopian on V60, bright and clean. Ask for it, it's not on the board." required></textarea></label>
+      <label>Name (optional) <input id="nName" maxlength="30" placeholder="First name or nickname"></label>
+      <button class="btn" type="submit">Post note</button>
+      <p class="small">Notes are public and come from visitors, not checked by us. Flagged notes are hidden and reviewed.</p>
+      <p class="formmsg" id="nMsg" role="status"></p>
+    </form>
+    <div id="noteList" class="notes"></div>
+    <section class="rules" id="noteRules">
+      <h3 class="serif">Notes rules</h3>
+      <ul>
+        <li>Write about the coffee and your visit: what you ordered, how it tasted, what to ask for.</li>
+        <li>No staff names, no health or safety accusations, no links or contact details.</li>
+        <li>Don't post about a shop you own or work for.</li>
+        <li>We don't write, edit, pay for or vote on notes. We may remove any note.</li>
+      </ul>
+      <h3 class="serif">What we keep</h3>
+      <p>Your note, the name you choose to give (optional), and a scrambled code made from your network address. The code is used only to limit posting and to count one flag per person per note, and it is deleted after 30 days. Notes stay up until they are removed.</p>
+      <h3 class="serif">Ask us to remove a note</h3>
+      <form class="noteform removal" id="removeForm">
+        <label class="wide">Which note, and why <textarea id="rWhat" maxlength="600" rows="2" required placeholder="The note about ... at ... It names a staff member."></textarea></label>
+        <label>How to reach you (optional) <input id="rReply" maxlength="120" placeholder="Only if you want a reply"></label>
+        <button class="btn" type="submit">Send request</button>
+        <p class="formmsg" id="rMsg" role="status"></p>
+      </form>
+      <p class="small">A person reads every request.</p>
+    </section>
+  </main>
+  <footer class="wrap foot"><span>Built in public by OWDiscovery</span><a href="#">Find a cup</a></footer>
+</div>
+<div class="xview" id="journalview" data-view="journal" hidden>
+  <header class="top"><a class="logo" href="#" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a><nav class="mainnav"><a href="#roast">Beans</a><a href="#setup">Setup</a><a href="#notes">Field notes</a><a href="#journal">Journal</a></nav></header>
+  <main class="wrap page" id="journalMain"></main>
+  <footer class="wrap foot"><span>Built in public by OWDiscovery</span><a href="#">Find a cup</a></footer>
+</div>
 <script src="data.js"></script>
 <script src="app.js"></script>
+<script src="extras.js"></script>
+<script src="beans.js"></script>
 </body>
 </html>

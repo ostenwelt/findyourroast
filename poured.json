@@ -1,0 +1,454 @@
+{
+ "rule": "Shown only when the shop's own website, menu or Instagram names the roaster.",
+ "pairs": [
+  {
+   "shop": "r2",
+   "shopName": "Dancing Goats Coffee Bar (Decatur)",
+   "roaster": "Dancing Goats Coffee Roasters",
+   "source": "https://www.dancinggoats.com/pages/locations",
+   "quote": "We've been roasting specialty coffee in Atlanta since 1994",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r5",
+   "shopName": "Sidecar Coffee",
+   "roaster": "Radio Roasters",
+   "source": "https://toast.app/r/side-car-coffee/order",
+   "quote": "Freshly brewed rotating coffee from Radio Roasters, Decatur.",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r11",
+   "shopName": "The Daily (Buckhead)",
+   "roaster": "Onyx Coffee Lab",
+   "source": "https://www.shopthedaily.com/s/The-Daily-Fall-Menu-2026-821-ONLINE.pdf",
+   "quote": "BLACK SESAME SYRUP, ONYX ESPRESSO, MILK OF CHOICE",
+   "checked": "2026-12-14",
+   "rechecked": "2026-12-14",
+   "note": "Fall 2026 menu, still the menu linked from the homepage on Dec 14; names Onyx Espresso in 3 drinks."
+  },
+  {
+   "shop": "r13",
+   "shopName": "Taproom Coffee",
+   "roaster": "Opo Coffee",
+   "source": "https://www.taproomcoffee.com/menu",
+   "quote": "WE PROUDLY FEATURE QUALITY FOOD & BEVERAGES FROM THESE LOCAL BUSINESSES: OPO COFFEE",
+   "checked": "2026-12-14",
+   "others": true,
+   "note": "Homepage also features a rotating guest roaster."
+  },
+  {
+   "shop": "r24",
+   "shopName": "BRASH Coffee (The Box)",
+   "roaster": "BRASH Coffee Roasters",
+   "source": "https://brashcoffee.com/pages/about-us",
+   "quote": "We then small batch roast our coffees",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r25",
+   "shopName": "BRASH Coffee (The Works)",
+   "roaster": "BRASH Coffee Roasters",
+   "source": "https://brashcoffee.com/pages/about-us",
+   "quote": "We then small batch roast our coffees",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r26",
+   "shopName": "BRASH Coffee (The Beltline)",
+   "roaster": "BRASH Coffee Roasters",
+   "source": "https://brashcoffee.com/pages/about-us",
+   "quote": "We then small batch roast our coffees",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r31",
+   "shopName": "Dancing Goats Coffee Bar (Ponce City Market)",
+   "roaster": "Dancing Goats Coffee Roasters",
+   "source": "https://www.dancinggoats.com/pages/locations",
+   "quote": "We've been roasting specialty coffee in Atlanta since 1994",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r32",
+   "shopName": "Dancing Goats Coffee Bar (Midtown)",
+   "roaster": "Dancing Goats Coffee Roasters",
+   "source": "https://www.dancinggoats.com/pages/locations",
+   "quote": "We've been roasting specialty coffee in Atlanta since 1994",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r35",
+   "shopName": "PERC Coffee (Grant Park)",
+   "roaster": "PERC Coffee Roasters",
+   "source": "https://perccoffee.com/pages/about",
+   "quote": "We source the world's most colorful coffees and roast them",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r36",
+   "shopName": "Prevail Coffee (The Local 201)",
+   "roaster": "Prevail Coffee Roasters",
+   "source": "https://prevailcoffee.com/pages/union-locations",
+   "quote": "Our Roastery / HQ is in Montgomery, AL",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r51",
+   "shopName": "Land of a Thousand Hills Coffee Roswell",
+   "roaster": "Land of a Thousand Hills Coffee",
+   "source": "https://www.landofathousandhills.com",
+   "quote": "freshly roast it in Atlanta when you order it",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r52",
+   "shopName": "Land of a Thousand Hills Coffee Duluth",
+   "roaster": "Land of a Thousand Hills Coffee",
+   "source": "https://www.landofathousandhills.com",
+   "quote": "freshly roast it in Atlanta when you order it",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r56",
+   "shopName": "Pop's Coffee Co",
+   "roaster": "Batdorf & Bronson",
+   "source": "https://popscoffeeco.com",
+   "quote": "We're proud to serve coffee from local ATL roasters, Batdorf & Bronson.",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r62",
+   "shopName": "Boulder Creek Coffee",
+   "roaster": "Counter Culture Coffee",
+   "source": "https://bouldercreekcoffee.com",
+   "quote": "partner with companies such as Counter Culture Coffee and Thrive Farmers Coffee",
+   "checked": "2026-12-14",
+   "others": true
+  },
+  {
+   "shop": "r65",
+   "shopName": "Chattahoochee Coffee Company, The Eddy",
+   "roaster": "Counter Culture Coffee",
+   "source": "https://chattahoocheecoffee.com/about/us/",
+   "quote": "proud to partner with our roaster, Counter Culture Coffee",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r0",
+   "shopName": "Radio Roasters Coffee",
+   "roaster": "Radio Roasters",
+   "source": "https://www.radioroasters.com/",
+   "quote": "Radio HQ comprises our production roastery and tasting bar.",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r1",
+   "shopName": "San Francisco Coffee Roasting Company (Candler Park)",
+   "roaster": "San Francisco Coffee Roasting Co.",
+   "source": "https://www.sanfranciscocoffeeroastingco.com/",
+   "quote": "FRESH ROASTED & BREWED IN OUR ATLANTA COFFEEHOUSES",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r9",
+   "shopName": "Bellwood Coffee (East Atlanta Village)",
+   "roaster": "Bellwood Coffee",
+   "source": "https://bellwoodcoffee.com/",
+   "quote": "we carefully roast and ship our coffee straight to your door",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r10",
+   "shopName": "Bellwood Coffee (Decatur)",
+   "roaster": "Bellwood Coffee",
+   "source": "https://bellwoodcoffee.com/",
+   "quote": "we carefully roast and ship our coffee straight to your door",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r14",
+   "shopName": "Opo Coffee",
+   "roaster": "Opo Coffee",
+   "source": "https://opocoffee.com/",
+   "quote": "Visit our cafe and roastery",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r15",
+   "shopName": "Postern Coffee",
+   "roaster": "Postern Coffee",
+   "source": "https://posterncoffee.com/",
+   "quote": "COFFEE ROASTED EVERY MONDAY",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r16",
+   "shopName": "BRASH Coffee (Atlanta History Center)",
+   "roaster": "BRASH Coffee Roasters",
+   "source": "https://brashcoffee.com/pages/about-us",
+   "quote": "We then small batch roast our coffees",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r17",
+   "shopName": "Gilly Brew Bar",
+   "roaster": "Gilly Brew Bar",
+   "source": "https://gillybrewbar.com/",
+   "quote": "Roasting & Shipping Days Are Monday, Wednesday, Friday's.",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r19",
+   "shopName": "ChocoLate Coffee (Decatur)",
+   "roaster": "ChocoLaté Coffee",
+   "source": "https://mychocolatecoffee.com/",
+   "quote": "We Roast our beans weekly!",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r22",
+   "shopName": "Chrome Yellow Trading Co.",
+   "roaster": "Chrome Yellow Trading Co.",
+   "source": "https://chrome-yellow.com/pages/about",
+   "quote": "roasting in small batches on-site in a beautiful sunlit space adjacent to the cafe",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r30",
+   "shopName": "East Pole Coffee Co. (Poncey-Highland)",
+   "roaster": "East Pole Coffee Co.",
+   "source": "https://eastpole.coffee",
+   "quote": "A roastery and coffee bar from Atlanta.",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r33",
+   "shopName": "Portrait Coffee",
+   "roaster": "Portrait Coffee",
+   "source": "https://portrait.coffee/pages/our-story",
+   "quote": "Beyond roasting, we work directly with producers",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r37",
+   "shopName": "Notable Roasting Coffee Bar",
+   "roaster": "Notable Roasting",
+   "source": "https://notableroasting.com/our-story",
+   "quote": "Notable is based in Atlanta, where we roast, cup, and ship everything ourselves.",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r38",
+   "shopName": "Land of a Thousand Hills (Old Fourth Ward)",
+   "roaster": "Land of a Thousand Hills Coffee",
+   "source": "https://www.landofathousandhills.com",
+   "quote": "freshly roast it in Atlanta when you order it",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r39",
+   "shopName": "Land of a Thousand Hills (Midtown)",
+   "roaster": "Land of a Thousand Hills Coffee",
+   "source": "https://www.landofathousandhills.com",
+   "quote": "freshly roast it in Atlanta when you order it",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r40",
+   "shopName": "Land of a Thousand Hills (Spring St)",
+   "roaster": "Land of a Thousand Hills Coffee",
+   "source": "https://www.landofathousandhills.com",
+   "quote": "freshly roast it in Atlanta when you order it",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r41",
+   "shopName": "Land of a Thousand Hills (191 Peachtree)",
+   "roaster": "Land of a Thousand Hills Coffee",
+   "source": "https://www.landofathousandhills.com",
+   "quote": "freshly roast it in Atlanta when you order it",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r45",
+   "shopName": "Valor Coffee Alpharetta",
+   "roaster": "Valor Coffee",
+   "source": "https://valor.coffee/wholesale",
+   "quote": "Valor is an independently owned roaster just north of Atlanta, GA.",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r46",
+   "shopName": "Valor Coffee Dunwoody",
+   "roaster": "Valor Coffee",
+   "source": "https://valor.coffee/wholesale",
+   "quote": "Valor is an independently owned roaster just north of Atlanta, GA.",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r47",
+   "shopName": "Belux Coffee Roswell",
+   "roaster": "Belux Coffee Roasters",
+   "source": "https://www.beluxcoffee.com/about",
+   "quote": "We roast all our coffees on demand",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r48",
+   "shopName": "Peach Coffee Roasters",
+   "roaster": "Peach Coffee Roasters",
+   "source": "https://www.peachcoffeeroasters.com",
+   "quote": "award-winning local coffee roaster in Georgia",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r49",
+   "shopName": "Cloudland Coffee Company",
+   "roaster": "Cloudland Coffee Company",
+   "source": "https://cloudlandcoffee.com",
+   "quote": "small batched roasted in Johns Creek, Ga.",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r53",
+   "shopName": "Warm Waves Coffee Alpharetta",
+   "roaster": "Warm Waves Coffee",
+   "source": "https://warmwavescoffee.com",
+   "quote": "Roasted to order in Norcross, Georgia",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r54",
+   "shopName": "Warm Waves Coffee Suwanee",
+   "roaster": "Warm Waves Coffee",
+   "source": "https://warmwavescoffee.com",
+   "quote": "Roasted to order in Norcross, Georgia",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r60",
+   "shopName": "Myth and Legend Cumming",
+   "roaster": "Myth & Legend",
+   "source": "https://mythandlegend.coffee",
+   "quote": "roasting them to perfection in small batches",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r61",
+   "shopName": "Myth and Legend Johns Creek",
+   "roaster": "Myth & Legend",
+   "source": "https://mythandlegend.coffee",
+   "quote": "roasting them to perfection in small batches",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r63",
+   "shopName": "Reyna's Espresso and Sweets",
+   "roaster": "Reyna's",
+   "source": "https://reynas.us/our-menu/",
+   "quote": "In house roasted Coffee beans",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r66",
+   "shopName": "Rev Coffee",
+   "roaster": "Rev Coffee Roasters",
+   "source": "https://revcoffee.com/",
+   "quote": "We roast fresh every day in Smyrna, GA",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r75",
+   "shopName": "Bizarre Coffee, Woodstock",
+   "roaster": "Bizarre Coffee",
+   "source": "https://www.bizarrecoffee.com/pages/about-us",
+   "quote": "our coffee is freshly roasted for our shops",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r76",
+   "shopName": "Bizarre Coffee, Canton",
+   "roaster": "Bizarre Coffee",
+   "source": "https://www.bizarrecoffee.com/pages/about-us",
+   "quote": "our coffee is freshly roasted for our shops",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r77",
+   "shopName": "Alma Coffee Roastery",
+   "roaster": "Alma Coffee",
+   "source": "https://myalmacoffee.com/pages/visit-contact-us",
+   "quote": "full menu coffee shop located inside our roasting facility",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r78",
+   "shopName": "Queen Bee Coffee Co.",
+   "roaster": "Queen Bee Coffee Co.",
+   "source": "https://queenbeecoffee.com/",
+   "quote": "Roasting Farmer-direct Coffees for Discerning Customers",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r79",
+   "shopName": "Coffee Man, Hapeville",
+   "roaster": "Coffee Man",
+   "source": "https://drinkcoffeeman.com/pages/story",
+   "quote": "We roast ethically sourced coffee",
+   "checked": "2026-12-14"
+  },
+  {
+   "shop": "r82",
+   "shopName": "Blue Donkey Coffee, Roastery",
+   "roaster": "Blue Donkey Coffee",
+   "source": "https://www.bluedonkeycoffee.com/icedcoffeeoverview",
+   "quote": "roasting our own coffee using a micro-batch 32 lb roaster",
+   "checked": "2026-12-14"
+  }
+ ],
+ "unconfirmed": [
+  {
+   "shop": "r55",
+   "shopName": "GOOD Coffee and Bike Shop",
+   "claimed": "GOOD Colombian coffee",
+   "why": "Site sells its own 'GOOD coffee' bags from Colombia but never names who roasts it."
+  },
+  {
+   "shop": "r67",
+   "shopName": "Mzizi Coffee Roasters",
+   "claimed": "own roastery",
+   "why": "Site only says 'bags of our roast' and the business name; it never says Mzizi roasts the coffee itself."
+  },
+  {
+   "shop": "r71",
+   "shopName": "Cool Beans Coffee Roasters",
+   "claimed": "own roastery",
+   "why": "Site says 'fresh roasted coffee' and sells wholesale, but never states that Cool Beans roasts it."
+  },
+  {
+   "shop": "r6",
+   "shopName": "The Corner Cup Coffee (Decatur)",
+   "claimed": "Beanealogy",
+   "why": "Menu lists Beanealogy among partners but never says the coffee is Beanealogy. Held out to be strict."
+  },
+  {
+   "shop": "r7",
+   "shopName": "The Corner Cup Coffee (Tucker)",
+   "claimed": "Beanealogy",
+   "why": "Same as r6."
+  },
+  {
+   "shop": "r20",
+   "shopName": "Condesa Coffee",
+   "claimed": "Condesa Coffee",
+   "why": "Site says \"Condesa-Roasted\" but also \"roasted to our exact Condesa standards\"; may be roasted by someone else. Held out to be strict."
+  },
+  {
+   "shop": "r21",
+   "shopName": "Condesa Coffee",
+   "claimed": "Condesa Coffee",
+   "why": "Same as r20."
+  }
+ ]
+}

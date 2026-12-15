@@ -1,0 +1,1564 @@
+{
+ "checked": "2026-12-14",
+ "beans": [
+  {
+   "id": "brash-las-delicias",
+   "roaster": "BRASH Coffee Roasters",
+   "name": "Miguel Menendez Las Delicias",
+   "origin": "El Salvador, Apaneca",
+   "process": "Washed",
+   "roast": null,
+   "notes": [
+    "Dark Chocolate",
+    "Orange",
+    "Black Currant"
+   ],
+   "tags": [
+    "berry",
+    "bright",
+    "chocolate",
+    "citrus",
+    "espresso",
+    "single origin"
+   ],
+   "price": 25.0,
+   "size": "12 oz",
+   "url": "https://brashcoffee.com/products/miguel-menendez",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "brash-santa-barbara",
+   "roaster": "BRASH Coffee Roasters",
+   "name": "Miguel Menendez Santa Barbara",
+   "origin": "El Salvador, Apaneca",
+   "process": "Washed",
+   "roast": null,
+   "notes": [
+    "Sugar Cane",
+    "Molasses",
+    "Milk Chocolate"
+   ],
+   "tags": [
+    "caramel",
+    "chocolate",
+    "single origin",
+    "sweet"
+   ],
+   "price": 21.0,
+   "size": "12 oz",
+   "url": "https://brashcoffee.com/products/miguel-menendez-santa-barbara",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "brash-dos-ninas",
+   "roaster": "BRASH Coffee Roasters",
+   "name": "Dos Niñas San Isidro",
+   "origin": "Guatemala, San Isidro",
+   "process": "Washed",
+   "roast": null,
+   "notes": [
+    "Almond",
+    "Caramel",
+    "Cacao Nibs"
+   ],
+   "tags": [
+    "caramel",
+    "chocolate",
+    "nutty",
+    "single origin"
+   ],
+   "price": 21.0,
+   "size": "12 oz",
+   "url": "https://brashcoffee.com/products/dos-ninas-san-isidro",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "brash-diego-robelo",
+   "roaster": "BRASH Coffee Roasters",
+   "name": "Diego Robelo",
+   "origin": "Costa Rica",
+   "process": "Washed",
+   "roast": null,
+   "notes": [
+    "Raspberry",
+    "Black Cherry",
+    "Toffee"
+   ],
+   "tags": [
+    "berry",
+    "caramel",
+    "fruity",
+    "single origin"
+   ],
+   "price": 21.0,
+   "size": "12 oz",
+   "url": "https://brashcoffee.com/products/diego-robelo",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "brash-ea-decaf",
+   "roaster": "BRASH Coffee Roasters",
+   "name": "EA Decaf",
+   "origin": "Chiapas, Mexico",
+   "process": "Washed / EA (MC)",
+   "roast": null,
+   "notes": [
+    "Apple Cider",
+    "Cocoa Nibs",
+    "Baking Spices",
+    "Granola"
+   ],
+   "tags": [
+    "chocolate",
+    "decaf",
+    "fruity",
+    "single origin",
+    "spice"
+   ],
+   "price": 21.0,
+   "size": "12 oz",
+   "url": "https://brashcoffee.com/products/decaf-muxabl",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "dg-dancing-goats-blend",
+   "roaster": "Dancing Goats Coffee",
+   "name": "Dancing Goats Blend",
+   "origin": "Blend",
+   "process": "Blend",
+   "roast": "medium-dark",
+   "notes": [
+    "Chocolate",
+    "Cherry",
+    "Spice"
+   ],
+   "tags": [
+    "blend",
+    "caramel",
+    "chocolate",
+    "espresso",
+    "floral",
+    "fruity",
+    "heavy body",
+    "nutty",
+    "smooth",
+    "spice",
+    "sweet"
+   ],
+   "price": 19.0,
+   "size": "12 oz",
+   "url": "https://dancinggoats.com/products/dancing-goats-blend",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "dg-ethiopia-wush-wush",
+   "roaster": "Dancing Goats Coffee",
+   "name": "Ethiopia Wush Wush",
+   "origin": "Ethiopia, Guji, Oromia",
+   "process": "Natural",
+   "roast": "medium-light",
+   "notes": [
+    "Frankincense",
+    "Blueberry",
+    "Nutmeg"
+   ],
+   "tags": [
+    "berry",
+    "fruity",
+    "heavy body",
+    "single origin",
+    "spice",
+    "sweet"
+   ],
+   "price": 23.5,
+   "size": "12 oz",
+   "url": "https://dancinggoats.com/products/ethiopia-wush-wush",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "dg-costa-rica-la-minita",
+   "roaster": "Dancing Goats Coffee",
+   "name": "Costa Rica La Minita Tarrazu",
+   "origin": "Costa Rica, Tarrazu",
+   "process": "Washed",
+   "roast": "medium-light",
+   "notes": [
+    "Maple",
+    "Caramel",
+    "Orange Zest"
+   ],
+   "tags": [
+    "balanced",
+    "bright",
+    "caramel",
+    "citrus",
+    "single origin",
+    "sweet"
+   ],
+   "price": 21.5,
+   "size": "12 oz",
+   "url": "https://dancinggoats.com/products/costa-rica-la-minita-del-sol",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "dg-organic-french-roast",
+   "roaster": "Dancing Goats Coffee",
+   "name": "Organic Fair-Trade French Roast",
+   "origin": "Blend",
+   "process": "Blend",
+   "roast": "medium-dark",
+   "notes": [
+    "Chocolate",
+    "Sugar",
+    "Crème Brulee"
+   ],
+   "tags": [
+    "balanced",
+    "blend",
+    "bold",
+    "caramel",
+    "chocolate",
+    "low acid",
+    "smooth",
+    "sweet"
+   ],
+   "price": 19.5,
+   "size": "12 oz",
+   "url": "https://dancinggoats.com/products/organic-french-roast",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "dg-italian-roast",
+   "roaster": "Dancing Goats Coffee",
+   "name": "Italian Roast",
+   "origin": "Blend",
+   "process": "Blend",
+   "roast": "dark",
+   "notes": [
+    "Toffee",
+    "Bittersweet Chocolate",
+    "Bing Cherry"
+   ],
+   "tags": [
+    "blend",
+    "bold",
+    "caramel",
+    "chocolate",
+    "fruity",
+    "smooth"
+   ],
+   "price": 18.5,
+   "size": "12 oz",
+   "url": "https://dancinggoats.com/products/italian-roast",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "dg-decaf-dancing-goats",
+   "roaster": "Dancing Goats Coffee",
+   "name": "Decaf Dancing Goats",
+   "origin": "Blend",
+   "process": "Decaf blend",
+   "roast": "medium",
+   "notes": [
+    "Cherry",
+    "Chocolate",
+    "Spice"
+   ],
+   "tags": [
+    "blend",
+    "chocolate",
+    "decaf",
+    "espresso",
+    "floral",
+    "fruity",
+    "nutty",
+    "smooth",
+    "spice",
+    "sweet"
+   ],
+   "price": 19.5,
+   "size": "12 oz",
+   "url": "https://dancinggoats.com/products/decaf-dancing-goats-coffee-blend",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "perc-ethiopia-chelchele",
+   "roaster": "PERC Coffee Roasters",
+   "name": "Ethiopia Chelchele",
+   "origin": "Ethiopia, Yirgacheffe",
+   "process": "Advanced Natural (anaerobic)",
+   "roast": null,
+   "notes": [
+    "Blueberry",
+    "Plum"
+   ],
+   "tags": [
+    "berry",
+    "fruity",
+    "single origin",
+    "stone fruit",
+    "sweet"
+   ],
+   "price": 33.0,
+   "size": "13 oz",
+   "url": "https://perccoffee.com/products/ethiopia-chelchele-1",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "perc-brazil-legender",
+   "roaster": "PERC Coffee Roasters",
+   "name": "Brazil Legender",
+   "origin": "Brazil, Minas Gerais",
+   "process": "Natural",
+   "roast": null,
+   "notes": [
+    "Almond Butter",
+    "Cocoa"
+   ],
+   "tags": [
+    "chocolate",
+    "nutty",
+    "single origin",
+    "smooth",
+    "sweet"
+   ],
+   "price": 24.0,
+   "size": "13 oz",
+   "url": "https://perccoffee.com/products/brazil",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "perc-old-skool",
+   "roaster": "PERC Coffee Roasters",
+   "name": "Old Skool",
+   "origin": "Colombia, Huila",
+   "process": "Washed",
+   "roast": null,
+   "notes": [
+    "Brown Sugar",
+    "Cocoa"
+   ],
+   "tags": [
+    "balanced",
+    "caramel",
+    "chocolate",
+    "espresso",
+    "nutty",
+    "single origin",
+    "sweet"
+   ],
+   "price": 23.0,
+   "size": "13 oz",
+   "url": "https://perccoffee.com/products/old-skool",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "perc-darrrk",
+   "roaster": "PERC Coffee Roasters",
+   "name": "DARRRK",
+   "origin": "Ethiopia, Guji",
+   "process": "Natural",
+   "roast": "dark",
+   "notes": [
+    "Heavy",
+    "Sweet"
+   ],
+   "tags": [
+    "bold",
+    "espresso",
+    "heavy body",
+    "single origin",
+    "sweet"
+   ],
+   "price": 25.0,
+   "size": "13 oz",
+   "url": "https://perccoffee.com/products/darrrk",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "perc-decaf-huila",
+   "roaster": "PERC Coffee Roasters",
+   "name": "Decaf Colombia Huila",
+   "origin": "Colombia, Huila",
+   "process": "EA Sugarcane",
+   "roast": null,
+   "notes": [
+    "Graham Cracker",
+    "Cashew"
+   ],
+   "tags": [
+    "balanced",
+    "caramel",
+    "chocolate",
+    "decaf",
+    "nutty",
+    "single origin",
+    "smooth"
+   ],
+   "price": 23.0,
+   "size": "13 oz",
+   "url": "https://perccoffee.com/products/decaf",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "radio-ardi-natural",
+   "roaster": "Radio Roasters",
+   "name": "Ethiopia: Ardi Natural",
+   "origin": "Ethiopia, Guji, Odo Shakiso",
+   "process": "Natural",
+   "roast": null,
+   "notes": [
+    "Blueberry",
+    "caramel",
+    "sweet"
+   ],
+   "tags": [
+    "berry",
+    "caramel",
+    "floral",
+    "fruity",
+    "heavy body",
+    "single origin",
+    "sweet"
+   ],
+   "price": 23.0,
+   "size": "12 oz",
+   "url": "https://radioroasters.com/products/ardi-natural",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "radio-biru-bekele-washed",
+   "roaster": "Radio Roasters",
+   "name": "Ethiopia: Biru Bekele Washed",
+   "origin": "Ethiopia, Guji, Shakiso",
+   "process": "Washed",
+   "roast": null,
+   "notes": [
+    "Oolong tea",
+    "lemon",
+    "bright"
+   ],
+   "tags": [
+    "bright",
+    "citrus",
+    "floral",
+    "single origin",
+    "tea-like"
+   ],
+   "price": 23.0,
+   "size": "12 oz",
+   "url": "https://radioroasters.com/products/ethiopia-biru-bekele-washed",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "radio-cumbres-washed",
+   "roaster": "Radio Roasters",
+   "name": "Colombia: Cumbres Washed",
+   "origin": "Colombia, Antioquia",
+   "process": "Washed",
+   "roast": null,
+   "notes": [
+    "Pear",
+    "orange",
+    "chocolate"
+   ],
+   "tags": [
+    "balanced",
+    "caramel",
+    "chocolate",
+    "citrus",
+    "fruity",
+    "single origin",
+    "sweet"
+   ],
+   "price": 22.0,
+   "size": "12 oz",
+   "url": "https://radioroasters.com/products/colombia-cumbres-washed",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "radio-oberon-natural",
+   "roaster": "Radio Roasters",
+   "name": "Brazil: Oberon Natural",
+   "origin": "Brazil, Cerrado",
+   "process": "Natural",
+   "roast": null,
+   "notes": [
+    "Honey roasted peanuts",
+    "smores",
+    "creamy"
+   ],
+   "tags": [
+    "chocolate",
+    "nutty",
+    "single origin",
+    "smooth",
+    "sweet"
+   ],
+   "price": 18.95,
+   "size": "12 oz",
+   "url": "https://radioroasters.com/products/oberon-natural",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "radio-wow-flutter-woofer",
+   "roaster": "Radio Roasters",
+   "name": "Espresso Blend: Wow & Flutter [Woofer]",
+   "origin": "Blend",
+   "process": "Blend",
+   "roast": null,
+   "notes": [
+    "cocoa",
+    "berry"
+   ],
+   "tags": [
+    "berry",
+    "blend",
+    "bold",
+    "chocolate",
+    "espresso"
+   ],
+   "price": 18.5,
+   "size": "12 oz",
+   "url": "https://radioroasters.com/products/wow-flutter-woofer-whole-bean-coffee",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "prevail-ethiopia-wush-wush",
+   "roaster": "Prevail Coffee Roasters",
+   "name": "Ethiopia | Wush Wush",
+   "origin": "Ethiopia, Oromia",
+   "process": "Natural, 120 hour dry fermentation",
+   "roast": null,
+   "notes": [
+    "Red Grape",
+    "Rose Water",
+    "Cherry Cola"
+   ],
+   "tags": [
+    "bright",
+    "floral",
+    "fruity",
+    "single origin",
+    "winey"
+   ],
+   "price": 26.0,
+   "size": "12 oz",
+   "url": "https://prevailcoffee.com/products/ethiopia-wush-wush",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "prevail-guatemala-las-marias",
+   "roaster": "Prevail Coffee Roasters",
+   "name": "Guatemala | Las Marias",
+   "origin": "Guatemala, Santa Rosa",
+   "process": "Washed",
+   "roast": null,
+   "notes": [
+    "Milk Chocolate",
+    "Peanut Butter",
+    "Orange Marmalade"
+   ],
+   "tags": [
+    "chocolate",
+    "citrus",
+    "nutty",
+    "single origin",
+    "sweet"
+   ],
+   "price": 22.0,
+   "size": "12 oz",
+   "url": "https://prevailcoffee.com/products/guatemala-las-marias",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "prevail-costa-rica-san-roque",
+   "roaster": "Prevail Coffee Roasters",
+   "name": "Costa Rica | San Roque",
+   "origin": "Costa Rica, Central Valley",
+   "process": "Honey",
+   "roast": null,
+   "notes": [
+    "Pomegranate",
+    "Blackberry",
+    "Red Wine"
+   ],
+   "tags": [
+    "berry",
+    "fruity",
+    "single origin",
+    "winey"
+   ],
+   "price": 26.0,
+   "size": "12 oz",
+   "url": "https://prevailcoffee.com/products/costa-rica-san-roque",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "prevail-red-tail-espresso",
+   "roaster": "Prevail Coffee Roasters",
+   "name": "Red Tail Espresso Blend",
+   "origin": "Blend",
+   "process": "Blend",
+   "roast": null,
+   "notes": [
+    "Dark Chocolate",
+    "Spiced Orange",
+    "Pecan"
+   ],
+   "tags": [
+    "blend",
+    "chocolate",
+    "citrus",
+    "espresso",
+    "nutty",
+    "smooth",
+    "spice"
+   ],
+   "price": 19.5,
+   "size": "12 oz",
+   "url": "https://prevailcoffee.com/products/red-tail-espresso-blend",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "prevail-aromas-del-sur-decaf",
+   "roaster": "Prevail Coffee Roasters",
+   "name": "Colombia | Aromas Del Sur | Decaf",
+   "origin": "Colombia",
+   "process": "Washed, sugarcane (EA) decaf",
+   "roast": null,
+   "notes": [
+    "Cacao Nibs",
+    "Black Cherry",
+    "Cashew"
+   ],
+   "tags": [
+    "chocolate",
+    "decaf",
+    "fruity",
+    "nutty",
+    "single origin"
+   ],
+   "price": 21.0,
+   "size": "12 oz",
+   "url": "https://prevailcoffee.com/products/colombia-aromas-del-sur-decaf",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "lth-muraho-morning",
+   "roaster": "Land of a Thousand Hills",
+   "name": "Muraho Morning",
+   "origin": "Rwanda",
+   "process": "Washed",
+   "roast": "medium",
+   "notes": [
+    "Stone Fruit",
+    "Almond",
+    "Cocoa"
+   ],
+   "tags": [
+    "bright",
+    "chocolate",
+    "citrus",
+    "nutty",
+    "single origin",
+    "stone fruit"
+   ],
+   "price": 19.25,
+   "size": "12 oz",
+   "url": "https://landofathousandhills.com/products/muraho-morning-medium-roast",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "lth-kira-ikawa",
+   "roaster": "Land of a Thousand Hills",
+   "name": "Kira Ikawa",
+   "origin": "Rwanda",
+   "process": "Washed",
+   "roast": "dark",
+   "notes": [
+    "Walnut",
+    "Dark Chocolate",
+    "Smooth"
+   ],
+   "tags": [
+    "bold",
+    "caramel",
+    "chocolate",
+    "nutty",
+    "single origin",
+    "smooth"
+   ],
+   "price": 19.25,
+   "size": "12 oz",
+   "url": "https://landofathousandhills.com/products/kira-ikawa-dark-roast",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "lth-kivu-lake",
+   "roaster": "Land of a Thousand Hills",
+   "name": "Single Origin Kivu Lake",
+   "origin": "Rwanda, Lake Kivu",
+   "process": "Washed",
+   "roast": null,
+   "notes": [
+    "Cherry",
+    "Vanilla",
+    "Floral"
+   ],
+   "tags": [
+    "bright",
+    "floral",
+    "fruity",
+    "single origin",
+    "smooth",
+    "sweet"
+   ],
+   "price": 21.0,
+   "size": "12 oz",
+   "url": "https://landofathousandhills.com/products/kivu-lake",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "lth-vooba-vooba",
+   "roaster": "Land of a Thousand Hills",
+   "name": "Vooba Vooba Espresso",
+   "origin": "Rwanda",
+   "process": "Washed",
+   "roast": null,
+   "notes": [
+    "Chocolate",
+    "Nutty",
+    "Bold"
+   ],
+   "tags": [
+    "balanced",
+    "blend",
+    "bold",
+    "chocolate",
+    "citrus",
+    "espresso",
+    "nutty"
+   ],
+   "price": 21.0,
+   "size": "12 oz",
+   "url": "https://landofathousandhills.com/products/vooba-vooba",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "opo-sweet-lily",
+   "roaster": "Opo Coffee",
+   "name": "Ethiopia • Sweet Lily",
+   "origin": "Ethiopia, Yirgacheffe",
+   "process": "Natural",
+   "roast": null,
+   "notes": [
+    "Stone fruit",
+    "dried rose petals",
+    "white cake sweetness"
+   ],
+   "tags": [
+    "floral",
+    "fruity",
+    "single origin",
+    "stone fruit",
+    "sweet"
+   ],
+   "price": 23.0,
+   "size": "12 oz",
+   "url": "https://shop.opocoffee.com/products/sweet-lily-2-0",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "opo-colombia-jose-vasquez",
+   "roaster": "Opo Coffee",
+   "name": "Colombia • Jose Vasquez",
+   "origin": "Colombia, Andes",
+   "process": "Natural",
+   "roast": null,
+   "notes": [
+    "Raspberry candy",
+    "red apple",
+    "almond pastry"
+   ],
+   "tags": [
+    "berry",
+    "bright",
+    "fruity",
+    "nutty",
+    "single origin",
+    "sweet"
+   ],
+   "price": 26.0,
+   "size": "12 oz",
+   "url": "https://shop.opocoffee.com/products/colombia-jose-vasquez",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "opo-upside",
+   "roaster": "Opo Coffee",
+   "name": "Blend • Upside",
+   "origin": "Guatemala & Honduras",
+   "process": "Blend",
+   "roast": "medium",
+   "notes": [
+    "milk chocolate",
+    "nutty sweetness"
+   ],
+   "tags": [
+    "balanced",
+    "blend",
+    "chocolate",
+    "espresso",
+    "nutty",
+    "sweet"
+   ],
+   "price": 19.0,
+   "size": "12 oz",
+   "url": "https://shop.opocoffee.com/products/upside-blend-1",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "opo-second-breakfast",
+   "roaster": "Opo Coffee",
+   "name": "Blend • Second Breakfast",
+   "origin": "Blend",
+   "process": "Blend",
+   "roast": "dark",
+   "notes": [
+    "dark cocoa",
+    "roastiness"
+   ],
+   "tags": [
+    "blend",
+    "bold",
+    "chocolate",
+    "heavy body"
+   ],
+   "price": 17.0,
+   "size": "12 oz",
+   "url": "https://shop.opocoffee.com/products/copy-of-second-breakfast",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "opo-side-hustle",
+   "roaster": "Opo Coffee",
+   "name": "Blend • Side Hustle",
+   "origin": "Colombia & Peru",
+   "process": "Blend",
+   "roast": "light",
+   "notes": [
+    "clean",
+    "citrus acidity",
+    "rounded finish"
+   ],
+   "tags": [
+    "blend",
+    "bright",
+    "citrus"
+   ],
+   "price": 20.0,
+   "size": "12 oz",
+   "url": "https://shop.opocoffee.com/products/blend-side-hustle",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "beanealogy-selva-negra-light",
+   "roaster": "Beanealogy (JavaVino)",
+   "name": "Light Roast - Selva Negra",
+   "origin": "Nicaragua, Matagalpa",
+   "process": "Washed",
+   "roast": "light",
+   "notes": [
+    "Smooth",
+    "Milk Chocolate",
+    "Berry Overtones"
+   ],
+   "tags": [
+    "berry",
+    "bright",
+    "chocolate",
+    "single origin",
+    "smooth"
+   ],
+   "price": 14.0,
+   "size": "12 oz",
+   "url": "https://javavino-online.square.site/s/order",
+   "local": true,
+   "sale": false,
+   "from": true
+  },
+  {
+   "id": "beanealogy-selva-negra-dark",
+   "roaster": "Beanealogy (JavaVino)",
+   "name": "Dark Roast - Selva Negra",
+   "origin": "Nicaragua, Matagalpa",
+   "process": "Washed",
+   "roast": "dark",
+   "notes": [
+    "Bittersweet Choc",
+    "Velvety"
+   ],
+   "tags": [
+    "bold",
+    "chocolate",
+    "single origin",
+    "smooth"
+   ],
+   "price": 14.0,
+   "size": "12 oz",
+   "url": "https://javavino-online.square.site/s/order",
+   "local": true,
+   "sale": false,
+   "from": true
+  },
+  {
+   "id": "beanealogy-selva-negra-french",
+   "roaster": "Beanealogy (JavaVino)",
+   "name": "French Roast - Selva Negra",
+   "origin": "Nicaragua, Matagalpa",
+   "process": "Washed",
+   "roast": "dark",
+   "notes": [
+    "Smoky",
+    "Spicy",
+    "Baker's Chocolate"
+   ],
+   "tags": [
+    "bold",
+    "chocolate",
+    "low acid",
+    "single origin",
+    "spice"
+   ],
+   "price": 14.0,
+   "size": "12 oz",
+   "url": "https://javavino-online.square.site/s/order",
+   "local": true,
+   "sale": false,
+   "from": true
+  },
+  {
+   "id": "beanealogy-dirty-nekkid-man",
+   "roaster": "Beanealogy (JavaVino)",
+   "name": "Dirty Nekkid Man",
+   "origin": "Nicaragua, Matagalpa",
+   "process": "Honey",
+   "roast": null,
+   "notes": [
+    "Sweet",
+    "Bold",
+    "Full-Bodied"
+   ],
+   "tags": [
+    "bold",
+    "heavy body",
+    "single origin",
+    "sweet"
+   ],
+   "price": 15.0,
+   "size": "12 oz",
+   "url": "https://javavino-online.square.site/s/order",
+   "local": true,
+   "sale": false,
+   "from": true
+  },
+  {
+   "id": "beanealogy-dirty-nekkid-lady",
+   "roaster": "Beanealogy (JavaVino)",
+   "name": "Dirty Nekkid Lady",
+   "origin": "Nicaragua, Matagalpa",
+   "process": "Honey",
+   "roast": null,
+   "notes": [
+    "Light",
+    "Sweet",
+    "Crisp",
+    "Honey",
+    "Milk Chocolate"
+   ],
+   "tags": [
+    "caramel",
+    "chocolate",
+    "heavy body",
+    "single origin",
+    "sweet"
+   ],
+   "price": 15.0,
+   "size": "12 oz",
+   "url": "https://javavino-online.square.site/s/order",
+   "local": true,
+   "sale": false,
+   "from": true
+  },
+  {
+   "id": "sfc-san-francisco-blend",
+   "roaster": "San Francisco Coffee Roasting Co",
+   "name": "San Francisco Blend",
+   "origin": "Blend",
+   "process": "Blend",
+   "roast": null,
+   "notes": [
+    "Caramel",
+    "Milk chocolate",
+    "Balanced acidity"
+   ],
+   "tags": [
+    "balanced",
+    "blend",
+    "caramel",
+    "chocolate",
+    "heavy body",
+    "smooth"
+   ],
+   "price": 21.0,
+   "size": null,
+   "url": "https://www.sanfranciscocoffeeroastingco.com/products/san-francisco-blend",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "sfc-orion-espresso",
+   "roaster": "San Francisco Coffee Roasting Co",
+   "name": "Orion Blend (Espresso Blend)",
+   "origin": "Blend",
+   "process": "Blend",
+   "roast": null,
+   "notes": [
+    "Fig",
+    "Bittersweet chocolate",
+    "Caramel"
+   ],
+   "tags": [
+    "blend",
+    "caramel",
+    "chocolate",
+    "espresso",
+    "fruity",
+    "heavy body",
+    "smooth"
+   ],
+   "price": 20.0,
+   "size": null,
+   "url": "https://www.sanfranciscocoffeeroastingco.com/products/orion-espresso-blend",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "sfc-guatemala-antigua",
+   "roaster": "San Francisco Coffee Roasting Co",
+   "name": "Guatemala Antigua",
+   "origin": "Guatemala, Antigua",
+   "process": null,
+   "roast": "medium",
+   "notes": [
+    "Cracked black pepper",
+    "Milk chocolate",
+    "Orange zest"
+   ],
+   "tags": [
+    "bright",
+    "chocolate",
+    "citrus",
+    "single origin",
+    "smooth",
+    "spice"
+   ],
+   "price": 19.0,
+   "size": null,
+   "url": "https://www.sanfranciscocoffeeroastingco.com/products/guatemala-antigua",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "sfc-highland-decaf",
+   "roaster": "San Francisco Coffee Roasting Co",
+   "name": "Fair Trade/Organic Highland Blend Decaf",
+   "origin": "Blend",
+   "process": "Swiss Water decaf",
+   "roast": "dark",
+   "notes": [
+    "Roasted hazelnut",
+    "Chocolates and caramels",
+    "Dried dark cherry"
+   ],
+   "tags": [
+    "blend",
+    "caramel",
+    "chocolate",
+    "decaf",
+    "fruity",
+    "heavy body",
+    "nutty",
+    "smooth"
+   ],
+   "price": 21.0,
+   "size": null,
+   "url": "https://www.sanfranciscocoffeeroastingco.com/products/organic-highland-blend-decaf",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "sfc-goat-bros",
+   "roaster": "San Francisco Coffee Roasting Co",
+   "name": "G.O.A.T. Bros Blend",
+   "origin": "Blend",
+   "process": "Blend",
+   "roast": "dark",
+   "notes": [
+    "Fig",
+    "Chocolate",
+    "Cinnamon"
+   ],
+   "tags": [
+    "blend",
+    "bold",
+    "chocolate",
+    "espresso",
+    "fruity",
+    "heavy body",
+    "spice"
+   ],
+   "price": 21.0,
+   "size": null,
+   "url": "https://www.sanfranciscocoffeeroastingco.com/products/goat-bros-blend",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "cc-idido",
+   "roaster": "Counter Culture Coffee",
+   "name": "Idido",
+   "origin": "Ethiopia, Yirgacheffe",
+   "process": "Washed",
+   "roast": "light",
+   "notes": [
+    "floral",
+    "melon",
+    "citrus"
+   ],
+   "tags": [
+    "bright",
+    "citrus",
+    "floral",
+    "fruity",
+    "single origin"
+   ],
+   "price": 26.0,
+   "size": "12 oz",
+   "url": "https://counterculturecoffee.com/products/idido",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "cc-la-golondrina",
+   "roaster": "Counter Culture Coffee",
+   "name": "La Golondrina",
+   "origin": "Colombia, Timbio, Cauca",
+   "process": "Washed",
+   "roast": "light",
+   "notes": [
+    "milk chocolate",
+    "cherry",
+    "nutty"
+   ],
+   "tags": [
+    "balanced",
+    "chocolate",
+    "fruity",
+    "nutty",
+    "single origin"
+   ],
+   "price": 27.0,
+   "size": "12 oz",
+   "url": "https://counterculturecoffee.com/products/12-oz-la-golondrina",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "cc-big-trouble",
+   "roaster": "Counter Culture Coffee",
+   "name": "Big Trouble",
+   "origin": "Blend",
+   "process": "Washed",
+   "roast": "medium-dark",
+   "notes": [
+    "caramel",
+    "nutty",
+    "round"
+   ],
+   "tags": [
+    "balanced",
+    "blend",
+    "caramel",
+    "chocolate",
+    "nutty",
+    "smooth",
+    "sweet"
+   ],
+   "price": 19.5,
+   "size": "12 oz",
+   "url": "https://counterculturecoffee.com/products/big-trouble",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "cc-forty-six",
+   "roaster": "Counter Culture Coffee",
+   "name": "Forty-Six",
+   "origin": "Blend",
+   "process": "Washed + Natural Sundried",
+   "roast": "dark",
+   "notes": [
+    "dark chocolate",
+    "sweet",
+    "full-bodied"
+   ],
+   "tags": [
+    "blend",
+    "bold",
+    "chocolate",
+    "heavy body",
+    "sweet"
+   ],
+   "price": 20.0,
+   "size": "12 oz",
+   "url": "https://counterculturecoffee.com/products/12-oz-forty-six",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "cc-slow-motion-decaf",
+   "roaster": "Counter Culture Coffee",
+   "name": "Slow Motion - Decaf",
+   "origin": "Latin America",
+   "process": "Water process decaf",
+   "roast": "medium",
+   "notes": [
+    "molasses",
+    "cocoa",
+    "smooth"
+   ],
+   "tags": [
+    "blend",
+    "caramel",
+    "chocolate",
+    "decaf",
+    "smooth",
+    "sweet"
+   ],
+   "price": 20.0,
+   "size": "12 oz",
+   "url": "https://counterculturecoffee.com/products/12-oz-slow-motion",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "onyx-southern-weather",
+   "roaster": "Onyx Coffee Lab",
+   "name": "Southern Weather",
+   "origin": "Honduras, Colombia, Ethiopia",
+   "process": "Washed",
+   "roast": null,
+   "notes": [
+    "Milk Chocolate",
+    "Plum",
+    "Candied Walnuts",
+    "Juicy & Citrus Finish"
+   ],
+   "tags": [
+    "balanced",
+    "blend",
+    "chocolate",
+    "citrus",
+    "heavy body",
+    "nutty",
+    "stone fruit"
+   ],
+   "price": 21.5,
+   "size": "10 oz",
+   "url": "https://onyxcoffeelab.com/products/southern-weather",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "onyx-monarch",
+   "roaster": "Onyx Coffee Lab",
+   "name": "Monarch",
+   "origin": "Colombia, Ethiopia",
+   "process": "Washed",
+   "roast": "dark",
+   "notes": [
+    "Dark Chocolate",
+    "Molasses",
+    "Red Wine",
+    "Dried Berries",
+    "Thick & Syrupy"
+   ],
+   "tags": [
+    "berry",
+    "blend",
+    "bold",
+    "caramel",
+    "chocolate",
+    "espresso",
+    "heavy body",
+    "winey"
+   ],
+   "price": 21.5,
+   "size": "10 oz",
+   "url": "https://onyxcoffeelab.com/products/monarch",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "onyx-geometry",
+   "roaster": "Onyx Coffee Lab",
+   "name": "Geometry",
+   "origin": "Colombia, Ethiopia",
+   "process": "Washed",
+   "roast": "light",
+   "notes": [
+    "Berries",
+    "Stone Fruit",
+    "Earl Grey",
+    "Honeysuckle",
+    "Round"
+   ],
+   "tags": [
+    "berry",
+    "blend",
+    "espresso",
+    "floral",
+    "fruity",
+    "stone fruit",
+    "tea-like"
+   ],
+   "price": 22.5,
+   "size": "10 oz",
+   "url": "https://onyxcoffeelab.com/products/geometry",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "onyx-tropical-weather",
+   "roaster": "Onyx Coffee Lab",
+   "name": "Tropical Weather",
+   "origin": "Ethiopia",
+   "process": "Washed, Natural",
+   "roast": "light",
+   "notes": [
+    "Mixed Berries",
+    "Sweet Tea",
+    "Raw Honey",
+    "Plum"
+   ],
+   "tags": [
+    "berry",
+    "blend",
+    "espresso",
+    "fruity",
+    "stone fruit",
+    "sweet",
+    "tea-like"
+   ],
+   "price": 24.5,
+   "size": "10 oz",
+   "url": "https://onyxcoffeelab.com/products/tropical-weather",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "onyx-faysel-abdosh-keramo",
+   "roaster": "Onyx Coffee Lab",
+   "name": "Ethiopia Faysel Abdosh Keramo",
+   "origin": "Ethiopia",
+   "process": "Washed",
+   "roast": null,
+   "notes": [
+    "Pineapple",
+    "Oolong Tea",
+    "Raisin",
+    "Caramel"
+   ],
+   "tags": [
+    "caramel",
+    "espresso",
+    "fruity",
+    "single origin",
+    "tea-like",
+    "tropical"
+   ],
+   "price": 31.0,
+   "size": "10 oz",
+   "url": "https://onyxcoffeelab.com/products/ethiopia-faysel-abdosh-keramo",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "lth-island",
+   "roaster": "Land of a Thousand Hills",
+   "name": "Island Microlot",
+   "origin": "Rwanda",
+   "process": "Washed",
+   "roast": null,
+   "notes": [
+    "Clean",
+    "Caramel",
+    "Herb"
+   ],
+   "tags": [
+    "caramel",
+    "low acid",
+    "single origin"
+   ],
+   "price": 22.0,
+   "size": "12 oz",
+   "url": "https://landofathousandhills.com/products/island",
+   "local": true,
+   "sale": false
+  },
+  {
+   "id": "stumptown-hair-bender",
+   "roaster": "Stumptown Coffee Roasters",
+   "name": "Hair Bender",
+   "origin": "Latin America, Indonesia, East Africa",
+   "process": "Blend",
+   "roast": "light",
+   "notes": [
+    "Citrus",
+    "Dark Chocolate",
+    "Raisin"
+   ],
+   "tags": [
+    "balanced",
+    "blend",
+    "chocolate",
+    "citrus",
+    "espresso",
+    "fruity",
+    "sweet"
+   ],
+   "price": 19.0,
+   "size": "12 oz",
+   "url": "https://www.stumptowncoffee.com/products/hair-bender",
+   "local": false,
+   "sale": false
+  },
+  {
+   "id": "intelligentsia-kenya-kiangoi-aa",
+   "roaster": "Intelligentsia",
+   "name": "Kenya Kiangoi AA",
+   "origin": "Kenya, Mount Kenya",
+   "process": "Washed",
+   "roast": null,
+   "notes": [
+    "Ruby Red Grapefruit",
+    "Red Currant",
+    "Plum"
+   ],
+   "tags": [
+    "berry",
+    "bright",
+    "citrus",
+    "fruity",
+    "single origin",
+    "stone fruit"
+   ],
+   "price": 25.0,
+   "size": "10 oz",
+   "url": "https://www.intelligentsia.com/products/kenya-kiangoi-aa",
+   "local": false,
+   "sale": false
+  },
+  {
+   "id": "georgehowell-daterra-sundrop-medium",
+   "roaster": "George Howell Coffee",
+   "name": "Daterra Sundrop Medium, Brazil",
+   "origin": "Brazil, Cerrado",
+   "process": "Natural",
+   "roast": "medium",
+   "notes": [
+    "Blueberry",
+    "Dark Caramel",
+    "Clove"
+   ],
+   "tags": [
+    "berry",
+    "caramel",
+    "espresso",
+    "heavy body",
+    "single origin",
+    "smooth",
+    "spice",
+    "sweet"
+   ],
+   "price": 27.0,
+   "size": "12 oz",
+   "url": "https://georgehowellcoffee.com/products/daterra-sundrop-medium-brazil",
+   "local": false,
+   "sale": false
+  },
+  {
+   "id": "heart-colombia-decaf",
+   "roaster": "Heart Coffee Roasters",
+   "name": "Colombia Decaf",
+   "origin": "Colombia, San Agustín",
+   "process": null,
+   "roast": null,
+   "notes": [
+    "white grape",
+    "tootsie roll",
+    "honeycomb"
+   ],
+   "tags": [
+    "caramel",
+    "chocolate",
+    "decaf",
+    "fruity",
+    "single origin",
+    "sweet"
+   ],
+   "price": 26.0,
+   "size": "10.5 oz",
+   "url": "https://www.heartroasters.com/products/colombia-decaf",
+   "local": false,
+   "sale": false
+  }
+ ]
+}
