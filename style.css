@@ -199,3 +199,17 @@ h1,h2,h3,.serif{font-family:"Young Serif",Georgia,serif;font-weight:400;letter-s
 @media(max-width:760px){.beans{grid-template-columns:minmax(0,1fr)}}
 .noteform .formmsg:empty{display:none}.noteform .small{margin:0}
 .bean>.small{margin:0}
+/* map view */
+.rbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.rbar .rnote{margin:0;flex:1 1 260px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
+.seg button{font:inherit;font-size:15px;font-weight:500;padding:8px 18px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--ink);color:var(--paper)}
+.mapbox{margin:18px 0 32px}
+#map{height:min(70vh,620px);width:100%;border-radius:4px;background:#e6e3da}
+.fpin{background:none;border:0}
+.fpin span{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;font:600 13px/1 'Schibsted Grotesk',Arial,sans-serif;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.fpin.me span{background:var(--red);width:18px;height:18px;margin:6px}
+.leaflet-popup-content{font:14px/1.45 'Schibsted Grotesk',Arial,sans-serif}
+.leaflet-popup-content a{color:var(--ink)}
+.leaflet-tile-pane{filter:grayscale(1) contrast(.92) brightness(1.04)}

@@ -44,7 +44,8 @@
       <div class="filters"><label>Where <select id="city"></select></label><label id="distWrap" hidden>Within <select id="dist"><option value="0">Any distance</option><option value="1">1 mile</option><option value="3">3 miles</option><option value="5">5 miles</option><option value="10">10 miles</option><option value="25">25 miles</option></select></label><button type="button" class="nearme small" id="nearMe2"><span class="pin"></span>Near me</button></div>
     </div>
     <div class="chips dark" id="drinkChips2" aria-label="Drinks"></div>
-    <p class="rnote" id="rnote"></p>
+    <div class="rbar"><p class="rnote" id="rnote"></p><div class="seg" role="tablist" aria-label="View"><button type="button" id="vList" class="on" aria-pressed="true">List</button><button type="button" id="vMap" aria-pressed="false">Map</button></div></div>
+    <div class="mapbox" id="mapbox" hidden><div id="map"></div></div>
     <div class="grid" id="grid"></div>
   </main>
   <footer class="wrap foot">
@@ -133,5 +134,6 @@
 <script src="app.js"></script>
 <script src="extras.js"></script>
 <script src="beans.js"></script>
+<script src="map.js"></script>
 </body>
 </html>

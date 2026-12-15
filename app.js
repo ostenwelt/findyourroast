@@ -46,7 +46,7 @@
     window.scrollTo(0,0);
   }
   window.FYRshow = show;
-  function go(){ render(); show("results"); const w = state.city==="all"?"":` in ${state.city}`; $("#q2").value = D.drinks.find(d=>d.id===state.drink).label.toLowerCase()+w; }
+  function go(){ render(); show("results"); const w = state.city==="all"?(state.place?` near ${state.place.split(" ")[0]}`:""):` in ${state.city}`; $("#q2").value = D.drinks.find(d=>d.id===state.drink).label.toLowerCase()+w; }
   function citySelect(){
     $("#city").innerHTML = `<option value="all">All metro Atlanta</option>` + D.cities.map(c =>
       `<option${c===state.city?" selected":""}>${c}</option>`).join("");
@@ -60,10 +60,10 @@
 
   function render(){
     chips(); citySelect();
-    const where = state.me && state.city === "all" ? "near you" : (state.city === "all" ? "metro Atlanta" : state.city);
+    const where = state.me && state.city === "all" ? (state.place ? "near " + state.place : "near you") : (state.city === "all" ? "metro Atlanta" : state.city);
     $("#distWrap").hidden = !state.me; $("#nearMe2").classList.toggle("on", !!state.me);
     const label = plural[state.drink];
-    $("#rtitle").textContent = where === "near you" ? `${label} near you` : (state.city !== "all" && CENTER[state.city] ? `${label} in and near ${where}` : `${label} in ${where}`);
+    $("#rtitle").textContent = where.startsWith("near ") ? `${label} ${where}` : (state.city !== "all" && CENTER[state.city] ? `${label} in and near ${where}` : `${label} in ${where}`);
     const list = D.shops
       .filter(s => s.drinks.includes(state.drink) && inArea(s))
       .filter(s => !state.me || !state.dist || (miles(s) !== null && miles(s) <= state.dist))
@@ -81,8 +81,10 @@
           .then(r => r.json()).then(d => { Object.assign(G, d.places || {}); render(); }).catch(() => { if (!gFail) { gFail = true; render(); } });
       }
     }
+    window.FYRlist = {list, origin: origin(), label, near: state.me ? "you" : (state.city !== "all" ? state.city : null), drink: state.drink};
+    if (window.FYRmap) window.FYRmap.update();
     if (!list.length){
-      $("#grid").innerHTML = `<div class="empty"><h3 class="serif">No ${label.toLowerCase()} ${where==="near you"?"within "+state.dist+" miles":(CENTER[state.city]?"within "+NEAR+" miles of "+where:"in "+where)} yet.</h3><p class="meta">Try a wider distance, all of metro Atlanta, or another drink.</p></div>` + more;
+      $("#grid").innerHTML = `<div class="empty"><h3 class="serif">No ${label.toLowerCase()} ${where.startsWith("near ")?"within "+state.dist+" miles"+(state.place?" of "+state.place:""):(CENTER[state.city]?"within "+NEAR+" miles of "+where:"in "+where)} yet.</h3><p class="meta">Try a wider distance, all of metro Atlanta, or another drink.</p></div>` + more;
       return;
     }
     $("#grid").innerHTML = list.map((s,i) => {
@@ -111,8 +113,18 @@
   function submit(input){
     const p = parse(input.value);
     if (p.drink) state.drink = p.drink;
+    const zip = (input.value.match(/\b(3\d{4})\b/) || [])[1];
+    if (zip) {
+      // ZIP code: free lookup (zippopotam.us), then search around it.
+      fetch("https://api.zippopotam.us/us/" + zip).then(r => r.ok ? r.json() : null).then(d => {
+        const pl = d && d.places && d.places[0];
+        if (!pl) { $("#rnote").textContent = "We couldn't find ZIP " + zip + ". Try a town name."; go(); return; }
+        state.me = {lat: +pl.latitude, lng: +pl.longitude}; state.place = zip + " (" + pl["place name"] + ")"; state.city = "all"; state.dist = 0; $("#dist").value = "0"; go();
+      }).catch(() => { $("#rnote").textContent = "ZIP lookup isn't available right now. Try a town name."; go(); });
+      return;
+    }
     if (/near me|nearby|close to me/.test(input.value.toLowerCase())) { locate(input.id === "q" ? $("#nearMe") : $("#nearMe2")); return; }
-    if (p.city) { state.city = p.city; state.me = null; } else if (!state.me) state.city = "all";
+    if (p.city) { state.city = p.city; state.me = null; state.place = null; } else if (!state.me) state.city = "all";
     go();
   }
   $("#search").addEventListener("submit", e => { e.preventDefault(); submit($("#q")); });
@@ -129,7 +141,7 @@
     if (!navigator.geolocation) { msg("Your browser can't share location. Type a city instead."); return; }
     btn.textContent = "Finding you...";
     navigator.geolocation.getCurrentPosition(p => {
-      state.me = {lat: p.coords.latitude, lng: p.coords.longitude}; state.city = "all"; state.dist = 0; $("#dist").value = "0";
+      state.me = {lat: p.coords.latitude, lng: p.coords.longitude}; state.place = null; state.city = "all"; state.dist = 0; $("#dist").value = "0";
       btn.innerHTML = '<span class="pin"></span>' + (btn.id === "nearMe" ? "Use my location" : "Near me");
       go();
     }, () => {
@@ -140,7 +152,7 @@
   $("#nearMe").addEventListener("click", e => locate(e.currentTarget));
   $("#nearMe2").addEventListener("click", e => { if (state.me) { state.me = null; render(); } else locate(e.currentTarget); });
   $("#dist").addEventListener("change", e => { state.dist = +e.target.value; render(); });
-  $("#city").addEventListener("change", e => { state.city = e.target.value || "all"; if (state.city !== "all") state.me = null; render(); });
+  $("#city").addEventListener("change", e => { state.city = e.target.value || "all"; if (state.city !== "all") { state.me = null; state.place = null; } render(); });
   $("#grid").addEventListener("click", e => {
     const b = e.target.closest(".still button"); if (!b) return;
     b.parentElement.querySelectorAll("button").forEach(x => x.classList.remove("on"));
