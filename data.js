@@ -21,6 +21,8 @@ window.FYR = {
   hasRatings: false,
   hasRatings: true,
   api: "https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-places",
+  hasRatings: true,
+  api: "https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-places",
   shops: [
  {
   "id": "r0",
@@ -38,6 +40,7 @@ window.FYR = {
    "drip",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -65,6 +68,7 @@ window.FYR = {
    "cold-brew",
    "decaf"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -89,6 +93,7 @@ window.FYR = {
    "drip",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Batdorf & Bronson",
@@ -113,6 +118,7 @@ window.FYR = {
    "latte",
    "drip"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -138,6 +144,7 @@ window.FYR = {
    "drip",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -164,6 +171,7 @@ window.FYR = {
    "cold-brew",
    "decaf"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Radio Roasters",
@@ -188,6 +196,7 @@ window.FYR = {
    "drip",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Beanealogy",
@@ -212,6 +221,7 @@ window.FYR = {
    "drip",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Beanealogy",
@@ -236,6 +246,7 @@ window.FYR = {
    "latte",
    "drip"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -260,6 +271,7 @@ window.FYR = {
    "drip",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -284,6 +296,7 @@ window.FYR = {
    "drip",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -309,6 +322,7 @@ window.FYR = {
    "drip",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Onyx",
@@ -332,6 +346,7 @@ window.FYR = {
    "latte",
    "drip"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -353,6 +368,7 @@ window.FYR = {
    "latte",
    "cappuccino"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Opo Coffee",
@@ -371,6 +387,7 @@ window.FYR = {
   "website": "https://opocoffee.com/",
   "menu_url": "https://opocoffee.com/",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -389,6 +406,7 @@ window.FYR = {
   "website": "https://posterncoffee.com/",
   "menu_url": "https://posterncoffee.com/pages/cafe",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -407,6 +425,7 @@ window.FYR = {
   "website": "https://brashcoffee.com/",
   "menu_url": "https://brashcoffee.com/pages/atlanta-history-center",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -425,6 +444,7 @@ window.FYR = {
   "website": "https://gillybrewbar.com/",
   "menu_url": "https://gillybrewbar.com/",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -443,6 +463,7 @@ window.FYR = {
   "website": "https://banjocoffee.com/",
   "menu_url": null,
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -461,6 +482,7 @@ window.FYR = {
   "website": "https://mychocolatecoffee.com/",
   "menu_url": null,
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -486,6 +508,7 @@ window.FYR = {
    "latte",
    "drip"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -511,6 +534,7 @@ window.FYR = {
    "latte",
    "drip"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -529,6 +553,7 @@ window.FYR = {
   "website": "https://chrome-yellow.com",
   "menu_url": "https://chrome-yellow.com/pages/cafe",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -547,6 +572,7 @@ window.FYR = {
   "website": "https://finca.coffee",
   "menu_url": null,
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -565,6 +591,7 @@ window.FYR = {
   "website": "https://www.brashcoffee.com",
   "menu_url": null,
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "BRASH Coffee Roasters",
@@ -583,6 +610,7 @@ window.FYR = {
   "website": "https://www.brashcoffee.com",
   "menu_url": null,
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "BRASH Coffee Roasters",
@@ -601,6 +629,7 @@ window.FYR = {
   "website": "https://www.brashcoffee.com",
   "menu_url": null,
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "BRASH Coffee Roasters",
@@ -623,6 +652,7 @@ window.FYR = {
    "espresso",
    "drip"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -641,6 +671,7 @@ window.FYR = {
   "website": "https://www.spillerpark.com",
   "menu_url": "https://spillerpark.squarespace.com/midtown",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -659,6 +690,7 @@ window.FYR = {
   "website": "https://www.spillerpark.com",
   "menu_url": "https://spillerpark.squarespace.com/mitchell",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -677,6 +709,7 @@ window.FYR = {
   "website": "https://eastpole.coffee",
   "menu_url": "https://eastpole.coffee/pages/bar",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -697,6 +730,7 @@ window.FYR = {
   "drinks": [
    "latte"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Dancing Goats Coffee Roasters",
@@ -717,6 +751,7 @@ window.FYR = {
   "drinks": [
    "latte"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Dancing Goats Coffee Roasters",
@@ -737,6 +772,7 @@ window.FYR = {
   "drinks": [
    "latte"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -755,6 +791,7 @@ window.FYR = {
   "website": "https://stereoatl.com",
   "menu_url": null,
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -775,6 +812,7 @@ window.FYR = {
   "drinks": [
    "latte"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "PERC Coffee Roasters",
@@ -796,6 +834,7 @@ window.FYR = {
    "drip",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Prevail Coffee Roasters",
@@ -814,6 +853,7 @@ window.FYR = {
   "website": "https://notableroasting.com",
   "menu_url": "https://wildheavenbeer.com/west-end",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -832,6 +872,7 @@ window.FYR = {
   "website": "https://www.landofathousandhills.com",
   "menu_url": "https://www.landofathousandhills.com/pages/locations-old-fourth-ward-atlanta-georgia",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -850,6 +891,7 @@ window.FYR = {
   "website": "https://www.landofathousandhills.com",
   "menu_url": "https://www.landofathousandhills.com/pages/location-atlanta-midtown",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -868,6 +910,7 @@ window.FYR = {
   "website": "https://springst-landofathousandhills.com",
   "menu_url": null,
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -886,6 +929,7 @@ window.FYR = {
   "website": "https://www.landofathousandhills.com",
   "menu_url": "https://www.landofathousandhills.com/pages/location-191-peachtree",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -909,6 +953,7 @@ window.FYR = {
    "latte",
    "cappuccino"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -927,6 +972,7 @@ window.FYR = {
   "website": "https://harborcoffeeatl.com",
   "menu_url": null,
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -945,6 +991,7 @@ window.FYR = {
   "website": "https://refugecoffeeco.com",
   "menu_url": null,
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -971,6 +1018,7 @@ window.FYR = {
    "cold-brew",
    "decaf"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -997,6 +1045,7 @@ window.FYR = {
    "cold-brew",
    "decaf"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -1019,8 +1068,12 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew"
+   "cold-brew",
+   "pour-over"
   ],
+  "visited": {
+   "pour-over": "Dec 14, 2026"
+  },
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -1047,6 +1100,7 @@ window.FYR = {
    "latte",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -1065,6 +1119,7 @@ window.FYR = {
   "website": "https://cloudlandcoffee.com",
   "menu_url": null,
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -1090,6 +1145,7 @@ window.FYR = {
    "latte",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -1115,6 +1171,7 @@ window.FYR = {
    "latte",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Land of a Thousand Hills Coffee",
@@ -1140,6 +1197,7 @@ window.FYR = {
    "latte",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Land of a Thousand Hills Coffee",
@@ -1166,6 +1224,7 @@ window.FYR = {
    "latte",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -1192,6 +1251,7 @@ window.FYR = {
    "latte",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -1212,6 +1272,7 @@ window.FYR = {
   "drinks": [
    "cortado"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "GOOD Colombian coffee",
@@ -1237,6 +1298,7 @@ window.FYR = {
    "latte",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Batdorf and Bronson",
@@ -1263,6 +1325,7 @@ window.FYR = {
    "latte",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -1286,6 +1349,7 @@ window.FYR = {
    "cappuccino",
    "latte"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -1310,6 +1374,7 @@ window.FYR = {
    "cappuccino",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -1335,6 +1400,7 @@ window.FYR = {
    "latte",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -1360,6 +1426,7 @@ window.FYR = {
    "latte",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -1381,6 +1448,7 @@ window.FYR = {
    "pour-over",
    "espresso"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Counter Culture Coffee and Thrive Farmers Coffee",
@@ -1407,6 +1475,7 @@ window.FYR = {
    "latte",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own",
@@ -1433,6 +1502,7 @@ window.FYR = {
    "cold-brew",
    "drip"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -1459,6 +1529,7 @@ window.FYR = {
    "drip",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Counter Culture",
@@ -1484,6 +1555,7 @@ window.FYR = {
    "cappuccino",
    "latte"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -1509,6 +1581,7 @@ window.FYR = {
    "drip",
    "cold-brew"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -1535,6 +1608,7 @@ window.FYR = {
    "cold-brew",
    "decaf"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -1558,6 +1632,7 @@ window.FYR = {
    "latte",
    "drip"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -1581,6 +1656,7 @@ window.FYR = {
    "latte",
    "drip"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -1599,6 +1675,7 @@ window.FYR = {
   "website": "https://coolbeanscoffeeroasters.com/",
   "menu_url": "https://coolbeanscoffeeroasters.com/coffees/",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -1617,6 +1694,7 @@ window.FYR = {
   "website": "https://cafeclement.com/",
   "menu_url": null,
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -1637,6 +1715,7 @@ window.FYR = {
   "drinks": [
    "latte"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -1658,6 +1737,7 @@ window.FYR = {
    "latte",
    "cappuccino"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -1676,6 +1756,7 @@ window.FYR = {
   "website": "https://www.bizarrecoffee.com/",
   "menu_url": "https://www.bizarrecoffee.com/pages/visit-bizarre-coffee-woodstock",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -1696,6 +1777,7 @@ window.FYR = {
   "drinks": [
    "latte"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -1714,6 +1796,7 @@ window.FYR = {
   "website": "https://myalmacoffee.com/",
   "menu_url": "https://myalmacoffee.com/pages/visit-contact-us",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -1732,6 +1815,7 @@ window.FYR = {
   "website": "https://queenbeecoffee.com/",
   "menu_url": "https://queenbeecoffee.com/pages/locations",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -1750,6 +1834,7 @@ window.FYR = {
   "website": "https://drinkcoffeeman.com/",
   "menu_url": "https://drinkcoffeeman.com/pages/locations",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
@@ -1773,6 +1858,7 @@ window.FYR = {
    "cappuccino",
    "drip"
   ],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -1791,6 +1877,7 @@ window.FYR = {
   "website": "https://www.atlcafecomma.com/",
   "menu_url": "https://www.atlcafecomma.com/menu-vinings",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
@@ -1809,6 +1896,7 @@ window.FYR = {
   "website": "https://www.bluedonkeycoffee.com/",
   "menu_url": "https://www.bluedonkeycoffee.com/roaster-location",
   "drinks": [],
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",

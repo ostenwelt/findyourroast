@@ -62,7 +62,7 @@
       .filter(s => !state.me || !state.dist || (miles(s) !== null && miles(s) <= state.dist))
       .sort((a,b) => state.me ? ((miles(a) ?? 1e9) - (miles(b) ?? 1e9)) : ((score(b) - score(a)) || a.name.localeCompare(b.name)));
     $("#rnote").textContent = list.length
-      ? `${list.length} ${list.length===1?"shop makes":"shops make"} it, checked on each shop's own menu. ` + (state.me ? "Closest first." : (gFail ? "Ratings could not load here; listed A to Z." : "Best rated first, weighted by number of Google reviews."))
+      ? `${list.length} ${list.length===1?"shop makes":"shops make"} it, checked on each shop's own menu${list.some(s=>s.visited&&s.visited[state.drink])?" or by a visitor":""}. ` + (state.me ? "Closest first." : (gFail ? "Ratings could not load here; listed A to Z." : "Best rated first, weighted by number of Google reviews."))
       : "";
     const unchecked = D.shops.filter(s => !s.drinks.length && (state.city === "all" || s.city === state.city));
     const more = unchecked.length ? `<div class="more"><h3 class="serif">Also in ${where}, menu not online yet</h3><p class="meta">These shops don't post their drinks online, so we can't confirm ${label.toLowerCase()} yet.</p><ul>${unchecked.map(s=>`<li><b>${esc(s.name)}</b> <span class="meta">${esc([s.neighborhood,s.city].filter(Boolean).filter((v,k,a)=>a.indexOf(v)===k).join(", "))}</span> <a href="${esc(s.website)}" target="_blank" rel="noopener">Website</a></li>`).join("")}</ul></div>` : "";
@@ -93,7 +93,7 @@
           ${r ? `<div class="roast"><span class="dot" style="background:${r.color}"></span>${r.label} roast</div>` : ""}
           <div class="served"><em>${dl}</em>${(s.brew_methods||[]).length && state.drink==="pour-over" ? " ("+s.brew_methods.join(", ")+")" : ""}${others.length ? ", also "+others.slice(0,4).join(", ").toLowerCase() : ""}</div>
           ${s.roaster ? `<p class="meta" style="margin:2px 0 0">Coffee: ${esc(s.roaster)}</p>` : ""}
-          <p class="meta" style="margin:2px 0 0"><a href="${esc(s.menu_url||s.website)}" target="_blank" rel="noopener">See their menu</a> · checked ${s.checkedLabel}</p>
+          <p class="meta" style="margin:2px 0 0">${s.visited && s.visited[state.drink] ? `Not on their online menu · confirmed by a visitor, ${esc(s.visited[state.drink])}` : `<a href="${esc(s.menu_url||s.website)}" target="_blank" rel="noopener">See their menu</a> · checked ${s.checkedLabel}`}</p>
           <div class="still">Still serving ${dl.toLowerCase()}? <button type="button" data-v="yes">Yes</button><button type="button" data-v="no">No</button></div>
         </div></article>`;
     }).join("") + more;
