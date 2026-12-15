@@ -49,7 +49,7 @@
   let NOTES = [], COUNTS = {};
   const shops = (D.shops || []).slice().sort((a,b) => a.name.localeCompare(b.name));
   $("#nShop").innerHTML = `<option value="">Pick a shop</option>` + shops.map(s => `<option value="${esc(s.id)}">${esc(s.name)}${s.city?" ("+esc(s.city)+")":""}</option>`).join("");
-  $("#nDrink").innerHTML = `<option value="">Any drink</option>` + D.drinks.map(d => `<option value="${esc(d.id)}">${esc(d.label)}</option>`).join("");
+  $("#nDrink").innerHTML = `<option value="">Any drink</option>` + D.drinks.filter(d => d.id !== "any").map(d => `<option value="${esc(d.id)}">${esc(d.label)}</option>`).join("");
   const drinkLabel = id => (D.drinks.find(d => d.id===id)||{}).label || id || "";
   const ago = iso => { const m = Math.round((Date.now() - new Date(iso))/60000); return m < 60 ? (m<=1?"just now":m+" min ago") : m < 1440 ? Math.round(m/60)+" h ago" : fmtDate(iso.slice(0,10)); };
   const noteHtml = n => `<li class="note"><p>${esc(n.body)}</p><div class="nmeta"><b>${esc(n.shopName)}</b>${n.drink?` · ${esc(drinkLabel(n.drink))}`:""} · ${esc(n.nickname || "A visitor")} · ${ago(n.at)} <button type="button" class="flag" data-flag="${n.id}">Flag</button></div></li>`;

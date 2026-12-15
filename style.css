@@ -184,6 +184,7 @@ h1,h2,h3,.serif{font-family:"Young Serif",Georgia,serif;font-weight:400;letter-s
 .rules{max-width:820px;margin-top:40px;border-top:1px solid var(--ink);padding-top:18px;color:var(--mute);font-size:15px}
 .rules h3{font-size:22px;color:var(--ink);margin:18px 0 8px}.rules ul{padding-left:18px;margin:0}.rules li{margin:4px 0}
 .noteform.removal{margin:10px 0 6px}
+.own{display:inline-block;width:fit-content;align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:.02em;color:#C4462B;border:1px solid #C4462B;border-radius:999px;padding:2px 9px;margin:4px 0 2px}
 .fromv{font-size:11px;color:var(--mute);margin:8px 0 0}
 .prose h2{line-height:1.15}.story h1{text-wrap:balance}
 /* bean finder */
