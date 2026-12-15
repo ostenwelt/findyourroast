@@ -2381,7 +2381,8 @@ window.FYR = {
    "latte",
    "cold-brew",
    "drip",
-   "decaf"
+   "decaf",
+   "cortado"
   ],
   "visited": {},
   "brew_methods": [],
@@ -5873,6 +5874,34 @@ window.FYR = {
  },
  {
   "id": "r215",
+  "name": "The Woodstock Coffee Company",
+  "neighborhood": "Downtown Woodstock",
+  "city": "Woodstock",
+  "website": "https://www.thewoodstockcoffeecompany.com",
+  "menu_url": "https://woodstock-coffee-company.square.site",
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
+  "visited": {},
+  "brew_methods": [],
+  "roast": null,
+  "roaster": "The Woodstock Coffee Company",
+  "checkedLabel": "Dec 15, 2026",
+  "fromMaps": [],
+  "lat": 34.08777,
+  "lng": -84.51949,
+  "place": null,
+  "rating": null,
+  "reviews": null,
+  "roastsOwn": true
+ },
+ {
+  "id": "r216",
   "name": "Cafe Bom Dia",
   "neighborhood": null,
   "city": "Woodstock",
@@ -5898,7 +5927,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r216",
+  "id": "r217",
   "name": "Graft Coffee Roasters",
   "neighborhood": null,
   "city": "Woodstock",
@@ -5919,7 +5948,7 @@ window.FYR = {
   "roastsOwn": true
  },
  {
-  "id": "r217",
+  "id": "r218",
   "name": "DaeBreak Cafe",
   "neighborhood": null,
   "city": "Cartersville",
@@ -5946,7 +5975,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r218",
+  "id": "r219",
   "name": "Southern Muggs Coffee Shop",
   "neighborhood": "Downtown Cartersville",
   "city": "Cartersville",
@@ -5967,7 +5996,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r219",
+  "id": "r220",
   "name": "Noble & Main Coffee Co.",
   "neighborhood": "Downtown Cartersville",
   "city": "Cartersville",
@@ -5988,7 +6017,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r220",
+  "id": "r221",
   "name": "Wholly Grounds",
   "neighborhood": null,
   "city": "Cartersville",
@@ -6009,7 +6038,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r221",
+  "id": "r222",
   "name": "Cachis Coffee Shop & More",
   "neighborhood": "Downtown Cartersville",
   "city": "Cartersville",
@@ -6030,7 +6059,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r222",
+  "id": "r223",
   "name": "Good Stuff Coffeehouse",
   "neighborhood": "Downtown Dallas",
   "city": "Dallas",
@@ -6051,7 +6080,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r223",
+  "id": "r224",
   "name": "Daybright Coffee & Refreshment",
   "neighborhood": null,
   "city": "Hiram",
@@ -6080,7 +6109,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r224",
+  "id": "r225",
   "name": "Lume Coffee Co.",
   "neighborhood": "Smyrna Market Village",
   "city": "Smyrna",
@@ -6108,7 +6137,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r225",
+  "id": "r226",
   "name": "Smyrna Coffee",
   "neighborhood": null,
   "city": "Smyrna",
@@ -6129,7 +6158,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r226",
+  "id": "r227",
   "name": "Read Shop",
   "neighborhood": "Vinings Jubilee",
   "city": "Vinings",
@@ -6150,7 +6179,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r227",
+  "id": "r228",
   "name": "Coffee Snobs",
   "neighborhood": null,
   "city": "Powder Springs",
@@ -6171,7 +6200,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r228",
+  "id": "r229",
   "name": "EpiCafe: Kitchen & Coffee",
   "neighborhood": "Riverside EpiCenter",
   "city": "Austell",
@@ -6192,7 +6221,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r229",
+  "id": "r230",
   "name": "The Sweet Read",
   "neighborhood": "Downtown Woodstock",
   "city": "Woodstock",
@@ -6219,7 +6248,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r230",
+  "id": "r231",
   "name": "Reeves House Coffee Shop (Woodstock Arts)",
   "neighborhood": "Downtown Woodstock",
   "city": "Woodstock",
@@ -6240,7 +6269,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r231",
+  "id": "r232",
   "name": "The Stout Brothers Woodstock Beer Market (coffee bar)",
   "neighborhood": "Downtown Woodstock",
   "city": "Woodstock",
@@ -6261,7 +6290,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r232",
+  "id": "r233",
   "name": "Honeysuckle Biscuits & Bakery (Holly Springs)",
   "neighborhood": null,
   "city": "Holly Springs",
@@ -6288,7 +6317,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r233",
+  "id": "r234",
   "name": "Honeysuckle Biscuits & Bakery (Kennesaw)",
   "neighborhood": "Downtown Kennesaw",
   "city": "Kennesaw",
@@ -6315,7 +6344,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r234",
+  "id": "r235",
   "name": "Parallel Coffeehouse",
   "neighborhood": "Downtown Acworth",
   "city": "Acworth",
@@ -6340,7 +6369,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r235",
+  "id": "r236",
   "name": "Izee's Coffee & Biscuits (Holly Springs)",
   "neighborhood": null,
   "city": "Holly Springs",
@@ -6365,7 +6394,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r236",
+  "id": "r237",
   "name": "Izee's Coffee & Biscuits (Dallas)",
   "neighborhood": null,
   "city": "Dallas",
@@ -6391,7 +6420,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r237",
+  "id": "r238",
   "name": "Decker Coffee",
   "neighborhood": null,
   "city": "Dallas",
@@ -6416,7 +6445,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r238",
+  "id": "r239",
   "name": "Coffee Doodle Doo",
   "neighborhood": null,
   "city": "Dallas",
@@ -6437,7 +6466,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r239",
+  "id": "r240",
   "name": "Apotheos Coffee (Dallas)",
   "neighborhood": null,
   "city": "Dallas",
@@ -6458,7 +6487,7 @@ window.FYR = {
   "roastsOwn": true
  },
  {
-  "id": "r240",
+  "id": "r241",
   "name": "Bondservants Coffee Co",
   "neighborhood": "Downtown Hiram",
   "city": "Hiram",
@@ -6479,7 +6508,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r241",
+  "id": "r242",
   "name": "The Cenacle Coffee & Bistro",
   "neighborhood": null,
   "city": "Austell",
@@ -6504,7 +6533,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r242",
+  "id": "r243",
   "name": "Sangster's Cafe",
   "neighborhood": "Downtown Powder Springs",
   "city": "Powder Springs",
@@ -6525,7 +6554,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r243",
+  "id": "r244",
   "name": "Cafe Lucia (Smyrna)",
   "neighborhood": "Market Village",
   "city": "Smyrna",
@@ -6546,7 +6575,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r244",
+  "id": "r245",
   "name": "Kuumba Coffee",
   "neighborhood": null,
   "city": "Douglasville",
@@ -6572,7 +6601,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r245",
+  "id": "r246",
   "name": "Leaf and Bean",
   "neighborhood": "Downtown",
   "city": "Newnan",
@@ -6600,7 +6629,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r246",
+  "id": "r247",
   "name": "Mint Coffeehouse",
   "neighborhood": null,
   "city": "Tucker",
@@ -6627,7 +6656,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r247",
+  "id": "r248",
   "name": "Mokhaport",
   "neighborhood": null,
   "city": "Tucker",
@@ -6654,7 +6683,7 @@ window.FYR = {
   "roastsOwn": true
  },
  {
-  "id": "r248",
+  "id": "r249",
   "name": "Tammy's Little Cafe",
   "neighborhood": null,
   "city": "Conyers",
@@ -6681,7 +6710,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r249",
+  "id": "r250",
   "name": "Galette",
   "neighborhood": "Tudor Village",
   "city": "Avondale Estates",
@@ -6705,7 +6734,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r250",
+  "id": "r251",
   "name": "Drip-Thru Coffee, Stockbridge",
   "neighborhood": null,
   "city": "Stockbridge",
@@ -6731,7 +6760,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r251",
+  "id": "r252",
   "name": "Java & Brie",
   "neighborhood": "Downtown",
   "city": "Fayetteville",
@@ -6760,7 +6789,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r252",
+  "id": "r253",
   "name": "Scholar & Scribe",
   "neighborhood": "Trilith",
   "city": "Fayetteville",
@@ -6786,7 +6815,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r253",
+  "id": "r254",
   "name": "Maddlulu Cafe",
   "neighborhood": null,
   "city": "Covington",
@@ -6811,7 +6840,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r254",
+  "id": "r255",
   "name": "Brave Coffee & Tea",
   "neighborhood": null,
   "city": "Carrollton",
@@ -6835,7 +6864,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r255",
+  "id": "r256",
   "name": "The Heirloom Cafe by Brave",
   "neighborhood": null,
   "city": "Carrollton",
@@ -6859,7 +6888,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r256",
+  "id": "r257",
   "name": "Senoia Coffee",
   "neighborhood": "Downtown",
   "city": "Senoia",
@@ -6887,7 +6916,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r257",
+  "id": "r258",
   "name": "Kakao Latin American Cafe",
   "neighborhood": null,
   "city": "Tyrone",
@@ -6913,7 +6942,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r258",
+  "id": "r259",
   "name": "PERC Coffee (Tucker)",
   "neighborhood": "Downtown Tucker",
   "city": "Tucker",
@@ -6936,7 +6965,7 @@ window.FYR = {
   "roastsOwn": true
  },
  {
-  "id": "r259",
+  "id": "r260",
   "name": "Gallery Row Coffee",
   "neighborhood": "Adamson Square",
   "city": "Carrollton",
@@ -6957,7 +6986,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r260",
+  "id": "r261",
   "name": "Buzzards Coffee",
   "neighborhood": null,
   "city": "Carrollton",
@@ -6978,7 +7007,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r261",
+  "id": "r262",
   "name": "Rosie's Coffee Cafe",
   "neighborhood": null,
   "city": "Carrollton",
@@ -6999,7 +7028,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r262",
+  "id": "r263",
   "name": "Shiba Coffee and Tea Co.",
   "neighborhood": null,
   "city": "Douglasville",
@@ -7020,7 +7049,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r263",
+  "id": "r264",
   "name": "Circa Coffee",
   "neighborhood": null,
   "city": "Tyrone",
@@ -7041,7 +7070,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r264",
+  "id": "r265",
   "name": "Fuel Coffee Bar",
   "neighborhood": null,
   "city": "Fayetteville",
@@ -7062,7 +7091,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r265",
+  "id": "r266",
   "name": "Woodstone Bakery and Cafe",
   "neighborhood": "Trilith",
   "city": "Fayetteville",
@@ -7083,7 +7112,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r266",
+  "id": "r267",
   "name": "The Gourmet Blend",
   "neighborhood": null,
   "city": "Fayetteville",
@@ -7104,7 +7133,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r267",
+  "id": "r268",
   "name": "SDK's Cafe and Coffee",
   "neighborhood": null,
   "city": "McDonough",
@@ -7125,7 +7154,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r268",
+  "id": "r269",
   "name": "The Lazy Llama (McDonough)",
   "neighborhood": null,
   "city": "McDonough",
@@ -7146,7 +7175,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r269",
+  "id": "r270",
   "name": "Guilty Pleasure Coffee Shop",
   "neighborhood": "Downtown",
   "city": "Hampton",
@@ -7167,7 +7196,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r270",
+  "id": "r271",
   "name": "MiZo Coffee Company",
   "neighborhood": null,
   "city": "Conyers",
@@ -7188,7 +7217,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r271",
+  "id": "r272",
   "name": "The Book Cellar & Cafe",
   "neighborhood": "Olde Town",
   "city": "Conyers",
@@ -7209,7 +7238,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r272",
+  "id": "r273",
   "name": "Kamari's Coffee",
   "neighborhood": null,
   "city": "Covington",
@@ -7230,7 +7259,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r273",
+  "id": "r274",
   "name": "Mountain Perk",
   "neighborhood": null,
   "city": "Stone Mountain",
@@ -7251,7 +7280,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r274",
+  "id": "r275",
   "name": "Maraki Coffee",
   "neighborhood": null,
   "city": "Clarkston",
@@ -7272,7 +7301,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r275",
+  "id": "r276",
   "name": "C'est La Vie Cafe",
   "neighborhood": "Historic Main Street",
   "city": "College Park",
@@ -7293,7 +7322,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r276",
+  "id": "r277",
   "name": "D'essence Cafe",
   "neighborhood": "Downtown East Point",
   "city": "East Point",
@@ -7314,7 +7343,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r277",
+  "id": "r278",
   "name": "Shasta Coffee",
   "neighborhood": null,
   "city": "East Point",
@@ -7335,7 +7364,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r278",
+  "id": "r279",
   "name": "JPresso",
   "neighborhood": null,
   "city": "Hapeville",
@@ -7356,7 +7385,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r279",
+  "id": "r280",
   "name": "Cafe Belli",
   "neighborhood": null,
   "city": "Hapeville",
@@ -7377,7 +7406,7 @@ window.FYR = {
   "roastsOwn": false
  },
  {
-  "id": "r280",
+  "id": "r281",
   "name": "Coffeethat",
   "neighborhood": null,
   "city": "Fairburn",
