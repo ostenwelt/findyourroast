@@ -27,7 +27,9 @@
         `<a href="${esc(s.menu_url || s.website)}" target="_blank" rel="noopener">See their menu</a> · <a href="https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}" target="_blank" rel="noopener">Directions</a>`);
       layer.addLayer(m); pts.push([s.lat, s.lng]);
     });
-    if (pts.length > 1) map.fitBounds(pts, {padding: [30, 30], maxZoom: 14});
+    // With a center (town, ZIP or your location), frame the center and the closest 8 shops.
+    const fit = R.origin ? pts.slice(0, 9) : pts;
+    if (fit.length > 1) map.fitBounds(fit, {padding: [30, 30], maxZoom: 14});
     else if (pts.length) map.setView(pts[0], 13);
     else map.setView([33.85, -84.4], 9);
   }
