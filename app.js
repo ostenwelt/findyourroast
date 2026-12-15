@@ -61,7 +61,7 @@
   function render(){
     chips(); citySelect();
     const where = state.me && state.city === "all" ? (state.place ? "near " + state.place : "near you") : (state.city === "all" ? "metro Atlanta" : state.city);
-    $("#distWrap").hidden = !state.me; $("#nearMe2").classList.toggle("on", !!state.me);
+    $("#distWrap").hidden = !state.me; $("#nearMe2").classList.toggle("on", !!state.me && !state.place);
     const label = plural[state.drink];
     $("#rtitle").textContent = where.startsWith("near ") ? `${label} ${where}` : (state.city !== "all" && CENTER[state.city] ? `${label} in and near ${where}` : `${label} in ${where}`);
     const list = D.shops
