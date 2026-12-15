@@ -23,6 +23,8 @@ window.FYR = {
   api: "https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-places",
   hasRatings: true,
   api: "https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-places",
+  hasRatings: true,
+  api: "https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-places",
   shops: [
  {
   "id": "r0",
@@ -45,6 +47,7 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.78361,
   "lng": -84.27238,
   "place": "places/ChIJteWyUNep9YgR2bnMxhI9fz0",
@@ -73,6 +76,7 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.76226,
   "lng": -84.33323,
   "place": "places/ChIJewYKHLYG9YgRwdsZ6B19_a4",
@@ -98,6 +102,7 @@ window.FYR = {
   "roast": null,
   "roaster": "Batdorf & Bronson",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.77572,
   "lng": -84.30274,
   "place": "places/ChIJeUxhviIH9YgR0QctVcuQP0E",
@@ -123,6 +128,7 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.80928,
   "lng": -84.24013,
   "place": "places/ChIJa7lUBUWo9YgRa_v2rfkf5So",
@@ -149,6 +155,7 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.811,
   "lng": -84.276,
   "place": "places/ChIJD7w7sXEH9YgRU6CXt7aM0ws",
@@ -176,6 +183,7 @@ window.FYR = {
   "roast": null,
   "roaster": "Radio Roasters",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.89527,
   "lng": -84.29828,
   "place": "places/ChIJW8plUZIJ9YgRaGT4cwbrcUk",
@@ -201,6 +209,7 @@ window.FYR = {
   "roast": null,
   "roaster": "Beanealogy",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.8231,
   "lng": -84.26221,
   "place": "places/ChIJgeovpxmo9YgRSyuA0yvlGTY",
@@ -226,6 +235,7 @@ window.FYR = {
   "roast": null,
   "roaster": "Beanealogy",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.85472,
   "lng": -84.21502,
   "place": "places/ChIJmTeBW_un9YgRlM1oiv9elNU",
@@ -251,6 +261,7 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.81552,
   "lng": -84.3103,
   "place": "places/ChIJvf1keUwG9YgR-Xz3vjTPTns",
@@ -269,13 +280,17 @@ window.FYR = {
    "cappuccino",
    "latte",
    "drip",
-   "cold-brew"
+   "cold-brew",
+   "cortado"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "cortado"
+  ],
   "lat": 33.74021,
   "lng": -84.34366,
   "place": "places/ChIJgQyl6r8B9YgRHKDGhjG0k-o",
@@ -301,6 +316,7 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.77513,
   "lng": -84.29584,
   "place": "places/ChIJVbcYzagH9YgRH_jNs5J43bA",
@@ -320,13 +336,17 @@ window.FYR = {
    "cappuccino",
    "latte",
    "drip",
-   "cold-brew"
+   "cold-brew",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Onyx",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "decaf"
+  ],
   "lat": 33.85113,
   "lng": -84.4304,
   "place": "places/ChIJ42f6OcsP9YgRKgWhS9P-xSw",
@@ -344,13 +364,19 @@ window.FYR = {
    "espresso",
    "cappuccino",
    "latte",
-   "drip"
+   "drip",
+   "cortado",
+   "cold-brew"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "cortado",
+   "cold-brew"
+  ],
   "lat": 33.85454,
   "lng": -84.3826,
   "place": "places/ChIJlUqRKDcP9YgRu7hD8mDaxMc",
@@ -366,13 +392,25 @@ window.FYR = {
   "menu_url": "https://www.taproomcoffee.com/menu",
   "drinks": [
    "latte",
-   "cappuccino"
+   "cappuccino",
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cold-brew",
+   "drip"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Opo Coffee",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cold-brew",
+   "drip"
+  ],
   "lat": 33.75222,
   "lng": -84.32395,
   "place": "places/ChIJf3sUcjIB9YgRKkVdGSDG-t0",
@@ -386,12 +424,29 @@ window.FYR = {
   "city": "Decatur",
   "website": "https://opocoffee.com/",
   "menu_url": "https://opocoffee.com/",
-  "drinks": [],
+  "drinks": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "lat": 33.77186,
   "lng": -84.2925,
   "place": "places/ChIJIRwlIA8H9YgRJWGp7wFaVbs",
@@ -405,12 +460,19 @@ window.FYR = {
   "city": "Doraville",
   "website": "https://posterncoffee.com/",
   "menu_url": "https://posterncoffee.com/pages/cafe",
-  "drinks": [],
+  "drinks": [
+   "cappuccino",
+   "latte"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "cappuccino",
+   "latte"
+  ],
   "lat": 33.92118,
   "lng": -84.28515,
   "place": "places/ChIJv7ytaAAJ9YgRAe5TNfDtYGM",
@@ -424,12 +486,27 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://brashcoffee.com/",
   "menu_url": "https://brashcoffee.com/pages/atlanta-history-center",
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "lat": 33.84359,
   "lng": -84.38755,
   "place": "places/ChIJq7CBqogF9YgRXpJq-4fSQ54",
@@ -443,12 +520,23 @@ window.FYR = {
   "city": "Stone Mountain",
   "website": "https://gillybrewbar.com/",
   "menu_url": "https://gillybrewbar.com/",
-  "drinks": [],
+  "drinks": [
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew"
+  ],
   "lat": 33.80585,
   "lng": -84.17087,
   "place": "places/ChIJAbi5azuv9YgRHAB_BFzo0TE",
@@ -462,12 +550,27 @@ window.FYR = {
   "city": "Avondale Estates",
   "website": "https://banjocoffee.com/",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "lat": 33.77557,
   "lng": -84.27142,
   "place": "places/ChIJHwPHDGAH9YgR0ggS3b5rhd0",
@@ -481,12 +584,25 @@ window.FYR = {
   "city": "Decatur",
   "website": "https://mychocolatecoffee.com/",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "drip"
+  ],
   "lat": 33.79032,
   "lng": -84.30611,
   "place": "places/ChIJj19CjQQH9YgRSusW5DgFPhU",
@@ -506,13 +622,17 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "drip"
+   "drip",
+   "cold-brew"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "cold-brew"
+  ],
   "lat": 33.75938,
   "lng": -84.37045,
   "place": "places/ChIJLwAzPwoE9YgR6sHCuP90Y0g",
@@ -532,13 +652,17 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "drip"
+   "drip",
+   "cold-brew"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "cold-brew"
+  ],
   "lat": 33.7263,
   "lng": -84.36849,
   "place": "places/ChIJ0UiBTuUD9YgRYlOneaT5JzA",
@@ -552,12 +676,27 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://chrome-yellow.com",
   "menu_url": "https://chrome-yellow.com/pages/cafe",
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "lat": 33.75424,
   "lng": -84.37122,
   "place": "places/ChIJ-yzpL4wF9YgR4gopjocMzl4",
@@ -571,12 +710,25 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://finca.coffee",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "lat": 33.76612,
   "lng": -84.36589,
   "place": "places/ChIJ9zP3-ngF9YgR-YYUY0GWkzM",
@@ -590,12 +742,29 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.brashcoffee.com",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "BRASH Coffee Roasters",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "lat": 33.78575,
   "lng": -84.41173,
   "place": "places/ChIJ__5mduwE9YgR5qBPCMdD2Z0",
@@ -609,12 +778,23 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.brashcoffee.com",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "BRASH Coffee Roasters",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte"
+  ],
   "lat": 33.80054,
   "lng": -84.42689,
   "place": "places/ChIJKXFM_fEF9YgR0lFTZLimcfc",
@@ -628,12 +808,25 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.brashcoffee.com",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "BRASH Coffee Roasters",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "drip"
+  ],
   "lat": 33.75706,
   "lng": -84.36617,
   "place": "places/ChIJJa8VGBAD9YgRfVI1drjgKNY",
@@ -650,13 +843,19 @@ window.FYR = {
   "drinks": [
    "latte",
    "espresso",
-   "drip"
+   "drip",
+   "cortado",
+   "cappuccino"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "cortado",
+   "cappuccino"
+  ],
   "lat": 33.77328,
   "lng": -84.36519,
   "place": "places/ChIJEw-gvRAE9YgRVl7KYHBW9pE",
@@ -670,12 +869,25 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.spillerpark.com",
   "menu_url": "https://spillerpark.squarespace.com/midtown",
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "drip"
+  ],
   "lat": 33.78164,
   "lng": -84.38395,
   "place": "places/ChIJYUb6404F9YgRFzKI2rs9B4U",
@@ -689,12 +901,25 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.spillerpark.com",
   "menu_url": "https://spillerpark.squarespace.com/mitchell",
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "drip"
+  ],
   "lat": 33.75196,
   "lng": -84.39475,
   "place": "places/ChIJq3USBWUD9YgRC_I9kFs9HyA",
@@ -708,12 +933,29 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://eastpole.coffee",
   "menu_url": "https://eastpole.coffee/pages/bar",
-  "drinks": [],
+  "drinks": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "lat": 33.77294,
   "lng": -84.35259,
   "place": "places/ChIJx16lFpIH9YgRt6rb9tZviYU",
@@ -728,13 +970,25 @@ window.FYR = {
   "website": "https://www.dancinggoats.com",
   "menu_url": "https://www.dancinggoats.com/blogs/blog/new-cafe-holiday-releases-2026",
   "drinks": [
-   "latte"
+   "latte",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "cold-brew",
+   "drip"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Dancing Goats Coffee Roasters",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "cold-brew",
+   "drip"
+  ],
   "lat": 33.77118,
   "lng": -84.36501,
   "place": "places/ChIJG6geABEE9YgRwtlJO55xc44",
@@ -749,13 +1003,25 @@ window.FYR = {
   "website": "https://www.dancinggoats.com",
   "menu_url": "https://www.dancinggoats.com/blogs/blog/new-cafe-holiday-releases-2026",
   "drinks": [
-   "latte"
+   "latte",
+   "espresso",
+   "cappuccino",
+   "cold-brew",
+   "drip",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Dancing Goats Coffee Roasters",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cappuccino",
+   "cold-brew",
+   "drip",
+   "decaf"
+  ],
   "lat": 33.78073,
   "lng": -84.38449,
   "place": "places/ChIJsZEJ9mcE9YgRDTcnhgVcVaI",
@@ -770,13 +1036,25 @@ window.FYR = {
   "website": "https://portrait.coffee",
   "menu_url": "https://portrait.coffee/pages/cafe",
   "drinks": [
-   "latte"
+   "latte",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "cold-brew",
+   "drip"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "cold-brew",
+   "drip"
+  ],
   "lat": 33.73835,
   "lng": -84.42278,
   "place": "places/ChIJ1bWy9eQD9YgRcOiOw0GAZZw",
@@ -790,12 +1068,25 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://stereoatl.com",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "drip"
+  ],
   "lat": 33.7547,
   "lng": -84.35789,
   "place": "places/ChIJOVIxDmgD9YgR0ihSC3iSfzE",
@@ -810,13 +1101,23 @@ window.FYR = {
   "website": "https://perccoffee.com",
   "menu_url": "https://perccoffee.com/pages/grant-park",
   "drinks": [
-   "latte"
+   "latte",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "PERC Coffee Roasters",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "decaf"
+  ],
   "lat": 33.74667,
   "lng": -84.36935,
   "place": "places/ChIJBTF9AtkD9YgRAhUpzp8DzI0",
@@ -832,13 +1133,23 @@ window.FYR = {
   "menu_url": "https://prevailcoffee.com",
   "drinks": [
    "drip",
-   "cold-brew"
+   "cold-brew",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Prevail Coffee Roasters",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte"
+  ],
   "lat": 33.78347,
   "lng": -84.41186,
   "place": "places/ChIJCWZUPj0F9YgRTgfa9Hqb4xI",
@@ -852,12 +1163,17 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://notableroasting.com",
   "menu_url": "https://wildheavenbeer.com/west-end",
-  "drinks": [],
+  "drinks": [
+   "cappuccino"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "cappuccino"
+  ],
   "lat": 33.73216,
   "lng": -84.42057,
   "place": "places/ChIJce9FQwAD9YgRI5MfeAC495Y",
@@ -871,12 +1187,29 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.landofathousandhills.com",
   "menu_url": "https://www.landofathousandhills.com/pages/locations-old-fourth-ward-atlanta-georgia",
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip",
+   "decaf"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip",
+   "decaf"
+  ],
   "lat": 33.7711,
   "lng": -84.36997,
   "place": "places/ChIJKXk1j4YF9YgRO0TxGpdcRuY",
@@ -890,12 +1223,29 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.landofathousandhills.com",
   "menu_url": "https://www.landofathousandhills.com/pages/location-atlanta-midtown",
-  "drinks": [],
+  "drinks": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "lat": 33.7741,
   "lng": -84.38466,
   "place": "places/ChIJZ5k4OW8E9YgROS1uk1fIHfE",
@@ -909,12 +1259,31 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://springst-landofathousandhills.com",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip",
+   "decaf"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip",
+   "decaf"
+  ],
   "lat": null,
   "lng": null,
   "place": "places/ChIJ4aUwh0QF9YgR8uynEos2m9k",
@@ -928,12 +1297,27 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.landofathousandhills.com",
   "menu_url": "https://www.landofathousandhills.com/pages/location-191-peachtree",
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "lat": 33.75949,
   "lng": -84.38752,
   "place": "places/ChIJb8zwAAAF9YgRMb2FRAUmufo",
@@ -951,13 +1335,17 @@ window.FYR = {
    "drip",
    "espresso",
    "latte",
-   "cappuccino"
+   "cappuccino",
+   "cortado"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "cortado"
+  ],
   "lat": 33.77983,
   "lng": -84.34893,
   "place": "places/ChIJ8cOFXVAH9YgRfKubBFlCDec",
@@ -971,12 +1359,27 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://harborcoffeeatl.com",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "lat": 33.76333,
   "lng": -84.35825,
   "place": "places/ChIJJQJuVNgF9YgRtbcOd_tOr6k",
@@ -990,12 +1393,25 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://refugecoffeeco.com",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew"
+  ],
   "lat": 33.78941,
   "lng": -84.38446,
   "place": "places/ChIJ2bYfNVAF9YgRZrq9lzwTmD8",
@@ -1016,13 +1432,17 @@ window.FYR = {
    "cappuccino",
    "latte",
    "cold-brew",
-   "decaf"
+   "decaf",
+   "pour-over"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "pour-over"
+  ],
   "lat": 34.07557,
   "lng": -84.29596,
   "place": "places/ChIJW4UxMCh9X4gRsCdux2ZKFZ4",
@@ -1043,13 +1463,17 @@ window.FYR = {
    "cappuccino",
    "latte",
    "cold-brew",
-   "decaf"
+   "decaf",
+   "pour-over"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "pour-over"
+  ],
   "lat": 33.94873,
   "lng": -84.33584,
   "place": "places/ChIJxcJCHi4L9YgRS3JJyrVlxH0",
@@ -1071,13 +1495,14 @@ window.FYR = {
    "cold-brew",
    "pour-over"
   ],
-  "visited": {
-   "pour-over": "Dec 14, 2026"
-  },
+  "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "pour-over"
+  ],
   "lat": 34.02784,
   "lng": -84.35812,
   "place": "places/ChIJK7cC-XFz9YgRn_nQ8wZ0L1I",
@@ -1098,13 +1523,17 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew"
+   "cold-brew",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "decaf"
+  ],
   "lat": 34.04771,
   "lng": -84.22218,
   "place": "places/ChIJP0U0uJef9YgRItwooXqfu9c",
@@ -1124,6 +1553,7 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 34.052,
   "lng": -84.22885,
   "place": "places/ChIJm_CgIYKn9YgRkR4z6GPy644",
@@ -1143,13 +1573,17 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew"
+   "cold-brew",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "decaf"
+  ],
   "lat": 34.02768,
   "lng": -84.35846,
   "place": "places/ChIJYRGi9FJz9YgRIQ9XQHnlB_U",
@@ -1169,13 +1603,17 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew"
+   "cold-brew",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Land of a Thousand Hills Coffee",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "decaf"
+  ],
   "lat": 34.00946,
   "lng": -84.36104,
   "place": "places/ChIJM-FdL9QN9YgRTu5fvjDMj04",
@@ -1195,13 +1633,17 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew"
+   "cold-brew",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Land of a Thousand Hills Coffee",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "decaf"
+  ],
   "lat": 34.00189,
   "lng": -84.14604,
   "place": "places/ChIJt5QVXM6j9YgRVn73gMkySMo",
@@ -1229,6 +1671,7 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 34.07716,
   "lng": -84.29454,
   "place": "places/ChIJt0s62q919YgR0Tfo28NAnkI",
@@ -1256,6 +1699,7 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 34.05351,
   "lng": -84.06864,
   "place": "places/ChIJp4_m_jqX9YgRvE9wxzyXmp0",
@@ -1277,6 +1721,7 @@ window.FYR = {
   "roast": null,
   "roaster": "GOOD Colombian coffee",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 34.05679,
   "lng": -84.06231,
   "place": "places/ChIJSySI5k6X9YgRYgMiXQVNNEA",
@@ -1296,13 +1741,19 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew"
+   "cold-brew",
+   "espresso",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Batdorf and Bronson",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "decaf"
+  ],
   "lat": 34.0582,
   "lng": -84.32695,
   "place": "places/ChIJH4Tz37R19YgRMb1rXwvp8EA",
@@ -1330,6 +1781,7 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.98589,
   "lng": -84.27029,
   "place": "places/ChIJWdUhZCQL9YgRz3Y26AYMN2U",
@@ -1354,6 +1806,7 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 34.05718,
   "lng": -84.32759,
   "place": "places/ChIJqYkLfpN19YgRh_faIXBZ08w",
@@ -1379,6 +1832,7 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.9438,
   "lng": -84.21416,
   "place": "places/ChIJYXiqMDqh9YgRiHXhekcEOuY",
@@ -1398,13 +1852,17 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew"
+   "cold-brew",
+   "pour-over"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "pour-over"
+  ],
   "lat": null,
   "lng": null,
   "place": "places/ChIJ24aPl7-F9YgRgm3JuOLHLeI",
@@ -1424,13 +1882,17 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew"
+   "cold-brew",
+   "pour-over"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "pour-over"
+  ],
   "lat": null,
   "lng": null,
   "place": "places/ChIJ32mtN7-Z9YgRXBrwWz_5Rhs",
@@ -1446,13 +1908,23 @@ window.FYR = {
   "menu_url": null,
   "drinks": [
    "pour-over",
-   "espresso"
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Counter Culture Coffee and Thrive Farmers Coffee",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew"
+  ],
   "lat": 33.96075,
   "lng": -83.97259,
   "place": "places/ChIJx0OOzEqU9YgR3t9VxlMXUK0",
@@ -1480,6 +1952,7 @@ window.FYR = {
   "roast": null,
   "roaster": "own",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.95845,
   "lng": -83.97447,
   "place": "places/ChIJyXHtp5-_9YgRrl5VLVeaC_0",
@@ -1507,6 +1980,7 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.88543,
   "lng": -84.47682,
   "place": "places/ChIJ560RsPMR9YgR6AXMwh8ylD8",
@@ -1534,6 +2008,7 @@ window.FYR = {
   "roast": null,
   "roaster": "Counter Culture",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.80088,
   "lng": -84.50333,
   "place": "places/ChIJK93CaQYb9YgReVnG4vuDGBc",
@@ -1560,6 +2035,7 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.88299,
   "lng": -84.5032,
   "place": "places/ChIJD8gatsMQ9YgRTueabDLTpAw",
@@ -1586,6 +2062,7 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 34.02186,
   "lng": -84.42688,
   "place": "places/ChIJp5s-piEN9YgRjll84qNI_FE",
@@ -1613,6 +2090,7 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.98639,
   "lng": -84.42192,
   "place": "places/ChIJR0xo8AIN9YgRKYQH_Ue7uK8",
@@ -1637,6 +2115,7 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.84707,
   "lng": -84.50531,
   "place": "places/ChIJjx9I3XMb9YgR4uhKUlXpfGU",
@@ -1654,13 +2133,17 @@ window.FYR = {
    "espresso",
    "cappuccino",
    "latte",
-   "drip"
+   "drip",
+   "pour-over"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "pour-over"
+  ],
   "lat": null,
   "lng": null,
   "place": "places/ChIJo4s42LMX9YgRQPTdc6BHU0A",
@@ -1674,12 +2157,23 @@ window.FYR = {
   "city": "Marietta",
   "website": "https://coolbeanscoffeeroasters.com/",
   "menu_url": "https://coolbeanscoffeeroasters.com/coffees/",
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cappuccino",
+   "latte",
+   "cold-brew"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cappuccino",
+   "latte",
+   "cold-brew"
+  ],
   "lat": 33.95334,
   "lng": -84.55159,
   "place": "places/ChIJY6T74yQU9YgRxJGHa_pLOcE",
@@ -1693,12 +2187,23 @@ window.FYR = {
   "city": "Marietta",
   "website": "https://cafeclement.com/",
   "menu_url": null,
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte"
+  ],
   "lat": null,
   "lng": null,
   "place": "places/ChIJ2z9QfnkV9YgRzZS7cIjD10A",
@@ -1713,13 +2218,25 @@ window.FYR = {
   "website": "https://www.lazylabradorcoffee.com/",
   "menu_url": null,
   "drinks": [
-   "latte"
+   "latte",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "cold-brew",
+   "drip"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "cold-brew",
+   "drip"
+  ],
   "lat": 34.02401,
   "lng": -84.61261,
   "place": "places/ChIJPX6Ob_8_9YgRhppL7FZTovs",
@@ -1735,13 +2252,17 @@ window.FYR = {
   "menu_url": "https://cranescoffee.com/",
   "drinks": [
    "latte",
-   "cappuccino"
+   "cappuccino",
+   "espresso"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso"
+  ],
   "lat": 34.06485,
   "lng": -84.6656,
   "place": "places/ChIJo0YCMa1B9YgRc85_ncHy9pY",
@@ -1755,12 +2276,27 @@ window.FYR = {
   "city": "Woodstock",
   "website": "https://www.bizarrecoffee.com/",
   "menu_url": "https://www.bizarrecoffee.com/pages/visit-bizarre-coffee-woodstock",
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
   "lat": 34.10009,
   "lng": -84.51904,
   "place": "places/ChIJm0FGOfZt9YgReaBktgMPa70",
@@ -1775,13 +2311,27 @@ window.FYR = {
   "website": "https://www.bizarrecoffee.com/",
   "menu_url": "https://www.bizarrecoffee.com/pages/visit-bizarre-coffee-canton",
   "drinks": [
-   "latte"
+   "latte",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "cold-brew",
+   "drip",
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "cold-brew",
+   "drip",
+   "decaf"
+  ],
   "lat": 34.23656,
   "lng": -84.48992,
   "place": "places/ChIJNaZOyk1l9YgRhgOBTpQ9y2Q",
@@ -1795,12 +2345,27 @@ window.FYR = {
   "city": "Canton",
   "website": "https://myalmacoffee.com/",
   "menu_url": "https://myalmacoffee.com/pages/visit-contact-us",
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip",
+   "decaf"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip",
+   "decaf"
+  ],
   "lat": 34.16447,
   "lng": -84.50629,
   "place": "places/ChIJg8q-aCRv9YgR2jDqvhGhKbA",
@@ -1814,12 +2379,29 @@ window.FYR = {
   "city": "McDonough",
   "website": "https://queenbeecoffee.com/",
   "menu_url": "https://queenbeecoffee.com/pages/locations",
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip",
+   "decaf"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip",
+   "decaf"
+  ],
   "lat": 33.44586,
   "lng": -84.14717,
   "place": "places/ChIJtYtpoDFQ9IgRxnUNZJ9hc6g",
@@ -1833,12 +2415,21 @@ window.FYR = {
   "city": "Hapeville",
   "website": "https://drinkcoffeeman.com/",
   "menu_url": "https://drinkcoffeeman.com/pages/locations",
-  "drinks": [],
+  "drinks": [
+   "cortado",
+   "latte",
+   "cold-brew"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "cortado",
+   "latte",
+   "cold-brew"
+  ],
   "lat": 33.6588,
   "lng": -84.40873,
   "place": "places/ChIJNeb9Wv799IgREKKVj2O1IWY",
@@ -1863,6 +2454,7 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [],
   "lat": 33.65933,
   "lng": -84.43862,
   "place": "places/ChIJhZpjUjzj9IgR3tP_6LwHMBw",
@@ -1876,12 +2468,31 @@ window.FYR = {
   "city": "Vinings",
   "website": "https://www.atlcafecomma.com/",
   "menu_url": "https://www.atlcafecomma.com/menu-vinings",
-  "drinks": [],
+  "drinks": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip",
+   "decaf"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip",
+   "decaf"
+  ],
   "lat": 33.86533,
   "lng": -84.47274,
   "place": "places/ChIJtWWRVnsR9YgRE_zC67k-1Ts",
@@ -1895,12 +2506,19 @@ window.FYR = {
   "city": "Fayetteville",
   "website": "https://www.bluedonkeycoffee.com/",
   "menu_url": "https://www.bluedonkeycoffee.com/roaster-location",
-  "drinks": [],
+  "drinks": [
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
+  "fromMaps": [
+   "cold-brew",
+   "drip"
+  ],
   "lat": 33.49974,
   "lng": -84.45306,
   "place": "places/ChIJy82leFvl9IgR4eYSuaN0Ymk",
