@@ -49,7 +49,6 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.78361,
   "lng": -84.27238,
   "place": "places/ChIJteWyUNep9YgR2bnMxhI9fz0",
@@ -79,7 +78,6 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.76226,
   "lng": -84.33323,
   "place": "places/ChIJewYKHLYG9YgRwdsZ6B19_a4",
@@ -106,7 +104,6 @@ window.FYR = {
   "roast": null,
   "roaster": "Batdorf & Bronson",
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.77572,
   "lng": -84.30274,
   "place": "places/ChIJeUxhviIH9YgR0QctVcuQP0E",
@@ -133,7 +130,6 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.80928,
   "lng": -84.24013,
   "place": "places/ChIJa7lUBUWo9YgRa_v2rfkf5So",
@@ -161,7 +157,6 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.811,
   "lng": -84.276,
   "place": "places/ChIJD7w7sXEH9YgRU6CXt7aM0ws",
@@ -190,7 +185,6 @@ window.FYR = {
   "roast": null,
   "roaster": "Radio Roasters",
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.89527,
   "lng": -84.29828,
   "place": "places/ChIJW8plUZIJ9YgRaGT4cwbrcUk",
@@ -217,7 +211,6 @@ window.FYR = {
   "roast": null,
   "roaster": "Beanealogy",
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.8231,
   "lng": -84.26221,
   "place": "places/ChIJgeovpxmo9YgRSyuA0yvlGTY",
@@ -244,7 +237,6 @@ window.FYR = {
   "roast": null,
   "roaster": "Beanealogy",
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.85472,
   "lng": -84.21502,
   "place": "places/ChIJmTeBW_un9YgRlM1oiv9elNU",
@@ -271,7 +263,6 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.81552,
   "lng": -84.3103,
   "place": "places/ChIJvf1keUwG9YgR-Xz3vjTPTns",
@@ -299,13 +290,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.74021,
   "lng": -84.34366,
   "place": "places/ChIJgQyl6r8B9YgRHKDGhjG0k-o",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -327,7 +316,6 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.77513,
   "lng": -84.29584,
   "place": "places/ChIJVbcYzagH9YgRH_jNs5J43bA",
@@ -355,17 +343,12 @@ window.FYR = {
   "brew_methods": [],
   "roast": null,
   "roaster": "Onyx",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.85113,
   "lng": -84.4304,
   "place": "places/ChIJ42f6OcsP9YgRKgWhS9P-xSw",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "decaf"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": false
  },
  {
@@ -379,26 +362,18 @@ window.FYR = {
    "espresso",
    "cappuccino",
    "latte",
-   "drip",
-   "cortado",
-   "cold-brew"
+   "drip"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.85454,
   "lng": -84.3826,
   "place": "places/ChIJlUqRKDcP9YgRu7hD8mDaxMc",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "cortado",
-   "cold-brew"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": false
  },
  {
@@ -414,24 +389,18 @@ window.FYR = {
    "pour-over",
    "espresso",
    "cortado",
-   "cold-brew",
    "drip"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Opo Coffee",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.75222,
   "lng": -84.32395,
   "place": "places/ChIJf3sUcjIB9YgRKkVdGSDG-t0",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "cold-brew"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": false
  },
  {
@@ -442,30 +411,22 @@ window.FYR = {
   "website": "https://opocoffee.com/",
   "menu_url": "https://opo-coffee.square.site/",
   "drinks": [
-   "pour-over",
    "espresso",
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew",
    "drip"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.77186,
   "lng": -84.2925,
   "place": "places/ChIJIRwlIA8H9YgRJWGp7wFaVbs",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "pour-over",
-   "cold-brew"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -484,13 +445,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.92118,
   "lng": -84.28515,
   "place": "places/ChIJv7ytaAAJ9YgRAe5TNfDtYGM",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -500,34 +459,17 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://brashcoffee.com/",
   "menu_url": "https://brashcoffee.com/pages/atlanta-history-center",
-  "drinks": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.84359,
   "lng": -84.38755,
   "place": "places/ChIJq7CBqogF9YgRXpJq-4fSQ54",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -539,7 +481,6 @@ window.FYR = {
   "menu_url": "https://gillybrewbar.square.site/s/order",
   "drinks": [
    "cortado",
-   "cappuccino",
    "latte",
    "cold-brew"
   ],
@@ -547,17 +488,12 @@ window.FYR = {
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.80585,
   "lng": -84.17087,
   "place": "places/ChIJAbi5azuv9YgRHAB_BFzo0TE",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "cappuccino"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -567,34 +503,17 @@ window.FYR = {
   "city": "Avondale Estates",
   "website": "https://banjocoffee.com/",
   "menu_url": null,
-  "drinks": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.77557,
   "lng": -84.27142,
   "place": "places/ChIJHwPHDGAH9YgR0ggS3b5rhd0",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": false
  },
  {
@@ -603,33 +522,20 @@ window.FYR = {
   "neighborhood": "North Decatur Road",
   "city": "Decatur",
   "website": "https://mychocolatecoffee.com/",
-  "menu_url": null,
+  "menu_url": "https://mychocolatecoffee.com/",
   "drinks": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
    "drip"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.79032,
   "lng": -84.30611,
   "place": "places/ChIJj19CjQQH9YgRSusW5DgFPhU",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "drip"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -645,24 +551,18 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "drip",
-   "cold-brew"
+   "drip"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.75938,
   "lng": -84.37045,
   "place": "places/ChIJLwAzPwoE9YgR6sHCuP90Y0g",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "cold-brew"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -678,24 +578,18 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "drip",
-   "cold-brew"
+   "drip"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.7263,
   "lng": -84.36849,
   "place": "places/ChIJ0UiBTuUD9YgRYlOneaT5JzA",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "cold-brew"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -710,24 +604,18 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew",
    "drip"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.75424,
   "lng": -84.37122,
   "place": "places/ChIJ-yzpL4wF9YgR4gopjocMzl4",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "cold-brew"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -749,13 +637,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.76612,
   "lng": -84.36589,
   "place": "places/ChIJ9zP3-ngF9YgR-YYUY0GWkzM",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -765,36 +651,17 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.brashcoffee.com",
   "menu_url": null,
-  "drinks": [
-   "pour-over",
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "BRASH Coffee Roasters",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.78575,
   "lng": -84.41173,
   "place": "places/ChIJ__5mduwE9YgR5qBPCMdD2Z0",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "pour-over",
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -804,30 +671,17 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.brashcoffee.com",
   "menu_url": null,
-  "drinks": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "BRASH Coffee Roasters",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.80054,
   "lng": -84.42689,
   "place": "places/ChIJKXFM_fEF9YgR0lFTZLimcfc",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -837,32 +691,17 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.brashcoffee.com",
   "menu_url": null,
-  "drinks": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "drip"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "BRASH Coffee Roasters",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.75706,
   "lng": -84.36617,
   "place": "places/ChIJJa8VGBAD9YgRfVI1drjgKNY",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "drip"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -884,13 +723,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.77328,
   "lng": -84.36519,
   "place": "places/ChIJEw-gvRAE9YgRVl7KYHBW9pE",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -912,13 +749,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.78164,
   "lng": -84.38395,
   "place": "places/ChIJYUb6404F9YgRFzKI2rs9B4U",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -940,13 +775,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.75196,
   "lng": -84.39475,
   "place": "places/ChIJq3USBWUD9YgRC_I9kFs9HyA",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -956,36 +789,17 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://eastpole.coffee",
   "menu_url": "https://eastpole.coffee/pages/bar",
-  "drinks": [
-   "pour-over",
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.77294,
   "lng": -84.35259,
   "place": "places/ChIJx16lFpIH9YgRt6rb9tZviYU",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "pour-over",
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -1008,13 +822,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Dancing Goats Coffee Roasters",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.77118,
   "lng": -84.36501,
   "place": "places/ChIJG6geABEE9YgRwtlJO55xc44",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -1036,17 +848,12 @@ window.FYR = {
   "brew_methods": [],
   "roast": null,
   "roaster": "Dancing Goats Coffee Roasters",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.78073,
   "lng": -84.38449,
   "place": "places/ChIJsZEJ9mcE9YgRDTcnhgVcVaI",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "decaf"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -1057,32 +864,18 @@ window.FYR = {
   "website": "https://portrait.coffee",
   "menu_url": "https://portrait.coffee/pages/cafe",
   "drinks": [
-   "latte",
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "cold-brew",
-   "drip"
+   "latte"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.73835,
   "lng": -84.42278,
   "place": "places/ChIJ1bWy9eQD9YgRcOiOw0GAZZw",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "cold-brew",
-   "drip"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -1092,32 +885,17 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://stereoatl.com",
   "menu_url": null,
-  "drinks": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "drip"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.7547,
   "lng": -84.35789,
   "place": "places/ChIJOVIxDmgD9YgR0ihSC3iSfzE",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "drip"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": false
  },
  {
@@ -1128,30 +906,18 @@ window.FYR = {
   "website": "https://perccoffee.com",
   "menu_url": "https://perccoffee.com/pages/grant-park",
   "drinks": [
-   "latte",
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "decaf"
+   "latte"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "PERC Coffee Roasters",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.74667,
   "lng": -84.36935,
   "place": "places/ChIJBTF9AtkD9YgRAhUpzp8DzI0",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "decaf"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -1174,13 +940,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Prevail Coffee Roasters",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.78347,
   "lng": -84.41186,
   "place": "places/ChIJCWZUPj0F9YgRTgfa9Hqb4xI",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -1190,24 +954,17 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://notableroasting.com",
   "menu_url": "https://wildheavenbeer.com/west-end",
-  "drinks": [
-   "cappuccino"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.73216,
   "lng": -84.42057,
   "place": "places/ChIJce9FQwAD9YgRI5MfeAC495Y",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "cappuccino"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -1217,36 +974,17 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.landofathousandhills.com",
   "menu_url": "https://www.landofathousandhills.com/pages/locations-old-fourth-ward-atlanta-georgia",
-  "drinks": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip",
-   "decaf"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.7711,
   "lng": -84.36997,
   "place": "places/ChIJKXk1j4YF9YgRO0TxGpdcRuY",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip",
-   "decaf"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -1270,13 +1008,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.7741,
   "lng": -84.38466,
   "place": "places/ChIJZ5k4OW8E9YgROS1uk1fIHfE",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -1300,17 +1036,12 @@ window.FYR = {
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": null,
   "lng": null,
   "place": "places/ChIJ4aUwh0QF9YgR8uynEos2m9k",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "decaf"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -1320,34 +1051,17 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.landofathousandhills.com",
   "menu_url": "https://www.landofathousandhills.com/pages/location-191-peachtree",
-  "drinks": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.75949,
   "lng": -84.38752,
   "place": "places/ChIJb8zwAAAF9YgRMb2FRAUmufo",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -1361,24 +1075,18 @@ window.FYR = {
    "drip",
    "espresso",
    "latte",
-   "cappuccino",
-   "cortado"
+   "cappuccino"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.77983,
   "lng": -84.34893,
   "place": "places/ChIJ8cOFXVAH9YgRfKubBFlCDec",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "cortado"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": false
  },
  {
@@ -1388,34 +1096,17 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://harborcoffeeatl.com",
   "menu_url": null,
-  "drinks": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.76333,
   "lng": -84.35825,
   "place": "places/ChIJJQJuVNgF9YgRtbcOd_tOr6k",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": false
  },
  {
@@ -1437,13 +1128,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.78941,
   "lng": -84.38446,
   "place": "places/ChIJ2bYfNVAF9YgRZrq9lzwTmD8",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -1460,24 +1149,18 @@ window.FYR = {
    "cappuccino",
    "latte",
    "cold-brew",
-   "decaf",
-   "pour-over"
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 34.07557,
   "lng": -84.29596,
   "place": "places/ChIJW4UxMCh9X4gRsCdux2ZKFZ4",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "pour-over"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -1494,24 +1177,18 @@ window.FYR = {
    "cappuccino",
    "latte",
    "cold-brew",
-   "decaf",
-   "pour-over"
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.94873,
   "lng": -84.33584,
   "place": "places/ChIJxcJCHi4L9YgRS3JJyrVlxH0",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "pour-over"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -1533,17 +1210,12 @@ window.FYR = {
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 34.02784,
   "lng": -84.35812,
   "place": "places/ChIJK7cC-XFz9YgRn_nQ8wZ0L1I",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "pour-over"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -1567,17 +1239,12 @@ window.FYR = {
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 34.04771,
   "lng": -84.22218,
   "place": "places/ChIJP0U0uJef9YgRItwooXqfu9c",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "decaf"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -1593,7 +1260,6 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 34.052,
   "lng": -84.22885,
   "place": "places/ChIJm_CgIYKn9YgRkR4z6GPy644",
@@ -1621,17 +1287,12 @@ window.FYR = {
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 34.02768,
   "lng": -84.35846,
   "place": "places/ChIJYRGi9FJz9YgRIQ9XQHnlB_U",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "decaf"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": false
  },
  {
@@ -1654,17 +1315,12 @@ window.FYR = {
   "brew_methods": [],
   "roast": null,
   "roaster": "Land of a Thousand Hills Coffee",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 34.00946,
   "lng": -84.36104,
   "place": "places/ChIJM-FdL9QN9YgRTu5fvjDMj04",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "decaf"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -1687,17 +1343,12 @@ window.FYR = {
   "brew_methods": [],
   "roast": null,
   "roaster": "Land of a Thousand Hills Coffee",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 34.00189,
   "lng": -84.14604,
   "place": "places/ChIJt5QVXM6j9YgRVn73gMkySMo",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "decaf"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -1721,7 +1372,6 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 34.07716,
   "lng": -84.29454,
   "place": "places/ChIJt0s62q919YgR0Tfo28NAnkI",
@@ -1750,7 +1400,6 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 34.05351,
   "lng": -84.06864,
   "place": "places/ChIJp4_m_jqX9YgRvE9wxzyXmp0",
@@ -1773,7 +1422,6 @@ window.FYR = {
   "roast": null,
   "roaster": "GOOD Colombian coffee",
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 34.05679,
   "lng": -84.06231,
   "place": "places/ChIJSySI5k6X9YgRYgMiXQVNNEA",
@@ -1803,13 +1451,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Batdorf and Bronson",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.0582,
   "lng": -84.32695,
   "place": "places/ChIJH4Tz37R19YgRMb1rXwvp8EA",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -1833,7 +1479,6 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.98589,
   "lng": -84.27029,
   "place": "places/ChIJWdUhZCQL9YgRz3Y26AYMN2U",
@@ -1859,7 +1504,6 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 34.05718,
   "lng": -84.32759,
   "place": "places/ChIJqYkLfpN19YgRh_faIXBZ08w",
@@ -1886,7 +1530,6 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.9438,
   "lng": -84.21416,
   "place": "places/ChIJYXiqMDqh9YgRiHXhekcEOuY",
@@ -1907,24 +1550,18 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew",
-   "pour-over"
+   "cold-brew"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": null,
   "lng": null,
   "place": "places/ChIJ24aPl7-F9YgRgm3JuOLHLeI",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "pour-over"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -1940,24 +1577,18 @@ window.FYR = {
    "cortado",
    "cappuccino",
    "latte",
-   "cold-brew",
-   "pour-over"
+   "cold-brew"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": null,
   "lng": null,
   "place": "places/ChIJ32mtN7-Z9YgRXBrwWz_5Rhs",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "pour-over"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -1966,33 +1597,21 @@ window.FYR = {
   "neighborhood": "Downtown Lawrenceville",
   "city": "Lawrenceville",
   "website": "https://bouldercreekcoffee.com",
-  "menu_url": null,
+  "menu_url": "https://bouldercreekcoffee.com",
   "drinks": [
    "pour-over",
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew"
+   "espresso"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Counter Culture Coffee and Thrive Farmers Coffee",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.96075,
   "lng": -83.97259,
   "place": "places/ChIJx0OOzEqU9YgR3t9VxlMXUK0",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": false
  },
  {
@@ -2016,7 +1635,6 @@ window.FYR = {
   "roast": null,
   "roaster": "own",
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.95845,
   "lng": -83.97447,
   "place": "places/ChIJyXHtp5-_9YgRrl5VLVeaC_0",
@@ -2045,7 +1663,6 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.88543,
   "lng": -84.47682,
   "place": "places/ChIJ560RsPMR9YgR6AXMwh8ylD8",
@@ -2074,7 +1691,6 @@ window.FYR = {
   "roast": null,
   "roaster": "Counter Culture",
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.80088,
   "lng": -84.50333,
   "place": "places/ChIJK93CaQYb9YgReVnG4vuDGBc",
@@ -2102,7 +1718,6 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.88299,
   "lng": -84.5032,
   "place": "places/ChIJD8gatsMQ9YgRTueabDLTpAw",
@@ -2130,7 +1745,6 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 34.02186,
   "lng": -84.42688,
   "place": "places/ChIJp5s-piEN9YgRjll84qNI_FE",
@@ -2159,7 +1773,6 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.98639,
   "lng": -84.42192,
   "place": "places/ChIJR0xo8AIN9YgRKYQH_Ue7uK8",
@@ -2185,7 +1798,6 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.84707,
   "lng": -84.50531,
   "place": "places/ChIJjx9I3XMb9YgR4uhKUlXpfGU",
@@ -2204,24 +1816,18 @@ window.FYR = {
    "espresso",
    "cappuccino",
    "latte",
-   "drip",
-   "pour-over"
+   "drip"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": null,
   "lng": null,
   "place": "places/ChIJo4s42LMX9YgRQPTdc6BHU0A",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "pour-over"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": false
  },
  {
@@ -2232,29 +1838,18 @@ window.FYR = {
   "website": "https://coolbeanscoffeeroasters.com/",
   "menu_url": "https://coolbeanscoffeeroasters.com/coffees/",
   "drinks": [
-   "espresso",
-   "cappuccino",
-   "latte",
-   "cold-brew"
+   "espresso"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.95334,
   "lng": -84.55159,
   "place": "places/ChIJY6T74yQU9YgRxJGHa_pLOcE",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "espresso",
-   "cappuccino",
-   "latte",
-   "cold-brew"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -2264,30 +1859,17 @@ window.FYR = {
   "city": "Marietta",
   "website": "https://cafeclement.com/",
   "menu_url": null,
-  "drinks": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": null,
   "lng": null,
   "place": "places/ChIJ2z9QfnkV9YgRzZS7cIjD10A",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": false
  },
  {
@@ -2310,13 +1892,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.02401,
   "lng": -84.61261,
   "place": "places/ChIJPX6Ob_8_9YgRhppL7FZTovs",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -2336,13 +1916,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.06485,
   "lng": -84.6656,
   "place": "places/ChIJo0YCMa1B9YgRc85_ncHy9pY",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -2365,13 +1943,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.10009,
   "lng": -84.51904,
   "place": "places/ChIJm0FGOfZt9YgReaBktgMPa70",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -2394,17 +1970,12 @@ window.FYR = {
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 34.23656,
   "lng": -84.48992,
   "place": "places/ChIJNaZOyk1l9YgRhgOBTpQ9y2Q",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "decaf"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -2427,17 +1998,12 @@ window.FYR = {
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 34.16447,
   "lng": -84.50629,
   "place": "places/ChIJg8q-aCRv9YgR2jDqvhGhKbA",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "decaf"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -2447,36 +2013,17 @@ window.FYR = {
   "city": "McDonough",
   "website": "https://queenbeecoffee.com/",
   "menu_url": "https://queenbeecoffee.com/pages/locations",
-  "drinks": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip",
-   "decaf"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.44586,
   "lng": -84.14717,
   "place": "places/ChIJtYtpoDFQ9IgRxnUNZJ9hc6g",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip",
-   "decaf"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -2486,28 +2033,17 @@ window.FYR = {
   "city": "Hapeville",
   "website": "https://drinkcoffeeman.com/",
   "menu_url": "https://drinkcoffeeman.com/pages/locations",
-  "drinks": [
-   "cortado",
-   "latte",
-   "cold-brew"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.6588,
   "lng": -84.40873,
   "place": "places/ChIJNeb9Wv799IgREKKVj2O1IWY",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "cortado",
-   "latte",
-   "cold-brew"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -2528,7 +2064,6 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 14, 2026",
-  "fromMaps": [],
   "lat": 33.65933,
   "lng": -84.43862,
   "place": "places/ChIJhZpjUjzj9IgR3tP_6LwHMBw",
@@ -2544,31 +2079,23 @@ window.FYR = {
   "website": "https://www.atlcafecomma.com/",
   "menu_url": "https://www.atlcafecomma.com/menu-vinings",
   "drinks": [
-   "pour-over",
    "espresso",
    "cortado",
    "cappuccino",
    "latte",
    "cold-brew",
-   "drip",
-   "decaf"
+   "drip"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.86533,
   "lng": -84.47274,
   "place": "places/ChIJtWWRVnsR9YgRE_zC67k-1Ts",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "pour-over",
-   "decaf"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": false
  },
  {
@@ -2586,17 +2113,12 @@ window.FYR = {
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.49974,
   "lng": -84.45306,
   "place": "places/ChIJy82leFvl9IgR4eYSuaN0Ymk",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "drip"
-  ],
-  "mapsChecked": "Dec 14, 2026",
   "roastsOwn": true
  },
  {
@@ -2619,13 +2141,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.07689,
   "lng": -84.29655,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -2648,13 +2168,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.07543,
   "lng": -84.2966,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -2676,13 +2194,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.05517,
   "lng": -84.23183,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -2698,13 +2214,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.06106,
   "lng": -84.22546,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -2720,13 +2234,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.0746,
   "lng": -84.29305,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -2742,13 +2254,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.11547,
   "lng": -84.26938,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -2770,13 +2280,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.02841,
   "lng": -84.36153,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -2792,13 +2300,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.00352,
   "lng": -84.29392,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -2816,13 +2322,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.02469,
   "lng": -84.36144,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -2846,13 +2350,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Methodical Coffee (Greenville, SC)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.02822,
   "lng": -84.36001,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -2875,13 +2377,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Rev Coffee Roasters",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.06119,
   "lng": -84.38859,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -2904,13 +2404,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.06329,
   "lng": -84.42637,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -2931,13 +2429,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.03198,
   "lng": -84.3613,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -2953,13 +2449,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.02145,
   "lng": -84.31623,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -2979,13 +2473,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Caffe Danesi",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.91331,
   "lng": -84.37506,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3001,13 +2493,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.88955,
   "lng": -84.3815,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -3029,13 +2519,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Intelligentsia",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.89058,
   "lng": -84.38125,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3057,13 +2545,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Intelligentsia",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": null,
   "lng": null,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3086,13 +2572,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.92205,
   "lng": -84.37908,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3112,13 +2596,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.93135,
   "lng": -84.37993,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3134,13 +2616,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.93768,
   "lng": -84.37792,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3163,13 +2643,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.9575,
   "lng": -84.30258,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3188,13 +2666,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.92409,
   "lng": -84.33779,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3217,13 +2693,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Counter Culture",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.92517,
   "lng": -84.28252,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3247,13 +2721,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.02834,
   "lng": -84.36001,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3277,13 +2749,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.0036,
   "lng": -84.14567,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -3305,13 +2775,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.0021,
   "lng": -84.14577,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3334,13 +2802,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Phoenix Roasters",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.00047,
   "lng": -84.16853,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3360,13 +2826,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.95897,
   "lng": -84.1345,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3382,13 +2846,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.00678,
   "lng": -84.12686,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -3404,13 +2866,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.97289,
   "lng": -84.09935,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3426,13 +2886,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.95211,
   "lng": -84.14596,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3454,13 +2912,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Cloudland Coffee",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.10718,
   "lng": -84.03591,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3478,13 +2934,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.11847,
   "lng": -84.07663,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3500,13 +2954,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.00508,
   "lng": -83.91403,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -3530,13 +2982,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.95774,
   "lng": -83.98982,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -3560,13 +3010,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.94069,
   "lng": -84.21384,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3588,13 +3036,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.9778,
   "lng": -84.22557,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3617,13 +3063,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.88639,
   "lng": -84.13538,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3639,13 +3083,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Batdorf and Bronson (Dancing Goats)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.83151,
   "lng": -84.09079,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3663,13 +3105,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.87069,
   "lng": -84.01508,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3685,13 +3125,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.06745,
   "lng": -84.26033,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -3713,13 +3151,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Cloudland Coffee",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.02431,
   "lng": -84.18914,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3740,13 +3176,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.75063,
   "lng": -84.74946,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3769,13 +3203,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Java Vino roasters, Atlanta",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.49425,
   "lng": -84.77621,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3797,13 +3229,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.85005,
   "lng": -84.22086,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3825,13 +3255,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery (Tucker)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.83764,
   "lng": -84.20079,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -3853,13 +3281,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.64506,
   "lng": -84.01401,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3878,13 +3304,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.77623,
   "lng": -84.26811,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3905,13 +3329,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.53988,
   "lng": -84.20315,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3935,13 +3357,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.44558,
   "lng": -84.45504,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3962,13 +3382,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.4697,
   "lng": -84.50801,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -3988,13 +3406,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.59914,
   "lng": -83.83324,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4013,13 +3429,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.54888,
   "lng": -85.07365,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4038,13 +3452,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.57722,
   "lng": -85.08067,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4067,13 +3479,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.30075,
   "lng": -84.55427,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4094,13 +3504,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.47887,
   "lng": -84.59261,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4118,13 +3526,11 @@ window.FYR = {
   "roast": null,
   "roaster": "PERC Coffee (own roastery, Savannah)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.85297,
   "lng": -84.21435,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -4140,13 +3546,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.57982,
   "lng": -85.07523,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4162,13 +3566,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.57875,
   "lng": -85.07534,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4184,13 +3586,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.58924,
   "lng": -85.05047,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4206,13 +3606,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.73689,
   "lng": -84.79304,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4228,13 +3626,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.47361,
   "lng": -84.59706,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4250,13 +3646,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.45087,
   "lng": -84.50852,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4272,13 +3666,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.46907,
   "lng": -84.5061,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4294,13 +3686,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.46883,
   "lng": -84.50916,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4316,13 +3706,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.48215,
   "lng": -84.22542,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4338,13 +3726,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.43608,
   "lng": -84.03988,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4360,13 +3746,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": null,
   "lng": null,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4382,13 +3766,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.68375,
   "lng": -84.0012,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4404,13 +3786,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.66754,
   "lng": -84.01953,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4426,13 +3806,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.60175,
   "lng": -83.97242,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4448,13 +3826,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.83705,
   "lng": -84.1313,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4470,13 +3846,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.81912,
   "lng": -84.22821,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4492,13 +3866,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.65359,
   "lng": -84.44957,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4514,13 +3886,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.67178,
   "lng": -84.4319,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4536,13 +3906,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.68969,
   "lng": -84.43814,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4558,13 +3926,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.65513,
   "lng": -84.40243,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4580,13 +3946,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.66029,
   "lng": -84.41122,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4602,13 +3966,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.56668,
   "lng": -84.58064,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4632,13 +3994,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.77926,
   "lng": -84.38259,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4663,13 +4023,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.79351,
   "lng": -84.38685,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -4692,13 +4050,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.77962,
   "lng": -84.38964,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4720,13 +4076,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Kaldi's Coffee",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.78353,
   "lng": -84.38349,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4750,13 +4104,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Gilly Brew Bar",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.77156,
   "lng": -84.38644,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4777,13 +4129,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.79134,
   "lng": -84.39858,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4806,13 +4156,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Onyx",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.79387,
   "lng": -84.4139,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4835,13 +4183,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.77723,
   "lng": -84.40834,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4864,13 +4210,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.72207,
   "lng": -84.40047,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4893,13 +4237,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Chrome Yellow",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.7867,
   "lng": -84.40715,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4915,13 +4257,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.78867,
   "lng": -84.42726,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -4945,13 +4285,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.72029,
   "lng": -84.41279,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4967,13 +4305,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.75556,
   "lng": -84.37567,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -4989,13 +4325,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.76127,
   "lng": -84.36612,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5017,13 +4351,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.77376,
   "lng": -84.35639,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5045,13 +4377,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.77438,
   "lng": -84.36376,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5067,13 +4397,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.81094,
   "lng": -84.37895,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -5089,13 +4417,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.78922,
   "lng": -84.38786,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5117,13 +4443,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Driftaway Coffee",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.80832,
   "lng": -84.4127,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5148,13 +4472,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.78737,
   "lng": -84.35542,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -5172,13 +4494,11 @@ window.FYR = {
   "roast": null,
   "roaster": "PERC Coffee (own roastery, Savannah)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.78321,
   "lng": -84.35459,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -5196,13 +4516,11 @@ window.FYR = {
   "roast": null,
   "roaster": "PERC Coffee (own roastery, Savannah)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.75114,
   "lng": -84.30917,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -5225,13 +4543,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.73909,
   "lng": -84.36809,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5253,13 +4569,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Radio Roasters and Flow Coffee Roaster (named as suppliers)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.74885,
   "lng": -84.35296,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5281,13 +4595,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.75011,
   "lng": -84.35479,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5310,13 +4622,11 @@ window.FYR = {
   "roast": null,
   "roaster": "multi-roaster (rotating)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.74658,
   "lng": -84.3614,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5339,13 +4649,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Chrome Yellow",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.74665,
   "lng": -84.35801,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5369,13 +4677,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.73328,
   "lng": -84.36479,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -5398,13 +4704,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.73661,
   "lng": -84.37682,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5425,13 +4729,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.74672,
   "lng": -84.3726,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5449,13 +4751,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Counter Culture Coffee",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.75668,
   "lng": -84.36429,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5473,13 +4773,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.73687,
   "lng": -84.38565,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5497,13 +4795,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.76479,
   "lng": -84.33351,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5519,13 +4815,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.76708,
   "lng": -84.34912,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5541,13 +4835,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery (Rooted in India. Roasted in Atlanta.)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.73457,
   "lng": -84.34922,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -5567,13 +4859,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.76525,
   "lng": -84.34931,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5589,13 +4879,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.75732,
   "lng": -84.35409,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5613,13 +4901,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Dancing Goats Coffee Roasters (own)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.84076,
   "lng": -84.37601,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -5641,13 +4927,11 @@ window.FYR = {
   "roast": null,
   "roaster": "BRASH Coffee",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.87302,
   "lng": -84.39632,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -5665,13 +4949,11 @@ window.FYR = {
   "roast": null,
   "roaster": "PERC Coffee Roasters (own, Savannah)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.87457,
   "lng": -84.3789,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -5687,13 +4969,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Valor Coffee",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.8774,
   "lng": -84.3834,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5712,13 +4992,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Intelligentsia Coffee",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.8605,
   "lng": -84.33365,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5742,13 +5020,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.89092,
   "lng": -84.30201,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -5772,13 +5048,11 @@ window.FYR = {
   "roast": null,
   "roaster": "house roasted",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.88704,
   "lng": -84.30898,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -5796,13 +5070,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.89268,
   "lng": -84.30208,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5821,13 +5093,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.89323,
   "lng": -84.28397,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5843,13 +5113,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.88957,
   "lng": -84.31217,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5865,13 +5133,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.86654,
   "lng": -84.3023,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5887,13 +5153,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.83288,
   "lng": -84.35703,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5916,13 +5180,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.77499,
   "lng": -84.29478,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5942,13 +5204,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Radio Roasters",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.77596,
   "lng": -84.29647,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -5971,13 +5231,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.75933,
   "lng": -84.30329,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6002,13 +5260,11 @@ window.FYR = {
   "roast": null,
   "roaster": "4 Monkeys",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.80578,
   "lng": -84.31057,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6024,13 +5280,11 @@ window.FYR = {
   "roast": null,
   "roaster": "4 Monkeys",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.79016,
   "lng": -84.3245,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6048,13 +5302,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.79332,
   "lng": -84.3055,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6079,13 +5331,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery (Blue Donkey, Fayetteville)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.81756,
   "lng": -84.31409,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -6104,13 +5354,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery (Blue Donkey, Fayetteville)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.79331,
   "lng": -84.32424,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -6133,13 +5381,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.83748,
   "lng": -84.31079,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6162,13 +5408,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Chrome Yellow (Technicolor house blend)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.77097,
   "lng": -84.29487,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6184,13 +5428,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.77553,
   "lng": -84.30029,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6213,13 +5455,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.8108,
   "lng": -84.47672,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6242,13 +5482,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.8027,
   "lng": -84.39302,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6264,13 +5502,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.81084,
   "lng": -84.43269,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6295,13 +5531,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Blue Donkey Coffee (own roastery, Fayetteville)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.84588,
   "lng": -84.37149,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -6326,13 +5560,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Blue Donkey Coffee (own roastery, Fayetteville)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.7468,
   "lng": -84.37872,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -6355,13 +5587,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Blue Donkey Coffee (own roastery, Fayetteville)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.77247,
   "lng": -84.39557,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -6377,13 +5607,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Dancing Goats (own roastery, 1530 Carroll Dr NW)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.7765,
   "lng": -84.40254,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -6399,13 +5627,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Dancing Goats (own roastery, 1530 Carroll Dr NW)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.79742,
   "lng": -84.32275,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -6424,13 +5650,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Kaldi's Coffee (Atlanta)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.78225,
   "lng": -84.27516,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6452,13 +5676,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.06447,
   "lng": -84.67376,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6474,13 +5696,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.03543,
   "lng": -84.67873,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6500,13 +5720,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Because Coffee",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.02052,
   "lng": -84.61419,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6522,13 +5740,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.03423,
   "lng": -84.57408,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6544,13 +5760,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.0254,
   "lng": -84.6185,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6572,13 +5786,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.02808,
   "lng": -84.56867,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6600,13 +5812,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.03523,
   "lng": -84.46363,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6622,13 +5832,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.95491,
   "lng": -84.55025,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6647,13 +5855,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Rev Coffee",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.95261,
   "lng": -84.50584,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6669,13 +5875,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.94202,
   "lng": -84.52184,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6691,13 +5895,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.96093,
   "lng": -84.55214,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6720,13 +5922,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Valerio Coffee Roasters",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.952,
   "lng": -84.57451,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6749,13 +5949,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Caribou Coffee",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.90485,
   "lng": -84.46654,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6777,13 +5975,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.96635,
   "lng": -84.5488,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6799,13 +5995,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.97174,
   "lng": -84.41339,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6821,13 +6015,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.95548,
   "lng": -84.55297,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6850,13 +6042,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.25644,
   "lng": -84.48172,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6879,13 +6069,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.18145,
   "lng": -84.52581,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6909,13 +6097,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.23517,
   "lng": -84.49519,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6936,13 +6122,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.19475,
   "lng": -84.3823,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -6965,13 +6149,11 @@ window.FYR = {
   "roast": null,
   "roaster": "The Woodstock Coffee Company",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.08777,
   "lng": -84.51949,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -6992,13 +6174,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Boarding Pass Coffee",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.13847,
   "lng": -84.51197,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7014,13 +6194,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Graft Coffee Roasters",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.09123,
   "lng": -84.50933,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -7042,13 +6220,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.15361,
   "lng": -84.81803,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7064,13 +6240,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.1637,
   "lng": -84.80071,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7086,13 +6260,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.16334,
   "lng": -84.80244,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7108,13 +6280,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.19374,
   "lng": -84.78938,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7130,13 +6300,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.16378,
   "lng": -84.79351,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7152,13 +6320,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.92299,
   "lng": -84.84092,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7182,13 +6348,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.89179,
   "lng": -84.75638,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7211,13 +6375,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Chrome Yellow",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.88336,
   "lng": -84.51646,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7233,13 +6395,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.89814,
   "lng": -84.52245,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7255,13 +6415,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Stumptown",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.8655,
   "lng": -84.4656,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7277,13 +6435,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.84658,
   "lng": -84.69689,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7299,13 +6455,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.77175,
   "lng": -84.55903,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7327,13 +6481,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.09527,
   "lng": -84.52044,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7349,13 +6501,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.0999,
   "lng": -84.52258,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7371,13 +6521,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.09939,
   "lng": -84.51925,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7399,13 +6547,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.13653,
   "lng": -84.50109,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7427,13 +6573,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.02173,
   "lng": -84.61522,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7453,13 +6597,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.06767,
   "lng": -84.67703,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7479,13 +6621,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.1936,
   "lng": -84.44393,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7506,13 +6646,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.01945,
   "lng": -84.76775,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7532,13 +6670,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.92309,
   "lng": -84.83158,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7554,13 +6690,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.94513,
   "lng": -84.9154,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7576,13 +6710,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Apotheos Roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": null,
   "lng": null,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -7598,13 +6730,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.87511,
   "lng": -84.76148,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7624,13 +6754,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.81053,
   "lng": -84.63644,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7646,13 +6774,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.85964,
   "lng": -84.6847,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7668,13 +6794,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.8839,
   "lng": -84.51503,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7697,13 +6821,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.76505,
   "lng": -84.34956,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -7724,13 +6846,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Dancing Goats (Batdorf & Bronson)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.74063,
   "lng": -84.35748,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7754,13 +6874,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Counter Culture (logo on menu page); cold brew by Slingshot",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.78772,
   "lng": -84.41421,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7782,13 +6900,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.77586,
   "lng": -84.39352,
   "place": "places/ChIJ86xzAygF9YgR33yPVHtXTLo",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -7813,13 +6929,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.7849,
   "lng": -84.38775,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -7839,13 +6953,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.86288,
   "lng": -84.28741,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -7869,13 +6981,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.88918,
   "lng": -84.06196,
   "place": "places/ChIJiY6Amwi79YgRlu9LlJzP3Hc",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -7899,13 +7009,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.0923,
   "lng": -84.28245,
   "place": "places/ChIJ31v66Ax19YgRww_UDBd_zCs",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -7929,13 +7037,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.0974,
   "lng": -83.76232,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7955,13 +7061,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.02462,
   "lng": -84.04418,
   "place": "places/ChIJ7TehoAaX9YgRrz6_zveDftQ",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -7979,13 +7083,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Intelligentsia (espresso); Onyx Coffee Lab (drip)",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.18422,
   "lng": -84.30439,
   "place": "places/ChIJGQp1ExV19YgRe1ZBgVkvi-o",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -8003,13 +7105,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.33836,
   "lng": -84.37694,
   "place": "places/ChIJQTLuCE599YgRMaStFaGyVHQ",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8031,13 +7131,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.69395,
   "lng": -84.09751,
   "place": "places/ChIJ1wHmqIit9YgRkwIYT96peIo",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -8059,13 +7157,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.59862,
   "lng": -83.87241,
   "place": "places/ChIJ-wXL3bh56qAR1FTNLgLB3cg",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -8089,13 +7185,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.7795,
   "lng": -84.38888,
   "place": "places/ChIJLyiPZGcE9YgR4YS29YMCvAU",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -8117,13 +7211,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Beanealogy Roasters",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.71907,
   "lng": -84.38527,
   "place": "places/ChIJBW-UGrID9YgR9q3FDR3b0lE",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -8142,13 +7234,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Valor Coffee",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.45502,
   "lng": -84.45222,
   "place": "places/ChIJmYNlHgDv9IgRvNIaCOAV-qs",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -8167,13 +7257,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.51078,
   "lng": -84.1388,
   "place": "places/ChIJr5EFST9b9IgRe9NexOZZ5LM",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8194,13 +7282,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.77652,
   "lng": -84.28026,
   "place": "places/ChIJDfsITNwH9YgRx6S3gZmWAq8",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -8216,13 +7302,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Sleepy Mango Coffee Company",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.74983,
   "lng": -84.37965,
   "place": "places/ChIJ40EoHrgD9YgRuUrtRRZPXMk",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -8238,13 +7322,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.59527,
   "lng": -83.86156,
   "place": "places/ChIJAzgN93uf-4gRPxuaGBOb-N8",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8260,13 +7342,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.66662,
   "lng": -84.01771,
   "place": "places/ChIJn8Fwbx2z9YgRkoQB_EZPs2I",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8282,13 +7362,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.79523,
   "lng": -84.3238,
   "place": "places/ChIJaUGLWfcG9YgRBXiBOZ5w_-I",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8306,13 +7384,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.78796,
   "lng": -84.32659,
   "place": "places/ChIJd0QPzGwH9YgRAy1qDIjs2tg",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8335,13 +7411,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.82628,
   "lng": -84.32405,
   "place": "places/ChIJOUAFu0oH9YgRzjvEpjmZPLk",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8364,13 +7438,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Valor Coffee",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.98066,
   "lng": -84.21208,
   "place": "places/ChIJK0HBxIih9YgRg_gq9RAZgRg",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -8393,13 +7465,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.92367,
   "lng": -84.31325,
   "place": "places/ChIJwcB6n6MJ9YgRZaM-QuLrB_U",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8418,13 +7488,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.92151,
   "lng": -84.3809,
   "place": "places/ChIJjRhczuMP9YgRv_2cEXLEAPA",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8443,13 +7511,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 33.94817,
   "lng": -84.33574,
   "place": "places/ChIJ52QN5kQL9YgRFFRhpkGbVmw",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8467,13 +7533,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.093,
   "lng": -84.17004,
   "place": "places/ChIJf7GNJMiZ9YgRbie0TKkUg3o",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8489,13 +7553,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.38953,
   "lng": -83.9882,
   "place": "places/ChIJ21qjzD2J9YgRAEWkTb9IFqs",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8511,13 +7573,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.42084,
   "lng": -84.11672,
   "place": "places/ChIJPcwlODx9X4gRqDa1vutwT2k",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8540,13 +7600,11 @@ window.FYR = {
   "roast": null,
   "roaster": "Stockton Graham & Co.",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.29983,
   "lng": -83.82693,
   "place": "places/ChIJaWi5PI329YgRNJ9zcbRtfLg",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -8562,13 +7620,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.014,
   "lng": -84.36281,
   "place": "places/ChIJ7TNDXecN9YgRuc0tikYa__Q",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8584,13 +7640,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": null,
   "lng": null,
   "place": "places/ChIJg1Wi5HiZ9YgR1PpiFoiawyo",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8606,13 +7660,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.12478,
   "lng": -84.17067,
   "place": "places/ChIJd3zRD1Wb9YgRoq7_9bT-3LM",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -8630,13 +7682,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.04673,
   "lng": -84.08267,
   "place": "places/ChIJR520zn2X9YgRwRSGbTBp7Fs",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -8657,13 +7707,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.29976,
   "lng": -83.8267,
   "place": "places/ChIJ0WKglvT39YgRbqTuE0QYRAM",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -8686,16 +7734,12 @@ window.FYR = {
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 34.29685,
   "lng": -83.82668,
   "place": "places/ChIJo_k2yTP39YgRIvJyQc0syDg",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "cold-brew"
-  ],
   "roastsOwn": true
  },
  {
@@ -8718,13 +7762,11 @@ window.FYR = {
   "roast": null,
   "roaster": null,
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.06832,
   "lng": -83.97986,
   "place": "places/ChIJ3z-yvMGV9YgRvkFMwHmawzI",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": false
  },
  {
@@ -8734,29 +7776,17 @@ window.FYR = {
   "city": "Cumming",
   "website": "https://unitascoffee.com/",
   "menu_url": "https://unitascoffee.com/",
-  "drinks": [
-   "cappuccino",
-   "cortado",
-   "drip",
-   "latte"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 34.20857,
   "lng": -84.14009,
   "place": "places/ChIJZ2cBOSGF9YgRad4GxftgEzc",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "cappuccino",
-   "cortado",
-   "drip",
-   "latte"
-  ],
   "roastsOwn": true
  },
  {
@@ -8772,13 +7802,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.29922,
   "lng": -83.82654,
   "place": "places/ChIJWXFkXpD39YgR0hfmZFE6G3c",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8796,13 +7824,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.11078,
   "lng": -84.2242,
   "place": "places/ChIJ-wZ1GACd9YgRlv0OOCW3obU",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8827,13 +7853,11 @@ window.FYR = {
   "roast": null,
   "roaster": "own roastery",
   "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
   "lat": 34.04648,
   "lng": -84.34352,
   "place": "places/ChIJt4W32fZ19YgRyaAEoIE8zE8",
   "rating": null,
   "reviews": null,
-  "srcMaps": [],
   "roastsOwn": true
  },
  {
@@ -8843,25 +7867,17 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://www.apotheosroastery.com/",
   "menu_url": "https://www.apotheosroastery.com/",
-  "drinks": [
-   "latte",
-   "cold-brew"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.77481,
   "lng": -84.38739,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "latte",
-   "cold-brew"
-  ],
   "roastsOwn": true
  },
  {
@@ -8881,19 +7897,12 @@ window.FYR = {
   "brew_methods": [],
   "roast": null,
   "roaster": "Intelligentsia",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.78436,
   "lng": -84.38073,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "drip",
-   "espresso",
-   "cappuccino",
-   "latte"
-  ],
   "roastsOwn": false
  },
  {
@@ -8910,16 +7919,12 @@ window.FYR = {
   "brew_methods": [],
   "roast": null,
   "roaster": "Dirty Nekkid Roast",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.76494,
   "lng": -84.3419,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "latte"
-  ],
   "roastsOwn": false
  },
  {
@@ -8929,29 +7934,17 @@ window.FYR = {
   "city": "Suwanee",
   "website": null,
   "menu_url": null,
-  "drinks": [
-   "cappuccino",
-   "cortado",
-   "latte",
-   "cold-brew"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 34.05559,
   "lng": -84.06494,
   "place": null,
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "cappuccino",
-   "cortado",
-   "latte",
-   "cold-brew"
-  ],
   "roastsOwn": false
  },
  {
@@ -8961,27 +7954,17 @@ window.FYR = {
   "city": "Atlanta",
   "website": null,
   "menu_url": null,
-  "drinks": [
-   "latte",
-   "cappuccino",
-   "pour-over"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.72926,
   "lng": -84.41373,
   "place": "places/ChIJ816jR_0D9YgRkKNYKHAt2I8",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "latte",
-   "cappuccino",
-   "pour-over"
-  ],
   "roastsOwn": false
  },
  {
@@ -8991,33 +7974,17 @@ window.FYR = {
   "city": "Atlanta",
   "website": null,
   "menu_url": null,
-  "drinks": [
-   "drip",
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Stumptown",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.74652,
   "lng": -84.3567,
   "place": "places/ChIJzXp8k24D9YgRvvnAdLBOC1c",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "drip",
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew"
-  ],
   "roastsOwn": false
  },
  {
@@ -9027,25 +7994,17 @@ window.FYR = {
   "city": "Atlanta",
   "website": "http://inmanperkatl.com/",
   "menu_url": "http://inmanperkatl.com/",
-  "drinks": [
-   "flat-white",
-   "drip"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Intelligentsia",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.7623,
   "lng": -84.35936,
   "place": "places/ChIJlxVaAAQE9YgRmwcOR-WVc2o",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "flat-white",
-   "drip"
-  ],
   "roastsOwn": false
  },
  {
@@ -9055,31 +8014,17 @@ window.FYR = {
   "city": "Atlanta",
   "website": "https://hermanascafe.com/",
   "menu_url": "https://hermanascafe.com/",
-  "drinks": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "flat-white"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.88757,
   "lng": -84.47135,
   "place": "places/ChIJpSzr2h8R9YgRakJbxJUmC-Y",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "flat-white"
-  ],
   "roastsOwn": true
  },
  {
@@ -9090,28 +8035,18 @@ window.FYR = {
   "website": "https://crematix.com/",
   "menu_url": "https://crematix.com/locations/doraville",
   "drinks": [
-   "pour-over",
-   "espresso",
-   "latte",
-   "decaf"
+   "latte"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.9136,
   "lng": -84.26231,
   "place": "places/ChIJEdnyQFCn9YgRb2WPvKOOH1Q",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "pour-over",
-   "espresso",
-   "latte",
-   "decaf"
-  ],
   "roastsOwn": true
  },
  {
@@ -9122,32 +8057,18 @@ window.FYR = {
   "website": "https://colcofy.com/",
   "menu_url": "https://colcofy.com/",
   "drinks": [
-   "pour-over",
-   "espresso",
-   "cappuccino",
-   "latte",
-   "flat-white",
-   "cortado"
+   "pour-over"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "COFY (roasted at origin in Santander, Colombia)",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.99219,
   "lng": -84.62865,
   "place": "places/ChIJbwqAE9o_9YgR2bZ-8lnKnWM",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "pour-over",
-   "espresso",
-   "cappuccino",
-   "latte",
-   "flat-white",
-   "cortado"
-  ],
   "roastsOwn": true
  },
  {
@@ -9170,22 +8091,12 @@ window.FYR = {
   "brew_methods": [],
   "roast": null,
   "roaster": "Dancing Goats",
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 33.83897,
   "lng": -83.90128,
   "place": "places/ChIJz3ETf_rH9YgRx_j4acr--O4",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "flat-white",
-   "cold-brew",
-   "drip"
-  ],
   "roastsOwn": false
  },
  {
@@ -9195,31 +8106,17 @@ window.FYR = {
   "city": "Suwanee",
   "website": null,
   "menu_url": null,
-  "drinks": [
-   "pour-over",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "flat-white"
-  ],
+  "drinks": [],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 15, 2026",
-  "fromMaps": [],
+  "checkedLabel": "Dec 16, 2026",
   "lat": 34.04378,
   "lng": -84.05496,
   "place": "places/ChIJkzWckImX9YgRa9Q7nXG3NOI",
   "rating": null,
   "reviews": null,
-  "srcMaps": [
-   "pour-over",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "flat-white"
-  ],
   "roastsOwn": false
  }
 ]

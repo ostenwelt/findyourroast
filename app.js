@@ -245,9 +245,10 @@
     }
   };
   let rt0 = 0; const rerender = () => { clearTimeout(rt0); rt0 = setTimeout(() => { if (!$("#rview").hidden && sheet.hidden) render(); }, 120); };
-  const srcLine = (s, sel) => !s.drinks.length ? (s.website ? `<a href="${esc(s.website)}" target="_blank" rel="noopener">Website</a>` : "")
-    : ((s.srcMaps||[]).length === s.drinks.length || (sel && (s.srcMaps||[]).includes(sel))) ? `Source: their Google Maps menu · checked ${esc(s.mapsChecked || s.checkedLabel)}`
-    : `Source: <a href="${esc(s.menu_url||s.website)}" target="_blank" rel="noopener">their own menu</a>${(s.srcMaps||[]).length && !sel ? " and Google Maps" : ""} · checked ${esc(s.checkedLabel)}`;
+  // Google Maps listing for a shop: a link only. Menus are never copied from Google Maps (Google's terms).
+  const gmaps = s => (G[s.place] && G[s.place].maps) || (s.place ? "https://www.google.com/maps/place/?q=place_id:" + encodeURIComponent(s.place.replace(/^places\//, "")) : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.name + " " + (s.city || ""))}`);
+  const srcLine = (s, sel) => !s.drinks.length ? `<a href="${esc(gmaps(s))}" target="_blank" rel="noopener">Check their menu on Google Maps</a>`
+    : `Source: <a href="${esc(s.menu_url||s.website)}" target="_blank" rel="noopener">their own menu</a> · checked ${esc(s.checkedLabel)}`;
   let ROWS = [];
   const selOf = o => o.mode === "any" ? (o.ask && state.drink !== "any" ? state.drink : null) : o.mode;
   function distOf(s, o){
@@ -270,7 +271,7 @@
       <div class="body">
         <div class="rt"><h3>${esc(s.name)}</h3>${right ? `<span class="dist">${esc(right)}</span>` : ""}</div>
         ${d.long ? `<div class="dist far">${esc(d.t)}</div>` : ""}
-        <div class="served">${ds.length ? esc(ds.slice(0, 5).join(", ")) : "Menu not online yet"}</div>
+        <div class="served">${ds.length ? esc(ds.slice(0, 5).join(", ")) : "Drinks not listed on their site yet"}</div>
         ${ask ? `<div class="served ask">${esc(ask)}</div>` : ""}
         ${s.roastsOwn ? `<div class="own">Roasts its own</div>` : ""}
         <div class="src">${srcLine(s, sel)}</div>
@@ -312,7 +313,7 @@
     const mi = s => miles(s) !== null ? " · " + miles(s).toFixed(1) + " mi" : "";
     const latteSec = lattes.length ? `<div class="more"><h3 class="serif">Lattes nearby</h3><p class="meta">These menus list a latte but not a flat white by name. Ask the barista.</p><ul>${lattes.map(s => `<li><b>${esc(s.name)}</b> <span class="meta">${esc(place(s))}${mi(s)}</span> <a href="${esc(s.menu_url||s.website)}" target="_blank" rel="noopener">Menu</a></li>`).join("")}</ul></div>` : "";
     const unchecked = any ? [] : D.shops.filter(s => !s.drinks.length && (!state.own || s.roastsOwn) && inR(s)).sort(o ? byNear : (a, b) => a.name.localeCompare(b.name));
-    const more = unchecked.length ? `<div class="more"><h3 class="serif">Also ${!state.me && state.city === "all" ? "in" : "near"} ${esc(pw)}, menu not online yet</h3><p class="meta">These shops don't post their drinks online, so we can't confirm ${esc(plural[state.drink].toLowerCase())} yet.</p><ul>${unchecked.map(s => `<li><b>${esc(s.name)}</b> <span class="meta">${esc(place(s))}${mi(s)}</span> ${s.website ? `<a href="${esc(s.website)}" target="_blank" rel="noopener">Website</a>` : ""}</li>`).join("")}</ul></div>` : "";
+    const more = unchecked.length ? `<div class="more"><h3 class="serif">Might make it: check their menu</h3><p class="meta">These shops ${!state.me && state.city === "all" ? "in" : "near"} ${esc(pw)} don't list their drinks on their own site, so we can't confirm ${esc(plural[state.drink].toLowerCase())} yet.</p><ul>${unchecked.map(s => `<li><b>${esc(s.name)}</b> <span class="meta">${esc(place(s))}${mi(s)}</span> <a href="${esc(gmaps(s))}" target="_blank" rel="noopener">Menu on Google Maps</a></li>`).join("")}</ul></div>` : "";
     want(list); ROWS = [];
     mapList(list, o, dw);
     if (!list.length) {
@@ -339,7 +340,7 @@
         ${s.roastsOwn ? `<div class="own">Roasts its own</div>` : poured ? `<div class="meta">Coffee: ${esc(poured)}</div>` : ""}
         ${rt(s) ? `<div class="rate"><b>${rt(s).toFixed(1)}</b> ★ · ${rc(s).toLocaleString()} reviews on <a href="${esc(G[s.place].maps)}" target="_blank" rel="noopener">Google</a></div>` : ""}
         <h4>On the menu</h4>
-        <p class="onmenu">${items || "Their menu isn't online yet."}${(s.brew_methods || []).length && s.drinks.includes("pour-over") ? `<span class="meta">Pour-over on ${esc(s.brew_methods.join(", "))}</span>` : ""}</p>
+        <p class="onmenu">${items || "Their drinks aren't listed on their own site yet."}${(s.brew_methods || []).length && s.drinks.includes("pour-over") ? `<span class="meta">Pour-over on ${esc(s.brew_methods.join(", "))}</span>` : ""}</p>
         <p class="meta src">${srcLine(s, sel)}</p>
         ${ownerNote ? `<p class="fromowner"><span>From the owner</span>${esc(ownerNote)}</p>` : ""}
         <div class="acts"><a class="btn" href="${dir}" target="_blank" rel="noopener">Directions</a>${s.menu_url || s.website ? `<a class="btn ghost" href="${esc(s.menu_url || s.website)}" target="_blank" rel="noopener">${s.menu_url ? "See their menu" : "Their website"}</a>` : ""}</div>
