@@ -192,6 +192,12 @@
   }
   sheet.addEventListener("click", e => { if (e.target.closest("[data-close]")) closeSheet(); });
   window.FYRsheet = {open: openSheet, close: closeSheet};
+  // Phones: keep the sheet inside the visible area, above the keyboard, so typing never pushes it away.
+  const vv = window.visualViewport;
+  if (vv) { const fit = () => { if (sheet.hidden) { sheet.style.top = sheet.style.height = ""; return; }
+      sheet.style.top = vv.offsetTop + "px"; sheet.style.height = vv.height + "px"; };
+    vv.addEventListener("resize", fit); vv.addEventListener("scroll", fit);
+    new MutationObserver(fit).observe(sheet, {attributes: true, attributeFilter: ["hidden"]}); }
 
   function optSheet(title, opts, cur, cb){
     openSheet(`<h3 class="sh" id="sheetTitle">${esc(title)}</h3><ul class="opts">${opts.map(([v, l, d]) => `<li><button type="button" class="opt${String(v) === String(cur) ? " on" : ""}" data-v="${esc(v)}"><span class="ot"><span class="ol">${esc(l)}</span>${d ? `<span class="od">${esc(d)}</span>` : ""}</span>${String(v) === String(cur) ? CHECK : ""}</button></li>`).join("")}</ul>`);

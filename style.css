@@ -161,6 +161,8 @@ body[data-v="results"] .mappill{display:inline-flex}
 
 /* sheets: bottom sheet on a phone, centered panel on a computer */
 .sheet{position:fixed;inset:0;z-index:50}
+.sheet[style*="height"]{bottom:auto}
+.sheet[style*="height"] .panel{max-height:88%}
 .sheet .scrim{position:absolute;inset:0;background:rgba(30,29,26,.42);opacity:0;transition:opacity .2s}
 .sheet .panel{position:absolute;left:0;right:0;bottom:0;max-height:88vh;overflow:auto;background:var(--card);border-radius:24px 24px 0 0;padding:10px var(--g) calc(28px + env(safe-area-inset-bottom));transform:translateY(24px);opacity:.6;transition:transform .22s ease,opacity .22s ease;outline:none;overscroll-behavior:contain}
 .sheet.open .scrim{opacity:1}.sheet.open .panel{transform:none;opacity:1}
