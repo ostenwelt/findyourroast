@@ -199,14 +199,19 @@
     vv.addEventListener("resize", fit); vv.addEventListener("scroll", fit);
     new MutationObserver(fit).observe(sheet, {attributes: true, attributeFilter: ["hidden"]}); }
 
-  function optSheet(title, opts, cur, cb){
-    openSheet(`<h3 class="sh" id="sheetTitle">${esc(title)}</h3><ul class="opts">${opts.map(([v, l, d]) => `<li><button type="button" class="opt${String(v) === String(cur) ? " on" : ""}" data-v="${esc(v)}"><span class="ot"><span class="ol">${esc(l)}</span>${d ? `<span class="od">${esc(d)}</span>` : ""}</span>${String(v) === String(cur) ? CHECK : ""}</button></li>`).join("")}</ul>`);
-    sbody.querySelector(".opts").addEventListener("click", e => { const b = e.target.closest("[data-v]"); if (!b) return; const v = b.dataset.v; closeSheet(); cb(v); });
+  function optSheet(title, opts, cur, cb, foot){
+    const li = c => opts.map(([v, l, d]) => `<li><button type="button" class="opt${String(v) === String(c) ? " on" : ""}" data-v="${esc(v)}"><span class="ot"><span class="ol">${esc(l)}</span>${d ? `<span class="od">${esc(d)}</span>` : ""}</span>${String(v) === String(c) ? CHECK : ""}</button></li>`).join("");
+    openSheet(`<h3 class="sh" id="sheetTitle">${esc(title)}</h3><ul class="opts">${li(cur)}</ul>${foot ? foot.html() : ""}`);
+    const ul = sbody.querySelector(".opts");
+    ul.addEventListener("click", e => { const b = e.target.closest("[data-v]"); if (!b) return; const v = b.dataset.v;
+      if (!foot) { closeSheet(); cb(v); return; }
+      cb(v); ul.innerHTML = li(v); foot.refresh(); });
+    if (foot) foot.bind();
   }
-  const drinkSheet = (cur, cb) => optSheet("What are you drinking?", ORDER.map(id => [id, id === "any" ? "Any coffee" : lab(id), DESC[id]]), cur, cb);
+  const drinkSheet = (cur, cb, foot) => optSheet("What are you drinking?", ORDER.map(id => [id, id === "any" ? "Any coffee" : lab(id), DESC[id]]), cur, cb, foot);
   window.FYRdrinkSheet = drinkSheet;
   // Where: my location, a town from the list, or anything typed (ZIP, address, neighborhood, landmark).
-  function placeSheet(cur, cb){
+  function placeSheet(cur, cb, foot){
     const items = f => { const n = norm(f), curM = cur.type === "city" ? (String(cur.city).startsWith("all:") ? cur.city.slice(4) : METRO_OF[cur.city]) : state.metro;
       if (!n) return "";
       return LIVE.flatMap(m => [["all:" + m.id, "All " + m.label], ...D.cities.filter(c => METRO_OF[c] === m.id).map(c => [c, c])]).filter(([, l]) => { const t = norm(l); return t.startsWith(n) || t.includes(" " + n); }).slice(0, 8)
@@ -215,15 +220,22 @@
       <button type="button" class="opt mine${cur.type === "me" ? " on" : ""}" data-me>${PIN}<span class="ot"><span class="ol">Use my location</span></span>${cur.type === "me" ? CHECK : ""}</button>
       <form class="field sm" id="plForm" autocomplete="off">${MAG}<input id="plQ" type="search" enterkeyhint="go" aria-label="A town, a ZIP or an address" placeholder="A town, a ZIP or an address"><button type="submit" class="vh">Go</button></form>
       <ul class="opts cities" id="plList"></ul>
-      <p class="plnote">Live now in ${LIVE.map(m => esc(m.short || m.label)).join(" and ")}. More cities coming.</p>`);
+      <p class="plnote">Live now in ${LIVE.map(m => esc(m.short || m.label)).join(" and ")}. More cities coming.</p>${foot ? foot.html() : ""}`);
     const q = $("#plQ"), list = $("#plList");
+    if (foot && cur.type !== "me") q.value = plLabel(cur);
+    const pick = p => { if (!foot) { closeSheet(); cb(p); return; }
+      cb(p); cur = p; const me = sbody.querySelector("[data-me]"); me.classList.toggle("on", p.type === "me");
+      me.innerHTML = `${PIN}<span class="ot"><span class="ol">Use my location</span></span>${p.type === "me" ? CHECK : ""}`;
+      q.value = p.type === "me" ? "" : plLabel(p); list.innerHTML = ""; q.blur(); foot.refresh(); };
+    if (foot) foot.bind();
     q.addEventListener("input", () => { list.innerHTML = items(q.value); });
     $("#plForm").addEventListener("submit", e => { e.preventDefault(); const v = q.value.trim(); if (!v) return;
       const hit = [...list.querySelectorAll("[data-city]")]; const exact = hit.find(b => norm(b.dataset.city) === norm(v));
-      closeSheet(); cb(exact ? {type: "city", city: exact.dataset.city} : (hit.length === 1 && !/\d/.test(v) ? {type: "city", city: hit[0].dataset.city} : {type: "text", q: v})); });
+      const p = exact ? {type: "city", city: exact.dataset.city} : (hit.length === 1 && !/\d/.test(v) ? {type: "city", city: hit[0].dataset.city} : {type: "text", q: v});
+      if (foot) { cb(p); closeSheet(); foot.find(); } else { closeSheet(); cb(p); } });
     sbody.addEventListener("click", e => {
-      if (e.target.closest("[data-me]")) { closeSheet(); cb({type: "me"}); return; }
-      const b = e.target.closest("[data-city]"); if (b) { const c = b.dataset.city; closeSheet(); cb({type: "city", city: c}); }
+      if (e.target.closest("[data-me]")) { pick({type: "me"}); return; }
+      const b = e.target.closest("[data-city]"); if (b) pick({type: "city", city: b.dataset.city});
     });
   }
 
@@ -256,12 +268,22 @@
     if (p.type === "city") { setCity(p.city); state.me = null; state.place = null; state.dist = 10; go(); return; }
     submit([state.drink === "any" ? "" : lab(state.drink), state.own ? "roasts its own" : "", p.q].filter(Boolean).join(" "));
   }
+  // Each choice sheet carries the search: Find it runs it from there, and the other choice is one tap away.
+  const runFind = () => { fresh(); state.own = false; state.drink = H.drink; applyPlace(H.place); };
+  const findText = () => { const w = word(H.drink); return `Find ${/^[aeiou]/.test(w) ? "an" : "a"} ${w} ${H.place.type === "city" && String(H.place.city).startsWith("all:") ? "in" : "near"} ${plLabel(H.place)}`; };
+  const homeFoot = kind => ({
+    html: () => `<div class="sfoot"><button type="button" class="btn wide" data-find><span class="ell">${esc(findText())}</span></button><button type="button" class="swap" data-swap>${kind === "drink" ? "Change the place" : "Change the drink"}</button></div>`,
+    refresh: () => { const s = sbody.querySelector("[data-find] .ell"); if (s) s.textContent = findText(); },
+    bind: () => { sbody.querySelector("[data-find]").addEventListener("click", () => { closeSheet(); runFind(); });
+      sbody.querySelector("[data-swap]").addEventListener("click", () => kind === "drink" ? openPlace() : openDrink()); },
+    find: runFind});
+  const openDrink = () => drinkSheet(H.drink, id => { H.drink = id; homeWords(); }, homeFoot("drink"));
+  const openPlace = () => placeSheet(H.place, p => { H.place = p; homeWords(); }, homeFoot("place"));
   $("#order").addEventListener("click", e => {
     const b = e.target.closest("[data-pick]"); if (!b) return;
-    if (b.dataset.pick === "drink") drinkSheet(H.drink, id => { H.drink = id; homeWords(); });
-    else placeSheet(H.place, p => { H.place = p; homeWords(); });
+    if (b.dataset.pick === "drink") openDrink(); else openPlace();
   });
-  $("#findIt").addEventListener("click", () => { fresh(); state.own = false; state.drink = H.drink; applyPlace(H.place); });
+  $("#findIt").addEventListener("click", runFind);
   const FAV = [
     {k: "own", t: "Roasts its own", img: "roaster-scoop", n: D.shops.filter(s => s.roastsOwn).length},
     {k: "pour-over", t: "Pour-over bars", img: "pourover-bar", n: D.shops.filter(s => s.drinks.includes("pour-over")).length},

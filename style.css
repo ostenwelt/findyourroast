@@ -183,6 +183,9 @@ body[data-v="results"] .mappill{display:inline-flex}
 .field.sm{height:48px;margin:6px 0 8px}
 .cities{max-height:46vh;overflow:auto}
 .cities:empty{display:none}
+.sfoot{position:sticky;bottom:calc(-28px - env(safe-area-inset-bottom));margin:12px calc(-1 * var(--g)) calc(-28px - env(safe-area-inset-bottom));padding:14px var(--g) calc(18px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--soft);z-index:1}
+.sfoot .btn{min-width:0}.sfoot .ell{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.swap{display:block;margin:8px auto 0;padding:8px 12px;border:0;background:none;color:var(--red);font:500 15px "Schibsted Grotesk",sans-serif;cursor:pointer}
 .plnote{margin:14px 2px 0;font-size:13px;line-height:1.4;color:var(--mute,#6b625a)}
 .sheet.shop .panel{padding:0 0 calc(28px + env(safe-area-inset-bottom))}
 .sheet.shop .grab{position:absolute;left:50%;top:10px;margin:0 0 0 -20px;background:rgba(255,255,255,.85);z-index:2}
