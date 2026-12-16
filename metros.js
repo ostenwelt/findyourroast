@@ -306,7 +306,7 @@ window.FYRmetros = [
   "label": "Miami-Dade and Broward",
   "region": "Florida",
   "country": "US",
-  "live": false,
+  "live": true,
   "bbox": [
    25.4,
    -80.55,
