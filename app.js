@@ -202,12 +202,14 @@
   // Where: my location, a town from the list, or anything typed (ZIP, address, neighborhood, landmark).
   function placeSheet(cur, cb){
     const items = f => { const n = norm(f), curM = cur.type === "city" ? (String(cur.city).startsWith("all:") ? cur.city.slice(4) : METRO_OF[cur.city]) : state.metro;
-      return LIVE.flatMap(m => [["all:" + m.id, "All " + m.label], ...(n || m.id === curM || LIVE.length === 1 ? D.cities.filter(c => METRO_OF[c] === m.id).map(c => [c, c]) : [])]).filter(([, l]) => !n || norm(l).includes(n))
+      if (!n) return "";
+      return LIVE.flatMap(m => [["all:" + m.id, "All " + m.label], ...D.cities.filter(c => METRO_OF[c] === m.id).map(c => [c, c])]).filter(([, l]) => { const t = norm(l); return t.startsWith(n) || t.includes(" " + n); }).slice(0, 8)
       .map(([v, l]) => `<li><button type="button" class="opt${cur.type === "city" && cur.city === v ? " on" : ""}" data-city="${esc(v)}"><span class="ot"><span class="ol">${esc(l)}</span></span>${cur.type === "city" && cur.city === v ? CHECK : ""}</button></li>`).join(""); };
     openSheet(`<h3 class="sh" id="sheetTitle">Where?</h3>
       <button type="button" class="opt mine${cur.type === "me" ? " on" : ""}" data-me>${PIN}<span class="ot"><span class="ol">Use my location</span></span>${cur.type === "me" ? CHECK : ""}</button>
       <form class="field sm" id="plForm" autocomplete="off">${MAG}<input id="plQ" type="search" enterkeyhint="go" aria-label="A town, a ZIP or an address" placeholder="A town, a ZIP or an address"><button type="submit" class="vh">Go</button></form>
-      <ul class="opts cities" id="plList">${items("")}</ul>`);
+      <ul class="opts cities" id="plList"></ul>
+      <p class="plnote">Live now in ${LIVE.map(m => esc(m.short || m.label)).join(" and ")}. More cities coming.</p>`);
     const q = $("#plQ"), list = $("#plList");
     q.addEventListener("input", () => { list.innerHTML = items(q.value); });
     $("#plForm").addEventListener("submit", e => { e.preventDefault(); const v = q.value.trim(); if (!v) return;

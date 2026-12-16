@@ -304,6 +304,7 @@ window.FYRmetros = [
   "id": "mia",
   "name": "Miami",
   "label": "Miami-Dade and Broward",
+  "short": "the Miami area",
   "region": "Florida",
   "country": "US",
   "live": true,
