@@ -256,7 +256,7 @@
   const fresh = () => { state.focus = null; state.q = null; state.notice = ""; };
 
   // ---------- Home: "I'd like a coffee near me." ----------
-  const H = {drink: "any", place: {type: "me"}};
+  const H = {drink: "any", place: {type: "me"}, set: {}};
   const plLabel = p => p.type === "me" ? "me" : p.type === "city" ? (String(p.city).startsWith("all:") ? mLabel(p.city.slice(4)) : p.city) : p.q;
   function homeWords(){
     const w = word(H.drink);
@@ -271,14 +271,15 @@
   // Each choice sheet carries the search: Find it runs it from there, and the other choice is one tap away.
   const runFind = () => { fresh(); state.own = false; state.drink = H.drink; applyPlace(H.place); };
   const findText = () => { const w = word(H.drink); return `Find ${/^[aeiou]/.test(w) ? "an" : "a"} ${w} ${H.place.type === "city" && String(H.place.city).startsWith("all:") ? "in" : "near"} ${plLabel(H.place)}`; };
+  const swapText = kind => kind === "drink" ? (H.set.place ? "Change the place" : "Choose the place") : (H.set.drink ? "Change the drink" : "Choose the drink");
   const homeFoot = kind => ({
-    html: () => `<div class="sfoot"><button type="button" class="btn wide" data-find><span class="ell">${esc(findText())}</span></button><button type="button" class="swap" data-swap>${kind === "drink" ? "Change the place" : "Change the drink"}</button></div>`,
+    html: () => `<div class="sfoot"><button type="button" class="btn wide" data-find><span class="ell">${esc(findText())}</span></button><button type="button" class="swap" data-swap>${swapText(kind)}</button></div>`,
     refresh: () => { const s = sbody.querySelector("[data-find] .ell"); if (s) s.textContent = findText(); },
     bind: () => { sbody.querySelector("[data-find]").addEventListener("click", () => { closeSheet(); runFind(); });
       sbody.querySelector("[data-swap]").addEventListener("click", () => kind === "drink" ? openPlace() : openDrink()); },
     find: runFind});
-  const openDrink = () => drinkSheet(H.drink, id => { H.drink = id; homeWords(); }, homeFoot("drink"));
-  const openPlace = () => placeSheet(H.place, p => { H.place = p; homeWords(); }, homeFoot("place"));
+  const openDrink = () => drinkSheet(H.drink, id => { H.drink = id; H.set.drink = true; homeWords(); }, homeFoot("drink"));
+  const openPlace = () => placeSheet(H.place, p => { H.place = p; H.set.place = true; homeWords(); }, homeFoot("place"));
   $("#order").addEventListener("click", e => {
     const b = e.target.closest("[data-pick]"); if (!b) return;
     if (b.dataset.pick === "drink") openDrink(); else openPlace();
