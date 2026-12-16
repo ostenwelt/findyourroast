@@ -369,3 +369,5 @@ textarea.input{resize:vertical;min-height:84px}
 .input.code:placeholder-shown{letter-spacing:0;font-size:16px}
 
 .claimcode{font:600 32px/1 'Schibsted Grotesk',Arial,sans-serif;letter-spacing:.18em;margin:8px 0 16px}
+
+.soonp{margin:0 0 14px;line-height:1.5;color:var(--ink)}

@@ -63,7 +63,7 @@
     });
     if (n > 1) { map.fitBounds(b, 30); google.maps.event.addListenerOnce(map, "idle", () => { if (map.getZoom() > 15) map.setZoom(15); }); }
     else if (n === 1) { map.setCenter(b.getCenter()); map.setZoom(14); }
-    else { map.setCenter({lat: 33.85, lng: -84.4}); map.setZoom(9); }
+    else { map.setCenter(window.FYRcenter()); map.setZoom(9); }
   }
   function drawOsm(R){
     llayer.clearLayers(); const pts = [];
@@ -71,7 +71,7 @@
     if (R.origin) { llayer.addLayer(L.marker([R.origin.lat, R.origin.lng], {icon: pin("", "me"), interactive: false})); pts.push([R.origin.lat, R.origin.lng]); }
     R.list.forEach((s, i) => { if (!s.lat) return; const mk = L.marker([s.lat, s.lng], {icon: pin(i + 1)}); if (window.FYRopenShop) mk.on("click", () => window.FYRopenShop(i)); else mk.bindPopup(popup(s)); llayer.addLayer(mk); pts.push([s.lat, s.lng]); });
     const fit = R.origin ? pts.slice(0, 9) : pts;
-    if (fit.length > 1) lmap.fitBounds(fit, {padding: [30, 30], maxZoom: 14}); else if (pts.length) lmap.setView(pts[0], 13); else lmap.setView([33.85, -84.4], 9);
+    if (fit.length > 1) lmap.fitBounds(fit, {padding: [30, 30], maxZoom: 14}); else if (pts.length) lmap.setView(pts[0], 13); else { const c = window.FYRcenter(); lmap.setView([c.lat, c.lng], 9); }
   }
   function draw(){ const R = window.FYRlist; if (!R) return; if (mode === "google" && map) drawGoogle(R); else if (mode === "osm" && lmap) drawOsm(R); }
   function build(){
@@ -79,7 +79,7 @@
       return loadGoogle().then(() => {
         if (mode === "osm") return;
         mode = "google";
-        if (!map) { map = new google.maps.Map($("#map"), {center: {lat: 33.85, lng: -84.4}, zoom: 9, styles: STYLE, mapTypeControl: false, streetViewControl: false, fullscreenControl: false, clickableIcons: false, gestureHandling: desk.matches ? "greedy" : "cooperative"}); info = new google.maps.InfoWindow(); }
+        if (!map) { map = new google.maps.Map($("#map"), {center: window.FYRcenter(), zoom: 9, styles: STYLE, mapTypeControl: false, streetViewControl: false, fullscreenControl: false, clickableIcons: false, gestureHandling: desk.matches ? "greedy" : "cooperative"}); info = new google.maps.InfoWindow(); }
         draw();
       }).catch(() => { mode = "osm"; build(); });
     }

@@ -9,18 +9,29 @@
     fetch(D.api, {method:"POST", headers:{"content-type":"application/json"}, body: JSON.stringify({mode:"photo", name:n})})
       .then(r => r.json()).then(d => { PH[n] = d.photo || ""; document.querySelectorAll(`[data-photo="${CSS.escape(n)}"]`).forEach(el => { if (PH[n]) { el.style.backgroundImage = `url("${PH[n]}")`; const st = el.querySelector(".stock"); if (st) st.textContent = el.dataset.by; } }); }).catch(() => {});
   }
-  const state = {drink: "any", city: "all", me: null, place: null, dist: 10, sort: "near", focus: null, own: false, notice: "", q: null};
+  const MET = window.FYRmetros || [], LIVE = MET.filter(m => m.live);
+  const state = {drink: "any", city: "all", metro: (LIVE[0] || {}).id || null, me: null, place: null, dist: 10, sort: "near", focus: null, own: false, notice: "", q: null};
   const plural = {"pour-over":"Pour-overs","espresso":"Espresso","cortado":"Cortados","cappuccino":"Cappuccinos","latte":"Lattes","flat-white":"Flat whites","cold-brew":"Cold brew","drip":"Drip coffee","decaf":"Decaf","any":"Coffee shops"};
 
   // Town centers (approximate) so a town search also shows shops nearby, not only that exact town.
-  const CENTER = {"Atlanta":[33.749,-84.388],"Ball Ground":[34.338,-84.377],"Dawsonville":[34.421,-84.119],"Gainesville":[34.298,-83.824],"Hoschton":[34.096,-83.761],"Loganville":[33.839,-83.901],"Stonecrest":[33.708,-84.135],"Acworth":[34.066,-84.678],"Alpharetta":[34.075,-84.294],"Austell":[33.813,-84.634],"Avondale Estates":[33.771,-84.267],"Braselton":[34.109,-83.762],"Brookhaven":[33.866,-84.337],"Buford":[34.121,-84.004],"Canton":[34.237,-84.491],"Carrollton":[33.58,-85.077],"Cartersville":[34.165,-84.8],"Chamblee":[33.892,-84.299],"Clarkston":[33.81,-84.24],"College Park":[33.653,-84.449],"Conyers":[33.668,-84.018],"Covington":[33.597,-83.86],"Cumming":[34.207,-84.14],"Dacula":[33.989,-83.898],"Dallas":[33.924,-84.841],"Decatur":[33.775,-84.296],"Doraville":[33.898,-84.283],"Douglasville":[33.751,-84.747],"Duluth":[34.003,-84.145],"Dunwoody":[33.946,-84.334],"East Point":[33.68,-84.439],"Emerson":[34.127,-84.755],"Fairburn":[33.567,-84.581],"Fayetteville":[33.449,-84.455],"Grayson":[33.894,-83.956],"Hampton":[33.387,-84.283],"Hapeville":[33.66,-84.41],"Hiram":[33.876,-84.762],"Holly Springs":[34.174,-84.501],"Johns Creek":[34.029,-84.199],"Jonesboro":[33.522,-84.354],"Kennesaw":[34.023,-84.616],"Lawrenceville":[33.956,-83.988],"Lilburn":[33.89,-84.143],"Mableton":[33.819,-84.582],"Marietta":[33.953,-84.55],"McDonough":[33.447,-84.147],"Milton":[34.132,-84.301],"Morrow":[33.583,-84.339],"Newnan":[33.381,-84.8],"Norcross":[33.941,-84.214],"Peachtree City":[33.397,-84.596],"Peachtree Corners":[33.97,-84.221],"Powder Springs":[33.86,-84.684],"Roswell":[34.023,-84.362],"Sandy Springs":[33.924,-84.379],"Senoia":[33.302,-84.554],"Smyrna":[33.884,-84.514],"Snellville":[33.857,-84.02],"Stockbridge":[33.544,-84.234],"Stone Mountain":[33.808,-84.17],"Sugar Hill":[34.106,-84.034],"Suwanee":[34.051,-84.071],"Tucker":[33.855,-84.217],"Tyrone":[33.471,-84.597],"Union City":[33.587,-84.542],"Villa Rica":[33.732,-84.919],"Vinings":[33.865,-84.468],"Woodstock":[34.101,-84.519]};
-  const NEAR = 10; // miles around a town center
-  D.cities = [...new Set([...D.cities, ...Object.keys(CENTER)])].sort((a,b) => (a !== "Atlanta") - (b !== "Atlanta") || a.localeCompare(b));
+  // Metro areas (metros.js). A town search also shows shops near the town center.
+  const inBox = (m, p) => !!p && p.lat >= m.bbox[0] && p.lat <= m.bbox[2] && p.lng >= m.bbox[1] && p.lng <= m.bbox[3];
+  const metroAt = p => LIVE.find(m => inBox(m, p)) || null, plannedAt = p => MET.find(m => !m.live && inBox(m, p)) || null;
+  const metroById = id => MET.find(m => m.id === id) || null;
+  const CENTER = {}, METRO_OF = {};
+  LIVE.forEach(m => Object.entries(m.cities).forEach(([c, ll]) => { CENTER[c] = ll; METRO_OF[c] = m.id; }));
+  D.shops.forEach(s => { s.metro = s.metro || (s.lat && (metroAt(s) || {}).id) || METRO_OF[s.city] || state.metro; if (s.city && !METRO_OF[s.city]) METRO_OF[s.city] = s.metro; });
+  D.cities = LIVE.flatMap(m => [...new Set([...Object.keys(m.cities), ...D.shops.filter(s => s.metro === m.id && s.city).map(s => s.city)])].sort((a, b) => (a !== m.main) - (b !== m.main) || a.localeCompare(b)));
+  const mLabel = id => (metroById(id || state.metro) || {label: "our area"}).label;
+  // "all:atl" = every shop in that metro; a town name = that town and what's near it.
+  const setCity = v => { if (String(v).startsWith("all:")) { state.metro = v.slice(4); state.city = "all"; } else { state.city = v; state.metro = METRO_OF[v] || state.metro; } };
+  const cityVal = () => state.city === "all" ? "all:" + state.metro : state.city;
+  window.FYRcenter = () => { const m = metroById(state.metro) || LIVE[0]; const c = m && m.cities[m.main]; return c ? {lat: c[0], lng: c[1]} : {lat: 33.85, lng: -84.4}; };
   const origin = () => state.me || (state.city !== "all" && CENTER[state.city] ? {lat: CENTER[state.city][0], lng: CENTER[state.city][1]} : null);
   // Weighted rating: a 5.0 from 9 reviews should not beat a 4.7 from 600.
   const M = 60, C = 4.3;
   const miles = s => { const o = origin(); return o && s.lat ? hav(o, s) : null; };
-  const inArea = s => state.city === "all" || s.city === state.city || (!state.me && CENTER[state.city] && miles(s) !== null && miles(s) <= NEAR);
+  const inArea = s => (state.city === "all" && s.metro === state.metro) || s.city === state.city || (!state.me && CENTER[state.city] && miles(s) !== null && miles(s) <= NEAR);
   const rt = s => (G[s.place]||{}).rating, rc = s => (G[s.place]||{}).reviews;
   const score = s => rt(s) ? (rc(s)/(rc(s)+M))*rt(s) + (M/(rc(s)+M))*C : 0;
 
@@ -55,6 +66,7 @@
   const PLACES = [...D.cities.map(c => ({ph: toks(c), city: c})), ...Object.keys(HOOD).map(n => ({ph: toks(n), hood: n}))];
   [["atl","Atlanta"],["hotlanta","Atlanta"],["l5p","Little Five Points"],["o4w","Old Fourth Ward"],["vahi","Virginia-Highland"],["va hi","Virginia-Highland"],["virginia highlands","Virginia-Highland"],["eav","East Atlanta Village"],["poncey highlands","Poncey-Highland"]]
     .forEach(([a, n]) => { if (D.cities.includes(n)) PLACES.push({ph: toks(a), city: n}); else if (HOOD[n]) PLACES.push({ph: toks(a), hood: n}); });
+  MET.forEach(m => [m.name, ...(m.aliases || [])].forEach(a => PLACES.push(m.live ? {ph: toks(a), metro: m.id} : {ph: toks(a), soon: m})));
   PLACES.sort((a, b) => b.ph.length - a.ph.length);
   // Shop names: the distinctive words count; "coffee", "cafe", town and drink words don't.
   const GEN = new Set("the and co company coffee coffees cafe caffe roasters roaster roasting roastery roast roasts bar house shop espresso llc inc of at by on a n bakery".split(" "));
@@ -118,9 +130,36 @@
     return r;
   }
   window.FYRunderstand = understand;
-  // Landmarks and street addresses: free OpenStreetMap lookup, metro Atlanta only. Only the search words are sent.
-  const geocode = q => fetch("https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&bounded=1&viewbox=-85.3,34.7,-83.5,33.1&q=" + encodeURIComponent(q))
-    .then(r => r.ok ? r.json() : []).then(a => a && a[0] ? {lat: +a[0].lat, lng: +a[0].lon, name: a[0].name || a[0].display_name.split(",")[0]} : null).catch(() => null);
+  // Landmarks, addresses and towns anywhere: free OpenStreetMap lookup. Only the search words are sent.
+  // Inside a metro we cover, any match counts (a market, a campus); outside, only a real town or city does.
+  const TOWN = new Set(["city","town","village","municipality","suburb","borough","quarter","county","state","postcode","hamlet","city_district","neighbourhood"]);
+  const nomi = (q, box) => fetch("https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1" + (box ? `&bounded=1&viewbox=${box[1]},${box[2]},${box[3]},${box[0]}` : "") + "&q=" + encodeURIComponent(q))
+    .then(r => r.ok ? r.json() : []).then(a => { const x = a && a[0]; if (!x) return null; const ad = x.address || {};
+      return {lat: +x.lat, lng: +x.lon, name: x.name || x.display_name.split(",")[0], type: x.addresstype, imp: x.importance || 0,
+        town: TOWN.has(x.addresstype) && x.name ? x.name : ad.city || ad.town || ad.village || ad.suburb || ad.county || x.name, region: ad.state || ad.county || "", country: (ad.country_code || "").toUpperCase()}; }).catch(() => null);
+  // "Kirkwood" stays the Atlanta neighborhood; "Boston" is the city, not an office named Boston in Atlanta.
+  async function geocode(q){
+    const [u, ...bs] = await Promise.all([nomi(q), ...LIVE.map(m => nomi(q, m.bbox))]), b = bs.find(Boolean);
+    if (u && metroAt(u)) return u;
+    if (b && TOWN.has(b.type)) return b;
+    if (u && TOWN.has(u.type) && u.imp >= 0.45) return u;
+    return b || null;
+  }
+  // A place we don't cover yet: say so, and count it (area level only) so we know where to go next.
+  const MISS = D.api ? D.api.replace("fyr-places", "fyr-miss") : null, missed = new Set();
+  function logMiss(kind, p){
+    const area = String(p.area || "").slice(0, 80); if (!MISS || !area || missed.has(kind + area)) return; missed.add(kind + area);
+    fetch(MISS, {method: "POST", headers: {"content-type": "application/json"}, body: JSON.stringify({kind, area, region: p.region || null, country: p.country || null, lat: p.lat, lng: p.lng})}).catch(() => {});
+  }
+  function comingSoon(area, kind, p){
+    logMiss(kind, {area, ...p});
+    const next = p && p.lat != null ? plannedAt(p) : p && p.planned;
+    show(lastMain === "results" && $("#grid").innerHTML ? "results" : "home");
+    openSheet(`<h3 class="sh" id="sheetTitle">Coming soon${area ? " to " + esc(area) : ""}</h3>
+      <p class="soonp">Find Your Roast is in ${esc(LIVE.map(m => m.label).join(", ") || "one area")} for now${next ? `, and ${esc(next.label)} is next on our list` : ""}. We add new areas where people search, and we've counted yours.</p>
+      <ul class="opts">${LIVE.map(m => `<li><button type="button" class="opt" data-metro="${esc(m.id)}"><span class="ot"><span class="ol">See ${esc(m.label)}</span></span></button></li>`).join("")}</ul>`);
+    sbody.querySelector(".opts").addEventListener("click", e => { const b = e.target.closest("[data-metro]"); if (!b) return; closeSheet(); fresh(); setCity("all:" + b.dataset.metro); state.me = null; state.place = null; go(); });
+  }
 
   // ---------- Interface: the order sentence, sheets, compact rows ----------
   const lab = id => (D.drinks.find(x => x.id === id) || {}).label || "";
@@ -162,7 +201,8 @@
   window.FYRdrinkSheet = drinkSheet;
   // Where: my location, a town from the list, or anything typed (ZIP, address, neighborhood, landmark).
   function placeSheet(cur, cb){
-    const items = f => { const n = norm(f); return [["all", "All metro Atlanta"], ...D.cities.map(c => [c, c])].filter(([, l]) => !n || norm(l).includes(n))
+    const items = f => { const n = norm(f), curM = cur.type === "city" ? (String(cur.city).startsWith("all:") ? cur.city.slice(4) : METRO_OF[cur.city]) : state.metro;
+      return LIVE.flatMap(m => [["all:" + m.id, "All " + m.label], ...(n || m.id === curM || LIVE.length === 1 ? D.cities.filter(c => METRO_OF[c] === m.id).map(c => [c, c]) : [])]).filter(([, l]) => !n || norm(l).includes(n))
       .map(([v, l]) => `<li><button type="button" class="opt${cur.type === "city" && cur.city === v ? " on" : ""}" data-city="${esc(v)}"><span class="ot"><span class="ol">${esc(l)}</span></span>${cur.type === "city" && cur.city === v ? CHECK : ""}</button></li>`).join(""); };
     openSheet(`<h3 class="sh" id="sheetTitle">Where?</h3>
       <button type="button" class="opt mine${cur.type === "me" ? " on" : ""}" data-me>${PIN}<span class="ot"><span class="ol">Use my location</span></span>${cur.type === "me" ? CHECK : ""}</button>
@@ -197,15 +237,15 @@
 
   // ---------- Home: "I'd like a coffee near me." ----------
   const H = {drink: "any", place: {type: "me"}};
-  const plLabel = p => p.type === "me" ? "me" : p.type === "city" ? (p.city === "all" ? "metro Atlanta" : p.city) : p.q;
+  const plLabel = p => p.type === "me" ? "me" : p.type === "city" ? (String(p.city).startsWith("all:") ? mLabel(p.city.slice(4)) : p.city) : p.q;
   function homeWords(){
     const w = word(H.drink);
     $("#hDrink").textContent = w; $("#hArt").textContent = /^[aeiou]/.test(w) ? "an" : "a";
-    $("#hPlace").textContent = plLabel(H.place); $("#hPrep").textContent = H.place.type === "city" && H.place.city === "all" ? "in" : "near";
+    $("#hPlace").textContent = plLabel(H.place); $("#hPrep").textContent = H.place.type === "city" && String(H.place.city).startsWith("all:") ? "in" : "near";
   }
   function applyPlace(p){
     if (p.type === "me") { locate(null); return; }
-    if (p.type === "city") { state.city = p.city; state.me = null; state.place = null; state.dist = 10; go(); return; }
+    if (p.type === "city") { setCity(p.city); state.me = null; state.place = null; state.dist = 10; go(); return; }
     submit([state.drink === "any" ? "" : lab(state.drink), state.own ? "roasts its own" : "", p.q].filter(Boolean).join(" "));
   }
   $("#order").addEventListener("click", e => {
@@ -297,9 +337,9 @@
     $("#rrow").classList.remove("focus");
     const o = origin(), any = state.drink === "any";
     const dw = any ? "Coffee shops" : plural[state.drink];
-    const pw = state.me ? (state.place ? state.place.split(" (")[0] : "you") : state.city === "all" ? "metro Atlanta" : state.city;
+    const pw = state.me ? (state.place ? state.place.split(" (")[0] : "you") : state.city === "all" ? mLabel() : state.city;
     $("#rtitle").innerHTML = `<button type="button" class="tw" data-pick="drink" aria-haspopup="dialog">${esc(dw)}</button> ${!state.me && state.city === "all" ? "in" : "near"} <button type="button" class="tw" data-pick="place" aria-haspopup="dialog">${esc(pw)}</button>`;
-    const inR = s => { if (!o) return state.city === "all" || s.city === state.city; if (!state.me && s.city === state.city) return true; const m = miles(s); return state.dist ? m !== null && m <= state.dist : true; };
+    const inR = s => { if (!o) return state.city === "all" ? s.metro === state.metro : s.city === state.city; if (!state.me && s.city === state.city) return true; const m = miles(s); return state.dist ? m !== null && m <= state.dist : true; };
     const byNear = (a, b) => (miles(a) ?? 1e9) - (miles(b) ?? 1e9), byRate = (a, b) => (score(b) - score(a)) || a.name.localeCompare(b.name);
     const sorter = o && state.sort === "near" ? byNear : byRate;
     const list = D.shops.filter(s => (any || s.drinks.includes(state.drink)) && (!state.own || s.roastsOwn) && inR(s)).sort(sorter);
@@ -367,7 +407,7 @@
   $("#rtitle").addEventListener("click", e => {
     const b = e.target.closest("[data-pick]"); if (!b) return;
     if (b.dataset.pick === "drink") drinkSheet(state.drink, id => { state.drink = id; state.focus = null; state.q = null; state.notice = ""; H.drink = id; homeWords(); go(); });
-    else placeSheet(state.me ? {type: state.place ? "text" : "me"} : {type: "city", city: state.city}, p => { fresh(); H.place = p; homeWords(); applyPlace(p); });
+    else placeSheet(state.me ? {type: state.place ? "text" : "me"} : {type: "city", city: cityVal()}, p => { fresh(); H.place = p; homeWords(); applyPlace(p); });
   });
   $("#distBtn").addEventListener("click", () => optSheet("How far?", [[1, "Within 1 mile"], [3, "Within 3 miles"], [5, "Within 5 miles"], [10, "Within 10 miles"], [25, "Within 25 miles"], [0, "Any distance"]], state.dist, v => { state.dist = +v; render(); }));
   $("#sortBtn").addEventListener("click", () => optSheet("Sort", [["near", "Closest first"], ["rated", "Best rated first", "Google rating, weighted by number of reviews"]], state.sort, v => { state.sort = v; render(); }));
@@ -414,33 +454,38 @@
     const near = (p, label) => { state.me = {lat: p.lat, lng: p.lng}; state.place = label; state.city = "all"; state.dist = 10; };
     const finish = () => { if (r.shops.length || r.roaster) buildFocus(r, raw); go(); };
     const wait = () => { show("results"); $("#rtitle").textContent = "Searching..."; $("#rnote").textContent = ""; $("#rcount").textContent = ""; $("#grid").innerHTML = ""; };
-    const zip = (raw.match(/\b(3\d{4})\b/) || [])[1];
-    if (zip) {
-      // ZIP code: free lookup (zippopotam.us), then search around it.
-      wait();
-      fetch("https://api.zippopotam.us/us/" + zip).then(x => x.ok ? x.json() : null).then(d => {
-        const pl = d && d.places && d.places[0];
-        if (!pl) { state.notice = "We couldn't find ZIP " + zip + ". Try a town name."; state.city = "all"; state.me = null; finish(); return; }
-        near({lat: +pl.latitude, lng: +pl.longitude}, zip + " (" + pl["place name"] + ")"); finish();
-      }).catch(() => { state.notice = "ZIP lookup isn't available right now. Try a town name."; finish(); });
-      return;
-    }
+    const covered = (p, label, kind) => { const m = metroAt(p); if (m) { near(p, label); state.metro = m.id; finish(); } else comingSoon(p.town || label, kind, p); };
     if (/\b\d{1,6}\s+[a-z0-9.' -]*\b(st|street|rd|road|ave|avenue|blvd|boulevard|dr|drive|pkwy|parkway|hwy|highway|ln|lane|way|ct|court|pl|place|cir|circle|trl|trail|pike|sq|square)\b/i.test(raw)) {
       // Street address: free OpenStreetMap lookup, then search around it.
       wait();
       const addr = raw.replace(/^.*?(?=\b\d{1,6}\s)/, "");
-      geocode(addr).then(p => { if (p) near(p, addr.replace(/,?\s*(atlanta|georgia|ga)\b.*$/i, "").trim() || addr); else { state.notice = "We couldn't place that address. Try a town or ZIP."; state.me = null; state.city = r.place && r.place.city || "all"; } finish(); });
+      geocode(addr).then(p => { if (p) covered(p, addr.split(",")[0].trim() || addr, "search"); else { state.notice = "We couldn't place that address. Try a town or ZIP."; state.me = null; finish(); } });
+      return;
+    }
+    const zip = (raw.match(/\b(\d{5})\b/) || [])[1];
+    if (zip) {
+      // US ZIP code: free lookup (zippopotam.us), then search around it.
+      wait();
+      fetch("https://api.zippopotam.us/us/" + zip).then(x => x.ok ? x.json() : null).then(d => {
+        const pl = d && d.places && d.places[0];
+        if (!pl) { state.notice = "We couldn't find ZIP " + zip + ". Try a town name."; state.city = "all"; state.me = null; finish(); return; }
+        const p = {lat: +pl.latitude, lng: +pl.longitude, town: pl["place name"], region: pl.state, country: "US"};
+        if (metroAt(p)) covered(p, zip + " (" + pl["place name"] + ")", "zip"); else comingSoon(pl["place name"] + ", " + pl["state abbreviation"], "zip", {...p});
+      }).catch(() => { state.notice = "ZIP lookup isn't available right now. Try a town name."; finish(); });
       return;
     }
     if (!r.place && /near me|nearby|close to me|around me|closest|nearest/.test(low) && !r.shops.length) { state.place = null; locate(null, () => { if (r.roaster) buildFocus(r, raw); }); return; }
-    if (r.place && r.place.city) { state.city = r.place.city; state.me = null; state.place = null; state.dist = 10; finish(); return; }
+    if (r.place && r.place.soon) { comingSoon(r.place.soon.name, "search", {planned: r.place.soon, region: r.place.soon.region, country: r.place.soon.country}); return; }
+    if (r.place && r.place.metro) { setCity("all:" + r.place.metro); state.me = null; state.place = null; state.dist = 10; finish(); return; }
+    if (r.place && r.place.city) { setCity(r.place.city); state.me = null; state.place = null; state.dist = 10; finish(); return; }
     if (r.place && r.place.hood) { near(HOOD[r.place.hood], r.place.hood); finish(); return; }
     if (r.shops.length || r.roaster) { state.city = "all"; state.me = null; state.place = null; finish(); return; }
     if (r.left.length) {
       // Something we don't know by name: try it as a landmark (a market, a campus, a park) on OpenStreetMap.
       wait();
       geocode(r.left.join(" ")).then(p => {
-        if (p) near(p, p.name);
+        if (p && !metroAt(p)) { comingSoon(p.town || p.name, "search", p); return; }
+        if (p) { near(p, p.name); state.metro = metroAt(p).id; }
         else { state.notice = (state.notice ? state.notice + " " : "") + `We couldn't find "${r.left.join(" ")}" among our shops or on the map. Try a drink, a town, a ZIP or a shop name.`; state.city = "all"; state.me = null; state.place = null; }
         finish();
       });
@@ -456,14 +501,20 @@
   // Location: on refusal, Atlanta, and say so.
   function locate(btn, cb){
     const lbl = btn && btn.textContent, done = () => { if (btn) btn.textContent = lbl; };
-    const no = () => { done(); state.me = null; state.place = null; state.city = "Atlanta"; state.dist = 10;
-      state.notice = ((state.notice ? state.notice + " " : "") + "We couldn't get your location, so here is Atlanta. Tap the place to change it.").trim(); if (cb) cb(); go(); };
+    const no = () => { done(); const m = metroById(state.metro) || LIVE[0]; state.me = null; state.place = null; setCity(m.main); state.dist = 10;
+      state.notice = ((state.notice ? state.notice + " " : "") + `We couldn't get your location, so here is ${m.main}. Tap the place to change it.`).trim(); if (cb) cb(); go(); };
     if (!navigator.geolocation) return no();
     if (btn) btn.textContent = "Finding you...";
     $("#findIt").textContent = "Finding you...";
     let over = false; const t = setTimeout(() => { over = true; $("#findIt").textContent = "Find it"; no(); }, 12000);
     navigator.geolocation.getCurrentPosition(p => { if (over) return; clearTimeout(t); $("#findIt").textContent = "Find it"; done();
-      state.me = {lat: p.coords.latitude, lng: p.coords.longitude}; state.place = null; state.city = "all"; state.dist = 10; if (cb) cb(); go();
+      const me = {lat: p.coords.latitude, lng: p.coords.longitude}, m = metroAt(me);
+      if (!m) { // Outside every metro we cover: name the area (rounded to about 1 km for the lookup), then say coming soon.
+        fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=10&lat=${me.lat.toFixed(2)}&lon=${me.lng.toFixed(2)}`).then(r => r.ok ? r.json() : null).catch(() => null).then(x => {
+          const ad = (x && x.address) || {}; comingSoon(ad.city || ad.town || ad.village || ad.county || "your area", "location", {lat: me.lat, lng: me.lng, region: ad.state || "", country: (ad.country_code || "").toUpperCase()}); });
+        return;
+      }
+      state.me = me; state.metro = m.id; state.place = null; state.city = "all"; state.dist = 10; if (cb) cb(); go();
     }, () => { if (over) return; clearTimeout(t); $("#findIt").textContent = "Find it"; no(); }, {timeout: 10000, maximumAge: 600000});
   }
 
