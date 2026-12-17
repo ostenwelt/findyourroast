@@ -61,6 +61,10 @@
       marks.push(m);
       if (!R.origin || n < 9) { b.extend(m.getPosition()); n++; }
     });
+    if (R.sponsor && R.sponsor.s.lat) { const s = R.sponsor.s;
+      const sm = new google.maps.Marker({map, position: {lat: s.lat, lng: s.lng}, title: "Sponsored: " + s.name, zIndex: 1000,
+        icon: {url: "data:image/svg+xml;charset=UTF-8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36"><circle cx="18" cy="18" r="16" fill="#B58E62" stroke="#F6F1E8" stroke-width="2"/><path d="M18 9l2.6 5.6 6 .6-4.5 4 1.3 6-5.4-3.1-5.4 3.1 1.3-6-4.5-4 6-.6z" fill="#F6F1E8"/></svg>'), scaledSize: new google.maps.Size(36, 36), anchor: new google.maps.Point(18, 18)}});
+      sm.addListener("click", () => window.FYRopenShop && window.FYRopenShop(R.sponsor.i)); marks.push(sm); b.extend(sm.getPosition()); n++; }
     if (n > 1) { map.fitBounds(b, 30); google.maps.event.addListenerOnce(map, "idle", () => { if (map.getZoom() > 15) map.setZoom(15); }); }
     else if (n === 1) { map.setCenter(b.getCenter()); map.setZoom(14); }
     else { map.setCenter(window.FYRcenter()); map.setZoom(9); }
@@ -70,7 +74,8 @@
     const pin = (n, cls) => L.divIcon({className: "fpin" + (cls ? " " + cls : ""), html: `<span>${n}</span>`, iconSize: [30, 30], iconAnchor: [15, 15], popupAnchor: [0, -14]});
     if (R.origin) { llayer.addLayer(L.marker([R.origin.lat, R.origin.lng], {icon: pin("", "me"), interactive: false})); pts.push([R.origin.lat, R.origin.lng]); }
     R.list.forEach((s, i) => { if (!s.lat) return; const mk = L.marker([s.lat, s.lng], {icon: pin(i + 1)}); if (window.FYRopenShop) mk.on("click", () => window.FYRopenShop(i)); else mk.bindPopup(popup(s)); llayer.addLayer(mk); pts.push([s.lat, s.lng]); });
-    const fit = R.origin ? pts.slice(0, 9) : pts;
+    if (R.sponsor && R.sponsor.s.lat) { const s = R.sponsor.s, mk = L.marker([s.lat, s.lng], {icon: pin("★", "spon"), zIndexOffset: 1000, title: "Sponsored: " + s.name}); if (window.FYRopenShop) mk.on("click", () => window.FYRopenShop(R.sponsor.i)); llayer.addLayer(mk); }
+    const fit = (R.origin ? pts.slice(0, 9) : pts).concat(R.sponsor && R.sponsor.s.lat ? [[R.sponsor.s.lat, R.sponsor.s.lng]] : []);
     if (fit.length > 1) lmap.fitBounds(fit, {padding: [30, 30], maxZoom: 14}); else if (pts.length) lmap.setView(pts[0], 13); else { const c = window.FYRcenter(); lmap.setView([c.lat, c.lng], 9); }
   }
   function draw(){ const R = window.FYRlist; if (!R) return; if (mode === "google" && map) drawGoogle(R); else if (mode === "osm" && lmap) drawOsm(R); }

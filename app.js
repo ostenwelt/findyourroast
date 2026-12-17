@@ -321,6 +321,7 @@
   const srcLine = (s, sel) => !s.drinks.length ? `<a href="${esc(gmaps(s))}" target="_blank" rel="noopener">Check their menu on Google Maps</a>`
     : `Source: <a href="${esc(s.menu_url||s.website)}" target="_blank" rel="noopener">their own menu</a> · checked ${esc(s.checkedLabel)}`;
   let ROWS = [];
+  const SPV = (() => { try { if (/[?&]preview=sponsored\b/.test(location.search)) sessionStorage.fyrSpv = "1"; return !!sessionStorage.fyrSpv; } catch (e) { return /[?&]preview=sponsored\b/.test(location.search); } })();
   const selOf = o => o.mode === "any" ? (o.ask && state.drink !== "any" ? state.drink : null) : o.mode;
   function distOf(s, o){
     const m = o.from ? (s.lat ? hav(o.from, s) : null) : miles(s);
@@ -332,6 +333,14 @@
   // One compact row. o.mode: a drink id or "any"; o.from: {lat,lng,name} for the distance; o.ask: say whether the searched drink is on the menu.
   function row(s, i, o){
     ROWS[i] = {s, o};
+    if (o.spon) return `<article class="card spon" data-shop="${esc(s.id)}" data-name="${esc(s.name)}" data-drink="${esc(o.mode)}" data-i="${i}" tabindex="0" aria-label="Sponsored: ${esc(s.name)}: details">
+      <span class="num nb" aria-hidden="true"></span>
+      <div class="ph" style="background-image:url('${photo(s, "_", i)}')"></div>
+      <div class="body">
+        <div class="rt"><h3>${esc(s.name)}</h3>${miles(s) !== null ? `<span class="dist">${miles(s).toFixed(1)} mi</span>` : ""}</div>
+        <div class="served">${s.drinks.length ? esc(s.drinks.slice(0, 5).map((x, k) => k ? lab(x).toLowerCase() : lab(x)).join(", ")) : esc(place(s))}</div>
+        <div class="spb">Sponsored</div>
+      </div></article>`;
     const sel = selOf(o), d = distOf(s, o);
     const ds = s.drinks.slice().sort((a, b) => (b === sel) - (a === sel)).map((x, k) => k ? lab(x).toLowerCase() : lab(x));
     const ask = o.ask && state.drink !== "any" && s.drinks.length ? (s.drinks.includes(state.drink) ? `${lab(state.drink)} is on their menu` : `No ${lab(state.drink).toLowerCase()} on their menu`) : "";
@@ -386,12 +395,15 @@
     const unchecked = any ? [] : D.shops.filter(s => !s.drinks.length && (!state.own || s.roastsOwn) && inR(s)).sort(o ? byNear : (a, b) => a.name.localeCompare(b.name));
     const more = unchecked.length ? `<div class="more"><h3 class="serif">Might make it: check their menu</h3><p class="meta">These shops ${!state.me && state.city === "all" ? "in" : "near"} ${esc(pw)} don't list their drinks on their own site, so we can't confirm ${esc(plural[state.drink].toLowerCase())} yet.</p><ul>${unchecked.map(s => `<li><b>${esc(s.name)}</b> <span class="meta">${esc(place(s))}${mi(s)}</span> <a href="${esc(gmaps(s))}" target="_blank" rel="noopener">Menu on Google Maps</a></li>`).join("")}</ul></div>` : "";
     want(list); ROWS = [];
-    mapList(list, o, dw);
+    // Sponsored: one shop on top of any drink search centered within its area. The list below is unchanged.
+    const sp = o ? (window.FYRsponsors || []).filter(x => x.live || SPV).map(x => D.shops.find(s => s.id === x.id && miles(s) !== null && miles(s) <= x.miles)).filter(Boolean)[0] : null;
+    const spHTML = sp ? row(sp, list.length, {mode: state.drink, spon: true}) : "";
+    mapList(list, o, dw); if (sp) { window.FYRlist.sponsor = {s: sp, i: list.length}; if (window.FYRmap) window.FYRmap.update(); }
     if (!list.length) {
-      $("#grid").innerHTML = `<div class="empty"><h3 class="serif">No ${esc(dw.toLowerCase())} ${o ? (state.dist ? `within ${state.dist} miles of ${esc(pw)}` : `near ${esc(pw)}`) : `in ${esc(pw)}`} yet.</h3><p class="meta">Try a wider distance, another place, or another drink.</p>${o && state.dist && state.dist < 25 ? `<button type="button" class="tlink" data-widen>Show within 25 miles</button>` : ""}</div>` + latteSec + more;
+      $("#grid").innerHTML = spHTML + `<div class="empty"><h3 class="serif">No ${esc(dw.toLowerCase())} ${o ? (state.dist ? `within ${state.dist} miles of ${esc(pw)}` : `near ${esc(pw)}`) : `in ${esc(pw)}`} yet.</h3><p class="meta">Try a wider distance, another place, or another drink.</p>${o && state.dist && state.dist < 25 ? `<button type="button" class="tlink" data-widen>Show within 25 miles</button>` : ""}</div>` + latteSec + more;
       return;
     }
-    $("#grid").innerHTML = list.map((s, i) => row(s, i, {mode: state.drink})).join("") + latteSec + more;
+    $("#grid").innerHTML = spHTML + list.map((s, i) => row(s, i, {mode: state.drink})).join("") + latteSec + more;
   }
 
   // Full shop card, opened from a row or a map pin.
