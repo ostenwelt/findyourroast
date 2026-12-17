@@ -318,8 +318,14 @@
   let rt0 = 0; const rerender = () => { clearTimeout(rt0); rt0 = setTimeout(() => { if (!$("#rview").hidden && sheet.hidden) render(); }, 120); };
   // Google Maps listing for a shop: a link only. Menus are never copied from Google Maps (Google's terms).
   const gmaps = s => (G[s.place] && G[s.place].maps) || (s.place ? "https://www.google.com/maps/place/?q=place_id:" + encodeURIComponent(s.place.replace(/^places\//, "")) : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.name + " " + (s.city || ""))}`);
+  // Menu age: the published date only when the menu itself shows one; otherwise say we can't tell.
+  const MD = window.FYRmenuDates || {};
+  const menuOld = s => { const d = MD[s.id]; if (!d) return false; const [y, m] = d.iso.split("-").map(Number), t = new Date(); return (t.getFullYear() - y) * 12 + (t.getMonth() + 1 - m) > 6; };
+  const menuLink = s => `<a href="${esc(s.menu_url||s.website)}" target="_blank" rel="noopener">their own menu</a>`;
   const srcLine = (s, sel) => !s.drinks.length ? `<a href="${esc(gmaps(s))}" target="_blank" rel="noopener">Check their menu on Google Maps</a>`
-    : `Source: <a href="${esc(s.menu_url||s.website)}" target="_blank" rel="noopener">their own menu</a> · checked ${esc(s.checkedLabel)}`;
+    : menuOld(s) ? `Source: ${menuLink(s)}, from ${esc(MD[s.id].label)}`
+    : `Source: ${menuLink(s)}${MD[s.id] ? "" : " (undated)"} · checked ${esc(s.checkedLabel)}`;
+  const srcFull = s => !s.drinks.length ? srcLine(s) : `Source: ${menuLink(s)}<br>Menu published: ${MD[s.id] ? esc(MD[s.id].label) : "no date on their menu, so we can't tell how current it is"}<br>We checked: ${esc(s.checkedLabel)}`;
   let ROWS = [];
   const SPV = (() => { try { if (/[?&]preview=sponsored\b/.test(location.search)) sessionStorage.fyrSpv = "1"; return !!sessionStorage.fyrSpv; } catch (e) { return /[?&]preview=sponsored\b/.test(location.search); } })();
   const selOf = o => o.mode === "any" ? (o.ask && state.drink !== "any" ? state.drink : null) : o.mode;
@@ -425,7 +431,7 @@
         ${rt(s) ? `<div class="rate"><b>${rt(s).toFixed(1)}</b> ★ · ${rc(s).toLocaleString()} reviews on <a href="${esc(G[s.place].maps)}" target="_blank" rel="noopener">Google</a></div>` : ""}
         <h4>On the menu</h4>
         <p class="onmenu">${items || "Their drinks aren't listed on their own site yet."}${(s.brew_methods || []).length && s.drinks.includes("pour-over") ? `<span class="meta">Pour-over on ${esc(s.brew_methods.join(", "))}</span>` : ""}</p>
-        <p class="meta src">${srcLine(s, sel)}</p>
+        <p class="meta src">${srcFull(s)}</p>
         ${ownerNote ? `<p class="fromowner"><span>From the owner</span>${esc(ownerNote)}</p>` : ""}
         <div class="acts"><a class="btn" href="${dir}" target="_blank" rel="noopener">Directions</a>${s.menu_url || s.website ? `<a class="btn ghost" href="${esc(s.menu_url || s.website)}" target="_blank" rel="noopener">${s.menu_url ? "See their menu" : "Their website"}</a>` : ""}</div>
         <div class="fn" data-fn="${esc(s.id)}"></div>
