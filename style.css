@@ -380,5 +380,8 @@ textarea.input{resize:vertical;min-height:84px}
 .soonp{margin:0 0 14px;line-height:1.5;color:var(--ink)}
 
 .card .num.nb{background:none}
-.spb{margin-top:4px;font-size:12px;letter-spacing:.02em;color:var(--mute)}
+.spb{margin:0 0 4px;font-size:14px;font-weight:600;color:var(--ink)}
+.card.spon{border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px;background:var(--card)}
+.card.spon .num.nb{display:none}
+.shsp{padding:12px var(--g) 0}
 .fpin.spon span{background:#B58E62}

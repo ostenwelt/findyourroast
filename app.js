@@ -337,9 +337,10 @@
       <span class="num nb" aria-hidden="true"></span>
       <div class="ph" style="background-image:url('${photo(s, "_", i)}')"></div>
       <div class="body">
+        <div class="spb">Sponsored shop nearby</div>
         <div class="rt"><h3>${esc(s.name)}</h3>${miles(s) !== null ? `<span class="dist">${miles(s).toFixed(1)} mi</span>` : ""}</div>
         <div class="served">${s.drinks.length ? esc(s.drinks.slice(0, 5).map((x, k) => k ? lab(x).toLowerCase() : lab(x)).join(", ")) : esc(place(s))}</div>
-        <div class="spb">Sponsored</div>
+        ${o.mode !== "any" && !s.drinks.includes(o.mode) ? `<div class="served ask">${esc(lab(o.mode))} not on their menu</div>` : ""}
       </div></article>`;
     const sel = selOf(o), d = distOf(s, o);
     const ds = s.drinks.slice().sort((a, b) => (b === sel) - (a === sel)).map((x, k) => k ? lab(x).toLowerCase() : lab(x));
@@ -417,7 +418,7 @@
     const dir = s.lat ? `https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}` : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.name + " " + (s.city || ""))}`;
     openSheet(`<div class="shph"${n ? ` data-photo="${esc(n)}" data-by="${esc(by)}"` : ""} style="background-image:url('${ok ? esc(PH[n]) : photo(s, sel || "_", k)}')"><span class="stock">${ok ? esc(by) : "Stock photo"}</span></div>
       <div class="shbody">
-        <div class="shhead"><h3 id="sheetTitle">${esc(s.name)}</h3>${A && A.enabled ? `<button type="button" class="heart${saved ? " on" : ""}" data-save aria-pressed="${saved}" aria-label="${saved ? "Saved" : "Save"}">${HEART(saved)}</button>` : ""}</div>
+        ${o.spon ? `<div class="spb shsp">Sponsored</div>` : ""}<div class="shhead"><h3 id="sheetTitle">${esc(s.name)}</h3>${A && A.enabled ? `<button type="button" class="heart${saved ? " on" : ""}" data-save aria-pressed="${saved}" aria-label="${saved ? "Saved" : "Save"}">${HEART(saved)}</button>` : ""}</div>
         <div class="meta">${esc(place(s))}${d.t && !d.long && !d.t.startsWith("In ") ? " · " + esc(d.t) : ""}</div>
         ${d.long ? `<div class="meta">${esc(d.t)}</div>` : ""}
         ${s.roastsOwn ? `<div class="own">Roasts its own</div>` : poured ? `<div class="meta">Coffee: ${esc(poured)}</div>` : ""}
