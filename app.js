@@ -325,6 +325,15 @@
   const srcLine = (s, sel) => !s.drinks.length ? `<a href="${esc(gmaps(s))}" target="_blank" rel="noopener">Check their menu on Google Maps</a>`
     : menuOld(s) ? `Source: ${menuLink(s)}, from ${esc(MD[s.id].label)}`
     : `Source: ${menuLink(s)}${MD[s.id] ? "" : " (undated)"} · checked ${esc(s.checkedLabel)}`;
+  const SOC = window.FYRsocial || {};
+  const socLinks = s => {
+    const o = SOC[s.id] || {}, L = [];
+    if (s.website) L.push([s.website, "Website"]);
+    if (o.instagram) L.push([`https://www.instagram.com/${o.instagram}/`, "Instagram"]);
+    if (o.facebook) L.push([`https://www.facebook.com/${o.facebook}`, "Facebook"]);
+    if (o.tiktok) L.push([`https://www.tiktok.com/@${o.tiktok}`, "TikTok"]);
+    return L.length ? `<p class="links">${L.map(([u, l]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${l}</a>`).join("")}</p>` : "";
+  };
   const srcFull = s => !s.drinks.length ? srcLine(s) : `Source: ${menuLink(s)}<br>Menu published: ${MD[s.id] ? esc(MD[s.id].label) : "no date on their menu, so we can't tell how current it is"}<br>We checked: ${esc(s.checkedLabel)}`;
   let ROWS = [];
   const SPV = (() => { try { if (/[?&]preview=sponsored\b/.test(location.search)) sessionStorage.fyrSpv = "1"; return !!sessionStorage.fyrSpv; } catch (e) { return /[?&]preview=sponsored\b/.test(location.search); } })();
@@ -434,6 +443,7 @@
         <p class="meta src">${srcFull(s)}</p>
         ${ownerNote ? `<p class="fromowner"><span>From the owner</span>${esc(ownerNote)}</p>` : ""}
         <div class="acts"><a class="btn" href="${dir}" target="_blank" rel="noopener">Directions</a>${s.menu_url || s.website ? `<a class="btn ghost" href="${esc(s.menu_url || s.website)}" target="_blank" rel="noopener">${s.menu_url ? "See their menu" : "Their website"}</a>` : ""}</div>
+        ${socLinks(s)}
         <div class="fn" data-fn="${esc(s.id)}"></div>
         ${sel ? `<div class="still">Still serving ${esc(lab(sel).toLowerCase())}? <button type="button" data-v="yes">Yes</button><button type="button" data-v="no">No</button></div>` : ""}
         <a class="claim" href="#for-shops"><span><b>Own this shop?</b><span>Claim it free and keep your menu, photos and coffee up to date.</span></span>${CHEV}</a>
