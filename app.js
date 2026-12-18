@@ -447,10 +447,23 @@
         <div class="fn" data-fn="${esc(s.id)}"></div>
         ${sel ? `<div class="still">Still serving ${esc(lab(sel).toLowerCase())}? <button type="button" data-v="yes">Yes</button><button type="button" data-v="no">No</button></div>` : ""}
         <a class="claim" href="#for-shops"><span><b>Own this shop?</b><span>Claim it free and keep your menu, photos and coffee up to date.</span></span>${CHEV}</a>
+        <div class="report"><button type="button" class="rlink" data-report>Something wrong with this listing? Tell us</button>
+          <form class="rform" hidden><label class="lbl" for="rmsg">What's wrong?</label><textarea id="rmsg" class="input" maxlength="600" rows="3" placeholder="For example: this isn't the shop's Instagram, or I own this shop and didn't make this change."></textarea><button class="btn" type="submit">Send</button><p class="meta rdone" aria-live="polite"></p></form></div>
       </div>`, null, "shop");
     if (n && PH[n] === undefined) loadPhoto(n);
     if (window.FYRnotes && window.FYRnotes.decorate) window.FYRnotes.decorate();
+    sbody.querySelector(".rform").addEventListener("submit", async e => {
+      e.preventDefault(); const f = e.target, m = f.querySelector("textarea").value.trim(), out = f.querySelector(".rdone"), b = f.querySelector("button");
+      if (m.length < 5) { out.textContent = "Tell us what's wrong in a few words."; return; }
+      b.disabled = true; out.textContent = "Sending...";
+      try {
+        const r = await fetch("https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-account", {method: "POST", headers: {"content-type": "application/json"}, body: JSON.stringify({mode: "report", shop: s.id, message: m})});
+        const j = await r.json(); out.textContent = j.ok ? "Thanks. We'll look into it." : (j.error || "Something went wrong. Try again.");
+        if (j.ok) f.querySelector("textarea").value = ""; else b.disabled = false;
+      } catch { out.textContent = "Something went wrong. Try again."; b.disabled = false; }
+    });
     sbody.querySelector(".shbody").addEventListener("click", e => {
+      if (e.target.closest("[data-report]")) { const f = sbody.querySelector(".rform"); f.hidden = !f.hidden; if (!f.hidden) f.querySelector("textarea").focus(); return; }
       const v = e.target.closest(".still button");
       if (v) { v.parentElement.querySelectorAll("button").forEach(x => x.classList.remove("on")); v.classList.add("on"); v.parentElement.firstChild.textContent = "Thanks. ";
         if (window.FYRnotes) window.FYRnotes.vote(s.id, s.name, sel, v.dataset.v); return; }
