@@ -218,7 +218,7 @@
       .map(([v, l]) => `<li><button type="button" class="opt${cur.type === "city" && cur.city === v ? " on" : ""}" data-city="${esc(v)}"><span class="ot"><span class="ol">${esc(l)}</span></span>${cur.type === "city" && cur.city === v ? CHECK : ""}</button></li>`).join(""); };
     openSheet(`<h3 class="sh" id="sheetTitle">Where?</h3>
       <button type="button" class="opt mine${cur.type === "me" ? " on" : ""}" data-me>${PIN}<span class="ot"><span class="ol">Use my location</span></span>${cur.type === "me" ? CHECK : ""}</button>
-      <form class="field sm" id="plForm" autocomplete="off">${MAG}<input id="plQ" type="search" enterkeyhint="go" aria-label="A town, a ZIP or an address" placeholder="A town, a ZIP or an address"><button type="submit" class="vh">Go</button></form>
+      <form class="field sm" id="plForm" autocomplete="off">${MAG}<input id="plQ" type="search" enterkeyhint="go" aria-label="A town, a ZIP or an address" placeholder="A town, a ZIP or an address"><button type="submit" class="plgo" hidden>Search</button></form>
       <ul class="opts cities" id="plList"></ul>
       <p class="plnote">Live now in ${LIVE.map(m => esc(m.short || m.label)).join(" and ")}. More cities coming.</p>${foot ? foot.html() : ""}`);
     const q = $("#plQ"), list = $("#plList");
@@ -226,9 +226,11 @@
     const pick = p => { if (!foot) { closeSheet(); cb(p); return; }
       cb(p); cur = p; const me = sbody.querySelector("[data-me]"); me.classList.toggle("on", p.type === "me");
       me.innerHTML = `${PIN}<span class="ot"><span class="ol">Use my location</span></span>${p.type === "me" ? CHECK : ""}`;
-      q.value = p.type === "me" ? "" : plLabel(p); list.innerHTML = ""; q.blur(); foot.refresh(); };
+      q.value = p.type === "me" ? "" : plLabel(p); list.innerHTML = ""; q.blur(); showGo(); foot.refresh(); };
     if (foot) foot.bind();
-    q.addEventListener("input", () => { list.innerHTML = items(q.value); });
+    const go1 = $("#plForm .plgo"), showGo = () => { go1.hidden = !q.value.trim(); };
+    showGo();
+    q.addEventListener("input", () => { list.innerHTML = items(q.value); showGo(); });
     $("#plForm").addEventListener("submit", e => { e.preventDefault(); const v = q.value.trim(); if (!v) return;
       const hit = [...list.querySelectorAll("[data-city]")]; const exact = hit.find(b => norm(b.dataset.city) === norm(v));
       const p = exact ? {type: "city", city: exact.dataset.city} : (hit.length === 1 && !/\d/.test(v) ? {type: "city", city: hit[0].dataset.city} : {type: "text", q: v});
@@ -574,8 +576,12 @@
   // Location: on refusal, Atlanta, and say so.
   function locate(btn, cb){
     const lbl = btn && btn.textContent, done = () => { if (btn) btn.textContent = lbl; };
-    const no = () => { done(); const m = metroById(state.metro) || LIVE[0]; state.me = null; state.place = null; setCity(m.main); state.dist = 10;
-      state.notice = ((state.notice ? state.notice + " " : "") + `We couldn't get your location, so here is ${m.main}. Tap the place to change it.`).trim(); if (cb) cb(); go(); };
+    // One message, never stacked. A refusal from the phone needs the setting named; anything else, try typing.
+    const no = denied => { done(); const m = metroById(state.metro) || LIVE[0]; state.me = null; state.place = null; setCity(m.main); state.dist = 10;
+      state.notice = denied
+        ? `Your phone isn't sharing your location with this browser, so here is ${m.main}. Type a town or ZIP in the place, or turn on Location for your browser in your phone's settings.`
+        : `We couldn't get your location, so here is ${m.main}. Type a town or ZIP in the place instead.`;
+      if (cb) cb(); go(); };
     if (!navigator.geolocation) return no();
     if (btn) btn.textContent = "Finding you...";
     $("#findIt").textContent = "Finding you...";
@@ -588,7 +594,7 @@
         return;
       }
       state.me = me; state.metro = m.id; state.place = null; state.city = "all"; state.dist = 10; if (cb) cb(); go();
-    }, () => { if (over) return; clearTimeout(t); $("#findIt").textContent = "Find it"; no(); }, {timeout: 10000, maximumAge: 600000});
+    }, err => { if (over) return; clearTimeout(t); $("#findIt").textContent = "Find it"; no(err && err.code === 1); }, {timeout: 10000, maximumAge: 600000});
   }
 
   // ---------- Header: search icon, menu ----------
