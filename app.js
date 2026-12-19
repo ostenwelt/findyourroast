@@ -19,6 +19,7 @@
   const metroAt = p => LIVE.find(m => inBox(m, p)) || null, plannedAt = p => MET.find(m => !m.live && inBox(m, p)) || null;
   const metroById = id => MET.find(m => m.id === id) || null;
   const CENTER = {}, METRO_OF = {};
+  const NEAR = () => (MET.find(m => m.id === state.metro) || {}).near || 10; // miles around a town or neighborhood center; dense metros set their own
   LIVE.forEach(m => Object.entries(m.cities).forEach(([c, ll]) => { CENTER[c] = ll; METRO_OF[c] = m.id; }));
   D.shops.forEach(s => { s.metro = s.metro || (s.lat && (metroAt(s) || {}).id) || METRO_OF[s.city] || state.metro; if (s.city && !METRO_OF[s.city]) METRO_OF[s.city] = s.metro; });
   D.cities = LIVE.flatMap(m => [...new Set([...Object.keys(m.cities), ...D.shops.filter(s => s.metro === m.id && s.city).map(s => s.city)])].sort((a, b) => (a !== m.main) - (b !== m.main) || a.localeCompare(b)));
@@ -31,7 +32,7 @@
   // Weighted rating: a 5.0 from 9 reviews should not beat a 4.7 from 600.
   const M = 60, C = 4.3;
   const miles = s => { const o = origin(); return o && s.lat ? hav(o, s) : null; };
-  const inArea = s => (state.city === "all" && s.metro === state.metro) || s.city === state.city || (!state.me && CENTER[state.city] && miles(s) !== null && miles(s) <= NEAR);
+  const inArea = s => (state.city === "all" && s.metro === state.metro) || s.city === state.city || (!state.me && CENTER[state.city] && miles(s) !== null && miles(s) <= NEAR());
   const rt = s => (G[s.place]||{}).rating, rc = s => (G[s.place]||{}).reviews;
   const score = s => rt(s) ? (rc(s)/(rc(s)+M))*rt(s) + (M/(rc(s)+M))*C : 0;
 
@@ -114,13 +115,16 @@
   }
   function understand(raw){
     const qt = toks(raw), used = qt.map(() => false), r = {};
+    // A place of two or more words ("Upper West Side") wins over a shop that only looks like it ("...Westside" in Atlanta), unless a shop's own name holds that phrase.
+    let early = null;
+    for (const x of PLACES) { if (x.ph.length < 2) continue; const i = seq(qt, used, x.ph); if (i >= 0 && !SHOPI.some(s => seq(s.all, s.all.map(() => false), x.ph) >= 0)) { take(used, i, x.ph.length); early = x; break; } }
     const used0 = used.slice();
     r.shops = findShops(qt, used, false);
     r.roaster = findRoaster(qt, used0);
     if (r.roaster) r.roaster.pos.forEach(j => used[j] = true);
     const first = (list, key) => { for (const x of list) { const ph = x.ph || x, i = seq(qt, used, ph); if (i >= 0) { take(used, i, ph.length); return x; } } return null; };
     r.chain = first(CHAINS);
-    r.place = first(PLACES);
+    r.place = early || first(PLACES);
     r.unl = first(UNL);
     r.drink = (first(DRINKW) || {}).id || null;
     r.own = !!first(OWNW);
@@ -507,7 +511,7 @@
     const ctx = origin(), ctxName = state.place ? state.place.split(" (")[0] : (state.city !== "all" ? state.city : null);
     const byD = from => (a, b) => from ? ((a.lat ? hav(from, a) : 1e9) - (b.lat ? hav(from, b) : 1e9)) : a.name.localeCompare(b.name);
     let shops = r.shops.slice();
-    if (ctx && shops.length > 1) { const near = shops.filter(s => s.lat && hav(ctx, s) <= NEAR); if (near.length) shops = near; }
+    if (ctx && shops.length > 1) { const near = shops.filter(s => s.lat && hav(ctx, s) <= NEAR()); if (near.length) shops = near; }
     shops.sort(byD(ctx));
     const from = ctx ? {...ctx, name: ctxName} : null, groups = [];
     if (shops.length) groups.push({list: shops, mode: "any", ask: true, from});
@@ -518,8 +522,8 @@
     const base = shops.find(s => s.lat);
     if (base) {
       const inF = new Set(groups.flatMap(g => g.list)), bfrom = {lat: base.lat, lng: base.lng, name: base.name};
-      const near = D.shops.filter(s => !inF.has(s) && s.lat && (state.drink === "any" || s.drinks.includes(state.drink)) && (!state.own || s.roastsOwn) && hav(base, s) <= NEAR).sort(byD(bfrom)).slice(0, 9);
-      groups.push({h: `${state.drink === "any" ? "More independent shops" : plural[state.drink]} near ${base.name}`, list: near, mode: state.drink, from: bfrom, empty: `Nothing else within ${NEAR} miles yet.`});
+      const near = D.shops.filter(s => !inF.has(s) && s.lat && (state.drink === "any" || s.drinks.includes(state.drink)) && (!state.own || s.roastsOwn) && hav(base, s) <= NEAR()).sort(byD(bfrom)).slice(0, 9);
+      groups.push({h: `${state.drink === "any" ? "More independent shops" : plural[state.drink]} near ${base.name}`, list: near, mode: state.drink, from: bfrom, empty: `Nothing else within ${NEAR()} miles yet.`});
     }
     const words = shops.map(s => s.name.replace(/\s*\(.*?\)/g, "").split(" "));
     let common = []; if (words.length) for (let k = 0; words.every(w => w[k] && w[k] === words[0][k]); k++) common.push(words[0][k]);
@@ -540,7 +544,7 @@
     if (r.chain) notes.push(`We only list independent shops, so no ${r.chain.n}.`);
     if (r.feats.length) notes.push(`We don't track ${r.feats.slice(0, -1).join(", ")}${r.feats.length > 1 ? " or " : ""}${r.feats[r.feats.length - 1]} yet.`);
     state.notice = (notes.join(" ") + (notes.length && !r.drink && !r.shops.length && !r.roaster ? " Here is every independent shop that matches the rest." : "")).trim();
-    const near = (p, label) => { state.me = {lat: p.lat, lng: p.lng}; state.place = label; state.city = "all"; state.dist = 10; };
+    const near = (p, label) => { const m = metroAt(p); if (m) state.metro = m.id; state.me = {lat: p.lat, lng: p.lng}; state.place = label; state.city = "all"; state.dist = (m && m.near) || 10; };
     const finish = () => { if (r.shops.length || r.roaster) buildFocus(r, raw); go(); };
     const wait = () => { show("results"); $("#rtitle").textContent = "Searching..."; $("#rnote").textContent = ""; $("#rcount").textContent = ""; $("#grid").innerHTML = ""; };
     const covered = (p, label, kind) => { const m = metroAt(p); if (m) { near(p, label); state.metro = m.id; finish(); } else comingSoon(p.town || label, kind, p); };
@@ -567,7 +571,7 @@
     if (r.place && r.place.soon) { comingSoon(r.place.soon.name, "search", {planned: r.place.soon, region: r.place.soon.region, country: r.place.soon.country}); return; }
     if (r.place && r.place.metro) { setCity("all:" + r.place.metro); state.me = null; state.place = null; state.dist = 10; finish(); return; }
     if (r.place && r.place.city) { setCity(r.place.city); state.me = null; state.place = null; state.dist = 10; finish(); return; }
-    if (r.place && r.place.hood) { near(HOOD[r.place.hood], r.place.hood); finish(); return; }
+    if (r.place && r.place.hood) { const c = HOOD[r.place.hood]; r.shops = r.shops.filter(s => s.lat && hav(c, s) <= 10); near(c, r.place.hood); finish(); return; } // a shop named "Westside" elsewhere is not the Upper West Side
     if (r.shops.length || r.roaster) { state.city = "all"; state.me = null; state.place = null; finish(); return; }
     if (r.left.length) {
       // Something we don't know by name: try it as a landmark (a market, a campus, a park) on OpenStreetMap.

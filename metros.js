@@ -548,5 +548,44 @@ window.FYRmetros = [
     -80.145
    ]
   }
+ },
+ {
+  "id": "nyc",
+  "name": "New York",
+  "label": "New York City",
+  "short": "New York City",
+  "region": "New York",
+  "country": "US",
+  "near": 1.5,
+  "live": true,
+  "bbox": [
+   40.565,
+   -74.045,
+   40.882,
+   -73.855
+  ],
+  "main": "Manhattan",
+  "aliases": [
+   "nyc",
+   "new york",
+   "new york city",
+   "ny",
+   "the city",
+   "big apple"
+  ],
+  "cities": {
+   "Manhattan": [
+    40.758,
+    -73.985
+   ],
+   "Brooklyn": [
+    40.678,
+    -73.944
+   ],
+   "Astoria": [
+    40.764,
+    -73.923
+   ]
+  }
  }
 ];
