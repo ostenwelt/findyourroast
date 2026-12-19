@@ -217,7 +217,7 @@
   const geoHelp = () => {
     const ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua), inApp = /Instagram|FBAN|FBAV|TikTok|Line\//.test(ua), android = /Android/.test(ua);
     const steps = inApp ? "This app's browser can't share your location. Open the page in Safari or Chrome (tap ••• then Open in browser)."
-      : ios ? "On iPhone: tap aA in the address bar, then Website Settings, then set Location to Allow. If it's still off: Settings > Privacy & Security > Location Services > Safari Websites > While Using the App."
+      : ios ? "On iPhone, check both: 1. In Settings > Privacy & Security > Location Services, turn on Location Services, then tap Safari Websites and pick While Using the App. 2. Here, tap aA in the address bar > Website Settings > Location > Allow. Then reload this page."
       : android ? "On Android: tap the icon left of the address, then Permissions, then turn on Location."
       : "In your browser, click the icon left of the address and allow Location for this site.";
     return GEO === "denied"
