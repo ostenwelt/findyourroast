@@ -211,18 +211,32 @@
   const drinkSheet = (cur, cb, foot) => optSheet("What are you drinking?", ORDER.map(id => [id, id === "any" ? "Any coffee" : lab(id), DESC[id]]), cur, cb, foot);
   window.FYRdrinkSheet = drinkSheet;
   // Where: my location, a town from the list, or anything typed (ZIP, address, neighborhood, landmark).
+  // Location state: "" (unknown or fine), "denied" (the browser or phone refuses), "failed" (no fix in time).
+  let GEO = "";
+  try { navigator.permissions && navigator.permissions.query({name: "geolocation"}).then(s => { const f = () => { GEO = s.state === "denied" ? "denied" : (GEO === "denied" ? "" : GEO); }; f(); s.onchange = f; }).catch(() => {}); } catch (e) {}
+  const geoHelp = () => {
+    const ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua), inApp = /Instagram|FBAN|FBAV|TikTok|Line\//.test(ua), android = /Android/.test(ua);
+    const steps = inApp ? "This app's browser can't share your location. Open the page in Safari or Chrome (tap ••• then Open in browser)."
+      : ios ? "On iPhone: tap aA in the address bar, then Website Settings, then set Location to Allow. If it's still off: Settings > Privacy & Security > Location Services > Safari Websites > While Using the App."
+      : android ? "On Android: tap the icon left of the address, then Permissions, then turn on Location."
+      : "In your browser, click the icon left of the address and allow Location for this site.";
+    return GEO === "denied"
+      ? `<div class="geomsg" role="alert"><b>Your location is off for this browser.</b><span>${esc(steps)}</span><span>Or type a town or ZIP below and tap Search.</span></div>`
+      : `<div class="geomsg" role="alert"><b>We couldn't find your location this time.</b><span>Tap Use my location to try again, or type a town or ZIP below and tap Search.</span></div>`;
+  };
   function placeSheet(cur, cb, foot){
     const items = f => { const n = norm(f), curM = cur.type === "city" ? (String(cur.city).startsWith("all:") ? cur.city.slice(4) : METRO_OF[cur.city]) : state.metro;
       if (!n) return "";
       return LIVE.flatMap(m => [["all:" + m.id, "All " + m.label], ...D.cities.filter(c => METRO_OF[c] === m.id).map(c => [c, c])]).filter(([, l]) => { const t = norm(l); return t.startsWith(n) || t.includes(" " + n); }).slice(0, 8)
       .map(([v, l]) => `<li><button type="button" class="opt${cur.type === "city" && cur.city === v ? " on" : ""}" data-city="${esc(v)}"><span class="ot"><span class="ol">${esc(l)}</span></span>${cur.type === "city" && cur.city === v ? CHECK : ""}</button></li>`).join(""); };
-    openSheet(`<h3 class="sh" id="sheetTitle">Where?</h3>
+    openSheet(`<h3 class="sh" id="sheetTitle">Where?</h3>${GEO ? geoHelp() : ""}
       <button type="button" class="opt mine${cur.type === "me" ? " on" : ""}" data-me>${PIN}<span class="ot"><span class="ol">Use my location</span></span>${cur.type === "me" ? CHECK : ""}</button>
       <form class="field sm" id="plForm" autocomplete="off">${MAG}<input id="plQ" type="search" enterkeyhint="go" aria-label="A town, a ZIP or an address" placeholder="A town, a ZIP or an address"><button type="submit" class="plgo" hidden>Search</button></form>
       <ul class="opts cities" id="plList"></ul>
       <p class="plnote">Live now in ${LIVE.map(m => esc(m.short || m.label)).join(" and ")}. More cities coming.</p>${foot ? foot.html() : ""}`);
     const q = $("#plQ"), list = $("#plList");
     if (foot && cur.type !== "me") q.value = plLabel(cur);
+    if (GEO) setTimeout(() => q.focus(), 350);
     const pick = p => { if (!foot) { closeSheet(); cb(p); return; }
       cb(p); cur = p; const me = sbody.querySelector("[data-me]"); me.classList.toggle("on", p.type === "me");
       me.innerHTML = `${PIN}<span class="ot"><span class="ol">Use my location</span></span>${p.type === "me" ? CHECK : ""}`;
@@ -577,12 +591,10 @@
   function locate(btn, cb){
     const lbl = btn && btn.textContent, done = () => { if (btn) btn.textContent = lbl; };
     // One message, never stacked. A refusal from the phone needs the setting named; anything else, try typing.
-    const no = denied => { done(); const m = metroById(state.metro) || LIVE[0]; state.me = null; state.place = null; setCity(m.main); state.dist = 10;
-      state.notice = denied
-        ? `Your phone isn't sharing your location with this browser, so here is ${m.main}. Type a town or ZIP in the place, or turn on Location for your browser in your phone's settings.`
-        : `We couldn't get your location, so here is ${m.main}. Type a town or ZIP in the place instead.`;
-      if (cb) cb(); go(); };
-    if (!navigator.geolocation) return no();
+    // No location: say so plainly in the place box, with the steps, and let them type instead. Never a silent fallback city.
+    const no = denied => { done(); GEO = denied ? "denied" : "failed";
+      placeSheet({type: "none"}, p => { fresh(); H.place = p; H.set.place = true; homeWords(); applyPlace(p); }); };
+    if (!navigator.geolocation) return no(true);
     if (btn) btn.textContent = "Finding you...";
     $("#findIt").textContent = "Finding you...";
     let over = false; const t = setTimeout(() => { over = true; $("#findIt").textContent = "Find it"; no(); }, 12000);
@@ -593,7 +605,7 @@
           const ad = (x && x.address) || {}; comingSoon(ad.city || ad.town || ad.village || ad.county || "your area", "location", {lat: me.lat, lng: me.lng, region: ad.state || "", country: (ad.country_code || "").toUpperCase()}); });
         return;
       }
-      state.me = me; state.metro = m.id; state.place = null; state.city = "all"; state.dist = 10; if (cb) cb(); go();
+      GEO = ""; state.me = me; state.metro = m.id; state.place = null; state.city = "all"; state.dist = 10; if (cb) cb(); go();
     }, err => { if (over) return; clearTimeout(t); $("#findIt").textContent = "Find it"; no(err && err.code === 1); }, {timeout: 10000, maximumAge: 600000});
   }
 
