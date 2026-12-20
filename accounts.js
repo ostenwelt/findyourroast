@@ -18,7 +18,8 @@
   }
   document.querySelectorAll("[data-acct]").forEach(el => el.hidden = false);
   $("#claimSoon").hidden = true;
-  const links = () => { const u = A.user(); document.documentElement.setAttribute("data-acct", u ? "in" : "out"); document.querySelectorAll("[data-acctlink]").forEach(a => a.setAttribute("href", u ? "#me" : "#signin")); };
+  // Signed in = a saved session exists (checked in the background; a rejected one signs out quietly).
+  const links = () => { const u = A.user() || (A.session && A.session()); document.documentElement.setAttribute("data-acct", u ? "in" : "out"); document.querySelectorAll("[data-acctlink]").forEach(a => a.setAttribute("href", u ? "#me" : "#signin")); };
   const usual = () => { const u = A.user(); if (u && u.drinks.length && window.FYRhome) window.FYRhome.setDrink(u.drinks[0]); };
   A.onChange(() => { links(); usual(); }); links(); usual();
   let next = null; // where to go after signing in
