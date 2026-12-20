@@ -1,4 +1,4 @@
-// Find Your Roast: setup builder, field notes, journal. Routes: #setup, #notes, #journal, #journal/<slug>.
+// Find Your Roast: equipment builder, field notes, journal. Routes: #equipment (old #setup redirects), #notes, #journal, #journal/<slug>.
 (function(){
   const D = window.FYR, $ = s => document.querySelector(s);
   const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -34,7 +34,7 @@
     let head;
     if (budget == null) head = `<p class="verdict">A ${esc(pick.toLowerCase())} at home starts at <b>${money(min)}</b>. Add your budget to see what fits.</p>`;
     else if (budget < min) head = `<p class="verdict warn">You need at least <b>${money(min)}</b> to start making a good ${esc(pick.toLowerCase())} at home. That's ${money(min - budget)} more than your budget. Until then, here's <a href="#" data-find="${esc(searchFor[pick])}">who makes one near you</a>.</p>`;
-    else { const best = T.top.total <= budget ? "top of the line" : T.value.total <= budget ? "the best value setup" : "the starter setup";
+    else { const best = T.top.total <= budget ? "top of the line" : T.value.total <= budget ? "the best value pick" : "the starter pick";
       head = `<p class="verdict ok">With ${money(budget)} you can get <b>${best}</b>.</p>`; }
     out.innerHTML = head + `<div class="tiers">${tierHtml("minimum","The least to start",T.minimum,budget)}${tierHtml("value","Best value",T.value,budget)}${tierHtml("top","Top of the line",T.top,budget)}</div>
       <p class="small">Prices from each retailer's page, checked ${fmtDate(GEAR.checked)}. Prices marked "sale" were sale prices that day. They change; check before you buy. We don't earn anything from these links.</p>`;
@@ -118,7 +118,9 @@
   /* ---------- Routing ---------- */
   function route(){
     const h = location.hash.slice(1);
-    if (h === "setup") { window.FYRshow("setup"); renderSetup(); }
+    // "Setup" became "Equipment" (Marcio, Dec 20, 2026); old #setup links still open it.
+    if (h === "setup") { history.replaceState("", "", location.pathname + location.search + "#equipment"); }
+    if (h === "equipment" || h === "setup") { window.FYRshow("setup"); renderSetup(); document.title = "Equipment for home | Find Your Roast"; return; }
     else if (h === "notes") { window.FYRshow("notes"); }
     else if (h === "journal" || h.startsWith("journal/")) { window.FYRshow("journal"); journal(h.split("/")[1]); }
     else if (h === "" ) { /* app.js owns home and results */ }
