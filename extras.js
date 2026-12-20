@@ -68,23 +68,48 @@
   const OPEN = new Set();
   const replyHtml = r => `<li class="reply${r.owner ? " is-owner" : ""}">
       <div class="rhead">${r.owner ? `<span class="obadge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Owner</span>` : ""}<span class="rwho">${esc(r.who)}</span> · ${ago(r.at)}</div>
-      <p>${esc(r.body)}</p>
+      <p class="clamp">${esc(r.body)}</p><button type="button" class="more" hidden>See more</button>
       <div class="nmeta"><button type="button" class="flag" data-flag="${r.id}">Flag</button>${r.mine ? `<button type="button" class="flag" data-del="${r.id}">Delete</button>` : ""}</div></li>`;
   const noteHtml = n => { const k = (n.replies || []).length, open = OPEN.has(n.id);
-    return `<li class="note" data-note="${n.id}"><p>${esc(n.body)}</p><div class="nmeta"><b>${esc(n.shopName)}</b>${n.drink?` · ${esc(drinkLabel(n.drink))}`:""} · ${esc(n.who || "Anonymous")} · ${ago(n.at)} <button type="button" class="flag" data-flag="${n.id}">Flag</button>${n.mine ? `<button type="button" class="flag" data-del="${n.id}">Delete</button>` : ""}</div>
+    const ph = (n.photos || []).length ? `<div class="nph">${n.photos.map((u, i) => `<button type="button" data-full="${esc(u)}" data-by="${esc(n.who && n.who !== "Anonymous" ? "Photo by " + n.who : "Photo by a visitor")}" aria-label="Open photo ${i + 1}"><img src="${esc(u)}" alt="" loading="lazy"></button>`).join("")}</div>` : "";
+    return `<li class="note" data-note="${n.id}"><p class="clamp">${esc(n.body)}</p><button type="button" class="more" hidden>See more</button>${ph}<div class="nmeta"><b>${esc(n.shopName)}</b>${n.drink?` · ${esc(drinkLabel(n.drink))}`:""} · ${esc(n.who || "Anonymous")} · ${ago(n.at)} <button type="button" class="flag" data-flag="${n.id}">Flag</button>${n.mine ? `<button type="button" class="flag" data-del="${n.id}">Delete</button>` : ""}</div>
       <button type="button" class="rtoggle" data-rt="${n.id}" aria-expanded="${open}">${k ? `${k} ${k === 1 ? "reply" : "replies"}` : "Reply"}</button>
       <div class="replies"${open ? "" : " hidden"}>${k ? `<ul>${n.replies.map(replyHtml).join("")}</ul>` : ""}
-        <form class="rform" data-rf="${n.id}"><label class="vh" for="rb${n.id}">Your reply</label><textarea id="rb${n.id}" maxlength="400" rows="2" placeholder="Reply to this note" required></textarea>
+        <form class="rform" data-rf="${n.id}"><label class="vh" for="rb${n.id}">Your reply</label><textarea id="rb${n.id}" maxlength="1000" data-max="1000" rows="2" placeholder="Reply to this note" required></textarea><span class="ncount" aria-live="polite"></span>
           <div class="who">${whoHtml()}</div><button class="btn" type="submit">Post reply</button><p class="formmsg" role="status"></p></form></div></li>`; };
   function renderNotes(){
     $("#noteList").innerHTML = NOTES.length ? `<h3 class="serif">Latest notes</h3><p class="small">From visitors, not checked by us.</p><ul>${NOTES.map(noteHtml).join("")}</ul>` : `<p class="small">No notes yet. Be the first.</p>`;
-    decorate();
+    decorate(); clampAll($("#noteList"));
   }
+  // Facebook-style long notes: about 4 lines, then "See more" opens it in place.
+  function clampAll(root){
+    root.querySelectorAll(".clamp").forEach(p => { const b = p.nextElementSibling; if (b && b.classList.contains("more")) b.hidden = p.scrollHeight <= p.clientHeight + 2; });
+  }
+  document.addEventListener("click", e => { const b = e.target.closest(".more"); if (!b) return; const p = b.previousElementSibling; p.classList.remove("clamp"); b.hidden = true; });
+  // Full-size photo, tap anywhere or Escape to close.
+  document.addEventListener("click", e => {
+    const t = e.target.closest("[data-full]"); if (!t) return;
+    const box = document.createElement("div"); box.className = "lightbox"; box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true"); box.setAttribute("aria-label", "Photo");
+    box.innerHTML = `<figure><img src="${esc(t.dataset.full)}" alt=""><figcaption>${esc(t.dataset.by || "")}</figcaption></figure><button type="button" class="lbx" aria-label="Close">&times;</button>`;
+    const close = () => { box.remove(); document.removeEventListener("keydown", k); t.focus(); }, k = ev => { if (ev.key === "Escape") close(); };
+    box.addEventListener("click", ev => { if (ev.target === box || ev.target.closest(".lbx")) close(); });
+    document.addEventListener("keydown", k); document.body.appendChild(box); box.querySelector(".lbx").focus();
+  });
+  // Character counter, only near the limit.
+  document.addEventListener("input", e => {
+    const t = e.target; if (!t.dataset || !t.dataset.max) return; const c = t.parentElement.querySelector(".ncount"), max = +t.dataset.max, left = max - t.value.length;
+    if (c) c.textContent = t.value.length >= max * 0.9 ? `${left.toLocaleString()} ${left === 1 ? "character" : "characters"} left` : "";
+  });
+  const SHOPN = {}; // notes per shop for the shop sheet, fetched once per visit
   function decorate(){
     document.querySelectorAll("[data-fn]").forEach(el => {
-      const id = el.dataset.fn, c = COUNTS[id] || {note:0,yes:0,no:0}, mine = NOTES.filter(n => n.shop===id).slice(0,2);
+      const id = el.dataset.fn, c = COUNTS[id] || {note:0,yes:0,no:0};
+      if (SHOPN[id] === undefined) { SHOPN[id] = null; call({mode:"list", shop:id, limit:20}).then(d => { SHOPN[id] = d.notes || []; decorate(); }).catch(() => {}); }
+      const all = SHOPN[id] || NOTES.filter(n => n.shop===id), mine = all.slice(0,2);
+      const pics = all.flatMap(n => (n.photos || []).map(u => ({u, by: n.who && n.who !== "Anonymous" ? "Photo by " + n.who : "Photo by a visitor"}))).slice(0, 8);
+      const strip = pics.length ? `<div class="vstrip"><span class="vlab">From visitors</span><div class="vrow">${pics.map(p => `<button type="button" data-full="${esc(p.u)}" data-by="${esc(p.by)}" aria-label="${esc(p.by)}"><img src="${esc(p.u)}" alt="" loading="lazy"></button>`).join("")}</div></div>` : "";
       const conf = c.yes ? `<span class="conf">${c.yes} ${c.yes===1?"visitor":"visitors"} confirmed recently</span>` : "";
-      el.innerHTML = (mine.length ? mine.map(n => `<blockquote>"${esc(n.body)}"<cite>${esc(n.who||"Anonymous")}${n.drink?", "+esc(drinkLabel(n.drink).toLowerCase()):""}</cite></blockquote>`).join("") : "") +
+      el.innerHTML = strip + (mine.length ? mine.map(n => `<blockquote><span class="bq">"${esc(n.body)}"</span><cite>${esc(n.who||"Anonymous")}${n.drink?", "+esc(drinkLabel(n.drink).toLowerCase()):""}</cite></blockquote>`).join("") : "") +
         (mine.length || c.yes ? `<p class="fromv">From visitors, not checked by us</p>` : "") + `<div class="fnrow">${conf}<a href="#notes" data-addnote="${esc(id)}">${c.note ? `Field notes (${c.note})` : "Add a field note"}</a></div>`;
     });
   }
@@ -117,13 +142,26 @@
   document.addEventListener("input", e => { const t = e.target; if (t.matches && t.matches("#nBody, .rform textarea")) grow(t); });
   const drawWho = () => { $("#nWho").innerHTML = whoHtml(); };
   drawWho(); if (window.FYRauth && FYRauth.onChange) FYRauth.onChange(() => { drawWho(); load(); });
+  // Visit photos: up to 3, each cropped 4:5 on the device. Re-drawing on a canvas writes a fresh JPEG with no
+  // EXIF or GPS; the server strips any metadata again before storing.
+  let PICS = [];
+  function drawPics(){
+    $("#nThumbs").innerHTML = PICS.map((p, i) => `<span class="nthumb"><img src="${p}" alt="Photo ${i + 1}"><button type="button" data-unpic="${i}" aria-label="Remove photo ${i + 1}">&times;</button></span>`).join("");
+    $("#nAddPh").hidden = PICS.length >= 3;
+  }
+  $("#nThumbs").addEventListener("click", e => { const b = e.target.closest("[data-unpic]"); if (b) { PICS.splice(+b.dataset.unpic, 1); drawPics(); } });
+  $("#nPh").addEventListener("change", async e => {
+    const files = [...e.target.files].slice(0, 3 - PICS.length); e.target.value = "";
+    for (const f of files) { const d = await FYRcrop(f, {ratio: 4 / 5, out: [1080, 1350], title: "Move and zoom your photo"}); if (d) PICS.push(d); }
+    drawPics();
+  });
   $("#noteForm").addEventListener("submit", e => {
     e.preventDefault();
     const s = shops.find(x => x.id === $("#nShop").value), msg = $("#nMsg");
     if (!s) { msg.textContent = "Pick a shop."; return; }
-    msg.textContent = "Posting...";
-    call({mode:"post", shop:s.id, shopName:s.name, drink:$("#nDrink").value || null, kind:"note", body:$("#nBody").value, as: asOf($("#nWho"))})
-      .then(d => { if (d.error) { msg.textContent = d.error; return; } msg.textContent = "Posted. Thanks for the intel."; $("#nBody").value = ""; $("#nBody").style.height = ""; NOTES.unshift(d.note); const c = COUNTS[s.id] ||= {note:0,yes:0,no:0}; c.note++; renderNotes(); })
+    msg.textContent = PICS.length ? "Posting your note and photos..." : "Posting...";
+    call({mode:"post", shop:s.id, shopName:s.name, drink:$("#nDrink").value || null, kind:"note", body:$("#nBody").value, as: asOf($("#nWho")), photos: PICS})
+      .then(d => { if (d.error) { msg.textContent = d.error; return; } msg.textContent = "Posted. Thanks for the intel."; $("#nBody").value = ""; $("#nBody").style.height = ""; PICS = []; drawPics(); delete SHOPN[s.id]; $("#nBody").dispatchEvent(new Event("input", {bubbles:true})); NOTES.unshift(d.note); const c = COUNTS[s.id] ||= {note:0,yes:0,no:0}; c.note++; renderNotes(); })
       .catch(() => msg.textContent = "Couldn't post. Try again.");
   });
   $("#removeForm").addEventListener("submit", e => {
