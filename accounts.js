@@ -113,11 +113,10 @@
         <button class="btn wide" type="submit">Save</button>
       </form>`);
     let photo;
-    $("#pfPhoto").addEventListener("change", e => { const f = e.target.files[0]; if (!f) return;
-      const img = new Image(), r = new FileReader();
-      r.onload = () => { img.onload = () => { const c = document.createElement("canvas"), z = 256, k = Math.min(img.width, img.height); c.width = c.height = z;
-        c.getContext("2d").drawImage(img, (img.width - k) / 2, (img.height - k) / 2, k, k, 0, 0, z, z); photo = c.toDataURL("image/jpeg", .85);
-        const a = $(".pfa .ava"); a.outerHTML = `<img class="ava" src="${photo}" alt="" width="64" height="64">`; }; img.src = r.result; }; r.readAsDataURL(f); });
+    $("#pfPhoto").addEventListener("change", e => { const f = e.target.files[0]; e.target.value = ""; if (!f) return;
+      // Crop step: a circle, like the avatar shows; only the cropped 512 x 512 square is uploaded.
+      FYRcrop(f, {ratio: 1, round: true, out: [512, 512], title: "Move and zoom your photo"}).then(d => { if (!d) return; photo = d;
+        const a = $(".pfa .ava"); a.outerHTML = `<img class="ava" src="${photo}" alt="" width="64" height="64">`; }); });
     $("#pf").addEventListener("submit", e => { e.preventDefault();
       const p = {name: $("#pfName").value}; const un = $("#pfUser").value.trim(); if (un) p.username = un; if (photo) p.avatar = photo;
       A.updateProfile(p).then(() => { S.close(); me(); }).catch(err => msg($("#pfMsg"), err.message)); });
@@ -242,9 +241,9 @@
     $("#owDrinks").addEventListener("click", e => { const b = e.target.closest("[data-d]"); if (!b) return; const id = b.dataset.d; pick = pick.includes(id) ? pick.filter(x => x !== id) : [...pick, id];
       b.setAttribute("aria-pressed", pick.includes(id)); b.firstElementChild.outerHTML = BOX(pick.includes(id)); });
     $("#owPhotos").addEventListener("click", e => { const b = e.target.closest("[data-rmph]"); if (b) { photos.splice(+b.dataset.rmph, 1); drawPh(); } });
-    $("#owPhotos").addEventListener("change", e => { const f = e.target.files && e.target.files[0]; if (!f) return;
-      const r = new FileReader(), img = new Image(); r.onload = () => { img.onload = () => { const c2 = document.createElement("canvas"), z = 640, k = Math.min(1, z / Math.max(img.width, img.height));
-        c2.width = img.width * k; c2.height = img.height * k; c2.getContext("2d").drawImage(img, 0, 0, c2.width, c2.height); photos.push(c2.toDataURL("image/jpeg", .82)); drawPh(); }; img.src = r.result; }; r.readAsDataURL(f); });
+    $("#owPhotos").addEventListener("change", e => { const f = e.target.files && e.target.files[0]; e.target.value = ""; if (!f) return;
+      // Crop step at the shop page's photo shape (16:9); only the cropped 1280 x 720 picture is uploaded.
+      FYRcrop(f, {ratio: 16 / 9, out: [1280, 720], title: "Move and zoom your shop photo"}).then(d => { if (d) { photos.push(d); drawPh(); } }); });
     $("#ow").addEventListener("submit", e => { e.preventDefault();
       A.saveOwnerEdit(s.id, {drinks: pick, roastsOwn: $("#owRoast").checked, roaster: $("#owRoaster").value.trim(), note: $("#owNote").value.trim(), photos, menu: $("#owMenu").value.trim(), website: $("#owSite").value.trim(), instagram: $("#owIg").value.trim(), facebook: $("#owFb").value.trim(), tiktok: $("#owTt").value.trim()})
         .then(n => msg($("#owMsg"), "Published. Your listing shows it as From the owner." + (typeof n === "string" && n ? " " + n : ""))).catch(err => msg($("#owMsg"), err.message)); });

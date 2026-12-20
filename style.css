@@ -403,3 +403,19 @@ textarea.input{resize:vertical;min-height:84px}
 .legal-links a:hover{text-decoration:underline;text-underline-offset:3px}
 .consent{font-size:13px;color:var(--mute);margin-top:10px}
 .consent a{color:var(--ink);text-underline-offset:3px}
+/* Photo crop step (crop.js) */
+.crop{position:fixed;inset:0;z-index:80;background:var(--paper);display:grid;place-items:center;padding:24px;overflow:auto}
+.crop-open,.crop-open body{overflow:hidden}
+.crop-in{display:flex;flex-direction:column;align-items:center;gap:16px;width:100%;max-width:440px}
+.crop-h{font-size:26px;line-height:1.15;text-align:center}
+.crop-stage{position:relative;overflow:hidden;background:var(--ink);border-radius:14px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.crop-stage:active{cursor:grabbing}
+.crop-stage img{position:absolute;left:0;top:0;max-width:none;transform-origin:0 0;pointer-events:none}
+.crop-mask{position:absolute;inset:0;pointer-events:none;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.crop-stage.round .crop-mask{border-radius:50%;box-shadow:0 0 0 999px rgba(30,29,26,.55),inset 0 0 0 1px rgba(255,255,255,.5)}
+.crop-zoom{display:flex;align-items:center;gap:12px;width:100%;max-width:320px}
+.crop-zoom input{flex:1;accent-color:var(--ink);height:32px}
+.crop-mi{font-size:20px;color:var(--mute);width:16px;text-align:center}
+.crop-tip{margin:0;font-size:14px;color:var(--mute);text-align:center}
+.crop-act{display:flex;align-items:center;justify-content:space-between;width:100%;gap:16px}
+.crop-act .btn{min-width:140px}
