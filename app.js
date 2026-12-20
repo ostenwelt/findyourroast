@@ -312,7 +312,6 @@
   $("#favs").innerHTML = FAV.map(f => `<button type="button" class="fav" data-fav="${f.k}"><span class="fimg" style="background-image:url('photos/${f.img}.jpg')"></span><span class="ft"><b>${esc(f.t)}</b><span>${f.n} shops</span></span></button>`).join("");
   $("#favs").addEventListener("click", e => { const b = e.target.closest("[data-fav]"); if (!b) return; const k = b.dataset.fav;
     fresh(); state.own = k === "own"; state.drink = k === "own" ? H.drink : k; applyPlace(H.place); });
-  $("#homeline").textContent = `${D.shops.length} independent specialty shops. No chains. Every drink sourced.`;
   homeWords();
   window.FYRhome = {setDrink: id => { if (ORDER.includes(id)) { H.drink = id; homeWords(); } }};
 

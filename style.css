@@ -75,7 +75,6 @@ h1,h2,h3,h4,.serif{font-family:"Young Serif",Georgia,serif;font-weight:400;lette
 .fav .ft{display:flex;flex-direction:column;padding:12px 14px 14px;font-size:14px;color:var(--mute)}
 .fav .ft b{font-size:15px;font-weight:600;color:var(--ink)}
 .fav:hover .ft b{color:var(--red)}
-.homeline{margin:20px 0 0;font-size:14px;color:var(--mute)}
 .homefoot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:18px var(--g);border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
 .homefoot a{text-decoration:none;color:var(--ink)}
 @media(min-width:1024px){.homein{padding-top:72px}.favs{margin:0;padding:0 0 6px;overflow:visible}.fav{flex:1 1 0}}
