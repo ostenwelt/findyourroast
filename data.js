@@ -967,10 +967,6 @@ window.FYR = {
   "reviews": null,
   "roastsOwn": true
  },
- 
- 
- 
- 
  {
   "id": "r42",
   "name": "Ash Coffee",
@@ -1202,8 +1198,6 @@ window.FYR = {
   "reviews": null,
   "roastsOwn": false
  },
- 
- 
  {
   "id": "r53",
   "name": "Warm Waves Coffee Alpharetta",
@@ -1392,7 +1386,7 @@ window.FYR = {
  },
  {
   "id": "r60",
-  "name": "Myth and Legend Cumming",
+  "name": "Myth & Legend Coffee",
   "neighborhood": "Cumming City Center",
   "city": "Cumming",
   "website": "https://mythandlegend.coffee",
@@ -1419,7 +1413,7 @@ window.FYR = {
  },
  {
   "id": "r61",
-  "name": "Myth and Legend Johns Creek",
+  "name": "Myth & Legend Coffee",
   "neighborhood": "Evoq Town Flats",
   "city": "Johns Creek",
   "website": "https://mythandlegend.coffee",
@@ -1660,7 +1654,7 @@ window.FYR = {
  },
  {
   "id": "r70",
-  "name": "Bolivar Coffee, Marietta",
+  "name": "Bolivar Coffee",
   "neighborhood": "Powder Springs Road",
   "city": "Marietta",
   "website": "https://bolivarcoffee.com/",
@@ -2381,7 +2375,7 @@ window.FYR = {
  },
  {
   "id": "r100",
-  "name": "Cafe Vendome (City Springs)",
+  "name": "Café Vendôme",
   "neighborhood": "City Springs",
   "city": "Sandy Springs",
   "website": "https://cafevendome.com",
@@ -3038,7 +3032,7 @@ window.FYR = {
  },
  {
   "id": "r127",
-  "name": "Leaf and Bean",
+  "name": "Leaf & Bean",
   "neighborhood": "Downtown",
   "city": "Newnan",
   "website": "https://leafandbeannewnan.com/",
@@ -6734,11 +6728,9 @@ window.FYR = {
   "reviews": null,
   "roastsOwn": false
  },
- 
- 
  {
   "id": "r287",
-  "name": "ChocoLate Coffee (Shallowford)",
+  "name": "ChocoLaté Coffee",
   "neighborhood": "Shallowford Exchange Plaza",
   "city": "Atlanta",
   "website": "https://mychocolatecoffee.com",
@@ -7149,8 +7141,6 @@ window.FYR = {
   "reviews": null,
   "roastsOwn": true
  },
- 
- 
  {
   "id": "r306",
   "name": "Prevail Union (The Local 202)",
@@ -7232,8 +7222,6 @@ window.FYR = {
   "reviews": null,
   "roastsOwn": true
  },
- 
- 
  {
   "id": "r311",
   "name": "Cips Coffee Roasters",
@@ -7323,8 +7311,6 @@ window.FYR = {
   "reviews": null,
   "roastsOwn": false
  },
- 
- 
  {
   "id": "r317",
   "name": "Blue Mountain Coffee Roasters",
@@ -8053,7 +8039,7 @@ window.FYR = {
  },
  {
   "id": "m13",
-  "name": "Bullets & Beans Cafe",
+  "name": "Bullets & Beans Café",
   "neighborhood": null,
   "city": "Fort Lauderdale",
   "website": "https://www.apexshootingcenter.com/bullets-and-beans-cafe/",
@@ -10382,7 +10368,7 @@ window.FYR = {
  },
  {
   "id": "m121",
-  "name": "The Little Coffee Shoppe (Coral Springs)",
+  "name": "The Little Coffee Shoppe",
   "neighborhood": null,
   "city": "Coral Springs",
   "website": "https://littlecoffeeshoppe.com",
@@ -10407,7 +10393,7 @@ window.FYR = {
  },
  {
   "id": "m122",
-  "name": "The Little Coffee Shoppe (Pompano Beach)",
+  "name": "The Little Coffee Shoppe",
   "neighborhood": null,
   "city": "Pompano Beach",
   "website": "https://littlecoffeeshoppe.com/pompano-beach",
@@ -11395,7 +11381,7 @@ window.FYR = {
  },
  {
   "id": "n30",
-  "name": "AvaBrew by Oren's Coffee",
+  "name": "Oren's Coffee",
   "neighborhood": "Downtown Brooklyn",
   "city": "Brooklyn",
   "website": null,
@@ -11555,7 +11541,7 @@ window.FYR = {
  },
  {
   "id": "n38",
-  "name": "Bean & Bean Chelsea",
+  "name": "Bean & Bean Coffee Roasters",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
   "website": null,
@@ -12189,7 +12175,7 @@ window.FYR = {
  },
  {
   "id": "n68",
-  "name": "Botani Cafe",
+  "name": "bótani café",
   "neighborhood": "Bed-Stuy",
   "city": "Brooklyn",
   "website": null,
@@ -12793,7 +12779,7 @@ window.FYR = {
  },
  {
   "id": "n95",
-  "name": "Caffe Reggio",
+  "name": "Caffè Reggio",
   "neighborhood": "Greenwich Village",
   "city": "Manhattan",
   "website": "https://www.caffereggio.com",
@@ -12877,7 +12863,7 @@ window.FYR = {
  },
  {
   "id": "n99",
-  "name": "Caffè De Martini",
+  "name": "Grancaffé de Martini",
   "neighborhood": "Prospect Heights",
   "city": "Brooklyn",
   "website": "https://www.caffedemartini.com/",
@@ -12970,7 +12956,7 @@ window.FYR = {
  },
  {
   "id": "n103",
-  "name": "Café Grumpy",
+  "name": "Café Grumpy Greenpoint",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
   "website": "https://cafegrumpy.com/locations/greenpoint/",
@@ -13778,7 +13764,7 @@ window.FYR = {
  },
  {
   "id": "n141",
-  "name": "Colomba Coffee + Bakery",
+  "name": "Colomba Bakery",
   "neighborhood": "Greenwich Village",
   "city": "Manhattan",
   "website": null,
@@ -13798,7 +13784,7 @@ window.FYR = {
  },
  {
   "id": "n142",
-  "name": "Colomba Coffee + Bakery",
+  "name": "Colomba Bakery",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
   "website": null,
@@ -13978,7 +13964,7 @@ window.FYR = {
  },
  {
   "id": "n151",
-  "name": "Crema BK",
+  "name": "Crema Brooklyn",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
   "website": null,
@@ -14624,7 +14610,7 @@ window.FYR = {
  },
  {
   "id": "n179",
-  "name": "Dreamers Coffee House",
+  "name": "Dreamers Coffee",
   "neighborhood": "Two Bridges",
   "city": "Manhattan",
   "website": null,
@@ -15261,7 +15247,7 @@ window.FYR = {
  },
  {
   "id": "n209",
-  "name": "Frame Coffee",
+  "name": "Frame",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
   "website": null,
@@ -16236,7 +16222,7 @@ window.FYR = {
  },
  {
   "id": "n253",
-  "name": "Hungryghostcoffee",
+  "name": "Hungry Ghost Coffee",
   "neighborhood": "Carroll Gardens",
   "city": "Brooklyn",
   "website": null,
@@ -16659,7 +16645,7 @@ window.FYR = {
  },
  {
   "id": "n272",
-  "name": "KEEMOFF Coffee",
+  "name": "Keemoff",
   "neighborhood": "Yorkville",
   "city": "Manhattan",
   "website": null,
@@ -16723,7 +16709,7 @@ window.FYR = {
  },
  {
   "id": "n275",
-  "name": "Kaffe",
+  "name": "Kaffe Landskap",
   "neighborhood": "Tribeca",
   "city": "Manhattan",
   "website": null,
@@ -16743,7 +16729,7 @@ window.FYR = {
  },
  {
   "id": "n276",
-  "name": "Kaffe Åre (275Greenwich)",
+  "name": "Kaffe Åre",
   "neighborhood": "Tribeca",
   "city": "Manhattan",
   "website": null,
@@ -17315,7 +17301,7 @@ window.FYR = {
  },
  {
   "id": "n302",
-  "name": "Laughing Man Cafe",
+  "name": "The Laughing Man Coffee Company",
   "neighborhood": "Tribeca",
   "city": "Manhattan",
   "website": null,
@@ -17355,7 +17341,7 @@ window.FYR = {
  },
  {
   "id": "n304",
-  "name": "Lerivez Coffee",
+  "name": "Lerivez",
   "neighborhood": "East Village",
   "city": "Manhattan",
   "website": null,
@@ -17503,7 +17489,7 @@ window.FYR = {
  },
  {
   "id": "n311",
-  "name": "Long Shadow Coffee",
+  "name": "Long Shadow",
   "neighborhood": "Gowanus",
   "city": "Brooklyn",
   "website": null,
@@ -17711,7 +17697,7 @@ window.FYR = {
  },
  {
   "id": "n321",
-  "name": "Madame Bonté Café",
+  "name": "Madame Bonté Cafe",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
   "website": null,
@@ -17879,7 +17865,7 @@ window.FYR = {
  },
  {
   "id": "n329",
-  "name": "Malta Coffee",
+  "name": "Malta Coffee NYC",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
   "website": null,
@@ -17899,7 +17885,7 @@ window.FYR = {
  },
  {
   "id": "n330",
-  "name": "Malta Coffee",
+  "name": "Malta Coffee NYC",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
   "website": null,
@@ -18720,7 +18706,7 @@ window.FYR = {
  },
  {
   "id": "n369",
-  "name": "OCAFE",
+  "name": "O Cafe",
   "neighborhood": "West Village",
   "city": "Manhattan",
   "website": null,
@@ -20714,7 +20700,7 @@ window.FYR = {
  },
  {
   "id": "n463",
-  "name": "Social House Cafe & Coffee",
+  "name": "Social House Café",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
   "website": null,
@@ -21417,7 +21403,7 @@ window.FYR = {
  },
  {
   "id": "n497",
-  "name": "The Oma Shop Coffee + Lifestyle",
+  "name": "The Oma Shop",
   "neighborhood": "Harlem",
   "city": "Manhattan",
   "website": null,
@@ -22291,7 +22277,7 @@ window.FYR = {
  },
  {
   "id": "n538",
-  "name": "Yanni's Coffee",
+  "name": "Yanni’s Coffee",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
   "website": null,
