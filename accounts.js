@@ -1,5 +1,5 @@
 // Find Your Roast accounts pages: #signin, #me (profile, saved shops, lists), #owner (edit your listing), and the Save sheet.
-// Talks only to window.FYRauth. Nothing here shows unless accounts are switched on (?accounts=1 until launch).
+// Talks only to window.FYRauth. Accounts are on for everyone; ?accounts=0 hides them.
 (function(){
   const A = window.FYRauth, D = window.FYR, $ = s => document.querySelector(s);
   const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -44,6 +44,7 @@
       </form>
       <p class="formmsg" id="otpMsg" role="status"></p>
       <p class="small">No password to remember. We never post or share anything for you.</p>
+      <p class="consent">By continuing you agree to the <a href="terms/" target="_blank" rel="noopener">Terms</a> and <a href="privacy/" target="_blank" rel="noopener">Privacy Policy</a>.</p>
       ${local ? `<p class="small testnote">Test mode: accounts are saved in this browser only, and no email is sent.</p>` : ""}`;
     const done = () => { const to = next || "#me"; next = null; location.hash = to; };
     if ($("#gBtn")) $("#gBtn").addEventListener("click", () => A.signInWithGoogle().then(done).catch(e => msg($("#otpMsg"), e.message)));
@@ -173,6 +174,7 @@
         <label class="lbl">Your shop's Instagram (if your email isn't on the shop's website)<input class="input" id="clIg" maxlength="40" placeholder="@yourshop" autocomplete="off"></label>
         <p class="formmsg" id="clMsg" role="status"></p>
         <button class="btn wide" type="submit">Claim this shop</button>
+        <p class="consent">By continuing you agree to the <a href="terms/" target="_blank" rel="noopener">Terms</a> and <a href="privacy/" target="_blank" rel="noopener">Privacy Policy</a>.</p>
       </form>
       ${local ? `<p class="small testnote">Test mode: the shop is marked verified right away, and nothing is sent.</p>` : ""}`;
     $("#clForm").addEventListener("submit", e => { e.preventDefault(); const v = $("#clQ").value.trim().toLowerCase();

@@ -398,3 +398,8 @@ textarea.input{resize:vertical;min-height:84px}
 .shsp{padding:12px var(--g) 0}
 .fpin.spon span{background:#B58E62}
 .delacct{margin-top:28px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.legal-links{display:flex;gap:16px;flex-wrap:wrap;align-items:baseline}
+.legal-links a{color:var(--ink);text-decoration:none}
+.legal-links a:hover{text-decoration:underline;text-underline-offset:3px}
+.consent{font-size:13px;color:var(--mute);margin-top:10px}
+.consent a{color:var(--ink);text-underline-offset:3px}

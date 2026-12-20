@@ -1,10 +1,10 @@
 // Find Your Roast accounts: one interface for sign-in, profile, saved shops, lists and shop owners.
 // Backend today: 'local' (this browser only, for building and testing). Swap to 'supabase' later
 // by implementing the same methods against the Find Your Roast project; the pages call only FYRauth.
-// Accounts are hidden from the public site until launch: they show only with ?accounts=1 in the address.
+// Accounts are open to everyone (Marcio's go, Dec 20, 2026). ?accounts=0 in the address hides them.
 (function(){
   window.FYR_AUTH_BACKEND = "local";
-  const enabled = /[?&]accounts=1\b/.test(location.search);
+  const enabled = !/[?&]accounts=0\b/.test(location.search); // open since Dec 20, 2026; ?accounts=0 hides accounts
   const K = "fyr.local.v1";
   const RESERVED = ["cavalcanti", "admin", "findyourroast", "support", "owner", "owdiscovery"];
   const load = () => { try { return JSON.parse(localStorage.getItem(K)) || {}; } catch (e) { return {}; } };
