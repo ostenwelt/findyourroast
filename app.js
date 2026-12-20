@@ -336,7 +336,7 @@
     }
   };
   let rt0 = 0; const rerender = () => { clearTimeout(rt0); rt0 = setTimeout(() => { if (!$("#rview").hidden && sheet.hidden) render(); }, 120); };
-  // Google Maps listing for a shop: a link only. Menus are never copied from Google Maps (Google's terms).
+  // Google Maps listing for a shop: a link. Drinks come from the shop's own menu or its Google Maps menu, and each listing names its source (Marcio, Dec 15).
   const gmaps = s => (G[s.place] && G[s.place].maps) || (s.place ? "https://www.google.com/maps/place/?q=place_id:" + encodeURIComponent(s.place.replace(/^places\//, "")) : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.name + " " + (s.city || ""))}`);
   // Menu age: the published date only when the menu itself shows one; otherwise say we can't tell.
   const MD = window.FYRmenuDates || {};
