@@ -91,7 +91,12 @@
   const unkey = k => { const s = D().shops.find(x => x.place === k || x.id === k); return s ? s.id : k; };
   let token = ""; try { token = localStorage.getItem(TK) || ""; } catch (e) {}
   let st = {user: null, saved: [], lists: [], claims: [], edits: {}, pub: {}};
-  const subs = []; const fire = () => subs.forEach(f => { try { f(api.user()); } catch (e) {} });
+  // Saved copy of the signed-in state (Dec 20): shown on the first frame, refreshed in the background.
+  // A rejected session (401) signs out quietly; a network failure keeps the saved state.
+  const MK = "fyr.me.v1";
+  if (token) { try { const c = JSON.parse(localStorage.getItem(MK) || "null"); if (c && c.user) { st.user = c.user; st.saved = c.saved || []; st.lists = c.lists || []; st.claims = c.claims || []; } } catch (e) {} }
+  const saveMe = () => { try { st.user ? localStorage.setItem(MK, JSON.stringify({user: st.user, saved: st.saved, lists: st.lists, claims: st.claims})) : localStorage.removeItem(MK); } catch (e) {} };
+  const subs = []; const fire = () => { saveMe(); subs.forEach(f => { try { f(api.user()); } catch (e) {} }); };
   async function call(mode, body){
     const r = await fetch(FN, {method: "POST", headers: Object.assign({"content-type": "application/json"}, token ? {"x-fyr-session": token} : {}), body: JSON.stringify(Object.assign({mode}, body || {}))});
     let j = {}; try { j = await r.json(); } catch (e) {}
@@ -99,7 +104,7 @@
     if (!r.ok || j.error) throw new Error(j.error || "Something went wrong. Try again.");
     return j;
   }
-  const setToken = t => { token = t; try { t ? localStorage.setItem(TK, t) : localStorage.removeItem(TK); } catch (e) {} };
+  const setToken = t => { token = t; try { t ? localStorage.setItem(TK, t) : (localStorage.removeItem(TK), localStorage.removeItem(MK)); } catch (e) {} };
   const userOut = u => u && {id: u.id, email: u.email, name: u.display_name || "", username: u.username, avatar: u.avatar, drinks: u.drinks || [], saved: st.saved.slice(), lists: st.lists.map(l => ({...l, shops: l.shops.slice()}))};
   async function refresh(){
     if (!token) { st.user = null; fire(); return null; }
@@ -109,6 +114,7 @@
       st.lists = me.lists.map(l => ({id: l.id, name: l.name, shops: l.shops.map(unkey)}));
       st.claims = own.claims || []; st.edits = {};
       for (const e of own.edits || []) st.edits[unkey(e.shop_id)] = e;
+      saveMe();
     } catch (e) {}
     fire(); return api.user();
   }

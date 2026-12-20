@@ -466,3 +466,8 @@ textarea.input{resize:vertical;min-height:84px}
 .lightbox img{width:100%;max-height:80vh;object-fit:contain;border-radius:8px}
 .lightbox figcaption{color:#eee;font-size:14px;text-align:center}
 .lbx{position:absolute;top:max(14px,env(safe-area-inset-top));right:14px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:28px;line-height:1;cursor:pointer}
+/* Account link: both labels share one cell, so the nav never shifts; the head script picks the state before first paint */
+.acctlink{display:inline-grid}
+.acctlink>span{grid-area:1/1}
+html[data-acct="in"] .acctlink .acout,html:not([data-acct="in"]) .acctlink .acin{visibility:hidden}
+html[data-acct="off"] .acctlink{display:none}

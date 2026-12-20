@@ -9,7 +9,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612201222">
+<script>/* Account state before first paint (Dec 20): read the saved session, so the nav never shows "Sign in" to a signed-in visitor. */
+(function(){var d=document.documentElement,s="out";try{if(/[?&]accounts=0\b/.test(location.search))s="off";else if(localStorage.getItem("fyr.session.v1"))s="in";}catch(e){}d.setAttribute("data-acct",s);})();</script>
+<link rel="stylesheet" href="style.css?v=202612201231">
 </head>
 <body data-v="home">
 <header class="top" id="top">
@@ -19,13 +21,14 @@
     <input id="q2" type="search" enterkeyhint="search" aria-label="Search a drink, a place, a shop or a ZIP" placeholder="A drink, a place, a shop, a ZIP">
     <button type="submit" class="vh">Search</button>
   </form>
-  <nav class="mainnav" aria-label="Main"><a href="#roast">Beans</a><a href="#equipment">Equipment</a><a href="#notes">Field notes</a><a href="#journal">Journal</a><a href="#signin" data-acct data-acctlink hidden>Sign in</a></nav>
+  <nav class="mainnav" aria-label="Main"><a href="#roast">Beans</a><a href="#equipment">Equipment</a><a href="#notes">Field notes</a><a href="#journal">Journal</a><a href="#signin" class="acctlink" data-acctlink><span class="acin">Profile</span><span class="acout">Sign in</span></a></nav>
   <button type="button" class="ibtn" id="sBtn" aria-label="Search" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 18 18" aria-hidden="true"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M12.2 12.2 16 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
   <button type="button" class="ibtn" id="mBtn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 7h16M3 15h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
   <nav class="menu" id="menu" aria-label="Menu" hidden>
-    <a href="#roast">Beans</a><a href="#equipment">Equipment</a><a href="#notes">Field notes</a><a href="#journal">Journal</a><a href="#for-shops">For coffee shops</a><a href="#signin" data-acct data-acctlink hidden>Sign in</a>
+    <a href="#roast">Beans</a><a href="#equipment">Equipment</a><a href="#notes">Field notes</a><a href="#journal">Journal</a><a href="#for-shops">For coffee shops</a><a href="#signin" class="acctlink" data-acctlink><span class="acin">Profile</span><span class="acout">Sign in</span></a>
   </nav>
 </header>
+<script>if(document.documentElement.getAttribute("data-acct")==="in")document.querySelectorAll("[data-acctlink]").forEach(function(a){a.setAttribute("href","#me")});</script>
 
 <div class="home" id="home" data-view="home">
   <main class="homein">
@@ -168,17 +171,17 @@
   </div>
 </div>
 
-<script src="metros.js?v=202612201222"></script>
-<script src="data.js?v=202612201222"></script>
-<script src="sponsors.js?v=202612201222"></script>
-<script src="menus.js?v=202612201222"></script>
-<script src="socials.js?v=202612201222"></script>
-<script src="fyr-auth.js?v=202612201222"></script>
-<script src="app.js?v=202612201222"></script>
-<script src="extras.js?v=202612201222"></script>
-<script src="beans.js?v=202612201222"></script>
-<script src="map.js?v=202612201222"></script>
-<script src="crop.js?v=202612201222"></script>
-<script src="accounts.js?v=202612201222"></script>
+<script src="metros.js?v=202612201231"></script>
+<script src="data.js?v=202612201231"></script>
+<script src="sponsors.js?v=202612201231"></script>
+<script src="menus.js?v=202612201231"></script>
+<script src="socials.js?v=202612201231"></script>
+<script src="fyr-auth.js?v=202612201231"></script>
+<script src="app.js?v=202612201231"></script>
+<script src="extras.js?v=202612201231"></script>
+<script src="beans.js?v=202612201231"></script>
+<script src="map.js?v=202612201231"></script>
+<script src="crop.js?v=202612201231"></script>
+<script src="accounts.js?v=202612201231"></script>
 </body>
 </html>

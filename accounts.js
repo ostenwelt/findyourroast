@@ -18,7 +18,7 @@
   }
   document.querySelectorAll("[data-acct]").forEach(el => el.hidden = false);
   $("#claimSoon").hidden = true;
-  const links = () => { const u = A.user(); document.querySelectorAll("[data-acctlink]").forEach(a => { a.textContent = u ? "Profile" : "Sign in"; a.setAttribute("href", u ? "#me" : "#signin"); }); };
+  const links = () => { const u = A.user(); document.documentElement.setAttribute("data-acct", u ? "in" : "out"); document.querySelectorAll("[data-acctlink]").forEach(a => a.setAttribute("href", u ? "#me" : "#signin")); };
   const usual = () => { const u = A.user(); if (u && u.drinks.length && window.FYRhome) window.FYRhome.setDrink(u.drinks[0]); };
   A.onChange(() => { links(); usual(); }); links(); usual();
   let next = null; // where to go after signing in
@@ -257,5 +257,9 @@
     else if (h === "#me") { window.FYRshow("me"); me(); }
     else if (h === "#owner") { window.FYRshow("owner"); owner(); }
   }
-  window.addEventListener("hashchange", route); Promise.resolve(A.ready).then(route, route);
+  window.addEventListener("hashchange", route);
+  // Render at once from the saved copy; after the background check, render again only if something changed.
+  const snap = () => JSON.stringify(A.user());
+  const before = snap(); route();
+  Promise.resolve(A.ready).then(() => { if (snap() !== before) route(); }, () => {});
 })();
