@@ -86,7 +86,7 @@
   function cut(t, n){
     t = String(t || ""); let s = t.split("\n").slice(0, 4).join("\n").replace(/\n{2,}/g, "\n\n");
     if (s.length > n) s = s.slice(0, n).replace(/\s+\S*$/, "");
-    s = s.replace(/\s+$/, ""); return s.length < t.trim().length ? s : null;
+    s = s.replace(/\s+$/, ""); return s.length < t.trim().length ? s.replace(/[\s.,;:!?…-]+$/, "") : null;
   }
   function longText(t, n){
     const s = cut(t, n);

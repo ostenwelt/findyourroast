@@ -445,7 +445,7 @@ textarea.input{resize:vertical;min-height:84px}
 #nBody,.rform textarea{overflow-y:hidden;min-height:84px}
 /* Field notes: long text, photos (Dec 20) */
 .note p,.reply p{white-space:pre-line;overflow-wrap:anywhere}
-.ltext .more{border:0;background:none;padding:0;font:600 15px "Schibsted Grotesk",sans-serif;color:var(--red);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.ltext .more{border:0;background:none;padding:0;margin:0;font:inherit;font-weight:600;line-height:inherit;vertical-align:baseline;color:var(--red);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .ncount{display:block;font-size:13px;color:var(--mute);margin-top:4px;text-align:right}.ncount:empty{display:none}
 .nphotos{display:grid;gap:8px}
 .nthumbs{display:flex;gap:10px;flex-wrap:wrap}.nthumbs:empty{display:none}
