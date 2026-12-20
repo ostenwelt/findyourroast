@@ -112,6 +112,9 @@
       .catch(() => m.textContent = "Couldn't post. Try again.");
   });
   document.addEventListener("click", e => { if (e.target.closest("[data-signin-notes]") && window.FYRsigninNext) FYRsigninNext("#notes"); });
+  // Long notes: the box grows with the text instead of scrolling inside three lines.
+  const grow = t => { t.style.height = "auto"; t.style.height = (t.scrollHeight + 2) + "px"; };
+  document.addEventListener("input", e => { const t = e.target; if (t.matches && t.matches("#nBody, .rform textarea")) grow(t); });
   const drawWho = () => { $("#nWho").innerHTML = whoHtml(); };
   drawWho(); if (window.FYRauth && FYRauth.onChange) FYRauth.onChange(() => { drawWho(); load(); });
   $("#noteForm").addEventListener("submit", e => {
@@ -120,7 +123,7 @@
     if (!s) { msg.textContent = "Pick a shop."; return; }
     msg.textContent = "Posting...";
     call({mode:"post", shop:s.id, shopName:s.name, drink:$("#nDrink").value || null, kind:"note", body:$("#nBody").value, as: asOf($("#nWho"))})
-      .then(d => { if (d.error) { msg.textContent = d.error; return; } msg.textContent = "Posted. Thanks for the intel."; $("#nBody").value = ""; NOTES.unshift(d.note); const c = COUNTS[s.id] ||= {note:0,yes:0,no:0}; c.note++; renderNotes(); })
+      .then(d => { if (d.error) { msg.textContent = d.error; return; } msg.textContent = "Posted. Thanks for the intel."; $("#nBody").value = ""; $("#nBody").style.height = ""; NOTES.unshift(d.note); const c = COUNTS[s.id] ||= {note:0,yes:0,no:0}; c.note++; renderNotes(); })
       .catch(() => msg.textContent = "Couldn't post. Try again.");
   });
   $("#removeForm").addEventListener("submit", e => {

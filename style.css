@@ -441,3 +441,5 @@ textarea.input{resize:vertical;min-height:84px}
 .rform textarea{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);resize:vertical}
 .rform .btn{justify-self:start}
 .rform .formmsg:empty{display:none}
+.reply .nmeta .flag{margin:0 14px 0 0}
+#nBody,.rform textarea{overflow-y:hidden;min-height:84px}
