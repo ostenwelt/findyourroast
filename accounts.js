@@ -203,7 +203,8 @@
       <p class="lede">Add this code anywhere in <a href="https://www.instagram.com/${h}/" target="_blank" rel="noopener">@${h}</a>'s Instagram bio, then tap "I added it". You can remove it once you're verified.</p>
       <p class="claimcode">${esc(c.code)}</p>
       <button class="btn wide" type="button" id="igDone">I added it</button>
-      <p class="formmsg" id="igMsg" role="status">${status}</p>
+      <p class="formmsg" id="igMsg" role="alert"></p>
+      ${status ? `<p class="plain" role="status">${status}</p>` : ""}
       <p class="meta">The code works until ${esc(until)}. Once you're verified, this page turns into your listing editor.</p>`;
     $("#igDone").addEventListener("click", () => A.igCheck(s.id).then(() => owner()).catch(err => msg($("#igMsg"), err.message)));
   }
