@@ -419,3 +419,5 @@ textarea.input{resize:vertical;min-height:84px}
 .crop-tip{margin:0;font-size:14px;color:var(--mute);text-align:center}
 .crop-act{display:flex;align-items:center;justify-content:space-between;width:100%;gap:16px}
 .crop-act .btn{min-width:140px}
+/* "Equipment" is longer than "Setup": a little less space between nav links on narrow desktops, so the search hint still fits (Dec 20) */
+@media(min-width:1024px) and (max-width:1199px){.mainnav{gap:22px}}
