@@ -4,7 +4,9 @@
   const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const money = n => "$" + Math.round(n).toLocaleString("en-US");
   const NOTES_API = "https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-intel";
-  const call = body => fetch(NOTES_API, {method:"POST", headers:{"content-type":"application/json"}, body: JSON.stringify(body)}).then(r => r.json());
+  // Sends the sign-in session when there is one, so notes can be posted as @username, replied to as the owner, or deleted.
+  const tok = () => (window.FYRauth && FYRauth.enabled && FYRauth.session && FYRauth.session()) || "";
+  const call = body => fetch(NOTES_API, {method:"POST", headers: Object.assign({"content-type":"application/json"}, tok() ? {"x-fyr-session": tok()} : {}), body: JSON.stringify(body)}).then(r => r.json());
   const today = (() => { const d = new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); })();
   const fmtDate = iso => new Date(iso + (iso.length === 10 ? "T12:00:00" : "")).toLocaleDateString("en-US", {month:"short", day:"numeric", year:"numeric"});
 
@@ -52,7 +54,28 @@
   $("#nDrink").innerHTML = `<option value="">Any drink</option>` + D.drinks.filter(d => d.id !== "any").map(d => `<option value="${esc(d.id)}">${esc(d.label)}</option>`).join("");
   const drinkLabel = id => (D.drinks.find(d => d.id===id)||{}).label || id || "";
   const ago = iso => { const m = Math.round((Date.now() - new Date(iso))/60000); return m < 60 ? (m<=1?"just now":m+" min ago") : m < 1440 ? Math.round(m/60)+" h ago" : fmtDate(iso.slice(0,10)); };
-  const noteHtml = n => `<li class="note"><p>${esc(n.body)}</p><div class="nmeta"><b>${esc(n.shopName)}</b>${n.drink?` · ${esc(drinkLabel(n.drink))}`:""} · ${esc(n.nickname || "A visitor")} · ${ago(n.at)} <button type="button" class="flag" data-flag="${n.id}">Flag</button></div></li>`;
+  // Who a note or reply is posted as (Marcio, Dec 20, 2026): @username or anonymous. No typed names.
+  let WHO_N = 0;
+  function whoHtml(){
+    const u = window.FYRauth && FYRauth.enabled && FYRauth.user(), k = "w" + (++WHO_N);
+    if (u && u.username) return `<fieldset class="whopick"><legend class="vh">Post as</legend>
+      <label><input type="radio" name="${k}" value="me" checked> Post as @${esc(u.username)}</label>
+      <label><input type="radio" name="${k}" value="anon"> Post anonymously</label></fieldset>`;
+    if (u) return `<p class="whonote">Posting anonymously. <a href="#me">Pick a username</a> to post with your name.</p><input type="hidden" value="anon">`;
+    return `<p class="whonote">Posting anonymously. <a href="#signin" data-signin-notes>Sign in to post with your name</a>.</p><input type="hidden" value="anon">`;
+  }
+  const asOf = box => { const r = box.querySelector("input[type=radio]:checked"); return r ? r.value : "anon"; };
+  const OPEN = new Set();
+  const replyHtml = r => `<li class="reply${r.owner ? " is-owner" : ""}">
+      <div class="rhead">${r.owner ? `<span class="obadge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Owner</span>` : ""}<span class="rwho">${esc(r.who)}</span> · ${ago(r.at)}</div>
+      <p>${esc(r.body)}</p>
+      <div class="nmeta"><button type="button" class="flag" data-flag="${r.id}">Flag</button>${r.mine ? `<button type="button" class="flag" data-del="${r.id}">Delete</button>` : ""}</div></li>`;
+  const noteHtml = n => { const k = (n.replies || []).length, open = OPEN.has(n.id);
+    return `<li class="note" data-note="${n.id}"><p>${esc(n.body)}</p><div class="nmeta"><b>${esc(n.shopName)}</b>${n.drink?` · ${esc(drinkLabel(n.drink))}`:""} · ${esc(n.who || "Anonymous")} · ${ago(n.at)} <button type="button" class="flag" data-flag="${n.id}">Flag</button>${n.mine ? `<button type="button" class="flag" data-del="${n.id}">Delete</button>` : ""}</div>
+      <button type="button" class="rtoggle" data-rt="${n.id}" aria-expanded="${open}">${k ? `${k} ${k === 1 ? "reply" : "replies"}` : "Reply"}</button>
+      <div class="replies"${open ? "" : " hidden"}>${k ? `<ul>${n.replies.map(replyHtml).join("")}</ul>` : ""}
+        <form class="rform" data-rf="${n.id}"><label class="vh" for="rb${n.id}">Your reply</label><textarea id="rb${n.id}" maxlength="400" rows="2" placeholder="Reply to this note" required></textarea>
+          <div class="who">${whoHtml()}</div><button class="btn" type="submit">Post reply</button><p class="formmsg" role="status"></p></form></div></li>`; };
   function renderNotes(){
     $("#noteList").innerHTML = NOTES.length ? `<h3 class="serif">Latest notes</h3><p class="small">From visitors, not checked by us.</p><ul>${NOTES.map(noteHtml).join("")}</ul>` : `<p class="small">No notes yet. Be the first.</p>`;
     decorate();
@@ -61,7 +84,7 @@
     document.querySelectorAll("[data-fn]").forEach(el => {
       const id = el.dataset.fn, c = COUNTS[id] || {note:0,yes:0,no:0}, mine = NOTES.filter(n => n.shop===id).slice(0,2);
       const conf = c.yes ? `<span class="conf">${c.yes} ${c.yes===1?"visitor":"visitors"} confirmed recently</span>` : "";
-      el.innerHTML = (mine.length ? mine.map(n => `<blockquote>"${esc(n.body)}"<cite>${esc(n.nickname||"A visitor")}${n.drink?", "+esc(drinkLabel(n.drink).toLowerCase()):""}</cite></blockquote>`).join("") : "") +
+      el.innerHTML = (mine.length ? mine.map(n => `<blockquote>"${esc(n.body)}"<cite>${esc(n.who||"Anonymous")}${n.drink?", "+esc(drinkLabel(n.drink).toLowerCase()):""}</cite></blockquote>`).join("") : "") +
         (mine.length || c.yes ? `<p class="fromv">From visitors, not checked by us</p>` : "") + `<div class="fnrow">${conf}<a href="#notes" data-addnote="${esc(id)}">${c.note ? `Field notes (${c.note})` : "Add a field note"}</a></div>`;
     });
   }
@@ -72,15 +95,31 @@
     const card = a.closest(".card"), dr = card ? card.dataset.drink : ""; setTimeout(() => { $("#nShop").value = a.dataset.addnote; $("#nDrink").value = dr && dr !== "any" ? dr : ""; $("#nBody").focus(); }, 50);
   });
   $("#noteList").addEventListener("click", e => {
+    const t = e.target.closest("[data-rt]");
+    if (t) { const id = +t.dataset.rt, box = t.nextElementSibling, open = box.hidden; box.hidden = !open; t.setAttribute("aria-expanded", String(open));
+      open ? OPEN.add(id) : OPEN.delete(id); if (open) box.querySelector("textarea").focus(); return; }
+    const d = e.target.closest("[data-del]");
+    if (d) { if (d.dataset.sure !== "1") { d.dataset.sure = "1"; d.textContent = "Tap again to delete"; return; }
+      call({mode:"delete", id:+d.dataset.del}).then(r => { if (r.error) { d.textContent = r.error; return; } load(); }); return; }
     const b = e.target.closest("[data-flag]"); if (!b) return;
     call({mode:"report", id:+b.dataset.flag}).then(() => { b.textContent = "Flagged, thanks"; b.disabled = true; });
   });
+  $("#noteList").addEventListener("submit", e => {
+    const f = e.target.closest("[data-rf]"); if (!f) return; e.preventDefault();
+    const m = f.querySelector(".formmsg"), id = +f.dataset.rf; m.textContent = "Posting...";
+    call({mode:"post", kind:"note", parent:id, shop:"-", shopName:"-", body:f.querySelector("textarea").value, as: asOf(f)})
+      .then(d => { if (d.error) { m.textContent = d.error; return; } const n = NOTES.find(x => x.id === id); if (n) (n.replies ||= []).push(d.note); OPEN.add(id); renderNotes(); })
+      .catch(() => m.textContent = "Couldn't post. Try again.");
+  });
+  document.addEventListener("click", e => { if (e.target.closest("[data-signin-notes]") && window.FYRsigninNext) FYRsigninNext("#notes"); });
+  const drawWho = () => { $("#nWho").innerHTML = whoHtml(); };
+  drawWho(); if (window.FYRauth && FYRauth.onChange) FYRauth.onChange(() => { drawWho(); load(); });
   $("#noteForm").addEventListener("submit", e => {
     e.preventDefault();
     const s = shops.find(x => x.id === $("#nShop").value), msg = $("#nMsg");
     if (!s) { msg.textContent = "Pick a shop."; return; }
     msg.textContent = "Posting...";
-    call({mode:"post", shop:s.id, shopName:s.name, drink:$("#nDrink").value || null, kind:"note", body:$("#nBody").value, nickname:$("#nName").value})
+    call({mode:"post", shop:s.id, shopName:s.name, drink:$("#nDrink").value || null, kind:"note", body:$("#nBody").value, as: asOf($("#nWho"))})
       .then(d => { if (d.error) { msg.textContent = d.error; return; } msg.textContent = "Posted. Thanks for the intel."; $("#nBody").value = ""; NOTES.unshift(d.note); const c = COUNTS[s.id] ||= {note:0,yes:0,no:0}; c.note++; renderNotes(); })
       .catch(() => msg.textContent = "Couldn't post. Try again.");
   });
@@ -121,7 +160,7 @@
     // "Setup" became "Equipment" (Marcio, Dec 20, 2026); old #setup links still open it.
     if (h === "setup") { history.replaceState("", "", location.pathname + location.search + "#equipment"); }
     if (h === "equipment" || h === "setup") { window.FYRshow("setup"); renderSetup(); document.title = "Equipment for home | Find Your Roast"; return; }
-    else if (h === "notes") { window.FYRshow("notes"); }
+    else if (h === "notes") { window.FYRshow("notes"); drawWho(); }
     else if (h === "journal" || h.startsWith("journal/")) { window.FYRshow("journal"); journal(h.split("/")[1]); }
     else if (h === "" ) { /* app.js owns home and results */ }
     if (!h.startsWith("journal/")) document.title = "Find Your Roast: start with the cup";

@@ -22,6 +22,7 @@
   const usual = () => { const u = A.user(); if (u && u.drinks.length && window.FYRhome) window.FYRhome.setDrink(u.drinks[0]); };
   A.onChange(() => { links(); usual(); }); links(); usual();
   let next = null; // where to go after signing in
+  window.FYRsigninNext = h => { next = h; }; // field notes: come back to the note after signing in
 
   /* ---------- Sign in ---------- */
   function signin(){

@@ -68,7 +68,7 @@
     addToList: (listId, shopId) => { const l = need().lists.find(x => x.id === listId); if (l && !l.shops.includes(shopId)) { l.shops.push(shopId); save(); } return ok(!!l); },
     removeFromList: (listId, shopId) => { const l = need().lists.find(x => x.id === listId); if (l) { l.shops = l.shops.filter(x => x !== shopId); save(); } return ok(!!l); },
     // Shop owners. Real backend: verified by a sign-in link to an address on the shop's own website domain,
-    // or a short code posted on the shop's Instagram and checked by us. Local backend: marked verified for testing.
+    // or a short code in the bio of the Instagram listed on the shop's page, checked hourly. Local backend: marked verified for testing.
     claimShop: (shopId, how) => { const u = need(); u.claims[shopId] = {status: "verified", how: how || "test", at: Date.now(), edit: null}; save(); return ok(u.claims[shopId]); },
     igCheck: () => ok({status: "checking"}),
     getClaims: () => ok(Object.entries((me() || {claims: {}}).claims).map(([shop, c]) => ({shop, ...c}))),
@@ -141,6 +141,7 @@
     pending: e.links_pending || null, photos: (e.photos || []).map(p => p.url || p)};
   const api = {
     backend: "supabase", enabled: L.enabled,
+    session: () => token, // field notes (fyr-intel) use it to post as @username, reply as owner, or delete your own
     user: () => st.user ? userOut(st.user) : null,
     getUser: () => Promise.resolve(api.user()),
     onChange: f => { subs.push(f); return () => subs.splice(subs.indexOf(f), 1); },

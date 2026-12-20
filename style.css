@@ -421,3 +421,23 @@ textarea.input{resize:vertical;min-height:84px}
 .crop-act .btn{min-width:140px}
 /* "Equipment" is longer than "Setup": a little less space between nav links on narrow desktops, so the search hint still fits (Dec 20) */
 @media(min-width:1024px) and (max-width:1199px){.mainnav{gap:22px}}
+/* Field notes: who it's from, and replies (Dec 20) */
+.who{display:block}
+.whopick{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15px}
+.whopick label{display:inline-flex;align-items:center;gap:8px;cursor:pointer;min-height:32px}
+.whopick input{accent-color:var(--ink);width:18px;height:18px;margin:0}
+.whonote{margin:0;font-size:14px;color:var(--mute)}
+.whonote a{color:var(--red);text-underline-offset:3px}
+.rtoggle{border:0;background:none;padding:10px 0 2px;font:600 14px "Schibsted Grotesk",sans-serif;color:var(--red);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.replies{margin-top:10px;padding-left:14px;border-left:2px solid var(--line)}
+.replies ul{gap:6px;margin-bottom:12px}
+.reply{padding:8px 0}
+.reply p{margin:4px 0 4px;font-size:16px}
+.rhead{font-size:13px;color:var(--mute);display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.rwho{color:var(--ink);font-weight:600}
+.reply.is-owner{background:var(--paper);box-shadow:inset 3px 0 0 var(--ink);padding:12px 14px 10px 16px;margin-left:-16px;border-radius:0 10px 10px 0}
+.obadge{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.rform{display:grid;gap:10px}
+.rform textarea{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);resize:vertical}
+.rform .btn{justify-self:start}
+.rform .formmsg:empty{display:none}

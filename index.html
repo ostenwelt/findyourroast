@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612201207">
+<link rel="stylesheet" href="style.css?v=202612201211">
 </head>
 <body data-v="home">
 <header class="top" id="top">
@@ -113,9 +113,9 @@
       <label>Shop <select id="nShop" required></select></label>
       <label>Drink <select id="nDrink"></select></label>
       <label class="wide">Your note <textarea id="nBody" maxlength="400" rows="3" placeholder="Natural Ethiopian on V60, bright and clean. Ask for it, it's not on the board." required></textarea></label>
-      <label>Name (optional) <input id="nName" maxlength="30" placeholder="First name or nickname"></label>
+      <div class="who wide" id="nWho"></div>
       <button class="btn" type="submit">Post note</button>
-      <p class="small">Notes are public and come from visitors, not checked by us. Flagged notes are hidden and reviewed.</p>
+      <p class="small">Notes and replies are public and come from visitors, not checked by us. Flagged ones are hidden and reviewed.</p>
       <p class="formmsg" id="nMsg" role="status"></p>
     </form>
     <div id="noteList" class="notes"></div>
@@ -124,11 +124,11 @@
       <ul>
         <li>Write about the coffee and your visit: what you ordered, how it tasted, what to ask for.</li>
         <li>No staff names, no health or safety accusations, no links or contact details.</li>
-        <li>Don't post about a shop you own or work for.</li>
+        <li>Don't post notes about a shop you own or work for. A verified owner can reply to notes about their shop, marked Owner.</li>
         <li>We don't write, edit, pay for or vote on notes. We may remove any note.</li>
       </ul>
       <h3 class="serif">What we keep</h3>
-      <p>Your note, the name you choose to give (optional), and a scrambled code made from your network address. The code is used only to limit posting and to count one flag per person per note, and it is deleted after 30 days. Notes stay up until they are removed.</p>
+      <p>Your note or reply, your @username or "Anonymous" as you choose, and a scrambled code made from your network address. The code is used only to limit posting and to count one flag per person per note, and it is deleted after 30 days. If you're signed in we keep a private link to your account, so you can delete what you posted and it goes when your account does. Notes stay up until they are removed.</p>
       <h3 class="serif">Ask us to remove a note</h3>
       <form class="noteform removal" id="removeForm">
         <label class="wide">Which note, and why <textarea id="rWhat" maxlength="600" rows="2" required placeholder="The note about ... at ... It names a staff member."></textarea></label>
@@ -166,17 +166,17 @@
   </div>
 </div>
 
-<script src="metros.js?v=202612201207"></script>
-<script src="data.js?v=202612201207"></script>
-<script src="sponsors.js?v=202612201207"></script>
-<script src="menus.js?v=202612201207"></script>
-<script src="socials.js?v=202612201207"></script>
-<script src="fyr-auth.js?v=202612201207"></script>
-<script src="app.js?v=202612201207"></script>
-<script src="extras.js?v=202612201207"></script>
-<script src="beans.js?v=202612201207"></script>
-<script src="map.js?v=202612201207"></script>
-<script src="crop.js?v=202612201207"></script>
-<script src="accounts.js?v=202612201207"></script>
+<script src="metros.js?v=202612201211"></script>
+<script src="data.js?v=202612201211"></script>
+<script src="sponsors.js?v=202612201211"></script>
+<script src="menus.js?v=202612201211"></script>
+<script src="socials.js?v=202612201211"></script>
+<script src="fyr-auth.js?v=202612201211"></script>
+<script src="app.js?v=202612201211"></script>
+<script src="extras.js?v=202612201211"></script>
+<script src="beans.js?v=202612201211"></script>
+<script src="map.js?v=202612201211"></script>
+<script src="crop.js?v=202612201211"></script>
+<script src="accounts.js?v=202612201211"></script>
 </body>
 </html>
