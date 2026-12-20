@@ -967,103 +967,10 @@ window.FYR = {
   "reviews": null,
   "roastsOwn": true
  },
- {
-  "id": "r38",
-  "name": "Land of a Thousand Hills (Old Fourth Ward)",
-  "neighborhood": "Old Fourth Ward",
-  "city": "Atlanta",
-  "website": "https://www.landofathousandhills.com",
-  "menu_url": "https://www.landofathousandhills.com/pages/locations-old-fourth-ward-atlanta-georgia",
-  "drinks": [],
-  "visited": {},
-  "brew_methods": [],
-  "roast": null,
-  "roaster": "own roastery",
-  "checkedLabel": "Dec 16, 2026",
-  "lat": 33.7711,
-  "lng": -84.36997,
-  "place": "places/ChIJKXk1j4YF9YgRO0TxGpdcRuY",
-  "rating": null,
-  "reviews": null,
-  "roastsOwn": true
- },
- {
-  "id": "r39",
-  "name": "Land of a Thousand Hills (Midtown)",
-  "neighborhood": "Midtown",
-  "city": "Atlanta",
-  "website": "https://www.landofathousandhills.com",
-  "menu_url": "https://www.landofathousandhills.com/pages/location-atlanta-midtown",
-  "drinks": [
-   "pour-over",
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip"
-  ],
-  "visited": {},
-  "brew_methods": [],
-  "roast": null,
-  "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "lat": 33.7741,
-  "lng": -84.38466,
-  "place": "places/ChIJZ5k4OW8E9YgROS1uk1fIHfE",
-  "rating": null,
-  "reviews": null,
-  "roastsOwn": true
- },
- {
-  "id": "r40",
-  "name": "Land of a Thousand Hills (Spring St)",
-  "neighborhood": "Midtown",
-  "city": "Atlanta",
-  "website": "https://springst-landofathousandhills.com",
-  "menu_url": "https://order.toasttab.com/online/lthcoffeespringstreet",
-  "drinks": [
-   "pour-over",
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "drip",
-   "decaf"
-  ],
-  "visited": {},
-  "brew_methods": [],
-  "roast": null,
-  "roaster": "own roastery",
-  "checkedLabel": "Dec 16, 2026",
-  "lat": null,
-  "lng": null,
-  "place": "places/ChIJ4aUwh0QF9YgR8uynEos2m9k",
-  "rating": null,
-  "reviews": null,
-  "roastsOwn": true
- },
- {
-  "id": "r41",
-  "name": "Land of a Thousand Hills (191 Peachtree)",
-  "neighborhood": "Downtown",
-  "city": "Atlanta",
-  "website": "https://www.landofathousandhills.com",
-  "menu_url": "https://www.landofathousandhills.com/pages/location-191-peachtree",
-  "drinks": [],
-  "visited": {},
-  "brew_methods": [],
-  "roast": null,
-  "roaster": "own roastery",
-  "checkedLabel": "Dec 16, 2026",
-  "lat": 33.75949,
-  "lng": -84.38752,
-  "place": "places/ChIJb8zwAAAF9YgRMb2FRAUmufo",
-  "rating": null,
-  "reviews": null,
-  "roastsOwn": true
- },
+ 
+ 
+ 
+ 
  {
   "id": "r42",
   "name": "Ash Coffee",
@@ -1295,62 +1202,8 @@ window.FYR = {
   "reviews": null,
   "roastsOwn": false
  },
- {
-  "id": "r51",
-  "name": "Land of a Thousand Hills Coffee Roswell",
-  "neighborhood": "Historic Roswell",
-  "city": "Roswell",
-  "website": "https://www.toasttab.com/lthcoffeeroswell",
-  "menu_url": "https://order.toasttab.com/online/lthcoffeeroswell",
-  "drinks": [
-   "drip",
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "decaf"
-  ],
-  "visited": {},
-  "brew_methods": [],
-  "roast": null,
-  "roaster": "Land of a Thousand Hills Coffee",
-  "checkedLabel": "Dec 16, 2026",
-  "lat": 34.00946,
-  "lng": -84.36104,
-  "place": "places/ChIJM-FdL9QN9YgRTu5fvjDMj04",
-  "rating": null,
-  "reviews": null,
-  "roastsOwn": true
- },
- {
-  "id": "r52",
-  "name": "Land of a Thousand Hills Coffee Duluth",
-  "neighborhood": "Downtown Duluth",
-  "city": "Duluth",
-  "website": "https://order.toasttab.com/online/land-of-a-thousand-hills-coffee-duluth",
-  "menu_url": "https://order.toasttab.com/online/land-of-a-thousand-hills-coffee-duluth",
-  "drinks": [
-   "drip",
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "cold-brew",
-   "decaf"
-  ],
-  "visited": {},
-  "brew_methods": [],
-  "roast": null,
-  "roaster": "Land of a Thousand Hills Coffee",
-  "checkedLabel": "Dec 16, 2026",
-  "lat": 34.00189,
-  "lng": -84.14604,
-  "place": "places/ChIJt5QVXM6j9YgRVn73gMkySMo",
-  "rating": null,
-  "reviews": null,
-  "roastsOwn": true
- },
+ 
+ 
  {
   "id": "r53",
   "name": "Warm Waves Coffee Alpharetta",
@@ -6881,61 +6734,8 @@ window.FYR = {
   "reviews": null,
   "roastsOwn": false
  },
- {
-  "id": "r285",
-  "name": "Kaldi's Coffee at Clough",
-  "neighborhood": "Georgia Tech",
-  "city": "Atlanta",
-  "website": "https://kaldiscoffee.com/pages/kaldis-at-clough",
-  "menu_url": "https://dining.gatech.edu/menu/kaldis-menu-page",
-  "drinks": [
-   "espresso",
-   "cappuccino",
-   "latte",
-   "drip",
-   "cold-brew"
-  ],
-  "visited": {},
-  "brew_methods": [],
-  "roast": null,
-  "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "lat": 33.77586,
-  "lng": -84.39352,
-  "place": "places/ChIJ86xzAygF9YgR33yPVHtXTLo",
-  "rating": null,
-  "reviews": null,
-  "roastsOwn": true
- },
- {
-  "id": "r286",
-  "name": "For Five Coffee Atlanta",
-  "neighborhood": "Midtown",
-  "city": "Atlanta",
-  "website": "https://www.forfivecoffee.com/location/for-five-coffee-atlanta/",
-  "menu_url": "https://www.forfivecoffee.com/menus/",
-  "drinks": [
-   "pour-over",
-   "espresso",
-   "cortado",
-   "cappuccino",
-   "latte",
-   "flat-white",
-   "cold-brew",
-   "drip"
-  ],
-  "visited": {},
-  "brew_methods": [],
-  "roast": null,
-  "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "lat": 33.7849,
-  "lng": -84.38775,
-  "place": null,
-  "rating": null,
-  "reviews": null,
-  "roastsOwn": true
- },
+ 
+ 
  {
   "id": "r287",
   "name": "ChocoLate Coffee (Shallowford)",
@@ -7349,48 +7149,8 @@ window.FYR = {
   "reviews": null,
   "roastsOwn": true
  },
- {
-  "id": "r304",
-  "name": "Kaldi's Coffee at the Depot",
-  "neighborhood": "Emory University",
-  "city": "Atlanta",
-  "website": "https://kaldiscoffee.com/pages/the-depot",
-  "menu_url": "https://kaldiscoffee.com/pages/the-depot",
-  "drinks": [],
-  "visited": {},
-  "brew_methods": [],
-  "roast": null,
-  "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "lat": 33.79523,
-  "lng": -84.3238,
-  "place": "places/ChIJaUGLWfcG9YgRBXiBOZ5w_-I",
-  "rating": null,
-  "reviews": null,
-  "roastsOwn": true
- },
- {
-  "id": "r305",
-  "name": "Summit Coffee Emory Village",
-  "neighborhood": "Emory Village",
-  "city": "Atlanta",
-  "website": "https://www.summitcoffee.com/emoryvillage",
-  "menu_url": "https://www.summitcoffee.com/menu",
-  "drinks": [
-   "latte"
-  ],
-  "visited": {},
-  "brew_methods": [],
-  "roast": null,
-  "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "lat": 33.78796,
-  "lng": -84.32659,
-  "place": "places/ChIJd0QPzGwH9YgRAy1qDIjs2tg",
-  "rating": null,
-  "reviews": null,
-  "roastsOwn": true
- },
+ 
+ 
  {
   "id": "r306",
   "name": "Prevail Union (The Local 202)",
@@ -7472,52 +7232,8 @@ window.FYR = {
   "reviews": null,
   "roastsOwn": true
  },
- {
-  "id": "r309",
-  "name": "Summit Coffee Sandy Springs",
-  "neighborhood": null,
-  "city": "Sandy Springs",
-  "website": "https://www.summitcoffee.com/sandysprings",
-  "menu_url": "https://www.summitcoffee.com/menu",
-  "drinks": [
-   "latte",
-   "drip"
-  ],
-  "visited": {},
-  "brew_methods": [],
-  "roast": null,
-  "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "lat": 33.92151,
-  "lng": -84.3809,
-  "place": "places/ChIJjRhczuMP9YgRv_2cEXLEAPA",
-  "rating": null,
-  "reviews": null,
-  "roastsOwn": true
- },
- {
-  "id": "r310",
-  "name": "Summit Coffee Dunwoody",
-  "neighborhood": null,
-  "city": "Dunwoody",
-  "website": "https://www.summitcoffee.com/dunwoody",
-  "menu_url": "https://www.summitcoffee.com/menu",
-  "drinks": [
-   "latte",
-   "drip"
-  ],
-  "visited": {},
-  "brew_methods": [],
-  "roast": null,
-  "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "lat": 33.94817,
-  "lng": -84.33574,
-  "place": "places/ChIJ52QN5kQL9YgRFFRhpkGbVmw",
-  "rating": null,
-  "reviews": null,
-  "roastsOwn": true
- },
+ 
+ 
  {
   "id": "r311",
   "name": "Cips Coffee Roasters",
@@ -7607,46 +7323,8 @@ window.FYR = {
   "reviews": null,
   "roastsOwn": false
  },
- {
-  "id": "r315",
-  "name": "Summit Coffee Roswell",
-  "neighborhood": null,
-  "city": "Roswell",
-  "website": "https://www.summitcoffee.com/roswell",
-  "menu_url": "https://www.summitcoffee.com/menu",
-  "drinks": [],
-  "visited": {},
-  "brew_methods": [],
-  "roast": null,
-  "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "lat": 34.014,
-  "lng": -84.36281,
-  "place": "places/ChIJ7TNDXecN9YgRuc0tikYa__Q",
-  "rating": null,
-  "reviews": null,
-  "roastsOwn": true
- },
- {
-  "id": "r316",
-  "name": "Summit Coffee Medley",
-  "neighborhood": "Medley",
-  "city": "Johns Creek",
-  "website": "https://www.summitcoffee.com/medley",
-  "menu_url": "https://www.summitcoffee.com/menu",
-  "drinks": [],
-  "visited": {},
-  "brew_methods": [],
-  "roast": null,
-  "roaster": "own roastery",
-  "checkedLabel": "Dec 15, 2026",
-  "lat": null,
-  "lng": null,
-  "place": "places/ChIJg1Wi5HiZ9YgR1PpiFoiawyo",
-  "rating": null,
-  "reviews": null,
-  "roastsOwn": true
- },
+ 
+ 
  {
   "id": "r317",
   "name": "Blue Mountain Coffee Roasters",
