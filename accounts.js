@@ -167,11 +167,10 @@
   function claim(m){
     const local = A.backend === "local";
     m.innerHTML = `<h2 class="acth">Claim your shop</h2>
-      <p class="lede">Find your shop, then confirm it's yours. If you signed in with an email on your shop's own website, you're verified right away. If not, give us your shop's Instagram and we'll check it with you.</p>
+      <p class="lede">Find your shop, then confirm it's yours. If you signed in with an email on your shop's own website, you're verified right away. If not, we'll give you a short code to add to your shop's Instagram bio.</p>
       <form id="clForm" class="stack" autocomplete="off">
         <label class="lbl">Your shop<input class="input" id="clQ" list="clShops" placeholder="Start typing your shop's name" required></label>
         <datalist id="clShops">${D.shops.slice().sort((a, b) => a.name.localeCompare(b.name)).map(s => `<option value="${esc(s.name)}${s.city ? " (" + esc(s.city) + ")" : ""}"></option>`).join("")}</datalist>
-        <label class="lbl">Your shop's Instagram (if your email isn't on the shop's website)<input class="input" id="clIg" maxlength="40" placeholder="@yourshop" autocomplete="off"></label>
         <p class="formmsg" id="clMsg" role="status"></p>
         <button class="btn wide" type="submit">Claim this shop</button>
         <p class="consent">By continuing you agree to the <a href="terms/" target="_blank" rel="noopener">Terms</a> and <a href="privacy/" target="_blank" rel="noopener">Privacy Policy</a>.</p>
@@ -180,15 +179,33 @@
     $("#clForm").addEventListener("submit", e => { e.preventDefault(); const v = $("#clQ").value.trim().toLowerCase();
       const s = D.shops.find(x => (x.name + (x.city ? " (" + x.city + ")" : "")).toLowerCase() === v) || D.shops.find(x => x.name.toLowerCase() === v);
       if (!s) { msg($("#clMsg"), "Pick your shop from the list."); return; }
-      A.claimShop(s.id, {instagram: $("#clIg").value.trim()}).then(r => { ownerShop = s.id; lastCode = r && r.code; owner(); }).catch(err => msg($("#clMsg"), err.message)); });
+      A.claimShop(s.id).then(() => { ownerShop = s.id; owner(); }).catch(err => msg($("#clMsg"), err.message)); });
   }
-  let lastCode = null;
   function pending(m, s, c){
-    const code = lastCode || (c && c.code);
-    m.innerHTML = `<h2 class="acth">${esc(s ? s.name : "Your shop")}</h2>
-      <p class="lede">Thanks. We're checking that this shop is yours.</p>
-      ${code ? `<p class="plain">From your shop's Instagram, send this code in a message to <b>@findyourroast</b>:</p><p class="claimcode">${esc(code)}</p>` : `<p class="plain">We'll look at your shop's website and Instagram and get back to you by email.</p>`}
-      <p class="meta">Once you're verified, this page turns into your listing editor.</p>`;
+    const name = esc(s ? s.name : "Your shop");
+    if (c && c.status === "expired") {
+      m.innerHTML = `<h2 class="acth">${name}</h2><p class="lede">Your code expired after 48 hours. Claim the shop again for a new one.</p>
+        <button class="btn wide" type="button" id="reClaim">Get a new code</button><p class="formmsg" id="igMsg" role="status"></p>`;
+      $("#reClaim").addEventListener("click", () => A.claimShop(s.id).then(() => owner()).catch(err => msg($("#igMsg"), err.message)));
+      return;
+    }
+    if (!c || !c.code) {
+      m.innerHTML = `<h2 class="acth">${name}</h2><p class="lede">Thanks. We're checking that this shop is yours.</p>
+        <p class="plain">Your shop's page doesn't list an Instagram, so a person on our team will check and email you.</p>
+        <p class="meta">Once you're verified, this page turns into your listing editor.</p>`;
+      return;
+    }
+    const h = esc(c.handle), until = c.expires ? new Date(c.expires).toLocaleString([], {weekday: "short", hour: "numeric", minute: "2-digit"}) : "";
+    const status = c.result === "not_found" && c.checked && (!c.requested || c.checked >= c.requested)
+      ? `We couldn't see it yet. Check the bio is public and try again in a minute.`
+      : c.requested ? `Thanks. We check bios every hour, so this page turns into your listing editor within the hour. Keep the code in the bio until then.` : "";
+    m.innerHTML = `<h2 class="acth">${name}</h2>
+      <p class="lede">Add this code anywhere in <a href="https://www.instagram.com/${h}/" target="_blank" rel="noopener">@${h}</a>'s Instagram bio, then tap "I added it". You can remove it once you're verified.</p>
+      <p class="claimcode">${esc(c.code)}</p>
+      <button class="btn wide" type="button" id="igDone">I added it</button>
+      <p class="formmsg" id="igMsg" role="status">${status}</p>
+      <p class="meta">The code works until ${esc(until)}. Once you're verified, this page turns into your listing editor.</p>`;
+    $("#igDone").addEventListener("click", () => A.igCheck(s.id).then(() => owner()).catch(err => msg($("#igMsg"), err.message)));
   }
   function edit(m, s, c){
     const soc = (window.FYRsocial || {})[s.id] || {};

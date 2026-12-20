@@ -70,6 +70,7 @@
     // Shop owners. Real backend: verified by a sign-in link to an address on the shop's own website domain,
     // or a short code posted on the shop's Instagram and checked by us. Local backend: marked verified for testing.
     claimShop: (shopId, how) => { const u = need(); u.claims[shopId] = {status: "verified", how: how || "test", at: Date.now(), edit: null}; save(); return ok(u.claims[shopId]); },
+    igCheck: () => ok({status: "checking"}),
     getClaims: () => ok(Object.entries((me() || {claims: {}}).claims).map(([shop, c]) => ({shop, ...c}))),
     saveOwnerEdit: (shopId, edit) => { const c = need().claims[shopId]; if (!c || c.status !== "verified") return fail("Verify this shop first."); c.edit = {...edit, at: Date.now()}; save(); return ok(true); },
     ownerEdit: shopId => { for (const u of Object.values(db.users)) { const c = u.claims[shopId]; if (c && c.status === "verified" && c.edit) return c.edit; } return null; },
@@ -166,8 +167,10 @@
     deleteList: async id => { await call("list_del", {id}); st.lists = st.lists.filter(x => x.id !== id); fire(); return true; },
     addToList: async (id, shopId) => { await call("list_item", {id, shop: key(shopId), on: true}); const l = st.lists.find(x => x.id === id); if (l && !l.shops.includes(shopId)) l.shops.push(shopId); fire(); return true; },
     removeFromList: async (id, shopId) => { await call("list_item", {id, shop: key(shopId), on: false}); const l = st.lists.find(x => x.id === id); if (l) l.shops = l.shops.filter(x => x !== shopId); fire(); return true; },
-    claimShop: async (id, how) => { need(); const s = D().shops.find(x => x.id === id) || {}; const j = await call("claim", {shop: key(id), shopName: s.name, instagram: how && how.instagram}); await refresh(); return j; },
-    getClaims: () => Promise.resolve(st.claims.map(c => ({shop: unkey(c.shop_id), status: c.status, how: c.method, code: c.code || null, edit: editOut(st.edits[unkey(c.shop_id)])}))),
+    claimShop: async (id) => { need(); const s = D().shops.find(x => x.id === id) || {}; const j = await call("claim", {shop: key(id), shopName: s.name}); await refresh(); return j; },
+    igCheck: async (id) => { need(); const j = await call("ig_check", {shop: key(id)}); await refresh(); return j; },
+    getClaims: () => Promise.resolve(st.claims.map(c => ({shop: unkey(c.shop_id), status: c.status, how: c.method, code: c.code || null, handle: c.ig_handle || null,
+      expires: c.code_expires_at || null, requested: c.check_requested_at || null, checked: c.checked_at || null, result: c.check_result || null, edit: editOut(st.edits[unkey(c.shop_id)])}))),
     saveOwnerEdit: async (id, e) => {
       need(); const shop = key(id), cur = st.edits[id] || {photos: []};
       const s = D().shops.find(x => x.id === id) || {}, o = s._o || s, soc = (window.FYRsocial || {})[id] || {};
