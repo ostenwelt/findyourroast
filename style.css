@@ -397,3 +397,4 @@ textarea.input{resize:vertical;min-height:84px}
 .card.spon .num.nb{display:none}
 .shsp{padding:12px var(--g) 0}
 .fpin.spon span{background:#B58E62}
+.delacct{margin-top:28px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}

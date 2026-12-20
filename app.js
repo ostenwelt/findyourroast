@@ -342,7 +342,8 @@
   const MD = window.FYRmenuDates || {};
   const menuOld = s => { const d = MD[s.id]; if (!d) return false; const [y, m] = d.iso.split("-").map(Number), t = new Date(); return (t.getFullYear() - y) * 12 + (t.getMonth() + 1 - m) > 6; };
   const menuLink = s => `<a href="${esc(s.menu_url||s.website)}" target="_blank" rel="noopener">their own menu</a>`;
-  const srcLine = (s, sel) => !s.drinks.length ? `<a href="${esc(gmaps(s))}" target="_blank" rel="noopener">Check their menu on Google Maps</a>`
+  const ownerSrc = s => `Source: the shop's owner${s.owner.updated ? ", updated " + esc(s.owner.updated) : ""}`;
+  const srcLine = (s, sel) => s.owner && s.drinks.length ? ownerSrc(s) : !s.drinks.length ? `<a href="${esc(gmaps(s))}" target="_blank" rel="noopener">Check their menu on Google Maps</a>`
     : menuOld(s) ? `Source: ${menuLink(s)}, from ${esc(MD[s.id].label)}`
     : `Source: ${menuLink(s)}${MD[s.id] ? "" : " (undated)"} · checked ${esc(s.checkedLabel)}`;
   const SOC = window.FYRsocial || {};
@@ -354,7 +355,7 @@
     if (o.tiktok) L.push([`https://www.tiktok.com/@${o.tiktok}`, "TikTok"]);
     return L.length ? `<p class="links">${L.map(([u, l]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${l}</a>`).join("")}</p>` : "";
   };
-  const srcFull = s => !s.drinks.length ? srcLine(s) : `Source: ${menuLink(s)}<br>Menu published: ${MD[s.id] ? esc(MD[s.id].label) : "no date on their menu, so we can't tell how current it is"}<br>We checked: ${esc(s.checkedLabel)}`;
+  const srcFull = s => s.owner && s.drinks.length ? ownerSrc(s) : !s.drinks.length ? srcLine(s) : `Source: ${menuLink(s)}<br>Menu published: ${MD[s.id] ? esc(MD[s.id].label) : "no date on their menu, so we can't tell how current it is"}<br>We checked: ${esc(s.checkedLabel)}`;
   let ROWS = [];
   const SPV = (() => { try { if (/[?&]preview=sponsored\b/.test(location.search)) sessionStorage.fyrSpv = "1"; return !!sessionStorage.fyrSpv; } catch (e) { return /[?&]preview=sponsored\b/.test(location.search); } })();
   const selOf = o => o.mode === "any" ? (o.ask && state.drink !== "any" ? state.drink : null) : o.mode;
@@ -446,12 +447,13 @@
   function openShop(k){
     const R = ROWS[k]; if (!R) return; const {s, o} = R, sel = selOf(o), d = distOf(s, o);
     const g = G[s.place] || {}, n = g.photoName, by = g.photoBy ? "Photo: " + g.photoBy + " on Google" : "Photo on Google", ok = n && PH[n];
+    const oph = s.owner && s.owner.photos && s.owner.photos[0];
     const items = s.drinks.slice().sort((a, b) => (b === sel) - (a === sel)).map(x => `<span class="nw">${x === sel ? `<b>${esc(lab(x))}</b>` : esc(lab(x))}</span>`).join(" · ");
-    const poured = !s.roastsOwn && (window.FYRpoured || {})[s.id];
+    const poured = !s.roastsOwn && ((s.owner && s.roaster) || (window.FYRpoured || {})[s.id]);
     const A = window.FYRauth, saved = A && A.enabled && A.isSaved(s.id);
     const ownerNote = A && A.enabled && A.ownerNote ? A.ownerNote(s.id) : "";
     const dir = s.lat ? `https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}` : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.name + " " + (s.city || ""))}`;
-    openSheet(`<div class="shph"${n ? ` data-photo="${esc(n)}" data-by="${esc(by)}"` : ""} style="background-image:url('${ok ? esc(PH[n]) : photo(s, sel || "_", k)}')"><span class="stock">${ok ? esc(by) : "Stock photo"}</span></div>
+    openSheet(`${oph ? `<div class="shph" style="background-image:url('${esc(oph)}')"><span class="stock">Photo from the owner</span></div>` : `<div class="shph"${n ? ` data-photo="${esc(n)}" data-by="${esc(by)}"` : ""} style="background-image:url('${ok ? esc(PH[n]) : photo(s, sel || "_", k)}')"><span class="stock">${ok ? esc(by) : "Stock photo"}</span></div>`}
       <div class="shbody">
         ${o.spon ? `<div class="spb shsp">Sponsored</div>` : ""}<div class="shhead"><h3 id="sheetTitle">${esc(s.name)}</h3>${A && A.enabled ? `<button type="button" class="heart${saved ? " on" : ""}" data-save aria-pressed="${saved}" aria-label="${saved ? "Saved" : "Save"}">${HEART(saved)}</button>` : ""}</div>
         <div class="meta">${esc(place(s))}${d.t && !d.long && !d.t.startsWith("In ") ? " · " + esc(d.t) : ""}</div>
