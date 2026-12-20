@@ -156,7 +156,8 @@
   function owner(){
     const u = A.user(), m = $("#ownerMain");
     if (!u) { next = "#owner"; location.hash = "#signin"; return; }
-    A.getClaims().then(claims => {
+    A.getClaims().then(all => {
+      const claims = all.filter(x => shop(x.shop)); // a shop no longer on the site can't be edited here
       const c = claims.find(x => x.shop === ownerShop) || claims[0];
       if (!c) return claim(m);
       ownerShop = c.shop;
