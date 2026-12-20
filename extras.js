@@ -68,24 +68,31 @@
   const OPEN = new Set();
   const replyHtml = r => `<li class="reply${r.owner ? " is-owner" : ""}">
       <div class="rhead">${r.owner ? `<span class="obadge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Owner</span>` : ""}<span class="rwho">${esc(r.who)}</span> · ${ago(r.at)}</div>
-      <p class="clamp">${esc(r.body)}</p><button type="button" class="more" hidden>See more</button>
+      ${longText(r.body, 160)}
       <div class="nmeta"><button type="button" class="flag" data-flag="${r.id}">Flag</button>${r.mine ? `<button type="button" class="flag" data-del="${r.id}">Delete</button>` : ""}</div></li>`;
   const noteHtml = n => { const k = (n.replies || []).length, open = OPEN.has(n.id);
     const ph = (n.photos || []).length ? `<div class="nph">${n.photos.map((u, i) => `<button type="button" data-full="${esc(u)}" data-by="${esc(n.who && n.who !== "Anonymous" ? "Photo by " + n.who : "Photo by a visitor")}" aria-label="Open photo ${i + 1}"><img src="${esc(u)}" alt="" loading="lazy"></button>`).join("")}</div>` : "";
-    return `<li class="note" data-note="${n.id}"><p class="clamp">${esc(n.body)}</p><button type="button" class="more" hidden>See more</button>${ph}<div class="nmeta"><b>${esc(n.shopName)}</b>${n.drink?` · ${esc(drinkLabel(n.drink))}`:""} · ${esc(n.who || "Anonymous")} · ${ago(n.at)} <button type="button" class="flag" data-flag="${n.id}">Flag</button>${n.mine ? `<button type="button" class="flag" data-del="${n.id}">Delete</button>` : ""}</div>
+    return `<li class="note" data-note="${n.id}">${longText(n.body, 200)}${ph}<div class="nmeta"><b>${esc(n.shopName)}</b>${n.drink?` · ${esc(drinkLabel(n.drink))}`:""} · ${esc(n.who || "Anonymous")} · ${ago(n.at)} <button type="button" class="flag" data-flag="${n.id}">Flag</button>${n.mine ? `<button type="button" class="flag" data-del="${n.id}">Delete</button>` : ""}</div>
       <button type="button" class="rtoggle" data-rt="${n.id}" aria-expanded="${open}">${k ? `${k} ${k === 1 ? "reply" : "replies"}` : "Reply"}</button>
       <div class="replies"${open ? "" : " hidden"}>${k ? `<ul>${n.replies.map(replyHtml).join("")}</ul>` : ""}
         <form class="rform" data-rf="${n.id}"><label class="vh" for="rb${n.id}">Your reply</label><textarea id="rb${n.id}" maxlength="1000" data-max="1000" rows="2" placeholder="Reply to this note" required></textarea><span class="ncount" aria-live="polite"></span>
           <div class="who">${whoHtml()}</div><button class="btn" type="submit">Post reply</button><p class="formmsg" role="status"></p></form></div></li>`; };
   function renderNotes(){
     $("#noteList").innerHTML = NOTES.length ? `<h3 class="serif">Latest notes</h3><p class="small">From visitors, not checked by us.</p><ul>${NOTES.map(noteHtml).join("")}</ul>` : `<p class="small">No notes yet. Be the first.</p>`;
-    decorate(); clampAll($("#noteList"));
+    decorate();
   }
-  // Facebook-style long notes: about 4 lines, then "See more" opens it in place.
-  function clampAll(root){
-    root.querySelectorAll(".clamp").forEach(p => { const b = p.nextElementSibling; if (b && b.classList.contains("more")) b.hidden = p.scrollHeight <= p.clientHeight + 2; });
+  // Facebook-style long text: the first few lines (up to n characters, at most 3 line breaks), then "... See more"
+  // opens the rest in place. Line breaks are kept.
+  function cut(t, n){
+    t = String(t || ""); let s = t.split("\n").slice(0, 4).join("\n").replace(/\n{2,}/g, "\n\n");
+    if (s.length > n) s = s.slice(0, n).replace(/\s+\S*$/, "");
+    s = s.replace(/\s+$/, ""); return s.length < t.trim().length ? s : null;
   }
-  document.addEventListener("click", e => { const b = e.target.closest(".more"); if (!b) return; const p = b.previousElementSibling; p.classList.remove("clamp"); b.hidden = true; });
+  function longText(t, n){
+    const s = cut(t, n);
+    return s ? `<p class="ltext"><span class="lshort">${esc(s)}... <button type="button" class="more">See more</button></span><span class="lfull" hidden>${esc(t)}</span></p>` : `<p class="ltext">${esc(t)}</p>`;
+  }
+  document.addEventListener("click", e => { const b = e.target.closest(".more"); if (!b) return; const p = b.closest(".ltext"); p.querySelector(".lfull").hidden = false; p.querySelector(".lshort").remove(); });
   // Full-size photo, tap anywhere or Escape to close.
   document.addEventListener("click", e => {
     const t = e.target.closest("[data-full]"); if (!t) return;
@@ -109,7 +116,7 @@
       const pics = all.flatMap(n => (n.photos || []).map(u => ({u, by: n.who && n.who !== "Anonymous" ? "Photo by " + n.who : "Photo by a visitor"}))).slice(0, 8);
       const strip = pics.length ? `<div class="vstrip"><span class="vlab">From visitors</span><div class="vrow">${pics.map(p => `<button type="button" data-full="${esc(p.u)}" data-by="${esc(p.by)}" aria-label="${esc(p.by)}"><img src="${esc(p.u)}" alt="" loading="lazy"></button>`).join("")}</div></div>` : "";
       const conf = c.yes ? `<span class="conf">${c.yes} ${c.yes===1?"visitor":"visitors"} confirmed recently</span>` : "";
-      el.innerHTML = strip + (mine.length ? mine.map(n => `<blockquote><span class="bq">"${esc(n.body)}"</span><cite>${esc(n.who||"Anonymous")}${n.drink?", "+esc(drinkLabel(n.drink).toLowerCase()):""}</cite></blockquote>`).join("") : "") +
+      el.innerHTML = strip + (mine.length ? mine.map(n => `<blockquote><span class="bq">"${esc(cut(n.body, 140) ? cut(n.body, 140) + "..." : n.body)}"</span><cite>${esc(n.who||"Anonymous")}${n.drink?", "+esc(drinkLabel(n.drink).toLowerCase()):""}</cite></blockquote>`).join("") : "") +
         (mine.length || c.yes ? `<p class="fromv">From visitors, not checked by us</p>` : "") + `<div class="fnrow">${conf}<a href="#notes" data-addnote="${esc(id)}">${c.note ? `Field notes (${c.note})` : "Add a field note"}</a></div>`;
     });
   }
@@ -138,7 +145,8 @@
   });
   document.addEventListener("click", e => { if (e.target.closest("[data-signin-notes]") && window.FYRsigninNext) FYRsigninNext("#notes"); });
   // Long notes: the box grows with the text instead of scrolling inside three lines.
-  const grow = t => { t.style.height = "auto"; t.style.height = (t.scrollHeight + 2) + "px"; };
+  // Grows up to about 60% of the screen, then scrolls inside, so Post stays close.
+  const grow = t => { t.style.height = "auto"; const max = Math.round(innerHeight * 0.6), h = t.scrollHeight + 2; t.style.height = Math.min(h, max) + "px"; t.style.overflowY = h > max ? "auto" : "hidden"; };
   document.addEventListener("input", e => { const t = e.target; if (t.matches && t.matches("#nBody, .rform textarea")) grow(t); });
   const drawWho = () => { $("#nWho").innerHTML = whoHtml(); };
   drawWho(); if (window.FYRauth && FYRauth.onChange) FYRauth.onChange(() => { drawWho(); load(); });
