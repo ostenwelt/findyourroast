@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Review a post · Find Your Roast</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=202612211303">
+<style>
+.rv h1{margin:.2em 0 .4em}.rv-why{color:var(--mute);margin:0 0 18px}
+.rv-imgs{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 0 14px}
+.rv-imgs img{flex:0 0 min(86%,340px);width:min(86%,340px);height:auto;border-radius:6px;scroll-snap-align:start;background:var(--soft)}
+.rv-cap{margin:0 0 6px}.rv-meta{color:var(--mute);font-size:15px;margin:0 0 24px}
+.wl-kick{font:500 13px "Schibsted Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:8px 0 6px}
+.rv-msg{border-top:1px solid var(--line);padding-top:18px}
+</style>
+</head>
+<body>
+<header class="top"><a class="logo" href="../" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a></header>
+<main class="wrap page narrow rv" id="rv"><p class="rv-msg">Loading…</p></main>
+<script>
+(function () {
+  var API = "https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-intel";
+  var t = new URLSearchParams(location.search).get("t") || "";
+  history.replaceState(null, "", location.pathname); // keep the single-use link out of history and screenshots
+  var root = document.getElementById("rv");
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function msg(h, p) { root.innerHTML = "<h1>" + esc(h) + "</h1>" + (p ? '<p class="rv-msg">' + esc(p) + "</p>" : ""); }
+  function call(mode) {
+    return fetch(API, { method: "POST", headers: { "content-type": "application/json", "x-fyr-client": "review-page" }, body: JSON.stringify({ mode: mode, t: t }) })
+      .then(function (r) { return r.json(); });
+  }
+  if (!/^[a-f0-9]{64}$/.test(t)) return msg("This link isn't valid.", "Open the link from the review email again.");
+  call("review_peek").then(function (d) {
+    if (d.error) return msg("Nothing to do here.", d.error);
+    var keep = d.action === "keep", p = d.post || {};
+    var imgs = (p.media || []).map(function (m) { return '<img src="' + esc(m.url) + '" alt="" width="' + esc(m.w) + '" height="' + esc(m.h) + '">'; }).join("");
+    root.innerHTML = '<p class="wl-kick">Review</p><h1>' + (keep ? "Keep this post?" : "Remove this post?") + "</h1>" +
+      '<p class="rv-why">' + esc(d.detail || "") + (d.hidden ? ". Hidden now." : ". Still up.") + "</p>" +
+      (imgs ? '<div class="rv-imgs">' + imgs + "</div>" : "") +
+      '<p class="rv-cap">' + (p.caption ? esc(p.caption) : "<i>No caption</i>") + "</p>" +
+      '<p class="rv-meta">' + esc(p.who || "") + (p.shopName ? " at " + esc(p.shopName) : "") + (p.drink ? ", " + esc(p.drink) : "") + "</p>" +
+      '<p><button class="btn" id="go">' + (keep ? "Keep it" : "Remove it") + "</button></p>" +
+      '<p class="rv-meta">' + (keep ? "It goes back up everywhere and its reports are cleared." : "It comes down for good, with its photos.") + " This link works once.</p>";
+    document.getElementById("go").onclick = function () {
+      this.disabled = true;
+      call("review_act").then(function (r) {
+        if (r.error) return msg("That didn't go through.", r.error);
+        msg(keep ? "Kept." : "Removed.", keep ? "The post is up again." : "The post and its photos are gone.");
+      }, function () { msg("That didn't go through.", "Check your connection and open the link again."); });
+    };
+  }, function () { msg("That didn't load.", "Check your connection and open the link again."); });
+})();
+</script>
+</body>
+</html>
