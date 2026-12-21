@@ -4,6 +4,7 @@
   {
    "id": "brash-las-delicias",
    "roaster": "BRASH Coffee Roasters",
+   "roaster_id": "brash-coffee-roasters",
    "name": "Miguel Menendez Las Delicias",
    "origin": "El Salvador, Apaneca",
    "process": "Washed",
@@ -30,6 +31,7 @@
   {
    "id": "brash-santa-barbara",
    "roaster": "BRASH Coffee Roasters",
+   "roaster_id": "brash-coffee-roasters",
    "name": "Miguel Menendez Santa Barbara",
    "origin": "El Salvador, Apaneca",
    "process": "Washed",
@@ -54,6 +56,7 @@
   {
    "id": "brash-dos-ninas",
    "roaster": "BRASH Coffee Roasters",
+   "roaster_id": "brash-coffee-roasters",
    "name": "Dos Niñas San Isidro",
    "origin": "Guatemala, San Isidro",
    "process": "Washed",
@@ -78,6 +81,7 @@
   {
    "id": "brash-diego-robelo",
    "roaster": "BRASH Coffee Roasters",
+   "roaster_id": "brash-coffee-roasters",
    "name": "Diego Robelo",
    "origin": "Costa Rica",
    "process": "Washed",
@@ -102,6 +106,7 @@
   {
    "id": "brash-ea-decaf",
    "roaster": "BRASH Coffee Roasters",
+   "roaster_id": "brash-coffee-roasters",
    "name": "EA Decaf",
    "origin": "Chiapas, Mexico",
    "process": "Washed / EA (MC)",
@@ -128,6 +133,7 @@
   {
    "id": "dg-dancing-goats-blend",
    "roaster": "Dancing Goats Coffee",
+   "roaster_id": "dancing-goats-coffee",
    "name": "Dancing Goats Blend",
    "origin": "Blend",
    "process": "Blend",
@@ -159,6 +165,7 @@
   {
    "id": "dg-ethiopia-wush-wush",
    "roaster": "Dancing Goats Coffee",
+   "roaster_id": "dancing-goats-coffee",
    "name": "Ethiopia Wush Wush",
    "origin": "Ethiopia, Guji, Oromia",
    "process": "Natural",
@@ -185,6 +192,7 @@
   {
    "id": "dg-costa-rica-la-minita",
    "roaster": "Dancing Goats Coffee",
+   "roaster_id": "dancing-goats-coffee",
    "name": "Costa Rica La Minita Tarrazu",
    "origin": "Costa Rica, Tarrazu",
    "process": "Washed",
@@ -211,6 +219,7 @@
   {
    "id": "dg-organic-french-roast",
    "roaster": "Dancing Goats Coffee",
+   "roaster_id": "dancing-goats-coffee",
    "name": "Organic Fair-Trade French Roast",
    "origin": "Blend",
    "process": "Blend",
@@ -239,6 +248,7 @@
   {
    "id": "dg-italian-roast",
    "roaster": "Dancing Goats Coffee",
+   "roaster_id": "dancing-goats-coffee",
    "name": "Italian Roast",
    "origin": "Blend",
    "process": "Blend",
@@ -265,6 +275,7 @@
   {
    "id": "dg-decaf-dancing-goats",
    "roaster": "Dancing Goats Coffee",
+   "roaster_id": "dancing-goats-coffee",
    "name": "Decaf Dancing Goats",
    "origin": "Blend",
    "process": "Decaf blend",
@@ -295,6 +306,7 @@
   {
    "id": "perc-ethiopia-chelchele",
    "roaster": "PERC Coffee Roasters",
+   "roaster_id": "perc-coffee-roasters",
    "name": "Ethiopia Chelchele",
    "origin": "Ethiopia, Yirgacheffe",
    "process": "Advanced Natural (anaerobic)",
@@ -319,6 +331,7 @@
   {
    "id": "perc-brazil-legender",
    "roaster": "PERC Coffee Roasters",
+   "roaster_id": "perc-coffee-roasters",
    "name": "Brazil Legender",
    "origin": "Brazil, Minas Gerais",
    "process": "Natural",
@@ -343,6 +356,7 @@
   {
    "id": "perc-old-skool",
    "roaster": "PERC Coffee Roasters",
+   "roaster_id": "perc-coffee-roasters",
    "name": "Old Skool",
    "origin": "Colombia, Huila",
    "process": "Washed",
@@ -369,6 +383,7 @@
   {
    "id": "perc-darrrk",
    "roaster": "PERC Coffee Roasters",
+   "roaster_id": "perc-coffee-roasters",
    "name": "DARRRK",
    "origin": "Ethiopia, Guji",
    "process": "Natural",
@@ -393,6 +408,7 @@
   {
    "id": "perc-decaf-huila",
    "roaster": "PERC Coffee Roasters",
+   "roaster_id": "perc-coffee-roasters",
    "name": "Decaf Colombia Huila",
    "origin": "Colombia, Huila",
    "process": "EA Sugarcane",
@@ -419,6 +435,7 @@
   {
    "id": "radio-ardi-natural",
    "roaster": "Radio Roasters",
+   "roaster_id": "radio-roasters",
    "name": "Ethiopia: Ardi Natural",
    "origin": "Ethiopia, Guji, Odo Shakiso",
    "process": "Natural",
@@ -446,6 +463,7 @@
   {
    "id": "radio-biru-bekele-washed",
    "roaster": "Radio Roasters",
+   "roaster_id": "radio-roasters",
    "name": "Ethiopia: Biru Bekele Washed",
    "origin": "Ethiopia, Guji, Shakiso",
    "process": "Washed",
@@ -471,6 +489,7 @@
   {
    "id": "radio-cumbres-washed",
    "roaster": "Radio Roasters",
+   "roaster_id": "radio-roasters",
    "name": "Colombia: Cumbres Washed",
    "origin": "Colombia, Antioquia",
    "process": "Washed",
@@ -498,6 +517,7 @@
   {
    "id": "radio-oberon-natural",
    "roaster": "Radio Roasters",
+   "roaster_id": "radio-roasters",
    "name": "Brazil: Oberon Natural",
    "origin": "Brazil, Cerrado",
    "process": "Natural",
@@ -523,6 +543,7 @@
   {
    "id": "radio-wow-flutter-woofer",
    "roaster": "Radio Roasters",
+   "roaster_id": "radio-roasters",
    "name": "Espresso Blend: Wow & Flutter [Woofer]",
    "origin": "Blend",
    "process": "Blend",
@@ -547,6 +568,7 @@
   {
    "id": "prevail-ethiopia-wush-wush",
    "roaster": "Prevail Coffee Roasters",
+   "roaster_id": "prevail-coffee-roasters",
    "name": "Ethiopia | Wush Wush",
    "origin": "Ethiopia, Oromia",
    "process": "Natural, 120 hour dry fermentation",
@@ -572,6 +594,7 @@
   {
    "id": "prevail-guatemala-las-marias",
    "roaster": "Prevail Coffee Roasters",
+   "roaster_id": "prevail-coffee-roasters",
    "name": "Guatemala | Las Marias",
    "origin": "Guatemala, Santa Rosa",
    "process": "Washed",
@@ -597,6 +620,7 @@
   {
    "id": "prevail-costa-rica-san-roque",
    "roaster": "Prevail Coffee Roasters",
+   "roaster_id": "prevail-coffee-roasters",
    "name": "Costa Rica | San Roque",
    "origin": "Costa Rica, Central Valley",
    "process": "Honey",
@@ -621,6 +645,7 @@
   {
    "id": "prevail-red-tail-espresso",
    "roaster": "Prevail Coffee Roasters",
+   "roaster_id": "prevail-coffee-roasters",
    "name": "Red Tail Espresso Blend",
    "origin": "Blend",
    "process": "Blend",
@@ -648,6 +673,7 @@
   {
    "id": "prevail-aromas-del-sur-decaf",
    "roaster": "Prevail Coffee Roasters",
+   "roaster_id": "prevail-coffee-roasters",
    "name": "Colombia | Aromas Del Sur | Decaf",
    "origin": "Colombia",
    "process": "Washed, sugarcane (EA) decaf",
@@ -673,6 +699,7 @@
   {
    "id": "lth-muraho-morning",
    "roaster": "Land of a Thousand Hills",
+   "roaster_id": "land-of-a-thousand-hills",
    "name": "Muraho Morning",
    "origin": "Rwanda",
    "process": "Washed",
@@ -699,6 +726,7 @@
   {
    "id": "lth-kira-ikawa",
    "roaster": "Land of a Thousand Hills",
+   "roaster_id": "land-of-a-thousand-hills",
    "name": "Kira Ikawa",
    "origin": "Rwanda",
    "process": "Washed",
@@ -725,6 +753,7 @@
   {
    "id": "lth-kivu-lake",
    "roaster": "Land of a Thousand Hills",
+   "roaster_id": "land-of-a-thousand-hills",
    "name": "Single Origin Kivu Lake",
    "origin": "Rwanda, Lake Kivu",
    "process": "Washed",
@@ -751,6 +780,7 @@
   {
    "id": "lth-vooba-vooba",
    "roaster": "Land of a Thousand Hills",
+   "roaster_id": "land-of-a-thousand-hills",
    "name": "Vooba Vooba Espresso",
    "origin": "Rwanda",
    "process": "Washed",
@@ -778,6 +808,7 @@
   {
    "id": "opo-sweet-lily",
    "roaster": "Opo Coffee",
+   "roaster_id": "opo-coffee",
    "name": "Ethiopia • Sweet Lily",
    "origin": "Ethiopia, Yirgacheffe",
    "process": "Natural",
@@ -803,6 +834,7 @@
   {
    "id": "opo-colombia-jose-vasquez",
    "roaster": "Opo Coffee",
+   "roaster_id": "opo-coffee",
    "name": "Colombia • Jose Vasquez",
    "origin": "Colombia, Andes",
    "process": "Natural",
@@ -829,6 +861,7 @@
   {
    "id": "opo-upside",
    "roaster": "Opo Coffee",
+   "roaster_id": "opo-coffee",
    "name": "Blend • Upside",
    "origin": "Guatemala & Honduras",
    "process": "Blend",
@@ -854,6 +887,7 @@
   {
    "id": "opo-second-breakfast",
    "roaster": "Opo Coffee",
+   "roaster_id": "opo-coffee",
    "name": "Blend • Second Breakfast",
    "origin": "Blend",
    "process": "Blend",
@@ -877,6 +911,7 @@
   {
    "id": "opo-side-hustle",
    "roaster": "Opo Coffee",
+   "roaster_id": "opo-coffee",
    "name": "Blend • Side Hustle",
    "origin": "Colombia & Peru",
    "process": "Blend",
@@ -900,6 +935,7 @@
   {
    "id": "beanealogy-selva-negra-light",
    "roaster": "Beanealogy (JavaVino)",
+   "roaster_id": "beanealogy",
    "name": "Light Roast - Selva Negra",
    "origin": "Nicaragua, Matagalpa",
    "process": "Washed",
@@ -926,6 +962,7 @@
   {
    "id": "beanealogy-selva-negra-dark",
    "roaster": "Beanealogy (JavaVino)",
+   "roaster_id": "beanealogy",
    "name": "Dark Roast - Selva Negra",
    "origin": "Nicaragua, Matagalpa",
    "process": "Washed",
@@ -950,6 +987,7 @@
   {
    "id": "beanealogy-selva-negra-french",
    "roaster": "Beanealogy (JavaVino)",
+   "roaster_id": "beanealogy",
    "name": "French Roast - Selva Negra",
    "origin": "Nicaragua, Matagalpa",
    "process": "Washed",
@@ -976,6 +1014,7 @@
   {
    "id": "beanealogy-dirty-nekkid-man",
    "roaster": "Beanealogy (JavaVino)",
+   "roaster_id": "beanealogy",
    "name": "Dirty Nekkid Man",
    "origin": "Nicaragua, Matagalpa",
    "process": "Honey",
@@ -1001,6 +1040,7 @@
   {
    "id": "beanealogy-dirty-nekkid-lady",
    "roaster": "Beanealogy (JavaVino)",
+   "roaster_id": "beanealogy",
    "name": "Dirty Nekkid Lady",
    "origin": "Nicaragua, Matagalpa",
    "process": "Honey",
@@ -1029,6 +1069,7 @@
   {
    "id": "sfc-san-francisco-blend",
    "roaster": "San Francisco Coffee Roasting Co",
+   "roaster_id": "san-francisco-coffee-roasting-co",
    "name": "San Francisco Blend",
    "origin": "Blend",
    "process": "Blend",
@@ -1055,6 +1096,7 @@
   {
    "id": "sfc-orion-espresso",
    "roaster": "San Francisco Coffee Roasting Co",
+   "roaster_id": "san-francisco-coffee-roasting-co",
    "name": "Orion Blend (Espresso Blend)",
    "origin": "Blend",
    "process": "Blend",
@@ -1082,6 +1124,7 @@
   {
    "id": "sfc-guatemala-antigua",
    "roaster": "San Francisco Coffee Roasting Co",
+   "roaster_id": "san-francisco-coffee-roasting-co",
    "name": "Guatemala Antigua",
    "origin": "Guatemala, Antigua",
    "process": null,
@@ -1108,6 +1151,7 @@
   {
    "id": "sfc-highland-decaf",
    "roaster": "San Francisco Coffee Roasting Co",
+   "roaster_id": "san-francisco-coffee-roasting-co",
    "name": "Fair Trade/Organic Highland Blend Decaf",
    "origin": "Blend",
    "process": "Swiss Water decaf",
@@ -1136,6 +1180,7 @@
   {
    "id": "sfc-goat-bros",
    "roaster": "San Francisco Coffee Roasting Co",
+   "roaster_id": "san-francisco-coffee-roasting-co",
    "name": "G.O.A.T. Bros Blend",
    "origin": "Blend",
    "process": "Blend",
@@ -1163,6 +1208,7 @@
   {
    "id": "cc-idido",
    "roaster": "Counter Culture Coffee",
+   "roaster_id": "counter-culture-coffee",
    "name": "Idido",
    "origin": "Ethiopia, Yirgacheffe",
    "process": "Washed",
@@ -1188,6 +1234,7 @@
   {
    "id": "cc-la-golondrina",
    "roaster": "Counter Culture Coffee",
+   "roaster_id": "counter-culture-coffee",
    "name": "La Golondrina",
    "origin": "Colombia, Timbio, Cauca",
    "process": "Washed",
@@ -1213,6 +1260,7 @@
   {
    "id": "cc-big-trouble",
    "roaster": "Counter Culture Coffee",
+   "roaster_id": "counter-culture-coffee",
    "name": "Big Trouble",
    "origin": "Blend",
    "process": "Washed",
@@ -1240,6 +1288,7 @@
   {
    "id": "cc-forty-six",
    "roaster": "Counter Culture Coffee",
+   "roaster_id": "counter-culture-coffee",
    "name": "Forty-Six",
    "origin": "Blend",
    "process": "Washed + Natural Sundried",
@@ -1265,6 +1314,7 @@
   {
    "id": "cc-slow-motion-decaf",
    "roaster": "Counter Culture Coffee",
+   "roaster_id": "counter-culture-coffee",
    "name": "Slow Motion - Decaf",
    "origin": "Latin America",
    "process": "Water process decaf",
@@ -1291,6 +1341,7 @@
   {
    "id": "onyx-southern-weather",
    "roaster": "Onyx Coffee Lab",
+   "roaster_id": "onyx-coffee-lab",
    "name": "Southern Weather",
    "origin": "Honduras, Colombia, Ethiopia",
    "process": "Washed",
@@ -1319,6 +1370,7 @@
   {
    "id": "onyx-monarch",
    "roaster": "Onyx Coffee Lab",
+   "roaster_id": "onyx-coffee-lab",
    "name": "Monarch",
    "origin": "Colombia, Ethiopia",
    "process": "Washed",
@@ -1349,6 +1401,7 @@
   {
    "id": "onyx-geometry",
    "roaster": "Onyx Coffee Lab",
+   "roaster_id": "onyx-coffee-lab",
    "name": "Geometry",
    "origin": "Colombia, Ethiopia",
    "process": "Washed",
@@ -1378,6 +1431,7 @@
   {
    "id": "onyx-tropical-weather",
    "roaster": "Onyx Coffee Lab",
+   "roaster_id": "onyx-coffee-lab",
    "name": "Tropical Weather",
    "origin": "Ethiopia",
    "process": "Washed, Natural",
@@ -1406,6 +1460,7 @@
   {
    "id": "onyx-faysel-abdosh-keramo",
    "roaster": "Onyx Coffee Lab",
+   "roaster_id": "onyx-coffee-lab",
    "name": "Ethiopia Faysel Abdosh Keramo",
    "origin": "Ethiopia",
    "process": "Washed",
@@ -1433,6 +1488,7 @@
   {
    "id": "lth-island",
    "roaster": "Land of a Thousand Hills",
+   "roaster_id": "land-of-a-thousand-hills",
    "name": "Island Microlot",
    "origin": "Rwanda",
    "process": "Washed",
@@ -1456,6 +1512,7 @@
   {
    "id": "stumptown-hair-bender",
    "roaster": "Stumptown Coffee Roasters",
+   "roaster_id": "stumptown-coffee-roasters",
    "name": "Hair Bender",
    "origin": "Latin America, Indonesia, East Africa",
    "process": "Blend",
@@ -1483,6 +1540,7 @@
   {
    "id": "intelligentsia-kenya-kiangoi-aa",
    "roaster": "Intelligentsia",
+   "roaster_id": "intelligentsia",
    "name": "Kenya Kiangoi AA",
    "origin": "Kenya, Mount Kenya",
    "process": "Washed",
@@ -1509,6 +1567,7 @@
   {
    "id": "georgehowell-daterra-sundrop-medium",
    "roaster": "George Howell Coffee",
+   "roaster_id": "george-howell-coffee",
    "name": "Daterra Sundrop Medium, Brazil",
    "origin": "Brazil, Cerrado",
    "process": "Natural",
@@ -1537,6 +1596,7 @@
   {
    "id": "heart-colombia-decaf",
    "roaster": "Heart Coffee Roasters",
+   "roaster_id": "heart-coffee-roasters",
    "name": "Colombia Decaf",
    "origin": "Colombia, San Agustín",
    "process": null,

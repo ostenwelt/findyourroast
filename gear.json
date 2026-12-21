@@ -14,6 +14,7 @@
      "why": "A manual lever press with a hand grinder made for espresso and a scale; the grinder is what makes the shots good, and you heat the water in any kettle you already own.",
      "items": [
       {
+       "id": "flair-classic-grinder-kit",
        "role": "machine, grinder and scale",
        "name": "Flair Classic Grinder Kit (Flair Classic lever press, Flair Royal hand grinder, Flair scale)",
        "price": 336,
@@ -28,6 +29,7 @@
      "why": "An easy electric machine that heats up fast, an entry espresso grinder and a scale with a timer.",
      "items": [
       {
+       "id": "breville-bambino",
        "role": "machine",
        "name": "Breville Bambino (steam wand, milk jug included)",
        "price": 250,
@@ -36,6 +38,7 @@
        "sale": true
       },
       {
+       "id": "baratza-encore-esp",
        "role": "grinder",
        "name": "Baratza Encore ESP",
        "price": 200,
@@ -43,6 +46,7 @@
        "retailer": "Seattle Coffee Gear"
       },
       {
+       "id": "timemore-basic-2-0-scale-with-timer",
        "role": "scale",
        "name": "Timemore Basic 2.0 scale with timer",
        "price": 55,
@@ -57,6 +61,7 @@
      "why": "A dual boiler machine with stable temperature and a single dose grinder with very large flat burrs, which is about as far as home espresso goes.",
      "items": [
       {
+       "id": "la-marzocco-linea-micra",
        "role": "machine",
        "name": "La Marzocco Linea Micra",
        "price": 4500,
@@ -65,6 +70,7 @@
        "from": true
       },
       {
+       "id": "weber-workshops-eg-1",
        "role": "grinder",
        "name": "Weber Workshops EG-1 (Core burrs)",
        "price": 4450,
@@ -72,6 +78,7 @@
        "retailer": "Weber Workshops"
       },
       {
+       "id": "acaia-lunar-espresso-scale",
        "role": "scale",
        "name": "Acaia Lunar espresso scale",
        "price": 255,
@@ -98,6 +105,7 @@
      "why": "The Bambino has a steam wand and comes with a milk jug, so one small machine and a real espresso grinder cover every milk drink.",
      "items": [
       {
+       "id": "breville-bambino",
        "role": "machine",
        "name": "Breville Bambino (steam wand, milk jug included)",
        "price": 250,
@@ -106,6 +114,7 @@
        "sale": true
       },
       {
+       "id": "baratza-encore-esp",
        "role": "grinder",
        "name": "Baratza Encore ESP",
        "price": 200,
@@ -119,6 +128,7 @@
      "why": "The Bambino Plus steams milk on its own to the texture and temperature you set, sold here in a bundle with the Encore ESP grinder, plus a scale for repeatable shots.",
      "items": [
       {
+       "id": "breville-bambino-plus-and-baratza-encore-esp-bundle",
        "role": "machine and grinder",
        "name": "Breville Bambino Plus and Baratza Encore ESP bundle (automatic steam wand, milk jug included)",
        "price": 550,
@@ -127,6 +137,7 @@
        "sale": true
       },
       {
+       "id": "timemore-basic-2-0-scale-with-timer",
        "role": "scale",
        "name": "Timemore Basic 2.0 scale with timer",
        "price": 55,
@@ -141,6 +152,7 @@
      "why": "A dual boiler machine steams milk with full power while you pull the shot, and a top single dose grinder keeps the espresso under the milk clear and sweet.",
      "items": [
       {
+       "id": "la-marzocco-linea-micra",
        "role": "machine",
        "name": "La Marzocco Linea Micra",
        "price": 4500,
@@ -149,6 +161,7 @@
        "from": true
       },
       {
+       "id": "weber-workshops-eg-1",
        "role": "grinder",
        "name": "Weber Workshops EG-1 (Core burrs)",
        "price": 4450,
@@ -156,6 +169,7 @@
        "retailer": "Weber Workshops"
       },
       {
+       "id": "acaia-lunar-espresso-scale",
        "role": "scale",
        "name": "Acaia Lunar espresso scale",
        "price": 255,
@@ -163,6 +177,7 @@
        "retailer": "Seattle Coffee Gear"
       },
       {
+       "id": "fellow-eddy-steaming-pitcher-12-oz",
        "role": "milk",
        "name": "Fellow Eddy steaming pitcher, 12 oz",
        "price": 32,
@@ -186,6 +201,7 @@
      "why": "A V60, filters, a good hand grinder and a scale; the grinder matters more than anything else here, and you can pour from any kettle to start.",
      "items": [
       {
+       "id": "hario-v60-02-plastic-dripper",
        "role": "brewer",
        "name": "Hario V60 02 plastic dripper",
        "price": 13,
@@ -193,6 +209,7 @@
        "retailer": "Hario USA"
       },
       {
+       "id": "hario-v60-02-paper-filters-100-count",
        "role": "filters",
        "name": "Hario V60 02 paper filters, 100 count",
        "price": 10,
@@ -200,6 +217,7 @@
        "retailer": "Hario USA"
       },
       {
+       "id": "timemore-chestnut-c3-hand-grinder",
        "role": "grinder",
        "name": "Timemore Chestnut C3 hand grinder",
        "price": 89,
@@ -207,6 +225,7 @@
        "retailer": "Timemore"
       },
       {
+       "id": "timemore-basic-2-0-scale-with-timer",
        "role": "scale",
        "name": "Timemore Basic 2.0 scale with timer",
        "price": 55,
@@ -221,6 +240,7 @@
      "why": "An electric burr grinder that grinds evenly for filter coffee, and a gooseneck kettle that holds the temperature you set.",
      "items": [
       {
+       "id": "hario-v60-02-plastic-dripper",
        "role": "brewer",
        "name": "Hario V60 02 plastic dripper",
        "price": 13,
@@ -228,6 +248,7 @@
        "retailer": "Hario USA"
       },
       {
+       "id": "hario-v60-02-paper-filters-100-count",
        "role": "filters",
        "name": "Hario V60 02 paper filters, 100 count",
        "price": 10,
@@ -235,6 +256,7 @@
        "retailer": "Hario USA"
       },
       {
+       "id": "baratza-encore",
        "role": "grinder",
        "name": "Baratza Encore",
        "price": 150,
@@ -242,6 +264,7 @@
        "retailer": "Seattle Coffee Gear"
       },
       {
+       "id": "fellow-stagg-ekg-pro-electric-gooseneck-kettle",
        "role": "kettle",
        "name": "Fellow Stagg EKG Pro electric gooseneck kettle",
        "price": 144,
@@ -250,6 +273,7 @@
        "sale": true
       },
       {
+       "id": "timemore-basic-2-0-scale-with-timer",
        "role": "scale",
        "name": "Timemore Basic 2.0 scale with timer",
        "price": 55,
@@ -264,6 +288,7 @@
      "why": "A flagship grinder with burrs tuned for clarity in filter coffee, a precise kettle and a fast, accurate scale.",
      "items": [
       {
+       "id": "hario-v60-02-metal-dripper",
        "role": "brewer",
        "name": "Hario V60 02 metal dripper",
        "price": 41,
@@ -271,6 +296,7 @@
        "retailer": "Hario USA"
       },
       {
+       "id": "hario-v60-02-paper-filters-100-count",
        "role": "filters",
        "name": "Hario V60 02 paper filters, 100 count",
        "price": 10,
@@ -278,6 +304,7 @@
        "retailer": "Hario USA"
       },
       {
+       "id": "weber-workshops-eg-1",
        "role": "grinder",
        "name": "Weber Workshops EG-1 (Ultra burrs)",
        "price": 4550,
@@ -285,6 +312,7 @@
        "retailer": "Weber Workshops"
       },
       {
+       "id": "fellow-stagg-ekg-pro-studio-electric-gooseneck-kettle",
        "role": "kettle",
        "name": "Fellow Stagg EKG Pro Studio electric gooseneck kettle",
        "price": 160,
@@ -293,6 +321,7 @@
        "sale": true
       },
       {
+       "id": "acaia-pearl-scale",
        "role": "scale",
        "name": "Acaia Pearl scale",
        "price": 155,
@@ -315,6 +344,7 @@
      "why": "A simple steeping pitcher and a hand grinder that can grind coarse and even, which is what keeps cold brew from turning muddy.",
      "items": [
       {
+       "id": "hario-mizudashi-cold-brew-coffee-pot-1000-ml",
        "role": "brewer",
        "name": "Hario Mizudashi cold brew coffee pot, 1000 ml",
        "price": 26,
@@ -322,6 +352,7 @@
        "retailer": "Hario USA"
       },
       {
+       "id": "timemore-chestnut-c3-hand-grinder",
        "role": "grinder",
        "name": "Timemore Chestnut C3 hand grinder",
        "price": 89,
@@ -335,6 +366,7 @@
      "why": "The Toddy makes a large batch of concentrate with an easy filter, and an electric grinder saves the hand work on a big coarse dose.",
      "items": [
       {
+       "id": "toddy-cold-brew-system",
        "role": "brewer",
        "name": "Toddy Cold Brew System",
        "price": 45,
@@ -342,6 +374,7 @@
        "retailer": "Seattle Coffee Gear"
       },
       {
+       "id": "baratza-encore",
        "role": "grinder",
        "name": "Baratza Encore",
        "price": 150,
@@ -349,6 +382,7 @@
        "retailer": "Seattle Coffee Gear"
       },
       {
+       "id": "timemore-basic-2-0-scale-with-timer",
        "role": "scale",
        "name": "Timemore Basic 2.0 scale with timer",
        "price": 55,
@@ -363,6 +397,7 @@
      "why": "A slow drip tower makes Kyoto style cold brew one drop at a time, with a grinder built for brewing and a precise scale for the ratio.",
      "items": [
       {
+       "id": "hario-clear-slow-drip-coffee-brewer",
        "role": "brewer",
        "name": "Hario Clear slow drip coffee brewer",
        "price": 250,
@@ -370,6 +405,7 @@
        "retailer": "Hario USA"
       },
       {
+       "id": "fellow-ode-gen-2-with-ssp-brew-burrs",
        "role": "grinder",
        "name": "Fellow Ode Gen 2 with SSP brew burrs",
        "price": 480,
@@ -378,6 +414,7 @@
        "sale": true
       },
       {
+       "id": "acaia-pearl-scale",
        "role": "scale",
        "name": "Acaia Pearl scale",
        "price": 155,
@@ -400,6 +437,7 @@
      "why": "A brewer that heats the water and brews with one button, and a burr grinder, which matters more than the brewer.",
      "items": [
       {
+       "id": "bonavita-connoisseur-8-cup-coffee-brewer",
        "role": "brewer",
        "name": "Bonavita Connoisseur 8-cup coffee brewer",
        "price": 190,
@@ -407,6 +445,7 @@
        "retailer": "Whole Latte Love"
       },
       {
+       "id": "baratza-encore",
        "role": "grinder",
        "name": "Baratza Encore",
        "price": 150,
@@ -420,6 +459,7 @@
      "why": "The Moccamaster is built to last and easy to repair, and the Encore grinds evenly for drip.",
      "items": [
       {
+       "id": "technivorm-moccamaster-kbgv-select",
        "role": "brewer",
        "name": "Technivorm Moccamaster KBGV Select",
        "price": 369,
@@ -427,6 +467,7 @@
        "retailer": "Seattle Coffee Gear"
       },
       {
+       "id": "baratza-encore",
        "role": "grinder",
        "name": "Baratza Encore",
        "price": 150,
@@ -440,6 +481,7 @@
      "why": "The Ratio Eight brews in a pour-over style with a bloom and steady pours, and the Ode with upgraded burrs grinds for that clarity.",
      "items": [
       {
+       "id": "ratio-eight-series-2-coffee-maker",
        "role": "brewer",
        "name": "Ratio Eight Series 2 coffee maker",
        "price": 599,
@@ -448,6 +490,7 @@
        "sale": true
       },
       {
+       "id": "fellow-ode-gen-2-with-ssp-brew-burrs",
        "role": "grinder",
        "name": "Fellow Ode Gen 2 with SSP brew burrs",
        "price": 480,
