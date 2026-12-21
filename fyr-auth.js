@@ -152,7 +152,7 @@
     getUser: () => Promise.resolve(api.user()),
     onChange: f => { subs.push(f); return () => subs.splice(subs.indexOf(f), 1); },
     signInWithOtp: async email => { await call("code", {email: String(email || "").trim()}); return {sent: true}; },
-    verifyOtp: async (email, code) => { const j = await call("verify", {email: String(email || "").trim(), code: String(code || "").trim()}); setToken(j.token); return refresh(); },
+    verifyOtp: async (email, code) => { let country = ""; try { country = new Intl.Locale(navigator.language).maximize().region || ""; } catch (e) {} const j = await call("verify", {email: String(email || "").trim(), code: String(code || "").trim(), country}); setToken(j.token); return refresh(); },
     signInWithGoogle: () => Promise.reject(new Error("Google sign-in is coming soon. Use your email for now.")),
     deleteAccount: async () => { need(); await call("delete_me"); setToken(""); st = {user: null, saved: [], lists: [], claims: [], edits: {}, pub: st.pub}; fire(); return true; },
     signOut: async () => { try { await call("signout"); } catch (e) {} setToken(""); st = {user: null, saved: [], lists: [], claims: [], edits: {}, pub: st.pub}; fire(); return true; },

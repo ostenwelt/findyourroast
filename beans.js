@@ -17,7 +17,18 @@
     "espresso":["espresso"],"cortado":["espresso"],"latte":["espresso"],"cappuccino":["espresso"],"flat white":["espresso"],"decaf":["decaf"],"blend":["blend"],"single origin":["single origin"]
   };
   const ROAST = [["medium light","medium-light"],["medium-light","medium-light"],["medium dark","medium-dark"],["medium-dark","medium-dark"],["light","light"],["medium","medium"],["dark","dark"]];
-  const CHIPS = ["Fruity and bright","Chocolate and nutty","Floral, like tea","Low acid, smooth","Bold and dark","For espresso","Decaf"];
+  const CHIPS = ["Fruity and bright","Chocolate and nutty","Floral, like tea","Low acid, smooth","Bold and dark","Decaf"];
+  // Pick the drink first (Marcio, Dec 21: "recommend the beans to the drink, and look for beans based on drinks").
+  // brew ids match the bean guide groups; brew_roaster = the ones the roaster's own page states, the rest follow our stated rule.
+  const BREW = [["espresso","Espresso"],["milk","Milk drinks"],["pourover","Pour-over"],["drip","Drip"],["coldbrew","Cold brew"]];
+  const BREWN = Object.fromEntries(BREW);
+  let drink = "";
+  const goodFor = b => {
+    const r = (b.brew || []).filter(x => (b.brew_roaster || []).includes(x)), f = (b.brew || []).filter(x => !(b.brew_roaster || []).includes(x));
+    const part = (l, w) => l.length ? l.map(x => BREWN[x]).join(", ") + ` <span class="bsrc">(${w})</span>` : "";
+    const t = [part(r, "roaster says"), part(f, "our guide")].filter(Boolean).join(", ") || (b.brew_any ? `Any brew method <span class="bsrc">(roaster says)</span>` : "");
+    return t ? `<p class="bgood"><span>Good for</span>${t}</p>` : "";
+  };
 
   function parse(q){
     const t = " " + q.toLowerCase().replace(/[^a-z\s-]/g, " ") + " ";
@@ -47,27 +58,33 @@
     return (D.shops || []).filter(s => ids.includes(s.id)).slice(0, 3); };
   function run(){
     const q = $("#beanQ").value.trim(), out = $("#beanOut"), note = $("#beanNote");
+    $("#beanBrew").innerHTML = `<span>Brewing</span>` + [["", "Any way"], ...BREW].map(([id, n]) => `<button type="button" data-brew="${id}" aria-pressed="${drink === id}">${esc(n)}</button>`).join("");
     if (!BEANS) { note.textContent = "Loading beans..."; return; }
-    if (!q) { out.innerHTML = ""; note.textContent = `${BEANS.beans.length} coffees from ${new Set(BEANS.beans.map(b => b.roaster)).size} roasters. Tell us what you like.`; return; }
+    const pool = drink ? BEANS.beans.filter(b => (b.brew || []).includes(drink)) : BEANS.beans;
+    const forD = drink ? ` for ${BREWN[drink].toLowerCase()}` : "";
+    if (!q && !drink) { out.innerHTML = ""; note.textContent = `${BEANS.beans.length} coffees from ${new Set(BEANS.beans.map(b => b.roaster)).size} roasters. Pick how you brew, then tell us what you like.`; return; }
     const p = parse(q);
-    const list = BEANS.beans.map(b => ({b, ...score(b, p)})).filter(x => x.s >= 3).sort((a, b) => (b.s - a.s) || (b.b.local - a.b.local)).slice(0, 6);
-    if (!list.length) { out.innerHTML = ""; note.textContent = "No match yet. Try flavors (berry, chocolate, citrus), a roast (light, dark) or how you brew (espresso)."; return; }
-    note.textContent = `Best matches for "${q}", from each roaster's own tasting notes.`;
+    const list = (q ? pool.map(b => ({b, ...score(b, p)})).filter(x => x.s >= 3) : pool.map(b => ({b, s: (b.brew_roaster || []).includes(drink) ? 1 : 0, why: []})))
+      .sort((a, b) => (b.s - a.s) || (b.b.local - a.b.local)).slice(0, q ? 6 : 9);
+    if (!list.length) { out.innerHTML = ""; note.textContent = drink && !pool.length ? `No coffees marked${forD} yet.` : `No match${forD} yet. Try flavors (berry, chocolate, citrus) or a roast (light, dark).`; return; }
+    note.textContent = q ? `Best ${drink ? BREWN[drink].toLowerCase() + " " : ""}matches for "${q}", from each roaster's own tasting notes.` : `Coffees${forD}. Add flavors to narrow it down.`;
     out.innerHTML = list.map(({b, why}) => {
       const shops = pouredAt(b.roaster);
       return `<article class="bean">
         <div class="bhead"><h3>${esc(b.name)}</h3><span class="broaster">${esc(b.roaster)}</span></div>
         <p class="meta">${[b.origin, b.process, b.roast ? b.roast.replace("-", " ") + " roast" : ""].filter(Boolean).map(esc).join(" · ")}</p>
         <p class="bnotes"><span>Roaster's notes</span>${b.notes.map(esc).join(", ")}</p>
+        ${goodFor(b)}
         ${why.length ? `<p class="bwhy">Matches: ${why.slice(0, 4).map(esc).join(", ")}</p>` : ""}
         ${shops.length ? `<p class="small">${esc(b.roaster.replace(/\s*\(.*?\)/, "").replace(/ Coffee( Roasters| Lab| Roasting Co\.?)?$/, ""))} coffee is poured at ${shops.map(s => esc(s.name)).join(", ")}</p>` : ""}
         <div class="bbuy"><a class="btn" href="${esc(b.url)}" target="_blank" rel="noopener">Buy from ${esc(b.roaster)}</a><span>${b.from ? "from " : ""}$${Number(b.price).toFixed(2)}${b.size ? " · " + esc(b.size) : ""}${b.sale ? " · sale price, Dec 14" : ""}</span></div>
       </article>`;
-    }).join("") + `<p class="small bfoot">Tasting notes and prices from each roaster's page, checked Dec 14, 2026. Coffees rotate with the seasons. We don't earn anything from these links.</p>`;
+    }).join("") + `<p class="small bfoot">Tasting notes and prices from each roaster's page, checked Dec 14, 2026. Coffees rotate with the seasons. "Good for" comes from the roaster's page, checked Dec 21, or from our guide: light single origins for pour-over, darker blends for espresso and milk drinks, and our bean guide picks. We don't earn anything from these links.</p>`;
   }
   $("#beanChips").innerHTML = CHIPS.map(c => `<button type="button" class="chip" data-bq="${esc(c)}">${esc(c)}</button>`).join("");
   $("#beanChips").addEventListener("click", e => { const b = e.target.closest("[data-bq]"); if (!b) return; $("#beanQ").value = b.dataset.bq; run(); });
   $("#beanForm").addEventListener("submit", e => { e.preventDefault(); run(); });
+  $("#beanBrew").addEventListener("click", e => { const b = e.target.closest("[data-brew]"); if (!b) return; drink = b.dataset.brew; run(); });
   fetch("poured.json").then(r => r.ok ? r.json() : null).then(d => { POURED = (d && d.pairs) || [];
     // shop cards show a roaster only when confirmed here (own roastery included)
     window.FYRpoured = Object.fromEntries(POURED.map(p => [p.shop, p.roaster + (p.others ? " and others" : "")]));

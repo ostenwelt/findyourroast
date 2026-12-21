@@ -132,7 +132,19 @@
      "buy_url": "https://storyville.com/products/storyville-sunrise-espresso",
      "source_url": "https://storyville.com/products/storyville-sunrise-espresso",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "espresso",
+      "milk",
+      "pourover",
+      "drip"
+     ],
+     "brew_roaster": [
+      "espresso",
+      "pourover",
+      "drip"
+     ],
+     "brew_source": "fyr"
     },
     {
      "id": "stumptown-hair-bender",
@@ -155,7 +167,20 @@
      "buy_url": "https://stumptowncoffee.com/products/hair-bender",
      "source_url": "https://stumptowncoffee.com/products/hair-bender",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "espresso",
+      "milk",
+      "pourover",
+      "drip"
+     ],
+     "brew_roaster": [
+      "espresso",
+      "pourover",
+      "drip"
+     ],
+     "brew_source": "fyr",
+     "brew_any": true
     },
     {
      "id": "george-howell-coffee-alchemy-espresso",
@@ -178,7 +203,18 @@
      "buy_url": "https://georgehowellcoffee.com/products/alchemy-espresso-alc-001",
      "source_url": "https://georgehowellcoffee.com/products/alchemy-espresso-alc-001",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "espresso",
+      "milk",
+      "drip"
+     ],
+     "brew_roaster": [
+      "espresso",
+      "milk",
+      "drip"
+     ],
+     "brew_source": "roaster"
     },
     {
      "id": "counter-culture-coffee-hologram",
@@ -201,7 +237,15 @@
      "buy_url": "https://counterculturecoffee.com/products/12-oz-hologram",
      "source_url": "https://counterculturecoffee.com/products/12-oz-hologram",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "espresso",
+      "pourover"
+     ],
+     "brew_roaster": [
+      "pourover"
+     ],
+     "brew_source": "fyr"
     },
     {
      "id": "intelligentsia-black-cat-classic-espresso",
@@ -224,7 +268,14 @@
      "buy_url": "https://intelligentsia.com/products/black-cat-classic-espresso",
      "source_url": "https://intelligentsia.com/products/black-cat-classic-espresso",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "espresso"
+     ],
+     "brew_roaster": [
+      "espresso"
+     ],
+     "brew_source": "roaster"
     }
    ]
   },
@@ -267,7 +318,20 @@
      "buy_url": "https://counterculturecoffee.com/products/big-trouble",
      "source_url": "https://counterculturecoffee.com/products/big-trouble",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "espresso",
+      "milk",
+      "pourover",
+      "coldbrew"
+     ],
+     "brew_roaster": [
+      "espresso",
+      "milk",
+      "pourover"
+     ],
+     "brew_source": "fyr",
+     "brew_any": true
     },
     {
      "id": "la-colombe-nizza",
@@ -290,7 +354,17 @@
      "buy_url": "https://lacolombe.com/products/nizza",
      "source_url": "https://lacolombe.com/products/nizza",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "espresso",
+      "milk"
+     ],
+     "brew_roaster": [
+      "espresso",
+      "milk"
+     ],
+     "brew_source": "roaster",
+     "brew_any": true
     },
     {
      "id": "stumptown-hair-bender",
@@ -313,7 +387,20 @@
      "buy_url": "https://stumptowncoffee.com/products/hair-bender",
      "source_url": "https://stumptowncoffee.com/products/hair-bender",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "espresso",
+      "milk",
+      "pourover",
+      "drip"
+     ],
+     "brew_roaster": [
+      "espresso",
+      "pourover",
+      "drip"
+     ],
+     "brew_source": "fyr",
+     "brew_any": true
     },
     {
      "id": "storyville-sunrise-espresso",
@@ -335,7 +422,19 @@
      "buy_url": "https://storyville.com/products/storyville-sunrise-espresso",
      "source_url": "https://storyville.com/products/storyville-sunrise-espresso",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "espresso",
+      "milk",
+      "pourover",
+      "drip"
+     ],
+     "brew_roaster": [
+      "espresso",
+      "pourover",
+      "drip"
+     ],
+     "brew_source": "fyr"
     },
     {
      "id": "verve-coffee-roasters-streetlevel",
@@ -357,7 +456,18 @@
      "buy_url": "https://vervecoffee.com/products/streetlevel",
      "source_url": "https://vervecoffee.com/products/streetlevel",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "espresso",
+      "milk",
+      "drip"
+     ],
+     "brew_roaster": [
+      "espresso",
+      "drip"
+     ],
+     "brew_source": "fyr",
+     "brew_any": true
     }
    ]
   },
@@ -398,7 +508,12 @@
      "buy_url": "https://pushxpullcoffee.com/products/ethiopia-othosololo-honey",
      "source_url": "https://pushxpullcoffee.com/products/ethiopia-othosololo-honey",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "pourover"
+     ],
+     "brew_roaster": [],
+     "brew_source": "fyr"
     },
     {
      "id": "brash-las-delicias",
@@ -421,7 +536,17 @@
      "buy_url": "https://brashcoffee.com/products/miguel-menendez",
      "source_url": "https://brashcoffee.com/products/miguel-menendez",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "espresso",
+      "pourover",
+      "drip"
+     ],
+     "brew_roaster": [
+      "espresso",
+      "drip"
+     ],
+     "brew_source": "fyr"
     },
     {
      "id": "counter-culture-coffee-apollo",
@@ -444,7 +569,15 @@
      "buy_url": "https://counterculturecoffee.com/products/apollo",
      "source_url": "https://counterculturecoffee.com/products/apollo",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "pourover",
+      "coldbrew"
+     ],
+     "brew_roaster": [
+      "coldbrew"
+     ],
+     "brew_source": "fyr"
     },
     {
      "id": "stumptown-coffee-roasters-ethiopia-mordecofe",
@@ -467,7 +600,12 @@
      "buy_url": "https://stumptowncoffee.com/products/ethiopia-mordecofe",
      "source_url": "https://stumptowncoffee.com/products/ethiopia-mordecofe",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "pourover"
+     ],
+     "brew_roaster": [],
+     "brew_source": "fyr"
     },
     {
      "id": "intelligentsia-ethiopia-alaka-washed",
@@ -490,7 +628,14 @@
      "buy_url": "https://intelligentsia.com/products/ethiopia-metad-alaka-washed",
      "source_url": "https://intelligentsia.com/products/ethiopia-metad-alaka-washed",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "pourover"
+     ],
+     "brew_roaster": [
+      "pourover"
+     ],
+     "brew_source": "roaster"
     },
     {
      "id": "push-x-pull-nicaragua-finca-buena-vista-natural",
@@ -513,7 +658,12 @@
      "buy_url": "https://pushxpullcoffee.com/products/nicaragua-finca-buena-vista-natural",
      "source_url": "https://pushxpullcoffee.com/products/nicaragua-finca-buena-vista-natural",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "pourover"
+     ],
+     "brew_roaster": [],
+     "brew_source": "fyr"
     }
    ]
   },
@@ -552,7 +702,14 @@
      "buy_url": "https://georgehowellcoffee.com/products/cold-brew-blend-cld-505",
      "source_url": "https://georgehowellcoffee.com/products/cold-brew-blend-cld-505",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "coldbrew"
+     ],
+     "brew_roaster": [
+      "coldbrew"
+     ],
+     "brew_source": "roaster"
     },
     {
      "id": "intelligentsia-cold-coffee-blend",
@@ -575,7 +732,14 @@
      "buy_url": "https://intelligentsia.com/products/cold-coffee-blend",
      "source_url": "https://intelligentsia.com/products/cold-coffee-blend",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "coldbrew"
+     ],
+     "brew_roaster": [
+      "coldbrew"
+     ],
+     "brew_source": "roaster"
     },
     {
      "id": "cc-big-trouble",
@@ -598,7 +762,20 @@
      "buy_url": "https://counterculturecoffee.com/products/big-trouble",
      "source_url": "https://counterculturecoffee.com/products/big-trouble",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "espresso",
+      "milk",
+      "pourover",
+      "coldbrew"
+     ],
+     "brew_roaster": [
+      "espresso",
+      "milk",
+      "pourover"
+     ],
+     "brew_source": "fyr",
+     "brew_any": true
     },
     {
      "id": "storyville-prologue",
@@ -620,7 +797,20 @@
      "buy_url": "https://storyville.com/products/storyville-prologue",
      "source_url": "https://storyville.com/products/storyville-prologue",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "espresso",
+      "milk",
+      "pourover",
+      "drip",
+      "coldbrew"
+     ],
+     "brew_roaster": [
+      "pourover",
+      "drip",
+      "coldbrew"
+     ],
+     "brew_source": "fyr"
     }
    ]
   },
@@ -660,7 +850,20 @@
      "buy_url": "https://storyville.com/products/storyville-prologue",
      "source_url": "https://storyville.com/products/storyville-prologue",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "espresso",
+      "milk",
+      "pourover",
+      "drip",
+      "coldbrew"
+     ],
+     "brew_roaster": [
+      "pourover",
+      "drip",
+      "coldbrew"
+     ],
+     "brew_source": "fyr"
     },
     {
      "id": "counter-culture-coffee-fast-forward",
@@ -683,7 +886,17 @@
      "buy_url": "https://counterculturecoffee.com/products/fast-forward-12oz-bag",
      "source_url": "https://counterculturecoffee.com/products/fast-forward-12oz-bag",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "pourover",
+      "drip",
+      "coldbrew"
+     ],
+     "brew_roaster": [
+      "pourover",
+      "coldbrew"
+     ],
+     "brew_source": "fyr"
     },
     {
      "id": "stumptown-coffee-roasters-holler-mountain",
@@ -706,7 +919,17 @@
      "buy_url": "https://stumptowncoffee.com/products/holler-mountain",
      "source_url": "https://stumptowncoffee.com/products/holler-mountain",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "espresso",
+      "milk",
+      "drip"
+     ],
+     "brew_roaster": [
+      "espresso",
+      "drip"
+     ],
+     "brew_source": "fyr"
     },
     {
      "id": "intelligentsia-house-blend",
@@ -729,7 +952,16 @@
      "buy_url": "https://intelligentsia.com/products/intelligentsia-house-blend",
      "source_url": "https://intelligentsia.com/products/intelligentsia-house-blend",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "pourover",
+      "drip"
+     ],
+     "brew_roaster": [
+      "pourover",
+      "drip"
+     ],
+     "brew_source": "roaster"
     },
     {
      "id": "verve-coffee-roasters-seabright-house-blend",
@@ -752,7 +984,16 @@
      "buy_url": "https://vervecoffee.com/products/seabright-house-blend",
      "source_url": "https://vervecoffee.com/products/seabright-house-blend",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "pourover",
+      "drip"
+     ],
+     "brew_roaster": [
+      "pourover",
+      "drip"
+     ],
+     "brew_source": "roaster"
     },
     {
      "id": "brash-dos-ninas",
@@ -775,7 +1016,16 @@
      "buy_url": "https://brashcoffee.com/products/dos-ninas-san-isidro",
      "source_url": "https://brashcoffee.com/products/dos-ninas-san-isidro",
      "checked": "2026-12-21",
-     "in_stock": true
+     "in_stock": true,
+     "brew": [
+      "espresso",
+      "drip"
+     ],
+     "brew_roaster": [
+      "espresso",
+      "drip"
+     ],
+     "brew_source": "roaster"
     }
    ]
   }

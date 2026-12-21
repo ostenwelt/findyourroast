@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <script>/* Account state before first paint (Dec 20): read the saved session, so the nav never shows "Sign in" to a signed-in visitor. */
 (function(){var d=document.documentElement,s="out";try{if(/[?&]accounts=0\b/.test(location.search))s="off";else if(localStorage.getItem("fyr.session.v1"))s="in";}catch(e){}d.setAttribute("data-acct",s);})();</script>
-<link rel="stylesheet" href="style.css?v=202612211650">
+<link rel="stylesheet" href="style.css?v=202612212330">
 </head>
 <body data-v="home">
 <header class="top" id="top">
@@ -83,7 +83,8 @@
 <div class="xview" id="roastview" data-view="roast" hidden>
   <main class="wrap page">
     <h2>Find your roast</h2>
-    <p class="lede">Tell us what you like in a coffee. Flavors, roast, how you brew it. We'll match beans you can buy, using each roaster's own tasting notes.</p>
+    <p class="lede">Pick how you brew, then tell us what you like in a coffee. We'll match beans you can buy, using each roaster's own tasting notes.</p>
+    <p class="brewpick" id="beanBrew" role="group" aria-label="How you brew"></p>
     <form class="search big roastq" id="beanForm" autocomplete="off">
       <input id="beanQ" type="text" aria-label="What you like in a coffee" placeholder="Blueberry, bright, a light roast">
       <button type="submit">Find beans</button>
@@ -170,17 +171,17 @@
   </div>
 </div>
 
-<script src="metros.js?v=202612211650"></script>
-<script src="data.js?v=202612211650"></script>
-<script src="sponsors.js?v=202612211650"></script>
-<script src="menus.js?v=202612211650"></script>
-<script src="socials.js?v=202612211650"></script>
-<script src="fyr-auth.js?v=202612211650"></script>
-<script src="app.js?v=202612211650"></script>
-<script src="extras.js?v=202612211650"></script>
-<script src="beans.js?v=202612211650"></script>
-<script src="map.js?v=202612211650"></script>
-<script src="crop.js?v=202612211650"></script>
-<script src="accounts.js?v=202612211650"></script>
+<script src="metros.js?v=202612212330"></script>
+<script src="data.js?v=202612212330"></script>
+<script src="sponsors.js?v=202612212330"></script>
+<script src="menus.js?v=202612212330"></script>
+<script src="socials.js?v=202612212330"></script>
+<script src="fyr-auth.js?v=202612212330"></script>
+<script src="app.js?v=202612212330"></script>
+<script src="extras.js?v=202612212330"></script>
+<script src="beans.js?v=202612212330"></script>
+<script src="map.js?v=202612212330"></script>
+<script src="crop.js?v=202612212330"></script>
+<script src="accounts.js?v=202612212330"></script>
 </body>
 </html>

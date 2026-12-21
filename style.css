@@ -470,3 +470,10 @@ textarea.input{resize:vertical;min-height:84px}
 .acctlink>span{grid-area:1/1}
 html[data-acct="in"] .acctlink .acout,html:not([data-acct="in"]) .acctlink .acin{visibility:hidden}
 html[data-acct="off"] .acctlink{display:none}
+.brewpick{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline;margin:0 0 12px;font-size:15px}
+.brewpick span{color:var(--mute);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.brewpick button{border:0;background:none;padding:4px 0;font:500 15px "Schibsted Grotesk",sans-serif;color:var(--red,#c8102e);cursor:pointer}
+.brewpick button[aria-pressed="true"]{color:var(--ink);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px;cursor:default}
+.bgood{margin:0;font-size:14px}
+.bgood{margin:6px 0 0}.bgood span:first-child{display:block;font-size:12px;color:var(--mute)}
+.bsrc{color:var(--mute);font-size:13px}

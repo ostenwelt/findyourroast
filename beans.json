@@ -26,7 +26,17 @@
    "size": "12 oz",
    "url": "https://brashcoffee.com/products/miguel-menendez",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "pourover",
+    "drip"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "drip"
+   ],
+   "brew_source": "fyr"
   },
   {
    "id": "brash-santa-barbara",
@@ -51,7 +61,16 @@
    "size": "12 oz",
    "url": "https://brashcoffee.com/products/miguel-menendez-santa-barbara",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "drip"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "drip"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "brash-dos-ninas",
@@ -76,7 +95,16 @@
    "size": "12 oz",
    "url": "https://brashcoffee.com/products/dos-ninas-san-isidro",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "drip"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "drip"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "brash-diego-robelo",
@@ -101,7 +129,16 @@
    "size": "12 oz",
    "url": "https://brashcoffee.com/products/diego-robelo",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "milk"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "brash-ea-decaf",
@@ -128,7 +165,14 @@
    "size": "12 oz",
    "url": "https://brashcoffee.com/products/decaf-muxabl",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso"
+   ],
+   "brew_roaster": [
+    "espresso"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "dg-dancing-goats-blend",
@@ -160,7 +204,17 @@
    "size": "12 oz",
    "url": "https://dancinggoats.com/products/dancing-goats-blend",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk",
+    "drip"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "drip"
+   ],
+   "brew_source": "fyr"
   },
   {
    "id": "dg-ethiopia-wush-wush",
@@ -187,7 +241,12 @@
    "size": "12 oz",
    "url": "https://dancinggoats.com/products/ethiopia-wush-wush",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "pourover"
+   ],
+   "brew_roaster": [],
+   "brew_source": "fyr"
   },
   {
    "id": "dg-costa-rica-la-minita",
@@ -214,7 +273,12 @@
    "size": "12 oz",
    "url": "https://dancinggoats.com/products/costa-rica-la-minita-del-sol",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "pourover"
+   ],
+   "brew_roaster": [],
+   "brew_source": "fyr"
   },
   {
    "id": "dg-organic-french-roast",
@@ -243,7 +307,13 @@
    "size": "12 oz",
    "url": "https://dancinggoats.com/products/organic-french-roast",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk"
+   ],
+   "brew_roaster": [],
+   "brew_source": "fyr"
   },
   {
    "id": "dg-italian-roast",
@@ -270,7 +340,13 @@
    "size": "12 oz",
    "url": "https://dancinggoats.com/products/italian-roast",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk"
+   ],
+   "brew_roaster": [],
+   "brew_source": "fyr"
   },
   {
    "id": "dg-decaf-dancing-goats",
@@ -301,7 +377,17 @@
    "size": "12 oz",
    "url": "https://dancinggoats.com/products/decaf-dancing-goats-coffee-blend",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk",
+    "drip"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "drip"
+   ],
+   "brew_source": "fyr"
   },
   {
    "id": "perc-ethiopia-chelchele",
@@ -326,7 +412,16 @@
    "size": "13 oz",
    "url": "https://perccoffee.com/products/ethiopia-chelchele-1",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "pourover"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "pourover"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "perc-brazil-legender",
@@ -351,7 +446,20 @@
    "size": "13 oz",
    "url": "https://perccoffee.com/products/brazil",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk",
+    "pourover",
+    "drip"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "milk",
+    "pourover",
+    "drip"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "perc-old-skool",
@@ -378,7 +486,18 @@
    "size": "13 oz",
    "url": "https://perccoffee.com/products/old-skool",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk",
+    "pourover"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "milk",
+    "pourover"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "perc-darrrk",
@@ -403,7 +522,19 @@
    "size": "13 oz",
    "url": "https://perccoffee.com/products/darrrk",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk",
+    "pourover"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "milk",
+    "pourover"
+   ],
+   "brew_source": "roaster",
+   "brew_any": true
   },
   {
    "id": "perc-decaf-huila",
@@ -430,7 +561,16 @@
    "size": "13 oz",
    "url": "https://perccoffee.com/products/decaf",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "pourover"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "pourover"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "radio-ardi-natural",
@@ -458,7 +598,10 @@
    "size": "12 oz",
    "url": "https://radioroasters.com/products/ardi-natural",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "radio-biru-bekele-washed",
@@ -484,7 +627,10 @@
    "size": "12 oz",
    "url": "https://radioroasters.com/products/ethiopia-biru-bekele-washed",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "radio-cumbres-washed",
@@ -512,7 +658,10 @@
    "size": "12 oz",
    "url": "https://radioroasters.com/products/colombia-cumbres-washed",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "radio-oberon-natural",
@@ -538,7 +687,10 @@
    "size": "12 oz",
    "url": "https://radioroasters.com/products/oberon-natural",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "radio-wow-flutter-woofer",
@@ -563,7 +715,14 @@
    "size": "12 oz",
    "url": "https://radioroasters.com/products/wow-flutter-woofer-whole-bean-coffee",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso"
+   ],
+   "brew_roaster": [
+    "espresso"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "prevail-ethiopia-wush-wush",
@@ -589,7 +748,10 @@
    "size": "12 oz",
    "url": "https://prevailcoffee.com/products/ethiopia-wush-wush",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "prevail-guatemala-las-marias",
@@ -615,7 +777,10 @@
    "size": "12 oz",
    "url": "https://prevailcoffee.com/products/guatemala-las-marias",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "prevail-costa-rica-san-roque",
@@ -640,7 +805,10 @@
    "size": "12 oz",
    "url": "https://prevailcoffee.com/products/costa-rica-san-roque",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "prevail-red-tail-espresso",
@@ -668,7 +836,16 @@
    "size": "12 oz",
    "url": "https://prevailcoffee.com/products/red-tail-espresso-blend",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "drip"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "drip"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "prevail-aromas-del-sur-decaf",
@@ -694,7 +871,10 @@
    "size": "12 oz",
    "url": "https://prevailcoffee.com/products/colombia-aromas-del-sur-decaf",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "lth-muraho-morning",
@@ -721,7 +901,10 @@
    "size": "12 oz",
    "url": "https://landofathousandhills.com/products/muraho-morning-medium-roast",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "lth-kira-ikawa",
@@ -748,7 +931,10 @@
    "size": "12 oz",
    "url": "https://landofathousandhills.com/products/kira-ikawa-dark-roast",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "lth-kivu-lake",
@@ -775,7 +961,10 @@
    "size": "12 oz",
    "url": "https://landofathousandhills.com/products/kivu-lake",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "lth-vooba-vooba",
@@ -803,7 +992,17 @@
    "size": "12 oz",
    "url": "https://landofathousandhills.com/products/vooba-vooba",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "milk"
+   ],
+   "brew_source": "roaster",
+   "brew_any": true
   },
   {
    "id": "opo-sweet-lily",
@@ -829,7 +1028,10 @@
    "size": "12 oz",
    "url": "https://shop.opocoffee.com/products/sweet-lily-2-0",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "opo-colombia-jose-vasquez",
@@ -856,7 +1058,10 @@
    "size": "12 oz",
    "url": "https://shop.opocoffee.com/products/colombia-jose-vasquez",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "opo-upside",
@@ -882,7 +1087,18 @@
    "size": "12 oz",
    "url": "https://shop.opocoffee.com/products/upside-blend-1",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk",
+    "drip"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "milk",
+    "drip"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "opo-second-breakfast",
@@ -906,7 +1122,13 @@
    "size": "12 oz",
    "url": "https://shop.opocoffee.com/products/copy-of-second-breakfast",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk"
+   ],
+   "brew_roaster": [],
+   "brew_source": "fyr"
   },
   {
    "id": "opo-side-hustle",
@@ -930,7 +1152,10 @@
    "size": "12 oz",
    "url": "https://shop.opocoffee.com/products/blend-side-hustle",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "beanealogy-selva-negra-light",
@@ -957,7 +1182,12 @@
    "url": "https://javavino-online.square.site/s/order",
    "local": true,
    "sale": false,
-   "from": true
+   "from": true,
+   "brew": [
+    "pourover"
+   ],
+   "brew_roaster": [],
+   "brew_source": "fyr"
   },
   {
    "id": "beanealogy-selva-negra-dark",
@@ -982,7 +1212,10 @@
    "url": "https://javavino-online.square.site/s/order",
    "local": true,
    "sale": false,
-   "from": true
+   "from": true,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "beanealogy-selva-negra-french",
@@ -1009,7 +1242,10 @@
    "url": "https://javavino-online.square.site/s/order",
    "local": true,
    "sale": false,
-   "from": true
+   "from": true,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "beanealogy-dirty-nekkid-man",
@@ -1035,7 +1271,10 @@
    "url": "https://javavino-online.square.site/s/order",
    "local": true,
    "sale": false,
-   "from": true
+   "from": true,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "beanealogy-dirty-nekkid-lady",
@@ -1064,7 +1303,10 @@
    "url": "https://javavino-online.square.site/s/order",
    "local": true,
    "sale": false,
-   "from": true
+   "from": true,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "sfc-san-francisco-blend",
@@ -1091,7 +1333,15 @@
    "size": null,
    "url": "https://www.sanfranciscocoffeeroastingco.com/products/san-francisco-blend",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "milk"
+   ],
+   "brew_roaster": [
+    "milk"
+   ],
+   "brew_source": "roaster",
+   "brew_any": true
   },
   {
    "id": "sfc-orion-espresso",
@@ -1119,7 +1369,16 @@
    "size": null,
    "url": "https://www.sanfranciscocoffeeroastingco.com/products/orion-espresso-blend",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "drip"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "drip"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "sfc-guatemala-antigua",
@@ -1146,7 +1405,16 @@
    "size": null,
    "url": "https://www.sanfranciscocoffeeroastingco.com/products/guatemala-antigua",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "pourover",
+    "drip"
+   ],
+   "brew_roaster": [
+    "pourover",
+    "drip"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "sfc-highland-decaf",
@@ -1175,7 +1443,19 @@
    "size": null,
    "url": "https://www.sanfranciscocoffeeroastingco.com/products/organic-highland-blend-decaf",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk",
+    "pourover",
+    "drip"
+   ],
+   "brew_roaster": [
+    "milk",
+    "pourover",
+    "drip"
+   ],
+   "brew_source": "fyr"
   },
   {
    "id": "sfc-goat-bros",
@@ -1203,7 +1483,15 @@
    "size": null,
    "url": "https://www.sanfranciscocoffeeroastingco.com/products/goat-bros-blend",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk"
+   ],
+   "brew_roaster": [
+    "espresso"
+   ],
+   "brew_source": "fyr"
   },
   {
    "id": "cc-idido",
@@ -1229,7 +1517,12 @@
    "size": "12 oz",
    "url": "https://counterculturecoffee.com/products/idido",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "pourover"
+   ],
+   "brew_roaster": [],
+   "brew_source": "fyr"
   },
   {
    "id": "cc-la-golondrina",
@@ -1255,7 +1548,14 @@
    "size": "12 oz",
    "url": "https://counterculturecoffee.com/products/12-oz-la-golondrina",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "pourover"
+   ],
+   "brew_roaster": [
+    "pourover"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "cc-big-trouble",
@@ -1283,7 +1583,20 @@
    "size": "12 oz",
    "url": "https://counterculturecoffee.com/products/big-trouble",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk",
+    "pourover",
+    "coldbrew"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "milk",
+    "pourover"
+   ],
+   "brew_source": "fyr",
+   "brew_any": true
   },
   {
    "id": "cc-forty-six",
@@ -1309,7 +1622,18 @@
    "size": "12 oz",
    "url": "https://counterculturecoffee.com/products/12-oz-forty-six",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk",
+    "pourover"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "milk",
+    "pourover"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "cc-slow-motion-decaf",
@@ -1336,7 +1660,17 @@
    "size": "12 oz",
    "url": "https://counterculturecoffee.com/products/12-oz-slow-motion",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk",
+    "drip"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "drip"
+   ],
+   "brew_source": "fyr"
   },
   {
    "id": "onyx-southern-weather",
@@ -1345,7 +1679,7 @@
    "name": "Southern Weather",
    "origin": "Honduras, Colombia, Ethiopia",
    "process": "Washed",
-   "roast": null,
+   "roast": "medium",
    "notes": [
     "Milk Chocolate",
     "Plum",
@@ -1365,7 +1699,16 @@
    "size": "10 oz",
    "url": "https://onyxcoffeelab.com/products/southern-weather",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "milk",
+    "pourover"
+   ],
+   "brew_roaster": [
+    "milk",
+    "pourover"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "onyx-monarch",
@@ -1396,7 +1739,18 @@
    "size": "10 oz",
    "url": "https://onyxcoffeelab.com/products/monarch",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk",
+    "drip"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "milk",
+    "drip"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "onyx-geometry",
@@ -1426,7 +1780,16 @@
    "size": "10 oz",
    "url": "https://onyxcoffeelab.com/products/geometry",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "pourover"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "pourover"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "onyx-tropical-weather",
@@ -1455,7 +1818,16 @@
    "size": "10 oz",
    "url": "https://onyxcoffeelab.com/products/tropical-weather",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "pourover"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "pourover"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "onyx-faysel-abdosh-keramo",
@@ -1464,7 +1836,7 @@
    "name": "Ethiopia Faysel Abdosh Keramo",
    "origin": "Ethiopia",
    "process": "Washed",
-   "roast": null,
+   "roast": "medium",
    "notes": [
     "Pineapple",
     "Oolong Tea",
@@ -1483,7 +1855,17 @@
    "size": "10 oz",
    "url": "https://onyxcoffeelab.com/products/ethiopia-faysel-abdosh-keramo",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk",
+    "pourover"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "pourover"
+   ],
+   "brew_source": "fyr"
   },
   {
    "id": "lth-island",
@@ -1507,7 +1889,10 @@
    "size": "12 oz",
    "url": "https://landofathousandhills.com/products/island",
    "local": true,
-   "sale": false
+   "sale": false,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   },
   {
    "id": "stumptown-hair-bender",
@@ -1535,7 +1920,20 @@
    "size": "12 oz",
    "url": "https://www.stumptowncoffee.com/products/hair-bender",
    "local": false,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk",
+    "pourover",
+    "drip"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "pourover",
+    "drip"
+   ],
+   "brew_source": "fyr",
+   "brew_any": true
   },
   {
    "id": "intelligentsia-kenya-kiangoi-aa",
@@ -1562,7 +1960,14 @@
    "size": "10 oz",
    "url": "https://www.intelligentsia.com/products/kenya-kiangoi-aa",
    "local": false,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "pourover"
+   ],
+   "brew_roaster": [
+    "pourover"
+   ],
+   "brew_source": "roaster"
   },
   {
    "id": "georgehowell-daterra-sundrop-medium",
@@ -1591,7 +1996,19 @@
    "size": "12 oz",
    "url": "https://georgehowellcoffee.com/products/daterra-sundrop-medium-brazil",
    "local": false,
-   "sale": false
+   "sale": false,
+   "brew": [
+    "espresso",
+    "milk",
+    "pourover",
+    "drip"
+   ],
+   "brew_roaster": [
+    "espresso",
+    "pourover",
+    "drip"
+   ],
+   "brew_source": "fyr"
   },
   {
    "id": "heart-colombia-decaf",
@@ -1618,7 +2035,10 @@
    "size": "10.5 oz",
    "url": "https://www.heartroasters.com/products/colombia-decaf",
    "local": false,
-   "sale": false
+   "sale": false,
+   "brew": [],
+   "brew_roaster": [],
+   "brew_source": null
   }
  ]
 }
