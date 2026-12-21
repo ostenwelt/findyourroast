@@ -689,5 +689,55 @@ window.FYRmetros = [
     -122.1215
    ]
   }
+ },
+ {
+  "id": "pdx",
+  "name": "Portland",
+  "label": "Portland",
+  "short": "Portland",
+  "region": "Oregon",
+  "country": "US",
+  "near": 3,
+  "live": true,
+  "bbox": [
+   45.43,
+   -122.84,
+   45.65,
+   -122.47
+  ],
+  "main": "Portland",
+  "aliases": [
+   "pdx",
+   "portland or",
+   "portland oregon",
+   "rose city",
+   "stumptown"
+  ],
+  "cities": {
+   "Portland": [
+    45.5152,
+    -122.6784
+   ],
+   "Vancouver": [
+    45.6387,
+    -122.6615
+   ],
+   "Beaverton": [
+    45.4871,
+    -122.8037
+   ],
+   "Milwaukie": [
+    45.4462,
+    -122.6393
+   ],
+   "Tigard": [
+    45.4312,
+    -122.7715
+   ],
+   "Camas": [
+    45.587,
+    -122.3995
+   ]
+  }
  }
 ];
