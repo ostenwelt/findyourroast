@@ -587,5 +587,66 @@ window.FYRmetros = [
     -73.923
    ]
   }
+ },
+ {
+  "id": "pgh",
+  "name": "Pittsburgh",
+  "label": "Pittsburgh",
+  "short": "Pittsburgh",
+  "region": "Pennsylvania",
+  "country": "US",
+  "near": 3,
+  "live": true,
+  "bbox": [
+   40.33,
+   -80.12,
+   40.53,
+   -79.84
+  ],
+  "main": "Pittsburgh",
+  "aliases": [
+   "pgh",
+   "pittsburgh pa",
+   "the burgh",
+   "steel city"
+  ],
+  "cities": {
+   "Pittsburgh": [
+    40.4406,
+    -79.9959
+   ],
+   "Mt. Lebanon": [
+    40.3554,
+    -80.0498
+   ],
+   "Millvale": [
+    40.4801,
+    -79.9781
+   ],
+   "Bellevue": [
+    40.494,
+    -80.0517
+   ],
+   "Carnegie": [
+    40.4087,
+    -80.0834
+   ],
+   "Homestead": [
+    40.4059,
+    -79.912
+   ],
+   "Castle Shannon": [
+    40.3645,
+    -80.0223
+   ],
+   "Wilkinsburg": [
+    40.4417,
+    -79.882
+   ],
+   "Sharpsburg": [
+    40.4945,
+    -79.9264
+   ]
+  }
  }
 ];
