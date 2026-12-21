@@ -45,7 +45,9 @@
   const sing = w => w.length > 4 && /[^s]s$/.test(w) ? w.slice(0, -1) : w;
   // Same word, allowing plurals and small typos on longer words ("woodstok", "capuccino", "expresso").
   const same = (q, w) => { if (q === w || sing(q) === sing(w)) return true; const n = Math.min(q.length, w.length); return n >= 5 && q[0] === w[0] && lev(q, w) <= (n >= 8 ? 2 : 1); };
-  function seq(qt, used, ph){ outer: for (let i = 0; i + ph.length <= qt.length; i++) { for (let k = 0; k < ph.length; k++) if (used[i+k] || !same(qt[i+k], ph[k])) continue outer; return i; } return -1; }
+  // exact: spelling must match (plural aside). Callers try exact first so "Portland" never lands on "Parkland".
+  function seq(qt, used, ph, exact){ const eq = exact ? (q, w) => q === w || sing(q) === sing(w) : same;
+    outer: for (let i = 0; i + ph.length <= qt.length; i++) { for (let k = 0; k < ph.length; k++) if (used[i+k] || !eq(qt[i+k], ph[k])) continue outer; return i; } return -1; }
   const take = (used, i, n) => { for (let k = 0; k < n; k++) used[i+k] = true; };
   const FILL = new Set("a an the in at on near by around for to of from me my i im id want need looking look find get good best great top nice some any coffee coffees cup cups shop shops place places spot spots cafe cafes caffe where wheres whats what is are with and or please specialty local independent indie third wave area ga georgia today tonight closest nearest close nearby hot iced there here who which that makes make serves serve serving can should get bean beans".split(" "));
   const EXTRA = {"espresso": ["expresso"], "cold-brew": ["coldbrew"], "pour-over": ["hand poured", "brewed by hand"]};
@@ -126,7 +128,7 @@
     r.shops = findShops(qt, used, false);
     r.roaster = findRoaster(qt, used0);
     if (r.roaster) r.roaster.pos.forEach(j => used[j] = true);
-    const first = (list, key) => { for (const x of list) { const ph = x.ph || x, i = seq(qt, used, ph); if (i >= 0) { take(used, i, ph.length); return x; } } return null; };
+    const first = (list, key) => { for (const ex of [true, false]) for (const x of list) { const ph = x.ph || x, i = seq(qt, used, ph, ex); if (i >= 0) { take(used, i, ph.length); return x; } } return null; };
     r.chain = first(CHAINS);
     r.place = early || first(PLACES);
     // "Lawrenceville, Pittsburgh": a town or neighborhood named together with a metro means the one in that metro.
