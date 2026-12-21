@@ -41,9 +41,11 @@
        "id": "baratza-encore-esp",
        "role": "grinder",
        "name": "Baratza Encore ESP",
-       "price": 200,
+       "price": 199.95,
        "url": "https://www.seattlecoffeegear.com/products/baratza-encore-esp-coffee-and-espresso-grinder",
-       "retailer": "Seattle Coffee Gear"
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
       },
       {
        "id": "timemore-basic-2-0-scale-with-timer",
@@ -198,9 +200,11 @@
        "id": "baratza-encore-esp",
        "role": "grinder",
        "name": "Baratza Encore ESP",
-       "price": 200,
+       "price": 199.95,
        "url": "https://www.seattlecoffeegear.com/products/baratza-encore-esp-coffee-and-espresso-grinder",
-       "retailer": "Seattle Coffee Gear"
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
       }
      ]
     },
@@ -313,7 +317,7 @@
      ]
     },
     "top": {
-     "total": 9237,
+     "total": 9245,
      "why": "A dual boiler machine steams milk with full power while you pull the shot, and a top single dose grinder keeps the espresso under the milk clear and sweet.",
      "items": [
       {
@@ -345,9 +349,11 @@
        "id": "fellow-eddy-steaming-pitcher-12-oz",
        "role": "milk",
        "name": "Fellow Eddy steaming pitcher, 12 oz",
-       "price": 32,
+       "price": 39.95,
        "url": "https://www.seattlecoffeegear.com/products/fellow-eddy-steaming-pitcher",
-       "retailer": "Seattle Coffee Gear"
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
       }
      ],
      "from": true
@@ -384,9 +390,11 @@
        "id": "hario-v60-02-paper-filters-100-count",
        "role": "filters",
        "name": "Hario V60 02 paper filters, 100 count",
-       "price": 10,
+       "price": 10.25,
        "url": "https://hario-usa.com/products/copy-of-paper-filter-for-01-drippers",
-       "retailer": "Hario USA"
+       "retailer": "Hario USA",
+       "sale": false,
+       "checked": "2026-12-21"
       },
       {
        "id": "timemore-chestnut-c3-hand-grinder",
@@ -408,7 +416,7 @@
      ]
     },
     "value": {
-     "total": 372,
+     "total": 408,
      "why": "An electric burr grinder that grinds evenly for filter coffee, and a gooseneck kettle that holds the temperature you set.",
      "items": [
       {
@@ -423,9 +431,11 @@
        "id": "hario-v60-02-paper-filters-100-count",
        "role": "filters",
        "name": "Hario V60 02 paper filters, 100 count",
-       "price": 10,
+       "price": 10.25,
        "url": "https://hario-usa.com/products/copy-of-paper-filter-for-01-drippers",
-       "retailer": "Hario USA"
+       "retailer": "Hario USA",
+       "sale": false,
+       "checked": "2026-12-21"
       },
       {
        "id": "baratza-encore",
@@ -439,10 +449,11 @@
        "id": "fellow-stagg-ekg-pro-electric-gooseneck-kettle",
        "role": "kettle",
        "name": "Fellow Stagg EKG Pro electric gooseneck kettle",
-       "price": 144,
+       "price": 179.95,
        "url": "https://www.seattlecoffeegear.com/products/fellow-stagg-ekg-pro-gooseneck-kettle",
        "retailer": "Seattle Coffee Gear",
-       "sale": true
+       "sale": false,
+       "checked": "2026-12-21"
       },
       {
        "id": "timemore-basic-2-0-scale-with-timer",
@@ -570,24 +581,28 @@
      ]
     },
     "top": {
-     "total": 4916,
+     "total": 4956,
      "why": "A flagship grinder with burrs tuned for clarity in filter coffee, a precise kettle and a fast, accurate scale.",
      "items": [
       {
        "id": "hario-v60-02-metal-dripper",
        "role": "brewer",
        "name": "Hario V60 02 metal dripper",
-       "price": 41,
+       "price": 40.5,
        "url": "https://hario-usa.com/products/v60-metal-coffee-dripper-02",
-       "retailer": "Hario USA"
+       "retailer": "Hario USA",
+       "sale": false,
+       "checked": "2026-12-21"
       },
       {
        "id": "hario-v60-02-paper-filters-100-count",
        "role": "filters",
        "name": "Hario V60 02 paper filters, 100 count",
-       "price": 10,
+       "price": 10.25,
        "url": "https://hario-usa.com/products/copy-of-paper-filter-for-01-drippers",
-       "retailer": "Hario USA"
+       "retailer": "Hario USA",
+       "sale": false,
+       "checked": "2026-12-21"
       },
       {
        "id": "weber-workshops-eg-1",
@@ -601,10 +616,11 @@
        "id": "fellow-stagg-ekg-pro-studio-electric-gooseneck-kettle",
        "role": "kettle",
        "name": "Fellow Stagg EKG Pro Studio electric gooseneck kettle",
-       "price": 160,
+       "price": 199.95,
        "url": "https://www.seattlecoffeegear.com/products/fellow-stagg-ekg-pro-studio-pour-over-kettle",
        "retailer": "Seattle Coffee Gear",
-       "sale": true
+       "sale": false,
+       "checked": "2026-12-21"
       },
       {
        "id": "acaia-pearl-scale",
