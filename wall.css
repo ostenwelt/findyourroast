@@ -19,3 +19,5 @@
 .wl-meta{font-size:14px;color:var(--mute);margin:6px 0 0}
 .wl-meta a,.wl-why a{color:var(--red);text-underline-offset:3px}
 .wl-empty{color:var(--mute);border-top:1px solid var(--line);padding-top:18px}
+
+.wl-hid{color:var(--mute);font-size:15px;margin:0 0 18px}

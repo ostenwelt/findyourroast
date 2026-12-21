@@ -29,7 +29,10 @@
     if (w.pinned.length) sections.push(`<section><h2>Pinned by the shop</h2>${w.pinned.map((p) => post(p)).join("")}</section>`);
     if (w.drinks.length) sections.push(`<section><h2>Most ordered here</h2><p class="wl-sub">Ranked by how many visitors posted that they had it.</p>${w.drinks.map((d) => `<h3>${esc(cap(d.drink))} <span>· ${d.had} visitor${d.had > 1 ? "s" : ""}</span></h3>${d.posts.map((p) => post(p)).join("")}`).join("")}</section>`);
     if (w.other.length) sections.push(`<section><h2>${w.drinks.length ? "More from visitors" : "From visitors"}</h2>${w.other.map((p) => post(p)).join("")}</section>`);
-    root.innerHTML = sections.join("") || `<p class="wl-empty">No visitor posts yet. Had something good here? Post it from the Find Your Roast app.</p>`;
+    // Said publicly whenever the shop's owner has hidden posts from this page (Valerie, Dec 21).
+    const n = w.ownerHiddenCount || 0;
+    const hid = n ? `<p class="wl-hid">The shop has hidden ${n} visitor post${n > 1 ? "s" : ""} from this page.</p>` : "";
+    root.innerHTML = hid + (sections.join("") || `<p class="wl-empty">No visitor posts yet. Had something good here? Post it from the Find Your Roast app.</p>`);
   }
   root.addEventListener("click", (e) => {
     const a = e.target.closest(".wl-rep"); if (!a) return; e.preventDefault();
