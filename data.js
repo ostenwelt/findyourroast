@@ -23169,7 +23169,7 @@ window.FYR = {
   "name": "Convive Coffee Roastery",
   "neighborhood": "Lawrenceville",
   "city": "Pittsburgh",
-  "website": null,
+  "website": "https://www.convivecoffee.com",
   "menu_url": "https://convivecoffee.com/pages/menu",
   "drinks": [
    "drip",
@@ -23190,7 +23190,7 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": true
  },
  {
   "id": "p41",
