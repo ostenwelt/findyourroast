@@ -64,6 +64,10 @@
   const HOOD = {};
   { const g = {}; D.shops.forEach(s => { if (s.neighborhood && s.lat && !D.cities.includes(s.neighborhood)) (g[s.neighborhood] = g[s.neighborhood] || []).push(s); });
     Object.entries(g).forEach(([n, l]) => { const c = {lat: l.reduce((a, s) => a + s.lat, 0) / l.length, lng: l.reduce((a, s) => a + s.lng, 0) / l.length}; if (l.every(s => hav(c, s) <= 3)) HOOD[n] = c; }); }
+  // The same neighborhoods per metro, even when the name is also a town elsewhere ("Lawrenceville" is a Pittsburgh neighborhood and a Georgia town).
+  const HOODM = {};
+  { const g = {}; D.shops.forEach(s => { if (s.neighborhood && s.lat && s.metro) ((g[s.metro] = g[s.metro] || {})[s.neighborhood] = g[s.metro][s.neighborhood] || []).push(s); });
+    Object.entries(g).forEach(([m, hs]) => Object.entries(hs).forEach(([n, l]) => { const c = {lat: l.reduce((a, s) => a + s.lat, 0) / l.length, lng: l.reduce((a, s) => a + s.lng, 0) / l.length}; if (l.every(s => hav(c, s) <= 3)) (HOODM[m] = HOODM[m] || {})[n] = c; })); }
   const PLACES = [...D.cities.map(c => ({ph: toks(c), city: c})), ...Object.keys(HOOD).map(n => ({ph: toks(n), hood: n}))];
   [["atl","Atlanta"],["hotlanta","Atlanta"],["l5p","Little Five Points"],["o4w","Old Fourth Ward"],["vahi","Virginia-Highland"],["va hi","Virginia-Highland"],["virginia highlands","Virginia-Highland"],["eav","East Atlanta Village"],["poncey highlands","Poncey-Highland"]]
     .forEach(([a, n]) => { if (D.cities.includes(n)) PLACES.push({ph: toks(a), city: n}); else if (HOOD[n]) PLACES.push({ph: toks(a), hood: n}); });
@@ -125,6 +129,14 @@
     const first = (list, key) => { for (const x of list) { const ph = x.ph || x, i = seq(qt, used, ph); if (i >= 0) { take(used, i, ph.length); return x; } } return null; };
     r.chain = first(CHAINS);
     r.place = early || first(PLACES);
+    // "Lawrenceville, Pittsburgh": a town or neighborhood named together with a metro means the one in that metro.
+    if (r.place && !r.place.metro && !r.place.soon) {
+      const m2 = first(PLACES.filter(x => x.metro));
+      if (m2) {
+        const nm = r.place.city || r.place.hood, own = r.place.city ? METRO_OF[nm] : (metroAt(HOOD[nm]) || {}).id;
+        if (own !== m2.metro) { const c = (HOODM[m2.metro] || {})[nm]; r.place = c ? {hood: nm, c} : m2; }
+      }
+    }
     r.unl = first(UNL);
     r.drink = (first(DRINKW) || {}).id || null;
     r.own = !!first(OWNW);
@@ -237,7 +249,7 @@
       <button type="button" class="opt mine${cur.type === "me" ? " on" : ""}" data-me>${PIN}<span class="ot"><span class="ol">Use my location</span></span>${cur.type === "me" ? CHECK : ""}</button>
       <form class="field sm" id="plForm" autocomplete="off">${MAG}<input id="plQ" type="search" enterkeyhint="go" aria-label="A town, a ZIP or an address" placeholder="A town, a ZIP or an address"><button type="submit" class="plgo" hidden>Search</button></form>
       <ul class="opts cities" id="plList"></ul>
-      <p class="plnote">Live now in ${LIVE.map(m => esc(m.short || m.label)).join(" and ")}. More cities coming.</p>${foot ? foot.html() : ""}`);
+      <p class="plnote">Live now in ${(l => l.length > 1 ? l.slice(0, -1).join(", ") + " and " + l[l.length - 1] : l.join(""))(LIVE.map(m => esc(m.short || m.label)))}. More cities coming.</p>${foot ? foot.html() : ""}`);
     const q = $("#plQ"), list = $("#plList");
     if (foot && cur.type !== "me") q.value = plLabel(cur);
     if (GEO) setTimeout(() => q.focus(), 350);
@@ -572,7 +584,7 @@
     if (r.place && r.place.soon) { comingSoon(r.place.soon.name, "search", {planned: r.place.soon, region: r.place.soon.region, country: r.place.soon.country}); return; }
     if (r.place && r.place.metro) { setCity("all:" + r.place.metro); state.me = null; state.place = null; state.dist = 10; finish(); return; }
     if (r.place && r.place.city) { setCity(r.place.city); state.me = null; state.place = null; state.dist = 10; finish(); return; }
-    if (r.place && r.place.hood) { const c = HOOD[r.place.hood]; r.shops = r.shops.filter(s => s.lat && hav(c, s) <= 10); near(c, r.place.hood); finish(); return; } // a shop named "Westside" elsewhere is not the Upper West Side
+    if (r.place && r.place.hood) { const c = r.place.c || HOOD[r.place.hood]; r.shops = r.shops.filter(s => s.lat && hav(c, s) <= 10); near(c, r.place.hood); finish(); return; } // a shop named "Westside" elsewhere is not the Upper West Side
     if (r.shops.length || r.roaster) { state.city = "all"; state.me = null; state.place = null; finish(); return; }
     if (r.left.length) {
       // Something we don't know by name: try it as a landmark (a market, a campus, a park) on OpenStreetMap.
