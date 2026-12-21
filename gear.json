@@ -56,6 +56,80 @@
       }
      ]
     },
+    "stepup": {
+     "total": 1453,
+     "why": "A real 58 mm machine with steady temperature and a grinder that can dial in espresso without a fight; the step most people outgrow the starter setup into.",
+     "checked": "2026-12-21",
+     "items": [
+      {
+       "id": "profitec-go",
+       "role": "machine",
+       "name": "Profitec GO (PID, 58 mm portafilter)",
+       "price": 1099,
+       "url": "https://clivecoffee.com/products/profitec-go-espresso-machine",
+       "retailer": "Clive Coffee",
+       "sale": true,
+       "checked": "2026-12-21"
+      },
+      {
+       "id": "eureka-mignon-notte",
+       "role": "grinder",
+       "name": "Eureka Mignon Notte",
+       "price": 299,
+       "url": "https://www.seattlecoffeegear.com/products/eureka-mignon-notte-espresso-grinder-black",
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
+      },
+      {
+       "id": "timemore-basic-2-0-scale-with-timer",
+       "role": "scale",
+       "name": "Timemore Basic 2.0 scale with timer",
+       "price": 55,
+       "url": "https://www.timemore.com/products/timemore-basic-2-0-electronic-espresso-scale-with-timer",
+       "retailer": "Timemore",
+       "sale": true,
+       "checked": "2026-12-21"
+      }
+     ]
+    },
+    "serious": {
+     "total": 2754,
+     "why": "A heat-exchanger machine that holds temperature shot after shot, a flat-burr grinder that weighs each dose, and a scale built for espresso.",
+     "checked": "2026-12-21",
+     "items": [
+      {
+       "id": "lelit-mara-x",
+       "role": "machine",
+       "name": "Lelit Mara X (heat exchanger)",
+       "price": 1699.95,
+       "url": "https://www.seattlecoffeegear.com/products/lelit-mara-x-espresso-machine",
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
+      },
+      {
+       "id": "eureka-mignon-libra",
+       "role": "grinder",
+       "name": "Eureka Mignon Libra (55 mm flat burrs, grinds by weight)",
+       "price": 799,
+       "url": "https://www.seattlecoffeegear.com/products/eureka-mignon-libra-espresso-grinder",
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
+      },
+      {
+       "id": "acaia-lunar-espresso-scale",
+       "role": "scale",
+       "name": "Acaia Lunar espresso scale",
+       "price": 255,
+       "url": "https://www.seattlecoffeegear.com/products/acaia-lunar-smart-espresso-scale",
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
+      }
+     ]
+    },
     "top": {
      "total": 9205,
      "why": "A dual boiler machine with stable temperature and a single dose grinder with very large flat burrs, which is about as far as home espresso goes.",
@@ -88,7 +162,14 @@
      ],
      "from": true
     }
-   }
+   },
+   "order": [
+    "minimum",
+    "value",
+    "stepup",
+    "serious",
+    "top"
+   ]
   },
   {
    "id": "milk",
@@ -147,6 +228,90 @@
       }
      ]
     },
+    "stepup": {
+     "total": 1939,
+     "why": "Two boilers, so you steam milk while the shot pulls, with a grinder that keeps up; a little above this budget, because cheaper machines steam slowly.",
+     "checked": "2026-12-21",
+     "items": [
+      {
+       "id": "breville-dual-boiler",
+       "role": "machine",
+       "name": "Breville Dual Boiler",
+       "price": 1599.95,
+       "url": "https://www.seattlecoffeegear.com/products/breville-dual-boiler-espresso-machine",
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
+      },
+      {
+       "id": "eureka-mignon-notte",
+       "role": "grinder",
+       "name": "Eureka Mignon Notte",
+       "price": 299,
+       "url": "https://www.seattlecoffeegear.com/products/eureka-mignon-notte-espresso-grinder-black",
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
+      },
+      {
+       "id": "fellow-eddy-steaming-pitcher-12-oz",
+       "role": "milk",
+       "name": "Fellow Eddy steaming pitcher, 12 oz",
+       "price": 39.95,
+       "url": "https://www.seattlecoffeegear.com/products/fellow-eddy-steaming-pitcher",
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
+      }
+     ]
+    },
+    "serious": {
+     "total": 2794,
+     "why": "A heat-exchanger machine with strong steam for drink after drink, a flat-burr grinder that weighs each dose, an espresso scale and a pitcher that pours clean latte art.",
+     "checked": "2026-12-21",
+     "items": [
+      {
+       "id": "lelit-mara-x",
+       "role": "machine",
+       "name": "Lelit Mara X (heat exchanger)",
+       "price": 1699.95,
+       "url": "https://www.seattlecoffeegear.com/products/lelit-mara-x-espresso-machine",
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
+      },
+      {
+       "id": "eureka-mignon-libra",
+       "role": "grinder",
+       "name": "Eureka Mignon Libra (55 mm flat burrs, grinds by weight)",
+       "price": 799,
+       "url": "https://www.seattlecoffeegear.com/products/eureka-mignon-libra-espresso-grinder",
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
+      },
+      {
+       "id": "acaia-lunar-espresso-scale",
+       "role": "scale",
+       "name": "Acaia Lunar espresso scale",
+       "price": 255,
+       "url": "https://www.seattlecoffeegear.com/products/acaia-lunar-smart-espresso-scale",
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
+      },
+      {
+       "id": "fellow-eddy-steaming-pitcher-12-oz",
+       "role": "milk",
+       "name": "Fellow Eddy steaming pitcher, 12 oz",
+       "price": 39.95,
+       "url": "https://www.seattlecoffeegear.com/products/fellow-eddy-steaming-pitcher",
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
+      }
+     ]
+    },
     "top": {
      "total": 9237,
      "why": "A dual boiler machine steams milk with full power while you pull the shot, and a top single dose grinder keeps the espresso under the milk clear and sweet.",
@@ -187,7 +352,14 @@
      ],
      "from": true
     }
-   }
+   },
+   "order": [
+    "minimum",
+    "value",
+    "stepup",
+    "serious",
+    "top"
+   ]
   },
   {
    "id": "pourover",
@@ -283,6 +455,120 @@
       }
      ]
     },
+    "stepup": {
+     "total": 786,
+     "why": "A brew grinder with big flat burrs for clearer cups, a kettle that holds the temperature you set, and a faster, more precise scale.",
+     "checked": "2026-12-21",
+     "items": [
+      {
+       "id": "hario-v60-02-metal-dripper",
+       "role": "brewer",
+       "name": "Hario V60 02 metal dripper",
+       "price": 40.5,
+       "url": "https://hario-usa.com/products/v60-metal-coffee-dripper-02",
+       "retailer": "Hario USA",
+       "sale": false,
+       "checked": "2026-12-21"
+      },
+      {
+       "id": "hario-v60-02-paper-filters-100-count",
+       "role": "filters",
+       "name": "Hario V60 02 paper filters, 100 count",
+       "price": 10.25,
+       "url": "https://hario-usa.com/products/copy-of-paper-filter-for-01-drippers",
+       "retailer": "Hario USA",
+       "sale": false,
+       "checked": "2026-12-21"
+      },
+      {
+       "id": "fellow-ode-gen-2",
+       "role": "grinder",
+       "name": "Fellow Ode Gen 2",
+       "price": 399.95,
+       "url": "https://www.seattlecoffeegear.com/products/fellow-ode-coffee-grinder-gen-2",
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
+      },
+      {
+       "id": "fellow-stagg-ekg-pro-electric-gooseneck-kettle",
+       "role": "kettle",
+       "name": "Fellow Stagg EKG Pro electric gooseneck kettle",
+       "price": 179.95,
+       "url": "https://www.seattlecoffeegear.com/products/fellow-stagg-ekg-pro-gooseneck-kettle",
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
+      },
+      {
+       "id": "acaia-pearl-scale",
+       "role": "scale",
+       "name": "Acaia Pearl scale",
+       "price": 155,
+       "url": "https://www.seattlecoffeegear.com/products/acaia-pearl-coffee-scale",
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
+      }
+     ]
+    },
+    "serious": {
+     "total": 2001,
+     "why": "A single-dose flat-burr grinder good enough for any filter coffee, with the kettle and scale to match.",
+     "checked": "2026-12-21",
+     "items": [
+      {
+       "id": "hario-v60-02-metal-dripper",
+       "role": "brewer",
+       "name": "Hario V60 02 metal dripper",
+       "price": 40.5,
+       "url": "https://hario-usa.com/products/v60-metal-coffee-dripper-02",
+       "retailer": "Hario USA",
+       "sale": false,
+       "checked": "2026-12-21"
+      },
+      {
+       "id": "hario-v60-02-paper-filters-100-count",
+       "role": "filters",
+       "name": "Hario V60 02 paper filters, 100 count",
+       "price": 10.25,
+       "url": "https://hario-usa.com/products/copy-of-paper-filter-for-01-drippers",
+       "retailer": "Hario USA",
+       "sale": false,
+       "checked": "2026-12-21"
+      },
+      {
+       "id": "mazzer-philos",
+       "role": "grinder",
+       "name": "Mazzer Philos (64 mm flat burrs, I200D)",
+       "price": 1595,
+       "url": "https://clivecoffee.com/products/mazzer-philos-single-dose-grinder",
+       "retailer": "Clive Coffee",
+       "sale": false,
+       "checked": "2026-12-21"
+      },
+      {
+       "id": "fellow-stagg-ekg-pro-studio-electric-gooseneck-kettle",
+       "role": "kettle",
+       "name": "Fellow Stagg EKG Pro Studio electric gooseneck kettle",
+       "price": 199.95,
+       "url": "https://www.seattlecoffeegear.com/products/fellow-stagg-ekg-pro-studio-pour-over-kettle",
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
+      },
+      {
+       "id": "acaia-pearl-scale",
+       "role": "scale",
+       "name": "Acaia Pearl scale",
+       "price": 155,
+       "url": "https://www.seattlecoffeegear.com/products/acaia-pearl-coffee-scale",
+       "retailer": "Seattle Coffee Gear",
+       "sale": false,
+       "checked": "2026-12-21"
+      }
+     ]
+    },
     "top": {
      "total": 4916,
      "why": "A flagship grinder with burrs tuned for clarity in filter coffee, a precise kettle and a fast, accurate scale.",
@@ -330,7 +616,14 @@
       }
      ]
     }
-   }
+   },
+   "order": [
+    "minimum",
+    "value",
+    "stepup",
+    "serious",
+    "top"
+   ]
   },
   {
    "id": "coldbrew",
@@ -423,7 +716,12 @@
       }
      ]
     }
-   }
+   },
+   "order": [
+    "minimum",
+    "value",
+    "top"
+   ]
   },
   {
    "id": "drip",
@@ -500,8 +798,13 @@
       }
      ]
     }
-   }
+   },
+   "order": [
+    "minimum",
+    "value",
+    "top"
+   ]
   }
  ],
- "note": "Sale prices marked; recheck in January 2027. Micra price is La Marzocco USA \"From $4,500\"."
+ "note": "Sale prices marked; recheck in January 2027. Micra price is La Marzocco USA \"From $4,500\". Step-up and serious tiers added Dec 21, 2026 (espresso, milk, pour-over), each price read that day on the retailer page linked."
 }
