@@ -1,0 +1,21 @@
+/* Shop wall pages (/s/<site_id>). Same type and colors as the site; no pill boxes; red only on tappable words. */
+.wl{padding-bottom:64px}
+.wl-kick{font:500 13px "Schibsted Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:8px 0 6px}
+.wl h1{font-size:clamp(32px,4.6vw,52px);line-height:1.04;margin:0 0 6px}
+.wl-where{color:var(--mute);margin:0 0 28px}
+.wl h2{font-size:24px;margin:36px 0 6px}
+.wl h3{font-size:19px;margin:28px 0 4px}
+.wl h3 span{font:400 15px "Schibsted Grotesk",sans-serif;color:var(--mute)}
+.wl-sub{color:var(--mute);font-size:15px;margin:0 0 8px}
+.wl-post{border-top:1px solid var(--line);padding:18px 0}
+.wl-reply{border-top:0;margin:10px 0 0 18px;padding:10px 0 0 14px;border-left:2px solid var(--soft)}
+.wl-who{margin:0 0 10px;font-size:15px}
+.wl-car{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.wl-car::-webkit-scrollbar{display:none}
+.wl-car img,.wl-car video{flex:0 0 min(86%,420px);width:min(86%,420px);height:auto;object-fit:cover;border-radius:6px;scroll-snap-align:start;background:var(--soft)}
+.wl-car>:only-child{flex-basis:min(100%,420px);width:min(100%,420px)}
+.wl-count{font-size:13px;color:var(--mute);margin:6px 0 0}
+.wl-cap{margin:12px 0 6px;line-height:1.55;overflow-wrap:anywhere}
+.wl-meta{font-size:14px;color:var(--mute);margin:6px 0 0}
+.wl-meta a,.wl-why a{color:var(--red);text-underline-offset:3px}
+.wl-empty{color:var(--mute);border-top:1px solid var(--line);padding-top:18px}
