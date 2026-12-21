@@ -19,7 +19,7 @@
   function post(p, reply) {
     const meta = [p.drink && !reply ? cap(p.drink) : "", p.place || "", when(p.at)].filter(Boolean).join(" · ");
     return `<article class="wl-post${reply ? " wl-reply" : ""}" id="p${p.id}">
-      <p class="wl-who"><b>${esc(p.who)}</b>${p.owner ? " · Owner" : ""}${p.pinned ? " · Pinned by the shop" : ""}${p.held ? " · Waiting for review, only you can see it" : ""}</p>
+      <p class="wl-who"><b>${esc(p.who)}</b>${p.owner ? " · Owner" : ""}${p.held ? " · Waiting for review, only you can see it" : ""}</p>
       ${media(p)}${p.caption ? `<p class="wl-cap">${esc(p.caption).replace(/\n/g, "<br>")}</p>` : ""}
       <p class="wl-meta">${esc(meta)}${p.shotOn ? ` · Shot on ${esc(p.shotOn)}` : ""}${p.mine ? "" : ` · <a href="#" class="wl-rep" data-id="${p.id}">Report</a>`}</p>
       ${(p.replies || []).map((r) => post(r, true)).join("")}</article>`;
