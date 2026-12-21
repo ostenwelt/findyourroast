@@ -1,0 +1,783 @@
+{
+ "checked": "2026-12-21",
+ "disclosure": "Our own picks. No roaster paid for a place here or sent us anything, and we earn nothing from these links. Find Your Roast is not affiliated with any roaster listed.",
+ "price_note": "Prices in US dollars from each roaster's site, checked Dec 21, 2026. Shipping and tax not included. The roaster's page has the current price.",
+ "notes_label": "Roaster's notes",
+ "roasters": [
+  {
+   "checked": "2026-12-21",
+   "city": "Atlanta",
+   "id": "brash-coffee-roasters",
+   "name": "BRASH Coffee Roasters",
+   "shipping_note": "Free shipping on orders $50+",
+   "ships": "nationwide",
+   "state": "GA",
+   "website": "https://brashcoffee.com"
+  },
+  {
+   "checked": "2026-12-21",
+   "city": "Durham",
+   "id": "counter-culture-coffee",
+   "name": "Counter Culture Coffee",
+   "shipping_note": "Free shipping on $30 and up",
+   "ships": "nationwide",
+   "state": "NC",
+   "website": "https://counterculturecoffee.com"
+  },
+  {
+   "checked": "2026-12-21",
+   "city": "Acton",
+   "id": "george-howell-coffee",
+   "name": "George Howell Coffee",
+   "shipping_note": "Free shipping on orders $50+ in the continental United States",
+   "ships": "continental US",
+   "state": "MA",
+   "website": "https://georgehowellcoffee.com"
+  },
+  {
+   "checked": "2026-12-21",
+   "city": "Chicago",
+   "id": "intelligentsia",
+   "name": "Intelligentsia",
+   "shipping_note": "Ships within the United States and its territories",
+   "ships": "nationwide",
+   "state": "IL",
+   "website": "https://intelligentsia.com"
+  },
+  {
+   "checked": "2026-12-21",
+   "city": "Philadelphia",
+   "id": "la-colombe",
+   "name": "La Colombe",
+   "shipping_note": "Free shipping on US orders $50+",
+   "ships": "nationwide",
+   "state": "PA",
+   "website": "https://lacolombe.com"
+  },
+  {
+   "checked": "2026-12-21",
+   "city": "Portland",
+   "id": "push-x-pull",
+   "name": "Push x Pull Coffee",
+   "shipping_note": "Ships Tuesdays and Fridays",
+   "ships": "nationwide",
+   "state": "OR",
+   "website": "https://pushxpullcoffee.com"
+  },
+  {
+   "checked": "2026-12-21",
+   "city": "Seattle",
+   "id": "storyville",
+   "name": "Storyville Coffee",
+   "shipping_note": "Free shipping on orders $50+",
+   "ships": "nationwide",
+   "state": "WA",
+   "website": "https://storyville.com"
+  },
+  {
+   "checked": "2026-12-21",
+   "city": "Portland",
+   "id": "stumptown-coffee-roasters",
+   "name": "Stumptown Coffee Roasters",
+   "shipping_note": null,
+   "ships": "nationwide",
+   "state": "OR",
+   "website": "https://stumptowncoffee.com"
+  },
+  {
+   "checked": "2026-12-21",
+   "city": "Santa Cruz",
+   "id": "verve-coffee-roasters",
+   "name": "Verve Coffee Roasters",
+   "shipping_note": "Ships by USPS",
+   "ships": "nationwide",
+   "state": "CA",
+   "website": "https://vervecoffee.com"
+  }
+ ],
+ "groups": [
+  {
+   "id": "espresso",
+   "label": "Espresso",
+   "drinks": [
+    "espresso",
+    "americano"
+   ],
+   "advice": "Start with a blend the roaster sells as espresso, roasted medium to medium-dark. It is easier to dial in on a home grinder; lighter roasts taste brighter but need finer adjustments.",
+   "order": [
+    "storyville-sunrise-espresso",
+    "stumptown-hair-bender",
+    "george-howell-coffee-alchemy-espresso",
+    "counter-culture-coffee-hologram",
+    "intelligentsia-black-cat-classic-espresso"
+   ],
+   "picks": [
+    {
+     "id": "storyville-sunrise-espresso",
+     "roaster_id": "storyville",
+     "roaster": "Storyville Coffee",
+     "name": "Sunrise Espresso",
+     "kind": "blend",
+     "origin": "Ethiopia, Brazil, India",
+     "process": null,
+     "roast": "medium",
+     "notes": [
+      "dark chocolate",
+      "salted caramel"
+     ],
+     "why": "Storyville's espresso blend: bold and rich, with a little sweetness. It comes in 8 oz bags, so it costs more per ounce than the 12 oz picks here.",
+     "price": 18.0,
+     "size_oz": 8.0,
+     "price_per_oz": 2.25,
+     "buy_url": "https://storyville.com/products/storyville-sunrise-espresso",
+     "source_url": "https://storyville.com/products/storyville-sunrise-espresso",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "stumptown-hair-bender",
+     "roaster_id": "stumptown-coffee-roasters",
+     "roaster": "Stumptown Coffee Roasters",
+     "name": "Hair Bender",
+     "kind": "blend",
+     "origin": null,
+     "process": null,
+     "roast": null,
+     "notes": [
+      "citrus",
+      "dark chocolate",
+      "raisin"
+     ],
+     "why": "Stumptown's signature espresso, with citrus, dark chocolate and raisin. Good as a straight shot or with milk.",
+     "price": 19.0,
+     "size_oz": 12.0,
+     "price_per_oz": 1.58,
+     "buy_url": "https://stumptowncoffee.com/products/hair-bender",
+     "source_url": "https://stumptowncoffee.com/products/hair-bender",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "george-howell-coffee-alchemy-espresso",
+     "roaster_id": "george-howell-coffee",
+     "roaster": "George Howell Coffee",
+     "name": "Alchemy Espresso",
+     "kind": "blend",
+     "origin": "South America, Central America, Africa",
+     "process": null,
+     "roast": "medium-dark",
+     "notes": [
+      "dark chocolate",
+      "nougat",
+      "floral"
+     ],
+     "why": "A medium-dark espresso roasted for sweetness, a forgiving start while you learn your machine.",
+     "price": 20.0,
+     "size_oz": 12.0,
+     "price_per_oz": 1.67,
+     "buy_url": "https://georgehowellcoffee.com/products/alchemy-espresso-alc-001",
+     "source_url": "https://georgehowellcoffee.com/products/alchemy-espresso-alc-001",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "counter-culture-coffee-hologram",
+     "roaster_id": "counter-culture-coffee",
+     "roaster": "Counter Culture Coffee",
+     "name": "Hologram",
+     "kind": "blend",
+     "origin": null,
+     "process": null,
+     "roast": "medium",
+     "notes": [
+      "fruity",
+      "milk chocolate",
+      "syrupy"
+     ],
+     "why": "A medium roast with ripe fruit and chocolate, a step brighter than the darker blends in this group.",
+     "price": 20.0,
+     "size_oz": 12.0,
+     "price_per_oz": 1.67,
+     "buy_url": "https://counterculturecoffee.com/products/12-oz-hologram",
+     "source_url": "https://counterculturecoffee.com/products/12-oz-hologram",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "intelligentsia-black-cat-classic-espresso",
+     "roaster_id": "intelligentsia",
+     "roaster": "Intelligentsia",
+     "name": "Black Cat Classic Espresso",
+     "kind": "blend",
+     "origin": "Brazil, Costa Rica",
+     "process": null,
+     "roast": null,
+     "notes": [
+      "cherry",
+      "cola",
+      "orange"
+     ],
+     "why": "Intelligentsia's espresso since 1995 and the lightest of theirs: syrupy and sweet, with bright fruit. Expect a little more grind adjusting than with the darker picks.",
+     "price": 17.5,
+     "size_oz": 12.0,
+     "price_per_oz": 1.46,
+     "buy_url": "https://intelligentsia.com/products/black-cat-classic-espresso",
+     "source_url": "https://intelligentsia.com/products/black-cat-classic-espresso",
+     "checked": "2026-12-21",
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "id": "milk",
+   "label": "Milk drinks",
+   "drinks": [
+    "latte",
+    "cappuccino",
+    "flat white",
+    "cortado"
+   ],
+   "advice": "Milk softens bright fruit, so pick a medium to medium-dark espresso with chocolate, caramel or nut notes. Those carry through a cortado, flat white or latte.",
+   "order": [
+    "cc-big-trouble",
+    "la-colombe-nizza",
+    "stumptown-hair-bender",
+    "storyville-sunrise-espresso",
+    "verve-coffee-roasters-streetlevel"
+   ],
+   "picks": [
+    {
+     "id": "cc-big-trouble",
+     "roaster_id": "counter-culture-coffee",
+     "roaster": "Counter Culture Coffee",
+     "name": "Big Trouble",
+     "kind": "blend",
+     "origin": null,
+     "process": "Washed",
+     "roast": "medium-dark",
+     "notes": [
+      "caramel",
+      "nutty",
+      "round"
+     ],
+     "why": "Medium-dark with nut, caramel and chocolate, the flavors that carry through steamed milk.",
+     "price": 19.5,
+     "size_oz": 12.0,
+     "price_per_oz": 1.62,
+     "buy_url": "https://counterculturecoffee.com/products/big-trouble",
+     "source_url": "https://counterculturecoffee.com/products/big-trouble",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "la-colombe-nizza",
+     "roaster_id": "la-colombe",
+     "roaster": "La Colombe",
+     "name": "Nizza",
+     "kind": "blend",
+     "origin": "Latin America, East Africa",
+     "process": null,
+     "roast": "medium",
+     "notes": [
+      "milk chocolate",
+      "nuts",
+      "brownie"
+     ],
+     "why": "A medium roast La Colombe recommends for espresso and lattes, with milk chocolate and nut notes that suit milk.",
+     "price": 16.0,
+     "size_oz": 12.0,
+     "price_per_oz": 1.33,
+     "buy_url": "https://lacolombe.com/products/nizza",
+     "source_url": "https://lacolombe.com/products/nizza",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "stumptown-hair-bender",
+     "roaster_id": "stumptown-coffee-roasters",
+     "roaster": "Stumptown Coffee Roasters",
+     "name": "Hair Bender",
+     "kind": "blend",
+     "origin": null,
+     "process": null,
+     "roast": null,
+     "notes": [
+      "citrus",
+      "dark chocolate",
+      "raisin"
+     ],
+     "why": "Dark chocolate and raisin carry through milk, so a latte keeps its coffee taste.",
+     "price": 19.0,
+     "size_oz": 12.0,
+     "price_per_oz": 1.58,
+     "buy_url": "https://stumptowncoffee.com/products/hair-bender",
+     "source_url": "https://stumptowncoffee.com/products/hair-bender",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "storyville-sunrise-espresso",
+     "roaster_id": "storyville",
+     "roaster": "Storyville Coffee",
+     "name": "Sunrise Espresso",
+     "kind": "blend",
+     "origin": "Ethiopia, Brazil, India",
+     "process": null,
+     "roast": "medium",
+     "notes": [
+      "dark chocolate",
+      "salted caramel"
+     ],
+     "why": "Bold and rich, so a latte still tastes like coffee.",
+     "price": 18.0,
+     "size_oz": 8.0,
+     "price_per_oz": 2.25,
+     "buy_url": "https://storyville.com/products/storyville-sunrise-espresso",
+     "source_url": "https://storyville.com/products/storyville-sunrise-espresso",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "verve-coffee-roasters-streetlevel",
+     "roaster_id": "verve-coffee-roasters",
+     "roaster": "Verve Coffee Roasters",
+     "name": "Streetlevel",
+     "kind": "blend",
+     "origin": "Guatemala, Colombia, Honduras",
+     "process": null,
+     "roast": "medium",
+     "notes": [
+      "honeyed citrus",
+      "red apple"
+     ],
+     "why": "Verve's flagship blend, which Verve says works with any brew method, espresso included. Honeyed citrus and red apple make a brighter latte than the chocolate blends above.",
+     "price": 22.0,
+     "size_oz": 12.0,
+     "price_per_oz": 1.83,
+     "buy_url": "https://vervecoffee.com/products/streetlevel",
+     "source_url": "https://vervecoffee.com/products/streetlevel",
+     "checked": "2026-12-21",
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "id": "pourover",
+   "label": "Pour-over",
+   "drinks": [
+    "pour-over"
+   ],
+   "advice": "Pour-over shows the most detail, so this is where single origins and lighter roasts pay off. Washed coffees tend to taste clean and bright; natural and honey coffees, fruitier.",
+   "order": [
+    "push-x-pull-ethiopia-othosololo-honey",
+    "brash-las-delicias",
+    "counter-culture-coffee-apollo",
+    "stumptown-coffee-roasters-ethiopia-mordecofe",
+    "intelligentsia-ethiopia-alaka-washed",
+    "push-x-pull-nicaragua-finca-buena-vista-natural"
+   ],
+   "picks": [
+    {
+     "id": "push-x-pull-ethiopia-othosololo-honey",
+     "roaster_id": "push-x-pull",
+     "roaster": "Push x Pull Coffee",
+     "name": "Ethiopia Othosololo Honey",
+     "kind": "single origin",
+     "origin": "Ethiopia, Guji",
+     "process": "Honey",
+     "roast": null,
+     "notes": [
+      "white cherry",
+      "wildflower honey",
+      "blueberry tea"
+     ],
+     "why": "A honey-process coffee from Guji, Ethiopia, with white cherry, wildflower honey and blueberry tea notes that a pour-over brings out.",
+     "price": 28.0,
+     "size_oz": 10.0,
+     "price_per_oz": 2.8,
+     "buy_url": "https://pushxpullcoffee.com/products/ethiopia-othosololo-honey",
+     "source_url": "https://pushxpullcoffee.com/products/ethiopia-othosololo-honey",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "brash-las-delicias",
+     "roaster_id": "brash-coffee-roasters",
+     "roaster": "BRASH Coffee Roasters",
+     "name": "Miguel Menendez Las Delicias",
+     "kind": "single origin",
+     "origin": "El Salvador, Apaneca",
+     "process": "Washed",
+     "roast": null,
+     "notes": [
+      "dark chocolate",
+      "orange",
+      "black currant"
+     ],
+     "why": "An El Salvador single origin from Atlanta's BRASH, with black currant, orange and dark chocolate.",
+     "price": 25.0,
+     "size_oz": 12.0,
+     "price_per_oz": 2.08,
+     "buy_url": "https://brashcoffee.com/products/miguel-menendez",
+     "source_url": "https://brashcoffee.com/products/miguel-menendez",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "counter-culture-coffee-apollo",
+     "roaster_id": "counter-culture-coffee",
+     "roaster": "Counter Culture Coffee",
+     "name": "Apollo",
+     "kind": "blend",
+     "origin": "Ethiopia",
+     "process": "Washed",
+     "roast": "medium",
+     "notes": [
+      "citrus",
+      "floral",
+      "silky"
+     ],
+     "why": "An Ethiopian blend with floral and citrus notes. It is sold all year, so it works as an everyday pour-over.",
+     "price": 20.0,
+     "size_oz": 12.0,
+     "price_per_oz": 1.67,
+     "buy_url": "https://counterculturecoffee.com/products/apollo",
+     "source_url": "https://counterculturecoffee.com/products/apollo",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "stumptown-coffee-roasters-ethiopia-mordecofe",
+     "roaster_id": "stumptown-coffee-roasters",
+     "roaster": "Stumptown Coffee Roasters",
+     "name": "Ethiopia Mordecofe",
+     "kind": "single origin",
+     "origin": "Ethiopia",
+     "process": null,
+     "roast": null,
+     "notes": [
+      "nectarine",
+      "melon",
+      "jasmine"
+     ],
+     "why": "Nectarine, melon and jasmine: a floral single origin for a light, clear cup.",
+     "price": 23.0,
+     "size_oz": 10.5,
+     "price_per_oz": 2.19,
+     "buy_url": "https://stumptowncoffee.com/products/ethiopia-mordecofe",
+     "source_url": "https://stumptowncoffee.com/products/ethiopia-mordecofe",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "intelligentsia-ethiopia-alaka-washed",
+     "roaster_id": "intelligentsia",
+     "roaster": "Intelligentsia",
+     "name": "Ethiopia Alaka Washed",
+     "kind": "single origin",
+     "origin": "Ethiopia",
+     "process": "Washed",
+     "roast": null,
+     "notes": [
+      "peach",
+      "blood orange",
+      "blackberry"
+     ],
+     "why": "A washed Ethiopian that Intelligentsia roasts for brightness and recommends for pour-over.",
+     "price": 26.0,
+     "size_oz": 10.0,
+     "price_per_oz": 2.6,
+     "buy_url": "https://intelligentsia.com/products/ethiopia-metad-alaka-washed",
+     "source_url": "https://intelligentsia.com/products/ethiopia-metad-alaka-washed",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "push-x-pull-nicaragua-finca-buena-vista-natural",
+     "roaster_id": "push-x-pull",
+     "roaster": "Push x Pull Coffee",
+     "name": "Nicaragua Finca Buena Vista Natural",
+     "kind": "single origin",
+     "origin": "Nicaragua, Nueva Segovia",
+     "process": "Natural",
+     "roast": null,
+     "notes": [
+      "mango",
+      "raspberry",
+      "lime candy"
+     ],
+     "why": "A natural Pacamara from Nicaragua with mango, raspberry and lime candy, for when you want a fruit-forward cup.",
+     "price": 25.0,
+     "size_oz": 10.0,
+     "price_per_oz": 2.5,
+     "buy_url": "https://pushxpullcoffee.com/products/nicaragua-finca-buena-vista-natural",
+     "source_url": "https://pushxpullcoffee.com/products/nicaragua-finca-buena-vista-natural",
+     "checked": "2026-12-21",
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "id": "coldbrew",
+   "label": "Cold brew",
+   "drinks": [
+    "cold brew",
+    "iced coffee"
+   ],
+   "advice": "Cold brew tastes less acidic and brings out body and chocolate, so a medium to darker blend is the safe start. For iced coffee brewed hot over ice, a brighter coffee works better.",
+   "order": [
+    "george-howell-coffee-cold-brew-blend",
+    "intelligentsia-cold-coffee-blend",
+    "cc-big-trouble",
+    "storyville-prologue"
+   ],
+   "picks": [
+    {
+     "id": "george-howell-coffee-cold-brew-blend",
+     "roaster_id": "george-howell-coffee",
+     "roaster": "George Howell Coffee",
+     "name": "Cold Brew Blend",
+     "kind": "blend",
+     "origin": "Guatemala, Costa Rica",
+     "process": null,
+     "roast": null,
+     "notes": [
+      "bittersweet chocolate",
+      "full body"
+     ],
+     "why": "Darker Guatemala and Costa Rica coffees chosen for cold brew: full body and bittersweet chocolate.",
+     "price": 21.0,
+     "size_oz": 12.0,
+     "price_per_oz": 1.75,
+     "buy_url": "https://georgehowellcoffee.com/products/cold-brew-blend-cld-505",
+     "source_url": "https://georgehowellcoffee.com/products/cold-brew-blend-cld-505",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "intelligentsia-cold-coffee-blend",
+     "roaster_id": "intelligentsia",
+     "roaster": "Intelligentsia",
+     "name": "Cold Coffee Blend",
+     "kind": "blend",
+     "origin": null,
+     "process": null,
+     "roast": null,
+     "notes": [
+      "caramel",
+      "citrus",
+      "dried apricot"
+     ],
+     "why": "Blended by Intelligentsia for cold brew and flash chill. Its notes are bright and fruity, so it fits the hot-over-ice method in the advice above.",
+     "price": 23.5,
+     "size_oz": 12.0,
+     "price_per_oz": 1.96,
+     "buy_url": "https://intelligentsia.com/products/cold-coffee-blend",
+     "source_url": "https://intelligentsia.com/products/cold-coffee-blend",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "cc-big-trouble",
+     "roaster_id": "counter-culture-coffee",
+     "roaster": "Counter Culture Coffee",
+     "name": "Big Trouble",
+     "kind": "blend",
+     "origin": null,
+     "process": "Washed",
+     "roast": "medium-dark",
+     "notes": [
+      "caramel",
+      "nutty",
+      "round"
+     ],
+     "why": "Nut, caramel and chocolate at medium-dark, the side of a coffee that cold brew brings forward.",
+     "price": 19.5,
+     "size_oz": 12.0,
+     "price_per_oz": 1.62,
+     "buy_url": "https://counterculturecoffee.com/products/big-trouble",
+     "source_url": "https://counterculturecoffee.com/products/big-trouble",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "storyville-prologue",
+     "roaster_id": "storyville",
+     "roaster": "Storyville Coffee",
+     "name": "Prologue",
+     "kind": "blend",
+     "origin": "Ethiopia, Brazil, India",
+     "process": null,
+     "roast": "medium",
+     "notes": [
+      "dark chocolate",
+      "salted caramel"
+     ],
+     "why": "Storyville's signature blend, roasted to the darker end of medium, and one Storyville recommends for cold brew.",
+     "price": 18.0,
+     "size_oz": 8.0,
+     "price_per_oz": 2.25,
+     "buy_url": "https://storyville.com/products/storyville-prologue",
+     "source_url": "https://storyville.com/products/storyville-prologue",
+     "checked": "2026-12-21",
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "id": "drip",
+   "label": "Drip",
+   "drinks": [
+    "drip"
+   ],
+   "advice": "A drip machine is forgiving, so most medium blends brew well in it. Go lighter if you like the cup brighter.",
+   "order": [
+    "storyville-prologue",
+    "counter-culture-coffee-fast-forward",
+    "stumptown-coffee-roasters-holler-mountain",
+    "intelligentsia-house-blend",
+    "verve-coffee-roasters-seabright-house-blend",
+    "brash-dos-ninas"
+   ],
+   "picks": [
+    {
+     "id": "storyville-prologue",
+     "roaster_id": "storyville",
+     "roaster": "Storyville Coffee",
+     "name": "Prologue",
+     "kind": "blend",
+     "origin": "Ethiopia, Brazil, India",
+     "process": null,
+     "roast": "medium",
+     "notes": [
+      "dark chocolate",
+      "salted caramel"
+     ],
+     "why": "Storyville's signature blend, which Storyville recommends for drip brewers.",
+     "price": 18.0,
+     "size_oz": 8.0,
+     "price_per_oz": 2.25,
+     "buy_url": "https://storyville.com/products/storyville-prologue",
+     "source_url": "https://storyville.com/products/storyville-prologue",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "counter-culture-coffee-fast-forward",
+     "roaster_id": "counter-culture-coffee",
+     "roaster": "Counter Culture Coffee",
+     "name": "Fast Forward",
+     "kind": "blend",
+     "origin": null,
+     "process": "Washed",
+     "roast": "medium",
+     "notes": [
+      "nutty",
+      "sweet",
+      "creamy"
+     ],
+     "why": "Organic, nutty and sweet with a creamy body, kept fresh through the year by rotating harvests.",
+     "price": 19.5,
+     "size_oz": 12.0,
+     "price_per_oz": 1.62,
+     "buy_url": "https://counterculturecoffee.com/products/fast-forward-12oz-bag",
+     "source_url": "https://counterculturecoffee.com/products/fast-forward-12oz-bag",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "stumptown-coffee-roasters-holler-mountain",
+     "roaster_id": "stumptown-coffee-roasters",
+     "roaster": "Stumptown Coffee Roasters",
+     "name": "Holler Mountain",
+     "kind": "blend",
+     "origin": null,
+     "process": null,
+     "roast": null,
+     "notes": [
+      "citrus",
+      "caramel",
+      "berry jam"
+     ],
+     "why": "An organic Stumptown blend with caramel notes, made for an everyday pot of drip.",
+     "price": 20.0,
+     "size_oz": 12.0,
+     "price_per_oz": 1.67,
+     "buy_url": "https://stumptowncoffee.com/products/holler-mountain",
+     "source_url": "https://stumptowncoffee.com/products/holler-mountain",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "intelligentsia-house-blend",
+     "roaster_id": "intelligentsia",
+     "roaster": "Intelligentsia",
+     "name": "House Blend",
+     "kind": "blend",
+     "origin": "Brazil, Honduras",
+     "process": null,
+     "roast": null,
+     "notes": [
+      "red apple",
+      "orange",
+      "caramel"
+     ],
+     "why": "A blend Intelligentsia describes as bright and lively, for a brighter morning pot.",
+     "price": 17.5,
+     "size_oz": 12.0,
+     "price_per_oz": 1.46,
+     "buy_url": "https://intelligentsia.com/products/intelligentsia-house-blend",
+     "source_url": "https://intelligentsia.com/products/intelligentsia-house-blend",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "verve-coffee-roasters-seabright-house-blend",
+     "roaster_id": "verve-coffee-roasters",
+     "roaster": "Verve Coffee Roasters",
+     "name": "Seabright House Blend",
+     "kind": "blend",
+     "origin": "El Salvador, Guatemala",
+     "process": null,
+     "roast": "medium",
+     "notes": [
+      "apricot",
+      "honeydew",
+      "toasted hazelnut"
+     ],
+     "why": "Apricot, honeydew and toasted hazelnut: a fruit-forward pot with a nutty edge.",
+     "price": 22.0,
+     "size_oz": 12.0,
+     "price_per_oz": 1.83,
+     "buy_url": "https://vervecoffee.com/products/seabright-house-blend",
+     "source_url": "https://vervecoffee.com/products/seabright-house-blend",
+     "checked": "2026-12-21",
+     "in_stock": true
+    },
+    {
+     "id": "brash-dos-ninas",
+     "roaster_id": "brash-coffee-roasters",
+     "roaster": "BRASH Coffee Roasters",
+     "name": "Dos Niñas San Isidro",
+     "kind": "single origin",
+     "origin": "Guatemala, Santa Rosa",
+     "process": "Washed",
+     "roast": null,
+     "notes": [
+      "almond",
+      "caramel",
+      "cacao nibs"
+     ],
+     "why": "A Guatemala single origin from BRASH in Atlanta, with almond, caramel and cacao nibs, sweet and round in a drip pot.",
+     "price": 21.0,
+     "size_oz": 12.0,
+     "price_per_oz": 1.75,
+     "buy_url": "https://brashcoffee.com/products/dos-ninas-san-isidro",
+     "source_url": "https://brashcoffee.com/products/dos-ninas-san-isidro",
+     "checked": "2026-12-21",
+     "in_stock": true
+    }
+   ]
+  }
+ ]
+}
