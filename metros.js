@@ -623,7 +623,7 @@ window.FYRmetros = [
     40.4801,
     -79.9781
    ],
-   "Bellevue": [
+   "Bellevue, PA": [
     40.494,
     -80.0517
    ],
@@ -631,7 +631,7 @@ window.FYRmetros = [
     40.4087,
     -80.0834
    ],
-   "Homestead": [
+   "Homestead, PA": [
     40.4059,
     -79.912
    ],
@@ -646,6 +646,47 @@ window.FYRmetros = [
    "Sharpsburg": [
     40.4945,
     -79.9264
+   ]
+  }
+ },
+ {
+  "id": "sea",
+  "name": "Seattle",
+  "label": "Seattle",
+  "short": "Seattle",
+  "region": "Washington",
+  "country": "US",
+  "near": 3,
+  "live": true,
+  "bbox": [
+   47.49,
+   -122.44,
+   47.74,
+   -122.1
+  ],
+  "main": "Seattle",
+  "aliases": [
+   "sea",
+   "seattle wa",
+   "the emerald city",
+   "eastside"
+  ],
+  "cities": {
+   "Seattle": [
+    47.6062,
+    -122.3321
+   ],
+   "Bellevue": [
+    47.6101,
+    -122.2015
+   ],
+   "Kirkland": [
+    47.6769,
+    -122.206
+   ],
+   "Redmond": [
+    47.674,
+    -122.1215
    ]
   }
  }
