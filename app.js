@@ -70,6 +70,11 @@
   const HOODM = {};
   { const g = {}; D.shops.forEach(s => { if (s.neighborhood && s.lat && s.metro) ((g[s.metro] = g[s.metro] || {})[s.neighborhood] = g[s.metro][s.neighborhood] || []).push(s); });
     Object.entries(g).forEach(([m, hs]) => Object.entries(hs).forEach(([n, l]) => { const c = {lat: l.reduce((a, s) => a + s.lat, 0) / l.length, lng: l.reduce((a, s) => a + s.lng, 0) / l.length}; if (l.every(s => hav(c, s) <= 3)) (HOODM[m] = HOODM[m] || {})[n] = c; })); }
+  // A name shared by metros ("Koreatown" in NYC and LA): on its own it means the metro with the most shops there; "Koreatown, New York" picks the other.
+  { const best = {}; D.shops.forEach(s => { if (s.neighborhood && s.metro && HOODM[s.metro] && HOODM[s.metro][s.neighborhood] && !D.cities.includes(s.neighborhood)) { const k = s.neighborhood + "|" + s.metro; best[k] = (best[k] || 0) + 1; } });
+    const top = {}; Object.entries(best).forEach(([k, n]) => { const [h, m] = k.split("|"); if (!top[h] || n > top[h].n) top[h] = {m, n}; });
+    const nm = h => Object.keys(HOODM).filter(m => HOODM[m][h]).length; // "Downtown", in most metros, stays a word, not a place
+    Object.entries(top).forEach(([h, t]) => { if (!HOOD[h] && nm(h) <= 2) HOOD[h] = HOODM[t.m][h]; }); }
   const PLACES = [...D.cities.map(c => ({ph: toks(c), city: c})), ...Object.keys(HOOD).map(n => ({ph: toks(n), hood: n}))];
   [["atl","Atlanta"],["hotlanta","Atlanta"],["l5p","Little Five Points"],["o4w","Old Fourth Ward"],["vahi","Virginia-Highland"],["va hi","Virginia-Highland"],["virginia highlands","Virginia-Highland"],["eav","East Atlanta Village"],["poncey highlands","Poncey-Highland"]]
     .forEach(([a, n]) => { if (D.cities.includes(n)) PLACES.push({ph: toks(a), city: n}); else if (HOOD[n]) PLACES.push({ph: toks(a), hood: n}); });

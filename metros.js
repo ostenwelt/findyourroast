@@ -739,5 +739,93 @@ window.FYRmetros = [
     -122.3995
    ]
   }
+ },
+ {
+  "id": "la",
+  "name": "Los Angeles",
+  "label": "Los Angeles",
+  "short": "LA",
+  "region": "California",
+  "country": "US",
+  "near": 3,
+  "live": true,
+  "bbox": [
+   33.93,
+   -118.53,
+   34.2,
+   -118.06
+  ],
+  "main": "Los Angeles",
+  "aliases": [
+   "la",
+   "l a",
+   "los angeles ca",
+   "socal",
+   "the valley",
+   "westside",
+   "eastside la"
+  ],
+  "cities": {
+   "Los Angeles": [
+    34.0522,
+    -118.2437
+   ],
+   "Santa Monica": [
+    34.0195,
+    -118.4912
+   ],
+   "Pasadena": [
+    34.1478,
+    -118.1445
+   ],
+   "West Hollywood": [
+    34.09,
+    -118.3617
+   ],
+   "Glendale": [
+    34.1425,
+    -118.2551
+   ],
+   "Burbank": [
+    34.1808,
+    -118.309
+   ],
+   "Beverly Hills": [
+    34.0736,
+    -118.4004
+   ],
+   "Culver City": [
+    34.0211,
+    -118.3965
+   ],
+   "Inglewood": [
+    33.9617,
+    -118.3531
+   ],
+   "South Pasadena": [
+    34.1161,
+    -118.1503
+   ],
+   "La Cañada Flintridge": [
+    34.1992,
+    -118.1879
+   ],
+   "Lynwood": [
+    33.9303,
+    -118.2115
+   ],
+   "Arcadia": [
+    34.1397,
+    -118.0353
+   ],
+   "Marina del Rey": [
+    33.9803,
+    -118.4517
+   ],
+   "Altadena": [
+    34.1897,
+    -118.1312
+   ]
+  }
  }
 ];
