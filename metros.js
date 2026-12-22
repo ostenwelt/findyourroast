@@ -457,9 +457,9 @@ window.FYRmetros = [
     1
    ],
    "Downtown Lawrenceville": [
-    33.95898,
-    -83.97896,
-    3
+    33.9581,
+    -83.98215,
+    2
    ],
    "Downtown McDonough": [
     33.44586,
@@ -485,11 +485,6 @@ window.FYRmetros = [
     34.09648,
     -84.52016,
     5
-   ],
-   "Dunwoody Park": [
-    33.92367,
-    -84.31325,
-    1
    ],
    "Dunwoody Village": [
     33.94873,
@@ -1079,14 +1074,9 @@ window.FYRmetros = [
   "file": "data/mia.js",
   "hoods": {
    "Brickell": [
-    25.76533,
-    -80.19424,
-    8
-   ],
-   "Buena Vista": [
-    25.82182,
-    -80.19178,
-    1
+    25.76425,
+    -80.19279,
+    7
    ],
    "Coconut Grove": [
     25.72778,
@@ -1186,9 +1176,9 @@ window.FYRmetros = [
     1
    ],
    "Bay Ridge": [
-    40.63053,
-    -74.02672,
-    9
+    40.63017,
+    -74.02668,
+    8
    ],
    "Bed-Stuy": [
     40.68585,
@@ -1236,9 +1226,9 @@ window.FYRmetros = [
     5
    ],
    "Chelsea": [
-    40.74381,
-    -73.99685,
-    16
+    40.7436,
+    -73.99684,
+    15
    ],
    "Chinatown": [
     40.71549,
@@ -1316,9 +1306,9 @@ window.FYRmetros = [
     7
    ],
    "Garment District": [
-    40.75411,
-    -73.99152,
-    4
+    40.75355,
+    -73.99134,
+    3
    ],
    "Gowanus": [
     40.67613,
@@ -1381,9 +1371,9 @@ window.FYRmetros = [
     1
    ],
    "Koreatown": [
-    40.74701,
-    -73.98706,
-    2
+    40.74667,
+    -73.98832,
+    1
    ],
    "Little Italy": [
     40.7178,
@@ -1391,9 +1381,9 @@ window.FYRmetros = [
     2
    ],
    "Lower East Side": [
-    40.71844,
-    -73.99019,
-    14
+    40.71849,
+    -73.99017,
+    13
    ],
    "Marine Park": [
     40.60893,
@@ -1521,9 +1511,9 @@ window.FYRmetros = [
     24
    ],
    "Washington Heights": [
-    40.8462,
-    -73.93876,
-    5
+    40.84923,
+    -73.93765,
+    4
    ],
    "West Harlem": [
     40.81382,
@@ -1536,9 +1526,9 @@ window.FYRmetros = [
     11
    ],
    "Williamsburg": [
-    40.7145,
-    -73.95401,
-    35
+    40.71449,
+    -73.95375,
+    34
    ],
    "Windsor Terrace": [
     40.65061,
