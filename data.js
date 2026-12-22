@@ -30,6 +30,7 @@ window.FYR = {
   shops: [
  {
   "id": "r0",
+  "metro": "atl",
   "name": "Radio Roasters Coffee",
   "neighborhood": "East Ponce de Leon",
   "city": "Decatur",
@@ -58,6 +59,7 @@ window.FYR = {
  },
  {
   "id": "r1",
+  "metro": "atl",
   "name": "San Francisco Coffee Roasting Company (Candler Park)",
   "neighborhood": "Candler Park",
   "city": "Atlanta",
@@ -87,6 +89,7 @@ window.FYR = {
  },
  {
   "id": "r2",
+  "metro": "atl",
   "name": "Dancing Goats Coffee Bar (Decatur)",
   "neighborhood": "Downtown Decatur",
   "city": "Decatur",
@@ -113,6 +116,7 @@ window.FYR = {
  },
  {
   "id": "r3",
+  "metro": "atl",
   "name": "Refuge Coffee Co. (Clarkston)",
   "neighborhood": "Clarkston",
   "city": "Clarkston",
@@ -139,6 +143,7 @@ window.FYR = {
  },
  {
   "id": "r4",
+  "metro": "atl",
   "name": "Refuge Coffee Co. (Lulah Hills)",
   "neighborhood": "Lulah Hills",
   "city": "Decatur",
@@ -166,6 +171,7 @@ window.FYR = {
  },
  {
   "id": "r5",
+  "metro": "atl",
   "name": "Sidecar Coffee",
   "neighborhood": "Downtown Chamblee",
   "city": "Chamblee",
@@ -194,6 +200,7 @@ window.FYR = {
  },
  {
   "id": "r6",
+  "metro": "atl",
   "name": "The Corner Cup Coffee (Decatur)",
   "neighborhood": "Lawrenceville Highway",
   "city": "Decatur",
@@ -220,6 +227,7 @@ window.FYR = {
  },
  {
   "id": "r7",
+  "metro": "atl",
   "name": "The Corner Cup Coffee (Tucker)",
   "neighborhood": "Downtown Tucker",
   "city": "Tucker",
@@ -246,6 +254,7 @@ window.FYR = {
  },
  {
   "id": "r8",
+  "metro": "atl",
   "name": "Spiller Park Coffee (Toco Hills)",
   "neighborhood": "Toco Hills",
   "city": "Atlanta",
@@ -272,6 +281,7 @@ window.FYR = {
  },
  {
   "id": "r9",
+  "metro": "atl",
   "name": "Bellwood Coffee (East Atlanta Village)",
   "neighborhood": "East Atlanta Village",
   "city": "Atlanta",
@@ -299,6 +309,7 @@ window.FYR = {
  },
  {
   "id": "r10",
+  "metro": "atl",
   "name": "Bellwood Coffee (Decatur)",
   "neighborhood": "Downtown Decatur",
   "city": "Decatur",
@@ -325,6 +336,7 @@ window.FYR = {
  },
  {
   "id": "r11",
+  "metro": "atl",
   "name": "The Daily (Buckhead)",
   "neighborhood": "Buckhead",
   "city": "Atlanta",
@@ -353,6 +365,7 @@ window.FYR = {
  },
  {
   "id": "r12",
+  "metro": "atl",
   "name": "MEND Coffee and Goods",
   "neighborhood": "Buckhead",
   "city": "Atlanta",
@@ -378,6 +391,7 @@ window.FYR = {
  },
  {
   "id": "r13",
+  "metro": "atl",
   "name": "Taproom Coffee",
   "neighborhood": "Kirkwood",
   "city": "Atlanta",
@@ -405,6 +419,7 @@ window.FYR = {
  },
  {
   "id": "r14",
+  "metro": "atl",
   "name": "Opo Coffee",
   "neighborhood": "Old Depot District",
   "city": "Decatur",
@@ -431,6 +446,7 @@ window.FYR = {
  },
  {
   "id": "r15",
+  "metro": "atl",
   "name": "Postern Coffee",
   "neighborhood": "Doraville",
   "city": "Doraville",
@@ -454,6 +470,7 @@ window.FYR = {
  },
  {
   "id": "r16",
+  "metro": "atl",
   "name": "BRASH Coffee (Atlanta History Center)",
   "neighborhood": "Buckhead",
   "city": "Atlanta",
@@ -474,6 +491,7 @@ window.FYR = {
  },
  {
   "id": "r17",
+  "metro": "atl",
   "name": "Gilly Brew Bar",
   "neighborhood": "Stone Mountain Village",
   "city": "Stone Mountain",
@@ -498,6 +516,7 @@ window.FYR = {
  },
  {
   "id": "r18",
+  "metro": "atl",
   "name": "Banjo Coffee",
   "neighborhood": "Avondale Estates",
   "city": "Avondale Estates",
@@ -518,6 +537,7 @@ window.FYR = {
  },
  {
   "id": "r19",
+  "metro": "atl",
   "name": "ChocoLate Coffee (Decatur)",
   "neighborhood": "North Decatur Road",
   "city": "Decatur",
@@ -540,6 +560,7 @@ window.FYR = {
  },
  {
   "id": "r20",
+  "metro": "atl",
   "name": "Condesa Coffee",
   "neighborhood": "Old Fourth Ward",
   "city": "Atlanta",
@@ -567,6 +588,7 @@ window.FYR = {
  },
  {
   "id": "r21",
+  "metro": "atl",
   "name": "Condesa Coffee",
   "neighborhood": "Grant Park",
   "city": "Atlanta",
@@ -594,6 +616,7 @@ window.FYR = {
  },
  {
   "id": "r22",
+  "metro": "atl",
   "name": "Chrome Yellow Trading Co.",
   "neighborhood": "Old Fourth Ward",
   "city": "Atlanta",
@@ -620,6 +643,7 @@ window.FYR = {
  },
  {
   "id": "r23",
+  "metro": "atl",
   "name": "FiNCA to FiLTER",
   "neighborhood": "Old Fourth Ward",
   "city": "Atlanta",
@@ -646,6 +670,7 @@ window.FYR = {
  },
  {
   "id": "r24",
+  "metro": "atl",
   "name": "BRASH Coffee (The Box)",
   "neighborhood": "Westside",
   "city": "Atlanta",
@@ -666,6 +691,7 @@ window.FYR = {
  },
  {
   "id": "r25",
+  "metro": "atl",
   "name": "BRASH Coffee (The Works)",
   "neighborhood": "Westside",
   "city": "Atlanta",
@@ -686,6 +712,7 @@ window.FYR = {
  },
  {
   "id": "r26",
+  "metro": "atl",
   "name": "BRASH Coffee (The Beltline)",
   "neighborhood": "Old Fourth Ward",
   "city": "Atlanta",
@@ -706,6 +733,7 @@ window.FYR = {
  },
  {
   "id": "r27",
+  "metro": "atl",
   "name": "Spiller Park Coffee (Ponce City Market)",
   "neighborhood": "Old Fourth Ward",
   "city": "Atlanta",
@@ -732,6 +760,7 @@ window.FYR = {
  },
  {
   "id": "r28",
+  "metro": "atl",
   "name": "Spiller Park Coffee (Midtown)",
   "neighborhood": "Midtown",
   "city": "Atlanta",
@@ -758,6 +787,7 @@ window.FYR = {
  },
  {
   "id": "r29",
+  "metro": "atl",
   "name": "Spiller Park Coffee (Downtown)",
   "neighborhood": "Downtown",
   "city": "Atlanta",
@@ -784,6 +814,7 @@ window.FYR = {
  },
  {
   "id": "r30",
+  "metro": "atl",
   "name": "East Pole Coffee Co. (Poncey-Highland)",
   "neighborhood": "Poncey-Highland",
   "city": "Atlanta",
@@ -804,6 +835,7 @@ window.FYR = {
  },
  {
   "id": "r31",
+  "metro": "atl",
   "name": "Dancing Goats Coffee Bar (Ponce City Market)",
   "neighborhood": "Old Fourth Ward",
   "city": "Atlanta",
@@ -831,6 +863,7 @@ window.FYR = {
  },
  {
   "id": "r32",
+  "metro": "atl",
   "name": "Dancing Goats Coffee Bar (Midtown)",
   "neighborhood": "Midtown",
   "city": "Atlanta",
@@ -858,6 +891,7 @@ window.FYR = {
  },
  {
   "id": "r33",
+  "metro": "atl",
   "name": "Portrait Coffee",
   "neighborhood": "West End",
   "city": "Atlanta",
@@ -880,6 +914,7 @@ window.FYR = {
  },
  {
   "id": "r34",
+  "metro": "atl",
   "name": "Stereo",
   "neighborhood": "Inman Park",
   "city": "Atlanta",
@@ -900,6 +935,7 @@ window.FYR = {
  },
  {
   "id": "r35",
+  "metro": "atl",
   "name": "PERC Coffee (Grant Park)",
   "neighborhood": "Grant Park",
   "city": "Atlanta",
@@ -922,6 +958,7 @@ window.FYR = {
  },
  {
   "id": "r36",
+  "metro": "atl",
   "name": "Prevail Coffee (The Local 201)",
   "neighborhood": "West Midtown",
   "city": "Atlanta",
@@ -949,6 +986,7 @@ window.FYR = {
  },
  {
   "id": "r37",
+  "metro": "atl",
   "name": "Notable Roasting Coffee Bar",
   "neighborhood": "West End",
   "city": "Atlanta",
@@ -969,6 +1007,7 @@ window.FYR = {
  },
  {
   "id": "r42",
+  "metro": "atl",
   "name": "Ash Coffee",
   "neighborhood": "Virginia-Highland",
   "city": "Atlanta",
@@ -994,6 +1033,7 @@ window.FYR = {
  },
  {
   "id": "r43",
+  "metro": "atl",
   "name": "Harbor Coffee",
   "neighborhood": "Inman Park",
   "city": "Atlanta",
@@ -1014,6 +1054,7 @@ window.FYR = {
  },
  {
   "id": "r44",
+  "metro": "atl",
   "name": "Refuge Coffee Co. (Midtown)",
   "neighborhood": "Midtown",
   "city": "Atlanta",
@@ -1040,6 +1081,7 @@ window.FYR = {
  },
  {
   "id": "r45",
+  "metro": "atl",
   "name": "Valor Coffee Alpharetta",
   "neighborhood": "Downtown Alpharetta",
   "city": "Alpharetta",
@@ -1068,6 +1110,7 @@ window.FYR = {
  },
  {
   "id": "r46",
+  "metro": "atl",
   "name": "Valor Coffee Dunwoody",
   "neighborhood": "Dunwoody Village",
   "city": "Dunwoody",
@@ -1096,6 +1139,7 @@ window.FYR = {
  },
  {
   "id": "r47",
+  "metro": "atl",
   "name": "Belux Coffee Roswell",
   "neighborhood": "Historic Roswell",
   "city": "Roswell",
@@ -1123,6 +1167,7 @@ window.FYR = {
  },
  {
   "id": "r48",
+  "metro": "atl",
   "name": "Peach Coffee Roasters",
   "neighborhood": null,
   "city": "Johns Creek",
@@ -1152,6 +1197,7 @@ window.FYR = {
  },
  {
   "id": "r49",
+  "metro": "atl",
   "name": "Cloudland Coffee Company",
   "neighborhood": "Grand Pavilion",
   "city": "Johns Creek",
@@ -1172,6 +1218,7 @@ window.FYR = {
  },
  {
   "id": "r50",
+  "metro": "atl",
   "name": "Bizarre Coffee Roswell",
   "neighborhood": "Historic Roswell",
   "city": "Roswell",
@@ -1200,6 +1247,7 @@ window.FYR = {
  },
  {
   "id": "r53",
+  "metro": "atl",
   "name": "Warm Waves Coffee Alpharetta",
   "neighborhood": "Downtown Alpharetta",
   "city": "Alpharetta",
@@ -1228,6 +1276,7 @@ window.FYR = {
  },
  {
   "id": "r54",
+  "metro": "atl",
   "name": "Warm Waves Coffee Suwanee",
   "neighborhood": null,
   "city": "Suwanee",
@@ -1256,6 +1305,7 @@ window.FYR = {
  },
  {
   "id": "r55",
+  "metro": "atl",
   "name": "GOOD Coffee and Bike Shop",
   "neighborhood": null,
   "city": "Suwanee",
@@ -1278,6 +1328,7 @@ window.FYR = {
  },
  {
   "id": "r56",
+  "metro": "atl",
   "name": "Pop's Coffee Co",
   "neighborhood": null,
   "city": "Roswell",
@@ -1307,6 +1358,7 @@ window.FYR = {
  },
  {
   "id": "r57",
+  "metro": "atl",
   "name": "Ground and Pound Coffee",
   "neighborhood": null,
   "city": "Alpharetta",
@@ -1335,6 +1387,7 @@ window.FYR = {
  },
  {
   "id": "r58",
+  "metro": "atl",
   "name": "967 Coffee Co",
   "neighborhood": null,
   "city": "Roswell",
@@ -1360,6 +1413,7 @@ window.FYR = {
  },
  {
   "id": "r59",
+  "metro": "atl",
   "name": "45 South Cafe",
   "neighborhood": "Downtown Norcross",
   "city": "Norcross",
@@ -1386,6 +1440,7 @@ window.FYR = {
  },
  {
   "id": "r60",
+  "metro": "atl",
   "name": "Myth & Legend Coffee",
   "neighborhood": "Cumming City Center",
   "city": "Cumming",
@@ -1413,6 +1468,7 @@ window.FYR = {
  },
  {
   "id": "r61",
+  "metro": "atl",
   "name": "Myth & Legend Coffee",
   "neighborhood": "Evoq Town Flats",
   "city": "Johns Creek",
@@ -1440,6 +1496,7 @@ window.FYR = {
  },
  {
   "id": "r62",
+  "metro": "atl",
   "name": "Boulder Creek Coffee",
   "neighborhood": "Downtown Lawrenceville",
   "city": "Lawrenceville",
@@ -1463,6 +1520,7 @@ window.FYR = {
  },
  {
   "id": "r63",
+  "metro": "atl",
   "name": "Reyna's Espresso and Sweets",
   "neighborhood": "Downtown Lawrenceville",
   "city": "Lawrenceville",
@@ -1491,6 +1549,7 @@ window.FYR = {
  },
  {
   "id": "r64",
+  "metro": "atl",
   "name": "Riverline Coffee",
   "neighborhood": "Cumberland District",
   "city": "Smyrna",
@@ -1519,6 +1578,7 @@ window.FYR = {
  },
  {
   "id": "r65",
+  "metro": "atl",
   "name": "Chattahoochee Coffee Company, The Eddy",
   "neighborhood": "Riverview Landing",
   "city": "Smyrna",
@@ -1547,6 +1607,7 @@ window.FYR = {
  },
  {
   "id": "r66",
+  "metro": "atl",
   "name": "Rev Coffee",
   "neighborhood": "Spring Road",
   "city": "Smyrna",
@@ -1574,6 +1635,7 @@ window.FYR = {
  },
  {
   "id": "r67",
+  "metro": "atl",
   "name": "Mzizi Coffee Roasters",
   "neighborhood": "East Cobb",
   "city": "Marietta",
@@ -1601,6 +1663,7 @@ window.FYR = {
  },
  {
   "id": "r68",
+  "metro": "atl",
   "name": "Vanilla Café e Gelato",
   "neighborhood": "Avenues East Cobb",
   "city": "Marietta",
@@ -1629,6 +1692,7 @@ window.FYR = {
  },
  {
   "id": "r69",
+  "metro": "atl",
   "name": "Bolivar Coffee, Smyrna",
   "neighborhood": "South Cobb Drive",
   "city": "Smyrna",
@@ -1654,6 +1718,7 @@ window.FYR = {
  },
  {
   "id": "r70",
+  "metro": "atl",
   "name": "Bolivar Coffee",
   "neighborhood": "Powder Springs Road",
   "city": "Marietta",
@@ -1679,6 +1744,7 @@ window.FYR = {
  },
  {
   "id": "r71",
+  "metro": "atl",
   "name": "Cool Beans Coffee Roasters",
   "neighborhood": "Marietta Square",
   "city": "Marietta",
@@ -1701,6 +1767,7 @@ window.FYR = {
  },
  {
   "id": "r72",
+  "metro": "atl",
   "name": "Café Clément",
   "neighborhood": "Marietta",
   "city": "Marietta",
@@ -1721,6 +1788,7 @@ window.FYR = {
  },
  {
   "id": "r73",
+  "metro": "atl",
   "name": "Lazy Labrador Coffee House",
   "neighborhood": "Historic Downtown Kennesaw",
   "city": "Kennesaw",
@@ -1748,6 +1816,7 @@ window.FYR = {
  },
  {
   "id": "r74",
+  "metro": "atl",
   "name": "Cranes Coffee",
   "neighborhood": "Downtown Acworth",
   "city": "Acworth",
@@ -1772,6 +1841,7 @@ window.FYR = {
  },
  {
   "id": "r75",
+  "metro": "atl",
   "name": "Bizarre Coffee, Woodstock",
   "neighborhood": "Downtown Woodstock",
   "city": "Woodstock",
@@ -1799,6 +1869,7 @@ window.FYR = {
  },
  {
   "id": "r76",
+  "metro": "atl",
   "name": "Bizarre Coffee, Canton",
   "neighborhood": "Downtown Canton",
   "city": "Canton",
@@ -1827,6 +1898,7 @@ window.FYR = {
  },
  {
   "id": "r77",
+  "metro": "atl",
   "name": "Alma Coffee Roastery",
   "neighborhood": "Holly Springs Parkway",
   "city": "Holly Springs",
@@ -1855,6 +1927,7 @@ window.FYR = {
  },
  {
   "id": "r78",
+  "metro": "atl",
   "name": "Queen Bee Coffee Co.",
   "neighborhood": "Downtown McDonough",
   "city": "McDonough",
@@ -1875,6 +1948,7 @@ window.FYR = {
  },
  {
   "id": "r79",
+  "metro": "atl",
   "name": "Coffee Man, Hapeville",
   "neighborhood": "Downtown Hapeville",
   "city": "Hapeville",
@@ -1895,6 +1969,7 @@ window.FYR = {
  },
  {
   "id": "r80",
+  "metro": "atl",
   "name": "Drip-Thru Coffee, College Park",
   "neighborhood": "Virginia Avenue",
   "city": "College Park",
@@ -1920,6 +1995,7 @@ window.FYR = {
  },
  {
   "id": "r81",
+  "metro": "atl",
   "name": "Cafe Comma, Vinings",
   "neighborhood": "Vinings",
   "city": "Vinings",
@@ -1947,6 +2023,7 @@ window.FYR = {
  },
  {
   "id": "r82",
+  "metro": "atl",
   "name": "Blue Donkey Coffee, Roastery",
   "neighborhood": "Fayetteville",
   "city": "Fayetteville",
@@ -1970,6 +2047,7 @@ window.FYR = {
  },
  {
   "id": "r83",
+  "metro": "atl",
   "name": "The Nest Cafe",
   "neighborhood": "Downtown Alpharetta",
   "city": "Alpharetta",
@@ -1997,6 +2075,7 @@ window.FYR = {
  },
  {
   "id": "r84",
+  "metro": "atl",
   "name": "Brewable",
   "neighborhood": "Downtown Alpharetta",
   "city": "Alpharetta",
@@ -2024,6 +2103,7 @@ window.FYR = {
  },
  {
   "id": "r85",
+  "metro": "atl",
   "name": "Prax Cafe",
   "neighborhood": null,
   "city": "Alpharetta",
@@ -2050,6 +2130,7 @@ window.FYR = {
  },
  {
   "id": "r86",
+  "metro": "atl",
   "name": "ArtAro Cafe",
   "neighborhood": null,
   "city": "Alpharetta",
@@ -2070,6 +2151,7 @@ window.FYR = {
  },
  {
   "id": "r87",
+  "metro": "atl",
   "name": "Boarding Pass Coffee (Alpharetta City Center)",
   "neighborhood": "Alpharetta City Center",
   "city": "Alpharetta",
@@ -2090,6 +2172,7 @@ window.FYR = {
  },
  {
   "id": "r88",
+  "metro": "atl",
   "name": "Boarding Pass Coffee (Milton Roastery)",
   "neighborhood": "Milton",
   "city": "Milton",
@@ -2110,6 +2193,7 @@ window.FYR = {
  },
  {
   "id": "r89",
+  "metro": "atl",
   "name": "Crazy Love Coffee House",
   "neighborhood": "Canton Street",
   "city": "Roswell",
@@ -2136,6 +2220,7 @@ window.FYR = {
  },
  {
   "id": "r90",
+  "metro": "atl",
   "name": "Cafe Au Lait",
   "neighborhood": null,
   "city": "Roswell",
@@ -2156,6 +2241,7 @@ window.FYR = {
  },
  {
   "id": "r91",
+  "metro": "atl",
   "name": "Roswell Provisions",
   "neighborhood": "Canton Street",
   "city": "Roswell",
@@ -2178,6 +2264,7 @@ window.FYR = {
  },
  {
   "id": "r92",
+  "metro": "atl",
   "name": "Fellows Cafe",
   "neighborhood": "Historic Roswell",
   "city": "Roswell",
@@ -2206,6 +2293,7 @@ window.FYR = {
  },
  {
   "id": "r93",
+  "metro": "atl",
   "name": "Green Tile Coffee",
   "neighborhood": null,
   "city": "Roswell",
@@ -2233,6 +2321,7 @@ window.FYR = {
  },
  {
   "id": "r94",
+  "metro": "atl",
   "name": "RISE Coffee & Tea",
   "neighborhood": null,
   "city": "Roswell",
@@ -2260,6 +2349,7 @@ window.FYR = {
  },
  {
   "id": "r95",
+  "metro": "atl",
   "name": "Cafe Sparrow",
   "neighborhood": "Canton Street",
   "city": "Roswell",
@@ -2285,6 +2375,7 @@ window.FYR = {
  },
  {
   "id": "r96",
+  "metro": "atl",
   "name": "Cafe Amico (Roswell)",
   "neighborhood": null,
   "city": "Roswell",
@@ -2305,6 +2396,7 @@ window.FYR = {
  },
  {
   "id": "r97",
+  "metro": "atl",
   "name": "Cafe I AM",
   "neighborhood": null,
   "city": "Sandy Springs",
@@ -2329,6 +2421,7 @@ window.FYR = {
  },
  {
   "id": "r98",
+  "metro": "atl",
   "name": "Cupanion's Kitchen + Coffee",
   "neighborhood": null,
   "city": "Sandy Springs",
@@ -2349,6 +2442,7 @@ window.FYR = {
  },
  {
   "id": "r99",
+  "metro": "atl",
   "name": "Cafe Vendome (Roswell Road)",
   "neighborhood": null,
   "city": "Sandy Springs",
@@ -2375,6 +2469,7 @@ window.FYR = {
  },
  {
   "id": "r100",
+  "metro": "atl",
   "name": "Café Vendôme",
   "neighborhood": "City Springs",
   "city": "Sandy Springs",
@@ -2401,6 +2496,7 @@ window.FYR = {
  },
  {
   "id": "r101",
+  "metro": "atl",
   "name": "Cafe Comma (Sandy Springs)",
   "neighborhood": null,
   "city": "Sandy Springs",
@@ -2428,6 +2524,7 @@ window.FYR = {
  },
  {
   "id": "r102",
+  "metro": "atl",
   "name": "Cubanos ATL",
   "neighborhood": null,
   "city": "Sandy Springs",
@@ -2452,6 +2549,7 @@ window.FYR = {
  },
  {
   "id": "r103",
+  "metro": "atl",
   "name": "Perk-N-Pooch",
   "neighborhood": null,
   "city": "Sandy Springs",
@@ -2472,6 +2570,7 @@ window.FYR = {
  },
  {
   "id": "r104",
+  "metro": "atl",
   "name": "Crema Espresso Gourmet",
   "neighborhood": null,
   "city": "Dunwoody",
@@ -2499,6 +2598,7 @@ window.FYR = {
  },
  {
   "id": "r105",
+  "metro": "atl",
   "name": "Cafe Intermezzo (Dunwoody)",
   "neighborhood": "Perimeter",
   "city": "Dunwoody",
@@ -2522,6 +2622,7 @@ window.FYR = {
  },
  {
   "id": "r106",
+  "metro": "atl",
   "name": "Ark Coffeehaus",
   "neighborhood": null,
   "city": "Dunwoody",
@@ -2549,6 +2650,7 @@ window.FYR = {
  },
  {
   "id": "r107",
+  "metro": "atl",
   "name": "From the Well",
   "neighborhood": "Historic Roswell",
   "city": "Roswell",
@@ -2577,6 +2679,7 @@ window.FYR = {
  },
  {
   "id": "r108",
+  "metro": "atl",
   "name": "Break Coffee Roasters (Duluth)",
   "neighborhood": "Downtown Duluth",
   "city": "Duluth",
@@ -2605,6 +2708,7 @@ window.FYR = {
  },
  {
   "id": "r109",
+  "metro": "atl",
   "name": "45 on Main",
   "neighborhood": "Downtown Duluth",
   "city": "Duluth",
@@ -2631,6 +2735,7 @@ window.FYR = {
  },
  {
   "id": "r110",
+  "metro": "atl",
   "name": "Cafe Rothem",
   "neighborhood": null,
   "city": "Duluth",
@@ -2658,6 +2763,7 @@ window.FYR = {
  },
  {
   "id": "r111",
+  "metro": "atl",
   "name": "The Coffee By Hand",
   "neighborhood": null,
   "city": "Duluth",
@@ -2682,6 +2788,7 @@ window.FYR = {
  },
  {
   "id": "r112",
+  "metro": "atl",
   "name": "Coffee That Matters by Phoenix Roasters",
   "neighborhood": null,
   "city": "Duluth",
@@ -2702,6 +2809,7 @@ window.FYR = {
  },
  {
   "id": "r113",
+  "metro": "atl",
   "name": "Cafe Blue",
   "neighborhood": null,
   "city": "Duluth",
@@ -2722,6 +2830,7 @@ window.FYR = {
  },
  {
   "id": "r114",
+  "metro": "atl",
   "name": "Orange Coffee Bar",
   "neighborhood": null,
   "city": "Duluth",
@@ -2742,6 +2851,7 @@ window.FYR = {
  },
  {
   "id": "r115",
+  "metro": "atl",
   "name": "Rushing Trading Co. (Sugar Hill)",
   "neighborhood": null,
   "city": "Sugar Hill",
@@ -2768,6 +2878,7 @@ window.FYR = {
  },
  {
   "id": "r116",
+  "metro": "atl",
   "name": "Reveille Cafe Sugar Hill",
   "neighborhood": null,
   "city": "Sugar Hill",
@@ -2790,6 +2901,7 @@ window.FYR = {
  },
  {
   "id": "r117",
+  "metro": "atl",
   "name": "TradeWind Coffee Co.",
   "neighborhood": null,
   "city": "Dacula",
@@ -2810,6 +2922,7 @@ window.FYR = {
  },
  {
   "id": "r118",
+  "metro": "atl",
   "name": "Break Coffee Roasters (Lawrenceville)",
   "neighborhood": "Downtown Lawrenceville",
   "city": "Lawrenceville",
@@ -2838,6 +2951,7 @@ window.FYR = {
  },
  {
   "id": "r119",
+  "metro": "atl",
   "name": "Refuge Coffee Norcross",
   "neighborhood": "Downtown Norcross",
   "city": "Norcross",
@@ -2866,6 +2980,7 @@ window.FYR = {
  },
  {
   "id": "r120",
+  "metro": "atl",
   "name": "Refuge Coffee Virtue Village",
   "neighborhood": "Virtue Village",
   "city": "Peachtree Corners",
@@ -2892,6 +3007,7 @@ window.FYR = {
  },
  {
   "id": "r121",
+  "metro": "atl",
   "name": "Haven Bodega",
   "neighborhood": "Old Town Lilburn",
   "city": "Lilburn",
@@ -2919,6 +3035,7 @@ window.FYR = {
  },
  {
   "id": "r122",
+  "metro": "atl",
   "name": "Alcove Coffeehouse",
   "neighborhood": null,
   "city": "Lilburn",
@@ -2939,6 +3056,7 @@ window.FYR = {
  },
  {
   "id": "r123",
+  "metro": "atl",
   "name": "Cuckoo's Cafe Snellville",
   "neighborhood": null,
   "city": "Snellville",
@@ -2961,6 +3079,7 @@ window.FYR = {
  },
  {
   "id": "r124",
+  "metro": "atl",
   "name": "Boarding Pass Coffee (Old Milton Parkway drive-thru)",
   "neighborhood": null,
   "city": "Alpharetta",
@@ -2981,6 +3100,7 @@ window.FYR = {
  },
  {
   "id": "r125",
+  "metro": "atl",
   "name": "Rushing Trading Co. (Johns Creek)",
   "neighborhood": null,
   "city": "Johns Creek",
@@ -3007,6 +3127,7 @@ window.FYR = {
  },
  {
   "id": "r126",
+  "metro": "atl",
   "name": "Kuumba Coffee",
   "neighborhood": null,
   "city": "Douglasville",
@@ -3032,6 +3153,7 @@ window.FYR = {
  },
  {
   "id": "r127",
+  "metro": "atl",
   "name": "Leaf & Bean",
   "neighborhood": "Downtown",
   "city": "Newnan",
@@ -3059,6 +3181,7 @@ window.FYR = {
  },
  {
   "id": "r128",
+  "metro": "atl",
   "name": "Mint Coffeehouse",
   "neighborhood": null,
   "city": "Tucker",
@@ -3085,6 +3208,7 @@ window.FYR = {
  },
  {
   "id": "r129",
+  "metro": "atl",
   "name": "Mokhaport",
   "neighborhood": null,
   "city": "Tucker",
@@ -3111,6 +3235,7 @@ window.FYR = {
  },
  {
   "id": "r130",
+  "metro": "atl",
   "name": "Tammy's Little Cafe",
   "neighborhood": null,
   "city": "Conyers",
@@ -3137,6 +3262,7 @@ window.FYR = {
  },
  {
   "id": "r131",
+  "metro": "atl",
   "name": "Galette",
   "neighborhood": "Tudor Village",
   "city": "Avondale Estates",
@@ -3160,6 +3286,7 @@ window.FYR = {
  },
  {
   "id": "r132",
+  "metro": "atl",
   "name": "Drip-Thru Coffee, Stockbridge",
   "neighborhood": null,
   "city": "Stockbridge",
@@ -3185,6 +3312,7 @@ window.FYR = {
  },
  {
   "id": "r133",
+  "metro": "atl",
   "name": "Java & Brie",
   "neighborhood": "Downtown",
   "city": "Fayetteville",
@@ -3213,6 +3341,7 @@ window.FYR = {
  },
  {
   "id": "r134",
+  "metro": "atl",
   "name": "Scholar & Scribe",
   "neighborhood": "Trilith",
   "city": "Fayetteville",
@@ -3238,6 +3367,7 @@ window.FYR = {
  },
  {
   "id": "r135",
+  "metro": "atl",
   "name": "Maddlulu Cafe",
   "neighborhood": null,
   "city": "Covington",
@@ -3262,6 +3392,7 @@ window.FYR = {
  },
  {
   "id": "r136",
+  "metro": "atl",
   "name": "Brave Coffee & Tea",
   "neighborhood": null,
   "city": "Carrollton",
@@ -3285,6 +3416,7 @@ window.FYR = {
  },
  {
   "id": "r137",
+  "metro": "atl",
   "name": "The Heirloom Cafe by Brave",
   "neighborhood": null,
   "city": "Carrollton",
@@ -3308,6 +3440,7 @@ window.FYR = {
  },
  {
   "id": "r138",
+  "metro": "atl",
   "name": "Senoia Coffee",
   "neighborhood": "Downtown",
   "city": "Senoia",
@@ -3335,6 +3468,7 @@ window.FYR = {
  },
  {
   "id": "r139",
+  "metro": "atl",
   "name": "Kakao Latin American Cafe",
   "neighborhood": null,
   "city": "Tyrone",
@@ -3360,6 +3494,7 @@ window.FYR = {
  },
  {
   "id": "r140",
+  "metro": "atl",
   "name": "PERC Coffee (Tucker)",
   "neighborhood": "Downtown Tucker",
   "city": "Tucker",
@@ -3382,6 +3517,7 @@ window.FYR = {
  },
  {
   "id": "r141",
+  "metro": "atl",
   "name": "Gallery Row Coffee",
   "neighborhood": "Adamson Square",
   "city": "Carrollton",
@@ -3402,6 +3538,7 @@ window.FYR = {
  },
  {
   "id": "r142",
+  "metro": "atl",
   "name": "Buzzards Coffee",
   "neighborhood": null,
   "city": "Carrollton",
@@ -3422,6 +3559,7 @@ window.FYR = {
  },
  {
   "id": "r143",
+  "metro": "atl",
   "name": "Rosie's Coffee Cafe",
   "neighborhood": null,
   "city": "Carrollton",
@@ -3442,6 +3580,7 @@ window.FYR = {
  },
  {
   "id": "r144",
+  "metro": "atl",
   "name": "Shiba Coffee and Tea Co.",
   "neighborhood": null,
   "city": "Douglasville",
@@ -3462,6 +3601,7 @@ window.FYR = {
  },
  {
   "id": "r145",
+  "metro": "atl",
   "name": "Circa Coffee",
   "neighborhood": null,
   "city": "Tyrone",
@@ -3482,6 +3622,7 @@ window.FYR = {
  },
  {
   "id": "r146",
+  "metro": "atl",
   "name": "Fuel Coffee Bar",
   "neighborhood": null,
   "city": "Fayetteville",
@@ -3502,6 +3643,7 @@ window.FYR = {
  },
  {
   "id": "r147",
+  "metro": "atl",
   "name": "Woodstone Bakery and Cafe",
   "neighborhood": "Trilith",
   "city": "Fayetteville",
@@ -3522,6 +3664,7 @@ window.FYR = {
  },
  {
   "id": "r148",
+  "metro": "atl",
   "name": "The Gourmet Blend",
   "neighborhood": null,
   "city": "Fayetteville",
@@ -3542,6 +3685,7 @@ window.FYR = {
  },
  {
   "id": "r149",
+  "metro": "atl",
   "name": "SDK's Cafe and Coffee",
   "neighborhood": null,
   "city": "McDonough",
@@ -3562,6 +3706,7 @@ window.FYR = {
  },
  {
   "id": "r150",
+  "metro": "atl",
   "name": "The Lazy Llama (McDonough)",
   "neighborhood": null,
   "city": "McDonough",
@@ -3582,6 +3727,7 @@ window.FYR = {
  },
  {
   "id": "r151",
+  "metro": "atl",
   "name": "Guilty Pleasure Coffee Shop",
   "neighborhood": "Downtown",
   "city": "Hampton",
@@ -3602,6 +3748,7 @@ window.FYR = {
  },
  {
   "id": "r152",
+  "metro": "atl",
   "name": "MiZo Coffee Company",
   "neighborhood": null,
   "city": "Conyers",
@@ -3622,6 +3769,7 @@ window.FYR = {
  },
  {
   "id": "r153",
+  "metro": "atl",
   "name": "The Book Cellar & Cafe",
   "neighborhood": "Olde Town",
   "city": "Conyers",
@@ -3642,6 +3790,7 @@ window.FYR = {
  },
  {
   "id": "r154",
+  "metro": "atl",
   "name": "Kamari's Coffee",
   "neighborhood": null,
   "city": "Covington",
@@ -3662,6 +3811,7 @@ window.FYR = {
  },
  {
   "id": "r155",
+  "metro": "atl",
   "name": "Mountain Perk",
   "neighborhood": null,
   "city": "Stone Mountain",
@@ -3682,6 +3832,7 @@ window.FYR = {
  },
  {
   "id": "r156",
+  "metro": "atl",
   "name": "Maraki Coffee",
   "neighborhood": null,
   "city": "Clarkston",
@@ -3702,6 +3853,7 @@ window.FYR = {
  },
  {
   "id": "r157",
+  "metro": "atl",
   "name": "C'est La Vie Cafe",
   "neighborhood": "Historic Main Street",
   "city": "College Park",
@@ -3722,6 +3874,7 @@ window.FYR = {
  },
  {
   "id": "r158",
+  "metro": "atl",
   "name": "D'essence Cafe",
   "neighborhood": "Downtown East Point",
   "city": "East Point",
@@ -3742,6 +3895,7 @@ window.FYR = {
  },
  {
   "id": "r159",
+  "metro": "atl",
   "name": "Shasta Coffee",
   "neighborhood": null,
   "city": "East Point",
@@ -3762,6 +3916,7 @@ window.FYR = {
  },
  {
   "id": "r160",
+  "metro": "atl",
   "name": "JPresso",
   "neighborhood": null,
   "city": "Hapeville",
@@ -3782,6 +3937,7 @@ window.FYR = {
  },
  {
   "id": "r161",
+  "metro": "atl",
   "name": "Cafe Belli",
   "neighborhood": null,
   "city": "Hapeville",
@@ -3802,6 +3958,7 @@ window.FYR = {
  },
  {
   "id": "r162",
+  "metro": "atl",
   "name": "Coffeethat",
   "neighborhood": null,
   "city": "Fairburn",
@@ -3822,6 +3979,7 @@ window.FYR = {
  },
  {
   "id": "r163",
+  "metro": "atl",
   "name": "Schaf Shop",
   "neighborhood": "Midtown",
   "city": "Atlanta",
@@ -3850,6 +4008,7 @@ window.FYR = {
  },
  {
   "id": "r164",
+  "metro": "atl",
   "name": "San Francisco Coffee Roasting Company (Midtown)",
   "neighborhood": "Midtown",
   "city": "Atlanta",
@@ -3879,6 +4038,7 @@ window.FYR = {
  },
  {
   "id": "r165",
+  "metro": "atl",
   "name": "Momo Cafe",
   "neighborhood": "Midtown",
   "city": "Atlanta",
@@ -3906,6 +4066,7 @@ window.FYR = {
  },
  {
   "id": "r166",
+  "metro": "atl",
   "name": "Cafe Intermezzo (Midtown)",
   "neighborhood": "Midtown",
   "city": "Atlanta",
@@ -3932,6 +4093,7 @@ window.FYR = {
  },
  {
   "id": "r167",
+  "metro": "atl",
   "name": "Station 11",
   "neighborhood": "SoNo (Midtown)",
   "city": "Atlanta",
@@ -3960,6 +4122,7 @@ window.FYR = {
  },
  {
   "id": "r168",
+  "metro": "atl",
   "name": "The Lazy Llama (Atlantic Station)",
   "neighborhood": "Atlantic Station",
   "city": "Atlanta",
@@ -3985,6 +4148,7 @@ window.FYR = {
  },
  {
   "id": "r169",
+  "metro": "atl",
   "name": "The Daily (West Midtown)",
   "neighborhood": "West Midtown",
   "city": "Atlanta",
@@ -4012,6 +4176,7 @@ window.FYR = {
  },
  {
   "id": "r170",
+  "metro": "atl",
   "name": "Urban Grind",
   "neighborhood": "West Midtown",
   "city": "Atlanta",
@@ -4039,6 +4204,7 @@ window.FYR = {
  },
  {
   "id": "r171",
+  "metro": "atl",
   "name": "Urban Grind BrewBox",
   "neighborhood": "Pittsburgh",
   "city": "Atlanta",
@@ -4066,6 +4232,7 @@ window.FYR = {
  },
  {
   "id": "r172",
+  "metro": "atl",
   "name": "Muchacho (West Midtown)",
   "neighborhood": "West Midtown",
   "city": "Atlanta",
@@ -4093,6 +4260,7 @@ window.FYR = {
  },
  {
   "id": "r173",
+  "metro": "atl",
   "name": "Coffee Man (Westside)",
   "neighborhood": "Westside",
   "city": "Atlanta",
@@ -4113,6 +4281,7 @@ window.FYR = {
  },
  {
   "id": "r174",
+  "metro": "atl",
   "name": "Black Coffee ATL",
   "neighborhood": "Adair Park (Westside Beltline)",
   "city": "Atlanta",
@@ -4141,6 +4310,7 @@ window.FYR = {
  },
  {
   "id": "r175",
+  "metro": "atl",
   "name": "Coffee Was Black",
   "neighborhood": "Sweet Auburn",
   "city": "Atlanta",
@@ -4161,6 +4331,7 @@ window.FYR = {
  },
  {
   "id": "r176",
+  "metro": "atl",
   "name": "Enid Coffee (Old Fourth Ward)",
   "neighborhood": "Old Fourth Ward",
   "city": "Atlanta",
@@ -4181,6 +4352,7 @@ window.FYR = {
  },
  {
   "id": "r177",
+  "metro": "atl",
   "name": "Recuerdos Cafe",
   "neighborhood": "Poncey-Highland",
   "city": "Atlanta",
@@ -4207,6 +4379,7 @@ window.FYR = {
  },
  {
   "id": "r178",
+  "metro": "atl",
   "name": "Milk and Maple Coffeehouse",
   "neighborhood": "Poncey-Highland",
   "city": "Atlanta",
@@ -4233,6 +4406,7 @@ window.FYR = {
  },
  {
   "id": "r179",
+  "metro": "atl",
   "name": "East Pole Coffee Co. (Armour Yards)",
   "neighborhood": "Armour",
   "city": "Atlanta",
@@ -4253,6 +4427,7 @@ window.FYR = {
  },
  {
   "id": "r180",
+  "metro": "atl",
   "name": "Amistad Coffee",
   "neighborhood": "Midtown",
   "city": "Atlanta",
@@ -4273,6 +4448,7 @@ window.FYR = {
  },
  {
   "id": "r181",
+  "metro": "atl",
   "name": "The Chai Box Cafe",
   "neighborhood": "Upper Westside",
   "city": "Atlanta",
@@ -4299,6 +4475,7 @@ window.FYR = {
  },
  {
   "id": "r182",
+  "metro": "atl",
   "name": "San Francisco Coffee Roasting Company (Virginia-Highland)",
   "neighborhood": "Virginia-Highland",
   "city": "Atlanta",
@@ -4328,6 +4505,7 @@ window.FYR = {
  },
  {
   "id": "r183",
+  "metro": "atl",
   "name": "PERC Coffee (Virginia-Highland)",
   "neighborhood": "Virginia-Highland",
   "city": "Atlanta",
@@ -4350,6 +4528,7 @@ window.FYR = {
  },
  {
   "id": "r184",
+  "metro": "atl",
   "name": "PERC Coffee (East Lake)",
   "neighborhood": "East Lake",
   "city": "Atlanta",
@@ -4372,6 +4551,7 @@ window.FYR = {
  },
  {
   "id": "r185",
+  "metro": "atl",
   "name": "Bellwood Coffee (Grant Park)",
   "neighborhood": "Grant Park",
   "city": "Atlanta",
@@ -4399,6 +4579,7 @@ window.FYR = {
  },
  {
   "id": "r186",
+  "metro": "atl",
   "name": "Con Leche Coffee",
   "neighborhood": "Reynoldstown",
   "city": "Atlanta",
@@ -4425,6 +4606,7 @@ window.FYR = {
  },
  {
   "id": "r187",
+  "metro": "atl",
   "name": "ParkGrounds",
   "neighborhood": "Reynoldstown",
   "city": "Atlanta",
@@ -4451,6 +4633,7 @@ window.FYR = {
  },
  {
   "id": "r188",
+  "metro": "atl",
   "name": "Saint Nobody's",
   "neighborhood": "Reynoldstown",
   "city": "Atlanta",
@@ -4478,6 +4661,7 @@ window.FYR = {
  },
  {
   "id": "r189",
+  "metro": "atl",
   "name": "Muchacho (Reynoldstown)",
   "neighborhood": "Reynoldstown",
   "city": "Atlanta",
@@ -4505,6 +4689,7 @@ window.FYR = {
  },
  {
   "id": "r190",
+  "metro": "atl",
   "name": "Green Beans ATL",
   "neighborhood": "Grant Park",
   "city": "Atlanta",
@@ -4533,6 +4718,7 @@ window.FYR = {
  },
  {
   "id": "r191",
+  "metro": "atl",
   "name": "Grant Park Coffeehouse",
   "neighborhood": "Grant Park",
   "city": "Atlanta",
@@ -4560,6 +4746,7 @@ window.FYR = {
  },
  {
   "id": "r192",
+  "metro": "atl",
   "name": "Little Tart Bakeshop (Grant Park)",
   "neighborhood": "Grant Park",
   "city": "Atlanta",
@@ -4585,6 +4772,7 @@ window.FYR = {
  },
  {
   "id": "r193",
+  "metro": "atl",
   "name": "Little Tart Bakeshop (Krog Street Market)",
   "neighborhood": "Inman Park",
   "city": "Atlanta",
@@ -4607,6 +4795,7 @@ window.FYR = {
  },
  {
   "id": "r194",
+  "metro": "atl",
   "name": "Little Tart Bakeshop (Summerhill)",
   "neighborhood": "Summerhill",
   "city": "Atlanta",
@@ -4629,6 +4818,7 @@ window.FYR = {
  },
  {
   "id": "r195",
+  "metro": "atl",
   "name": "Little Tart Bakeshop (Candler Park)",
   "neighborhood": "Candler Park",
   "city": "Atlanta",
@@ -4651,6 +4841,7 @@ window.FYR = {
  },
  {
   "id": "r196",
+  "metro": "atl",
   "name": "Aurora Coffee (Little Five Points)",
   "neighborhood": "Little Five Points",
   "city": "Atlanta",
@@ -4671,6 +4862,7 @@ window.FYR = {
  },
  {
   "id": "r197",
+  "metro": "atl",
   "name": "RAANI Coffee Roasters",
   "neighborhood": "East Atlanta",
   "city": "Atlanta",
@@ -4691,6 +4883,7 @@ window.FYR = {
  },
  {
   "id": "r198",
+  "metro": "atl",
   "name": "Bearly Awake Coffee (Beyond Berry residency)",
   "neighborhood": "Little Five Points",
   "city": "Atlanta",
@@ -4715,6 +4908,7 @@ window.FYR = {
  },
  {
   "id": "r199",
+  "metro": "atl",
   "name": "The Daily (Inman Park)",
   "neighborhood": "Inman Park",
   "city": "Atlanta",
@@ -4735,6 +4929,7 @@ window.FYR = {
  },
  {
   "id": "r200",
+  "metro": "atl",
   "name": "Dancing Goats Coffee Bar (Buckhead)",
   "neighborhood": "Buckhead",
   "city": "Atlanta",
@@ -4757,6 +4952,7 @@ window.FYR = {
  },
  {
   "id": "r201",
+  "metro": "atl",
   "name": "BRASH Coffee (The Chastain)",
   "neighborhood": "Chastain Park",
   "city": "Atlanta",
@@ -4783,6 +4979,7 @@ window.FYR = {
  },
  {
   "id": "r202",
+  "metro": "atl",
   "name": "PERC Coffee (Chastain)",
   "neighborhood": "Chastain Park",
   "city": "Atlanta",
@@ -4805,6 +5002,7 @@ window.FYR = {
  },
  {
   "id": "r203",
+  "metro": "atl",
   "name": "GRABACUP",
   "neighborhood": "Chastain Park",
   "city": "Atlanta",
@@ -4825,6 +5023,7 @@ window.FYR = {
  },
  {
   "id": "r204",
+  "metro": "atl",
   "name": "Cafe Vendome (Brookhaven)",
   "neighborhood": "Brookhaven",
   "city": "Brookhaven",
@@ -4848,6 +5047,7 @@ window.FYR = {
  },
  {
   "id": "r205",
+  "metro": "atl",
   "name": "Kin Coffee Co.",
   "neighborhood": "Downtown Chamblee",
   "city": "Chamblee",
@@ -4876,6 +5076,7 @@ window.FYR = {
  },
  {
   "id": "r206",
+  "metro": "atl",
   "name": "Laylo Cafe",
   "neighborhood": "Peachtree Station",
   "city": "Chamblee",
@@ -4904,6 +5105,7 @@ window.FYR = {
  },
  {
   "id": "r207",
+  "metro": "atl",
   "name": "Stellow Coffee and Floral",
   "neighborhood": "Chamblee",
   "city": "Chamblee",
@@ -4926,6 +5128,7 @@ window.FYR = {
  },
  {
   "id": "r208",
+  "metro": "atl",
   "name": "Java Saga (Doraville)",
   "neighborhood": "Buford Highway",
   "city": "Doraville",
@@ -4949,6 +5152,7 @@ window.FYR = {
  },
  {
   "id": "r209",
+  "metro": "atl",
   "name": "Choice Coffee Co",
   "neighborhood": "Peachtree Blvd",
   "city": "Chamblee",
@@ -4969,6 +5173,7 @@ window.FYR = {
  },
  {
   "id": "r210",
+  "metro": "atl",
   "name": "Buna Lit Cafe",
   "neighborhood": "Buford Highway",
   "city": "Atlanta",
@@ -4989,6 +5194,7 @@ window.FYR = {
  },
  {
   "id": "r211",
+  "metro": "atl",
   "name": "Toast Noir",
   "neighborhood": "Buckhead",
   "city": "Atlanta",
@@ -5009,6 +5215,7 @@ window.FYR = {
  },
  {
   "id": "r212",
+  "metro": "atl",
   "name": "The Reading Room",
   "neighborhood": "Downtown Decatur",
   "city": "Decatur",
@@ -5036,6 +5243,7 @@ window.FYR = {
  },
  {
   "id": "r213",
+  "metro": "atl",
   "name": "Guild + Journeyman",
   "neighborhood": "Downtown Decatur",
   "city": "Decatur",
@@ -5060,6 +5268,7 @@ window.FYR = {
  },
  {
   "id": "r214",
+  "metro": "atl",
   "name": "Oakview Coffee",
   "neighborhood": "Oakhurst",
   "city": "Decatur",
@@ -5087,6 +5296,7 @@ window.FYR = {
  },
  {
   "id": "r215",
+  "metro": "atl",
   "name": "Golden Drops Cafe (Clairmont)",
   "neighborhood": "North Decatur / Clairmont",
   "city": "Decatur",
@@ -5116,6 +5326,7 @@ window.FYR = {
  },
  {
   "id": "r216",
+  "metro": "atl",
   "name": "Golden Drops Cafe (Emory Campus)",
   "neighborhood": "Emory",
   "city": "Atlanta",
@@ -5136,6 +5347,7 @@ window.FYR = {
  },
  {
   "id": "r217",
+  "metro": "atl",
   "name": "Buena Gente Cuban Bakery",
   "neighborhood": "North Decatur / Clairmont",
   "city": "Decatur",
@@ -5158,6 +5370,7 @@ window.FYR = {
  },
  {
   "id": "r218",
+  "metro": "atl",
   "name": "Blue Donkey Coffee (Toco Hill)",
   "neighborhood": "Toco Hills",
   "city": "Atlanta",
@@ -5187,6 +5400,7 @@ window.FYR = {
  },
  {
   "id": "r219",
+  "metro": "atl",
   "name": "Blue Donkey Coffee (Emory University, Cox Hall)",
   "neighborhood": "Emory",
   "city": "Atlanta",
@@ -5210,6 +5424,7 @@ window.FYR = {
  },
  {
   "id": "r220",
+  "metro": "atl",
   "name": "Coffee Therapy",
   "neighborhood": "Sagamore Hills / Briarcliff",
   "city": "Atlanta",
@@ -5237,6 +5452,7 @@ window.FYR = {
  },
  {
   "id": "r221",
+  "metro": "atl",
   "name": "Muchacho (Decatur)",
   "neighborhood": "Downtown Decatur",
   "city": "Decatur",
@@ -5264,6 +5480,7 @@ window.FYR = {
  },
  {
   "id": "r222",
+  "metro": "atl",
   "name": "Enid Coffee (Decatur)",
   "neighborhood": "West Ponce / Downtown Decatur",
   "city": "Decatur",
@@ -5284,6 +5501,7 @@ window.FYR = {
  },
  {
   "id": "r223",
+  "metro": "atl",
   "name": "Bellwood Coffee (Riverside)",
   "neighborhood": "Riverside",
   "city": "Atlanta",
@@ -5311,6 +5529,7 @@ window.FYR = {
  },
  {
   "id": "r224",
+  "metro": "atl",
   "name": "Bellwood Coffee (Peachtree)",
   "neighborhood": "Brookwood / Peachtree Road",
   "city": "Atlanta",
@@ -5338,6 +5557,7 @@ window.FYR = {
  },
  {
   "id": "r225",
+  "metro": "atl",
   "name": "Bellwood Coffee (Upper West Market)",
   "neighborhood": "Upper Westside",
   "city": "Atlanta",
@@ -5358,6 +5578,7 @@ window.FYR = {
  },
  {
   "id": "r226",
+  "metro": "atl",
   "name": "Blue Donkey Coffee (Buckhead)",
   "neighborhood": "Buckhead",
   "city": "Atlanta",
@@ -5387,6 +5608,7 @@ window.FYR = {
  },
  {
   "id": "r227",
+  "metro": "atl",
   "name": "Blue Donkey Coffee (Grant Park)",
   "neighborhood": "Grant Park",
   "city": "Atlanta",
@@ -5416,6 +5638,7 @@ window.FYR = {
  },
  {
   "id": "r228",
+  "metro": "atl",
   "name": "Blue Donkey Coffee (Georgia Tech Library)",
   "neighborhood": "Georgia Tech",
   "city": "Atlanta",
@@ -5443,6 +5666,7 @@ window.FYR = {
  },
  {
   "id": "r229",
+  "metro": "atl",
   "name": "Dancing Goats Coffee Bar (Georgia Tech)",
   "neighborhood": "Georgia Tech",
   "city": "Atlanta",
@@ -5463,6 +5687,7 @@ window.FYR = {
  },
  {
   "id": "r230",
+  "metro": "atl",
   "name": "Dancing Goats Coffee Bar (Emory)",
   "neighborhood": "Emory",
   "city": "Atlanta",
@@ -5483,6 +5708,7 @@ window.FYR = {
  },
  {
   "id": "r231",
+  "metro": "atl",
   "name": "Waller's Coffee Shop",
   "neighborhood": "DeKalb Industrial Way",
   "city": "Decatur",
@@ -5506,6 +5732,7 @@ window.FYR = {
  },
  {
   "id": "r232",
+  "metro": "atl",
   "name": "Cafe Coco (Café de Coco)",
   "neighborhood": "Downtown Acworth",
   "city": "Acworth",
@@ -5532,6 +5759,7 @@ window.FYR = {
  },
  {
   "id": "r233",
+  "metro": "atl",
   "name": "The Coffee Pot",
   "neighborhood": null,
   "city": "Acworth",
@@ -5552,6 +5780,7 @@ window.FYR = {
  },
  {
   "id": "r234",
+  "metro": "atl",
   "name": "Myth & Legend Coffee Kennesaw",
   "neighborhood": null,
   "city": "Kennesaw",
@@ -5576,6 +5805,7 @@ window.FYR = {
  },
  {
   "id": "r235",
+  "metro": "atl",
   "name": "Mr. Tombstone's Coffee Emporium Kennesaw",
   "neighborhood": null,
   "city": "Kennesaw",
@@ -5596,6 +5826,7 @@ window.FYR = {
  },
  {
   "id": "r236",
+  "metro": "atl",
   "name": "The Local Doe Coffee House",
   "neighborhood": null,
   "city": "Kennesaw",
@@ -5616,6 +5847,7 @@ window.FYR = {
  },
  {
   "id": "r237",
+  "metro": "atl",
   "name": "Baladi Coffee Kennesaw",
   "neighborhood": null,
   "city": "Kennesaw",
@@ -5642,6 +5874,7 @@ window.FYR = {
  },
  {
   "id": "r238",
+  "metro": "atl",
   "name": "Baladi Coffee Marietta",
   "neighborhood": null,
   "city": "Marietta",
@@ -5668,6 +5901,7 @@ window.FYR = {
  },
  {
   "id": "r239",
+  "metro": "atl",
   "name": "Tuesday Coffee + Shoppe",
   "neighborhood": "Marietta Square",
   "city": "Marietta",
@@ -5688,6 +5922,7 @@ window.FYR = {
  },
  {
   "id": "r240",
+  "metro": "atl",
   "name": "Marietta Coffee Company",
   "neighborhood": "East Cobb",
   "city": "Marietta",
@@ -5711,6 +5946,7 @@ window.FYR = {
  },
  {
   "id": "r241",
+  "metro": "atl",
   "name": "Mr. Tombstone's Coffee Emporium",
   "neighborhood": null,
   "city": "Marietta",
@@ -5731,6 +5967,7 @@ window.FYR = {
  },
  {
   "id": "r242",
+  "metro": "atl",
   "name": "Sessions Stand & Brasserie",
   "neighborhood": null,
   "city": "Marietta",
@@ -5751,6 +5988,7 @@ window.FYR = {
  },
  {
   "id": "r243",
+  "metro": "atl",
   "name": "Marietta Perks",
   "neighborhood": null,
   "city": "Marietta",
@@ -5778,6 +6016,7 @@ window.FYR = {
  },
  {
   "id": "r244",
+  "metro": "atl",
   "name": "Perks Coffee at Nom Station",
   "neighborhood": null,
   "city": "Marietta",
@@ -5805,6 +6044,7 @@ window.FYR = {
  },
  {
   "id": "r245",
+  "metro": "atl",
   "name": "Good Kitchen + Market",
   "neighborhood": null,
   "city": "Marietta",
@@ -5831,6 +6071,7 @@ window.FYR = {
  },
  {
   "id": "r246",
+  "metro": "atl",
   "name": "Provision Cafe",
   "neighborhood": "East Cobb",
   "city": "Marietta",
@@ -5851,6 +6092,7 @@ window.FYR = {
  },
  {
   "id": "r247",
+  "metro": "atl",
   "name": "Terminus 72",
   "neighborhood": null,
   "city": "Marietta",
@@ -5871,6 +6113,7 @@ window.FYR = {
  },
  {
   "id": "r248",
+  "metro": "atl",
   "name": "Stitch Coffee",
   "neighborhood": null,
   "city": "Canton",
@@ -5898,6 +6141,7 @@ window.FYR = {
  },
  {
   "id": "r249",
+  "metro": "atl",
   "name": "Cafe Floralia",
   "neighborhood": null,
   "city": "Canton",
@@ -5925,6 +6169,7 @@ window.FYR = {
  },
  {
   "id": "r250",
+  "metro": "atl",
   "name": "Dolce Vita Coffee Company",
   "neighborhood": "The Mill on Etowah",
   "city": "Canton",
@@ -5953,6 +6198,7 @@ window.FYR = {
  },
  {
   "id": "r251",
+  "metro": "atl",
   "name": "Frik and Frak Market",
   "neighborhood": null,
   "city": "Canton",
@@ -5978,6 +6224,7 @@ window.FYR = {
  },
  {
   "id": "r252",
+  "metro": "atl",
   "name": "The Woodstock Coffee Company",
   "neighborhood": "Downtown Woodstock",
   "city": "Woodstock",
@@ -6005,6 +6252,7 @@ window.FYR = {
  },
  {
   "id": "r253",
+  "metro": "atl",
   "name": "Cafe Bom Dia",
   "neighborhood": null,
   "city": "Woodstock",
@@ -6030,6 +6278,7 @@ window.FYR = {
  },
  {
   "id": "r254",
+  "metro": "atl",
   "name": "Graft Coffee Roasters",
   "neighborhood": null,
   "city": "Woodstock",
@@ -6050,6 +6299,7 @@ window.FYR = {
  },
  {
   "id": "r255",
+  "metro": "atl",
   "name": "DaeBreak Cafe",
   "neighborhood": null,
   "city": "Cartersville",
@@ -6076,6 +6326,7 @@ window.FYR = {
  },
  {
   "id": "r256",
+  "metro": "atl",
   "name": "Southern Muggs Coffee Shop",
   "neighborhood": "Downtown Cartersville",
   "city": "Cartersville",
@@ -6096,6 +6347,7 @@ window.FYR = {
  },
  {
   "id": "r257",
+  "metro": "atl",
   "name": "Noble & Main Coffee Co.",
   "neighborhood": "Downtown Cartersville",
   "city": "Cartersville",
@@ -6116,6 +6368,7 @@ window.FYR = {
  },
  {
   "id": "r258",
+  "metro": "atl",
   "name": "Wholly Grounds",
   "neighborhood": null,
   "city": "Cartersville",
@@ -6136,6 +6389,7 @@ window.FYR = {
  },
  {
   "id": "r259",
+  "metro": "atl",
   "name": "Cachis Coffee Shop & More",
   "neighborhood": "Downtown Cartersville",
   "city": "Cartersville",
@@ -6156,6 +6410,7 @@ window.FYR = {
  },
  {
   "id": "r260",
+  "metro": "atl",
   "name": "Good Stuff Coffeehouse",
   "neighborhood": "Downtown Dallas",
   "city": "Dallas",
@@ -6176,6 +6431,7 @@ window.FYR = {
  },
  {
   "id": "r261",
+  "metro": "atl",
   "name": "Daybright Coffee & Refreshment",
   "neighborhood": null,
   "city": "Hiram",
@@ -6204,6 +6460,7 @@ window.FYR = {
  },
  {
   "id": "r262",
+  "metro": "atl",
   "name": "Lume Coffee Co.",
   "neighborhood": "Smyrna Market Village",
   "city": "Smyrna",
@@ -6231,6 +6488,7 @@ window.FYR = {
  },
  {
   "id": "r263",
+  "metro": "atl",
   "name": "Smyrna Coffee",
   "neighborhood": null,
   "city": "Smyrna",
@@ -6251,6 +6509,7 @@ window.FYR = {
  },
  {
   "id": "r264",
+  "metro": "atl",
   "name": "Read Shop",
   "neighborhood": "Vinings Jubilee",
   "city": "Vinings",
@@ -6271,6 +6530,7 @@ window.FYR = {
  },
  {
   "id": "r265",
+  "metro": "atl",
   "name": "Coffee Snobs",
   "neighborhood": null,
   "city": "Powder Springs",
@@ -6291,6 +6551,7 @@ window.FYR = {
  },
  {
   "id": "r266",
+  "metro": "atl",
   "name": "EpiCafe: Kitchen & Coffee",
   "neighborhood": "Riverside EpiCenter",
   "city": "Austell",
@@ -6311,6 +6572,7 @@ window.FYR = {
  },
  {
   "id": "r267",
+  "metro": "atl",
   "name": "The Sweet Read",
   "neighborhood": "Downtown Woodstock",
   "city": "Woodstock",
@@ -6337,6 +6599,7 @@ window.FYR = {
  },
  {
   "id": "r268",
+  "metro": "atl",
   "name": "Reeves House Coffee Shop (Woodstock Arts)",
   "neighborhood": "Downtown Woodstock",
   "city": "Woodstock",
@@ -6357,6 +6620,7 @@ window.FYR = {
  },
  {
   "id": "r269",
+  "metro": "atl",
   "name": "The Stout Brothers Woodstock Beer Market (coffee bar)",
   "neighborhood": "Downtown Woodstock",
   "city": "Woodstock",
@@ -6377,6 +6641,7 @@ window.FYR = {
  },
  {
   "id": "r270",
+  "metro": "atl",
   "name": "Honeysuckle Biscuits & Bakery (Holly Springs)",
   "neighborhood": null,
   "city": "Holly Springs",
@@ -6403,6 +6668,7 @@ window.FYR = {
  },
  {
   "id": "r271",
+  "metro": "atl",
   "name": "Honeysuckle Biscuits & Bakery (Kennesaw)",
   "neighborhood": "Downtown Kennesaw",
   "city": "Kennesaw",
@@ -6429,6 +6695,7 @@ window.FYR = {
  },
  {
   "id": "r272",
+  "metro": "atl",
   "name": "Parallel Coffeehouse",
   "neighborhood": "Downtown Acworth",
   "city": "Acworth",
@@ -6453,6 +6720,7 @@ window.FYR = {
  },
  {
   "id": "r273",
+  "metro": "atl",
   "name": "Izee's Coffee & Biscuits (Holly Springs)",
   "neighborhood": null,
   "city": "Holly Springs",
@@ -6477,6 +6745,7 @@ window.FYR = {
  },
  {
   "id": "r274",
+  "metro": "atl",
   "name": "Izee's Coffee & Biscuits (Dallas)",
   "neighborhood": null,
   "city": "Dallas",
@@ -6502,6 +6771,7 @@ window.FYR = {
  },
  {
   "id": "r275",
+  "metro": "atl",
   "name": "Decker Coffee",
   "neighborhood": null,
   "city": "Dallas",
@@ -6526,6 +6796,7 @@ window.FYR = {
  },
  {
   "id": "r276",
+  "metro": "atl",
   "name": "Coffee Doodle Doo",
   "neighborhood": null,
   "city": "Dallas",
@@ -6546,6 +6817,7 @@ window.FYR = {
  },
  {
   "id": "r277",
+  "metro": "atl",
   "name": "Apotheos Coffee (Dallas)",
   "neighborhood": null,
   "city": "Dallas",
@@ -6566,6 +6838,7 @@ window.FYR = {
  },
  {
   "id": "r278",
+  "metro": "atl",
   "name": "Bondservants Coffee Co",
   "neighborhood": "Downtown Hiram",
   "city": "Hiram",
@@ -6586,6 +6859,7 @@ window.FYR = {
  },
  {
   "id": "r279",
+  "metro": "atl",
   "name": "The Cenacle Coffee & Bistro",
   "neighborhood": null,
   "city": "Austell",
@@ -6610,6 +6884,7 @@ window.FYR = {
  },
  {
   "id": "r280",
+  "metro": "atl",
   "name": "Sangster's Cafe",
   "neighborhood": "Downtown Powder Springs",
   "city": "Powder Springs",
@@ -6630,6 +6905,7 @@ window.FYR = {
  },
  {
   "id": "r281",
+  "metro": "atl",
   "name": "Cafe Lucia (Smyrna)",
   "neighborhood": "Market Village",
   "city": "Smyrna",
@@ -6650,6 +6926,7 @@ window.FYR = {
  },
  {
   "id": "r282",
+  "metro": "atl",
   "name": "Java Lords Coffeehouse & Bar",
   "neighborhood": "Little Five Points",
   "city": "Atlanta",
@@ -6677,6 +6954,7 @@ window.FYR = {
  },
  {
   "id": "r283",
+  "metro": "atl",
   "name": "Drip Coffee Shop",
   "neighborhood": "Ormewood Park",
   "city": "Atlanta",
@@ -6702,6 +6980,7 @@ window.FYR = {
  },
  {
   "id": "r284",
+  "metro": "atl",
   "name": "Chattahoochee Coffee Company, Westside",
   "neighborhood": "Westside (Huff Road)",
   "city": "Atlanta",
@@ -6730,6 +7009,7 @@ window.FYR = {
  },
  {
   "id": "r287",
+  "metro": "atl",
   "name": "ChocoLaté Coffee",
   "neighborhood": "Shallowford Exchange Plaza",
   "city": "Atlanta",
@@ -6754,6 +7034,7 @@ window.FYR = {
  },
  {
   "id": "r288",
+  "metro": "atl",
   "name": "Beans & Butter Coffeehouse",
   "neighborhood": null,
   "city": "Lawrenceville",
@@ -6782,6 +7063,7 @@ window.FYR = {
  },
  {
   "id": "r289",
+  "metro": "atl",
   "name": "Fuel Coffee Roaster",
   "neighborhood": null,
   "city": "Alpharetta",
@@ -6810,6 +7092,7 @@ window.FYR = {
  },
  {
   "id": "r290",
+  "metro": "atl",
   "name": "Hoschton Coffee Company",
   "neighborhood": "Downtown Hoschton",
   "city": "Hoschton",
@@ -6838,6 +7121,7 @@ window.FYR = {
  },
  {
   "id": "r291",
+  "metro": "atl",
   "name": "Blue Mountain Coffee Roasters",
   "neighborhood": null,
   "city": "Suwanee",
@@ -6862,6 +7146,7 @@ window.FYR = {
  },
  {
   "id": "r292",
+  "metro": "atl",
   "name": "Whitetail Coffee Company",
   "neighborhood": "Crabapple",
   "city": "Milton",
@@ -6884,6 +7169,7 @@ window.FYR = {
  },
  {
   "id": "r293",
+  "metro": "atl",
   "name": "Barrel House Coffee Company",
   "neighborhood": null,
   "city": "Ball Ground",
@@ -6906,6 +7192,7 @@ window.FYR = {
  },
  {
   "id": "r294",
+  "metro": "atl",
   "name": "Akoma Coffee & Books",
   "neighborhood": null,
   "city": "Stonecrest",
@@ -6932,6 +7219,7 @@ window.FYR = {
  },
  {
   "id": "r295",
+  "metro": "atl",
   "name": "Patience Coffee",
   "neighborhood": "Downtown Covington",
   "city": "Covington",
@@ -6958,6 +7246,7 @@ window.FYR = {
  },
  {
   "id": "r296",
+  "metro": "atl",
   "name": "Haraz Coffee House",
   "neighborhood": "Midtown",
   "city": "Atlanta",
@@ -6986,6 +7275,7 @@ window.FYR = {
  },
  {
   "id": "r297",
+  "metro": "atl",
   "name": "Community Grounds Coffee Shop",
   "neighborhood": "South Atlanta",
   "city": "Atlanta",
@@ -7012,6 +7302,7 @@ window.FYR = {
  },
  {
   "id": "r298",
+  "metro": "atl",
   "name": "Impact Cafe",
   "neighborhood": null,
   "city": "Fayetteville",
@@ -7035,6 +7326,7 @@ window.FYR = {
  },
  {
   "id": "r299",
+  "metro": "atl",
   "name": "Shipped Coffee Co.",
   "neighborhood": null,
   "city": "McDonough",
@@ -7058,6 +7350,7 @@ window.FYR = {
  },
  {
   "id": "r300",
+  "metro": "atl",
   "name": "Chiban Coffee",
   "neighborhood": null,
   "city": "Decatur",
@@ -7083,6 +7376,7 @@ window.FYR = {
  },
  {
   "id": "r301",
+  "metro": "atl",
   "name": "Betty's Coffee Bar",
   "neighborhood": "Sweet Auburn",
   "city": "Atlanta",
@@ -7103,6 +7397,7 @@ window.FYR = {
  },
  {
   "id": "r302",
+  "metro": "atl",
   "name": "Lily & Sparrow Coffee + Mercantile",
   "neighborhood": null,
   "city": "Covington",
@@ -7123,6 +7418,7 @@ window.FYR = {
  },
  {
   "id": "r303",
+  "metro": "atl",
   "name": "Lily & Sparrow Espresso Bar",
   "neighborhood": "Olde Town Conyers",
   "city": "Conyers",
@@ -7143,6 +7439,7 @@ window.FYR = {
  },
  {
   "id": "r306",
+  "metro": "atl",
   "name": "Prevail Union (The Local 202)",
   "neighborhood": "North Druid Hills",
   "city": "Atlanta",
@@ -7170,6 +7467,7 @@ window.FYR = {
  },
  {
   "id": "r307",
+  "metro": "atl",
   "name": "Sequel Coffee Co.",
   "neighborhood": null,
   "city": "Peachtree Corners",
@@ -7197,6 +7495,7 @@ window.FYR = {
  },
  {
   "id": "r308",
+  "metro": "atl",
   "name": "Lucky Goat Coffee, Dunwoody Park Cafe",
   "neighborhood": "Dunwoody Park",
   "city": "Dunwoody",
@@ -7224,6 +7523,7 @@ window.FYR = {
  },
  {
   "id": "r311",
+  "metro": "atl",
   "name": "Cips Coffee Roasters",
   "neighborhood": null,
   "city": "Suwanee",
@@ -7246,6 +7546,7 @@ window.FYR = {
  },
  {
   "id": "r312",
+  "metro": "atl",
   "name": "Because Coffee",
   "neighborhood": null,
   "city": "Dawsonville",
@@ -7266,6 +7567,7 @@ window.FYR = {
  },
  {
   "id": "r313",
+  "metro": "atl",
   "name": "IGY6 Coffee Company",
   "neighborhood": null,
   "city": "Dawsonville",
@@ -7286,6 +7588,7 @@ window.FYR = {
  },
  {
   "id": "r314",
+  "metro": "atl",
   "name": "Inman Perk Coffee",
   "neighborhood": "Downtown Gainesville (the Square)",
   "city": "Gainesville",
@@ -7313,6 +7616,7 @@ window.FYR = {
  },
  {
   "id": "r317",
+  "metro": "atl",
   "name": "Blue Mountain Coffee Roasters",
   "neighborhood": null,
   "city": "Cumming",
@@ -7333,6 +7637,7 @@ window.FYR = {
  },
  {
   "id": "r318",
+  "metro": "atl",
   "name": "Zoom Coffee Roasters",
   "neighborhood": null,
   "city": "Suwanee",
@@ -7355,6 +7660,7 @@ window.FYR = {
  },
  {
   "id": "r319",
+  "metro": "atl",
   "name": "Meadowlark Coffee",
   "neighborhood": "Downtown Gainesville",
   "city": "Gainesville",
@@ -7380,6 +7686,7 @@ window.FYR = {
  },
  {
   "id": "r320",
+  "metro": "atl",
   "name": "Farmhouse Coffee",
   "neighborhood": "Downtown Gainesville",
   "city": "Gainesville",
@@ -7408,6 +7715,7 @@ window.FYR = {
  },
  {
   "id": "r321",
+  "metro": "atl",
   "name": "Cafe Blue Buford",
   "neighborhood": null,
   "city": "Buford",
@@ -7435,6 +7743,7 @@ window.FYR = {
  },
  {
   "id": "r322",
+  "metro": "atl",
   "name": "Unitas Coffee",
   "neighborhood": null,
   "city": "Cumming",
@@ -7455,6 +7764,7 @@ window.FYR = {
  },
  {
   "id": "r323",
+  "metro": "atl",
   "name": "Boarding Pass Coffee Gainesville",
   "neighborhood": "Historic Downtown Gainesville",
   "city": "Gainesville",
@@ -7475,6 +7785,7 @@ window.FYR = {
  },
  {
   "id": "r324",
+  "metro": "atl",
   "name": "BRASH Coffee (The Beast)",
   "neighborhood": "Halcyon",
   "city": "Alpharetta",
@@ -7497,6 +7808,7 @@ window.FYR = {
  },
  {
   "id": "r325",
+  "metro": "atl",
   "name": "Dolce Vita Coffee Company (Roswell)",
   "neighborhood": null,
   "city": "Roswell",
@@ -7526,6 +7838,7 @@ window.FYR = {
  },
  {
   "id": "r326",
+  "metro": "atl",
   "name": "Apotheos Coffee Midtown",
   "neighborhood": "Midtown",
   "city": "Atlanta",
@@ -7546,6 +7859,7 @@ window.FYR = {
  },
  {
   "id": "r327",
+  "metro": "atl",
   "name": "Larakin",
   "neighborhood": "Midtown",
   "city": "Atlanta",
@@ -7571,6 +7885,7 @@ window.FYR = {
  },
  {
   "id": "r328",
+  "metro": "atl",
   "name": "Sean's Candler Park",
   "neighborhood": "Candler Park",
   "city": "Atlanta",
@@ -7593,6 +7908,7 @@ window.FYR = {
  },
  {
   "id": "r329",
+  "metro": "atl",
   "name": "Cafe Amico",
   "neighborhood": null,
   "city": "Suwanee",
@@ -7613,6 +7929,7 @@ window.FYR = {
  },
  {
   "id": "r330",
+  "metro": "atl",
   "name": "Auxiliary Coffee",
   "neighborhood": "Adair Park (Westside Beltline)",
   "city": "Atlanta",
@@ -7633,6 +7950,7 @@ window.FYR = {
  },
  {
   "id": "r331",
+  "metro": "atl",
   "name": "Daily Dose Coffee",
   "neighborhood": "Grant Park",
   "city": "Atlanta",
@@ -7653,6 +7971,7 @@ window.FYR = {
  },
  {
   "id": "r332",
+  "metro": "atl",
   "name": "Inman Perk Coffee",
   "neighborhood": "Inman Park",
   "city": "Atlanta",
@@ -7673,6 +7992,7 @@ window.FYR = {
  },
  {
   "id": "r333",
+  "metro": "atl",
   "name": "Hermanas Café at The Battery",
   "neighborhood": "The Battery Atlanta",
   "city": "Atlanta",
@@ -7693,6 +8013,7 @@ window.FYR = {
  },
  {
   "id": "r334",
+  "metro": "atl",
   "name": "Crematix Cafe",
   "neighborhood": null,
   "city": "Doraville",
@@ -7715,6 +8036,7 @@ window.FYR = {
  },
  {
   "id": "r335",
+  "metro": "atl",
   "name": "COFY",
   "neighborhood": null,
   "city": "Kennesaw",
@@ -7737,6 +8059,7 @@ window.FYR = {
  },
  {
   "id": "r336",
+  "metro": "atl",
   "name": "The Local Bean",
   "neighborhood": null,
   "city": "Loganville",
@@ -7765,6 +8088,7 @@ window.FYR = {
  },
  {
   "id": "r337",
+  "metro": "atl",
   "name": "Tada Coffee and Dessert",
   "neighborhood": null,
   "city": "Suwanee",
@@ -7785,6 +8109,7 @@ window.FYR = {
  },
  {
   "id": "m1",
+  "metro": "mia",
   "name": "27 Club Coffee",
   "neighborhood": "Wynwood",
   "city": "Miami",
@@ -7805,6 +8130,7 @@ window.FYR = {
  },
  {
   "id": "m2",
+  "metro": "mia",
   "name": "360F Coffee Roasters",
   "neighborhood": null,
   "city": "Coral Springs",
@@ -7825,6 +8151,7 @@ window.FYR = {
  },
  {
   "id": "m3",
+  "metro": "mia",
   "name": "Agape Brew",
   "neighborhood": null,
   "city": "Miami",
@@ -7849,6 +8176,7 @@ window.FYR = {
  },
  {
   "id": "m4",
+  "metro": "mia",
   "name": "Alaska Coffee Roasting Co.",
   "neighborhood": null,
   "city": "North Miami",
@@ -7869,6 +8197,7 @@ window.FYR = {
  },
  {
   "id": "m5",
+  "metro": "mia",
   "name": "Andy's Corner Coffee",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -7896,6 +8225,7 @@ window.FYR = {
  },
  {
   "id": "m6",
+  "metro": "mia",
   "name": "Ann's Florist & Coffee Bar",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -7916,6 +8246,7 @@ window.FYR = {
  },
  {
   "id": "m7",
+  "metro": "mia",
   "name": "Anna's Coffee Shop",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -7936,6 +8267,7 @@ window.FYR = {
  },
  {
   "id": "m8",
+  "metro": "mia",
   "name": "Blackbird Coffee & Energy",
   "neighborhood": null,
   "city": "North Miami Beach",
@@ -7956,6 +8288,7 @@ window.FYR = {
  },
  {
   "id": "m9",
+  "metro": "mia",
   "name": "Bonsai Coffee",
   "neighborhood": null,
   "city": "Miami Shores",
@@ -7976,6 +8309,7 @@ window.FYR = {
  },
  {
   "id": "m10",
+  "metro": "mia",
   "name": "Breezeblock Coffee",
   "neighborhood": "Downtown",
   "city": "Miami",
@@ -7996,6 +8330,7 @@ window.FYR = {
  },
  {
   "id": "m11",
+  "metro": "mia",
   "name": "Brewing Buddha Cafe & Arthouse",
   "neighborhood": null,
   "city": "Miami",
@@ -8019,6 +8354,7 @@ window.FYR = {
  },
  {
   "id": "m12",
+  "metro": "mia",
   "name": "Bright Raven Coffee Roasters (Weston Pointe)",
   "neighborhood": null,
   "city": "Weston",
@@ -8039,6 +8375,7 @@ window.FYR = {
  },
  {
   "id": "m13",
+  "metro": "mia",
   "name": "Bullets & Beans Café",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -8065,6 +8402,7 @@ window.FYR = {
  },
  {
   "id": "m14",
+  "metro": "mia",
   "name": "Byte and Coffee",
   "neighborhood": null,
   "city": "Lighthouse Point",
@@ -8085,6 +8423,7 @@ window.FYR = {
  },
  {
   "id": "m15",
+  "metro": "mia",
   "name": "COFY (Cof&) Colombian Specialty Coffee",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -8107,6 +8446,7 @@ window.FYR = {
  },
  {
   "id": "m16",
+  "metro": "mia",
   "name": "Caffe Sportivo",
   "neighborhood": null,
   "city": "Pompano Beach",
@@ -8127,6 +8467,7 @@ window.FYR = {
  },
  {
   "id": "m17",
+  "metro": "mia",
   "name": "Caffe Umbria",
   "neighborhood": null,
   "city": "Miami Beach",
@@ -8147,6 +8488,7 @@ window.FYR = {
  },
  {
   "id": "m18",
+  "metro": "mia",
   "name": "Caffè Cifiello",
   "neighborhood": null,
   "city": "Hollywood",
@@ -8167,6 +8509,7 @@ window.FYR = {
  },
  {
   "id": "m19",
+  "metro": "mia",
   "name": "Calusa Coffee Roasters",
   "neighborhood": null,
   "city": "Oakland Park",
@@ -8187,6 +8530,7 @@ window.FYR = {
  },
  {
   "id": "m20",
+  "metro": "mia",
   "name": "Circle House Coffee",
   "neighborhood": "Flagler Village",
   "city": "Fort Lauderdale",
@@ -8207,6 +8551,7 @@ window.FYR = {
  },
  {
   "id": "m21",
+  "metro": "mia",
   "name": "CoffeeZone",
   "neighborhood": "Brickell",
   "city": "Miami",
@@ -8233,6 +8578,7 @@ window.FYR = {
  },
  {
   "id": "m22",
+  "metro": "mia",
   "name": "Coldfru Coffee",
   "neighborhood": null,
   "city": "Doral",
@@ -8253,6 +8599,7 @@ window.FYR = {
  },
  {
   "id": "m23",
+  "metro": "mia",
   "name": "Con Calma Specialty Coffee",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -8273,6 +8620,7 @@ window.FYR = {
  },
  {
   "id": "m24",
+  "metro": "mia",
   "name": "Corner Coffee Miami",
   "neighborhood": "Downtown",
   "city": "Miami",
@@ -8293,6 +8641,7 @@ window.FYR = {
  },
  {
   "id": "m25",
+  "metro": "mia",
   "name": "Cortadito Coffee House",
   "neighborhood": "Brickell",
   "city": "Miami",
@@ -8317,6 +8666,7 @@ window.FYR = {
  },
  {
   "id": "m26",
+  "metro": "mia",
   "name": "Cortadito Coffee House (Lincoln Road)",
   "neighborhood": null,
   "city": "Miami Beach",
@@ -8341,6 +8691,7 @@ window.FYR = {
  },
  {
   "id": "m27",
+  "metro": "mia",
   "name": "Cortadito Coffee House (Washington Ave)",
   "neighborhood": null,
   "city": "Miami Beach",
@@ -8365,6 +8716,7 @@ window.FYR = {
  },
  {
   "id": "m28",
+  "metro": "mia",
   "name": "Cubico Coffee",
   "neighborhood": null,
   "city": "Davie",
@@ -8391,6 +8743,7 @@ window.FYR = {
  },
  {
   "id": "m29",
+  "metro": "mia",
   "name": "Cubico Coffee (Volunteer Rd)",
   "neighborhood": null,
   "city": "Davie",
@@ -8417,6 +8770,7 @@ window.FYR = {
  },
  {
   "id": "m30",
+  "metro": "mia",
   "name": "El Aleph Coffee Haus",
   "neighborhood": null,
   "city": "Hollywood",
@@ -8437,6 +8791,7 @@ window.FYR = {
  },
  {
   "id": "m31",
+  "metro": "mia",
   "name": "Equilibrio Coffee House",
   "neighborhood": null,
   "city": "Weston",
@@ -8457,6 +8812,7 @@ window.FYR = {
  },
  {
   "id": "m32",
+  "metro": "mia",
   "name": "Espresso Yourself Coffee Shop",
   "neighborhood": null,
   "city": "Coral Springs",
@@ -8477,6 +8833,7 @@ window.FYR = {
  },
  {
   "id": "m33",
+  "metro": "mia",
   "name": "Expresso Coffee Co",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -8497,6 +8854,7 @@ window.FYR = {
  },
  {
   "id": "m34",
+  "metro": "mia",
   "name": "Filomena's Bean Coffee",
   "neighborhood": null,
   "city": "Miami",
@@ -8517,6 +8875,7 @@ window.FYR = {
  },
  {
   "id": "m35",
+  "metro": "mia",
   "name": "Filomena's Bean Coffee (Davie)",
   "neighborhood": null,
   "city": "Davie",
@@ -8537,6 +8896,7 @@ window.FYR = {
  },
  {
   "id": "m36",
+  "metro": "mia",
   "name": "Filomena's Bean Coffee (Pinnacle Executive)",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -8557,6 +8917,7 @@ window.FYR = {
  },
  {
   "id": "m37",
+  "metro": "mia",
   "name": "Filomena's Bean Coffee (Sunny Isles Beach)",
   "neighborhood": null,
   "city": "Sunny Isles Beach",
@@ -8577,6 +8938,7 @@ window.FYR = {
  },
  {
   "id": "m38",
+  "metro": "mia",
   "name": "Finca's Coffee",
   "neighborhood": "Buena Vista",
   "city": "Miami",
@@ -8597,6 +8959,7 @@ window.FYR = {
  },
  {
   "id": "m39",
+  "metro": "mia",
   "name": "Fiore Caffe",
   "neighborhood": "Downtown",
   "city": "Miami",
@@ -8617,6 +8980,7 @@ window.FYR = {
  },
  {
   "id": "m40",
+  "metro": "mia",
   "name": "GROU Coffee + Cowork",
   "neighborhood": null,
   "city": "Coral Gables",
@@ -8646,6 +9010,7 @@ window.FYR = {
  },
  {
   "id": "m41",
+  "metro": "mia",
   "name": "Green Tortuga Coffee",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -8666,6 +9031,7 @@ window.FYR = {
  },
  {
   "id": "m42",
+  "metro": "mia",
   "name": "HUSK Coffee",
   "neighborhood": null,
   "city": "Miami",
@@ -8686,6 +9052,7 @@ window.FYR = {
  },
  {
   "id": "m43",
+  "metro": "mia",
   "name": "Habitat Specialty Coffee",
   "neighborhood": null,
   "city": "Hollywood",
@@ -8706,6 +9073,7 @@ window.FYR = {
  },
  {
   "id": "m44",
+  "metro": "mia",
   "name": "Harbest Specialty Coffee",
   "neighborhood": "Brickell",
   "city": "Miami",
@@ -8726,6 +9094,7 @@ window.FYR = {
  },
  {
   "id": "m45",
+  "metro": "mia",
   "name": "Haute Coffee (Sheridan)",
   "neighborhood": null,
   "city": "Southwest Ranches",
@@ -8746,6 +9115,7 @@ window.FYR = {
  },
  {
   "id": "m46",
+  "metro": "mia",
   "name": "Helena's Coffee",
   "neighborhood": null,
   "city": "Plantation",
@@ -8772,6 +9142,7 @@ window.FYR = {
  },
  {
   "id": "m47",
+  "metro": "mia",
   "name": "Hila Healthy Coffee",
   "neighborhood": null,
   "city": "Weston",
@@ -8792,6 +9163,7 @@ window.FYR = {
  },
  {
   "id": "m48",
+  "metro": "mia",
   "name": "How You Brewin Coffee Company",
   "neighborhood": null,
   "city": "Pompano Beach",
@@ -8818,6 +9190,7 @@ window.FYR = {
  },
  {
   "id": "m49",
+  "metro": "mia",
   "name": "In Coffee We Trust",
   "neighborhood": null,
   "city": "Hallandale Beach",
@@ -8838,6 +9211,7 @@ window.FYR = {
  },
  {
   "id": "m50",
+  "metro": "mia",
   "name": "Izy Coffee",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -8858,6 +9232,7 @@ window.FYR = {
  },
  {
   "id": "m51",
+  "metro": "mia",
   "name": "JORIO Coffee",
   "neighborhood": null,
   "city": "Plantation",
@@ -8878,6 +9253,7 @@ window.FYR = {
  },
  {
   "id": "m52",
+  "metro": "mia",
   "name": "Java Joes",
   "neighborhood": null,
   "city": "Wilton Manors",
@@ -8904,6 +9280,7 @@ window.FYR = {
  },
  {
   "id": "m53",
+  "metro": "mia",
   "name": "Josefina's Coffee House",
   "neighborhood": null,
   "city": "Southwest Ranches",
@@ -8924,6 +9301,7 @@ window.FYR = {
  },
  {
   "id": "m54",
+  "metro": "mia",
   "name": "Kergreens The Coffee Shop",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -8944,6 +9322,7 @@ window.FYR = {
  },
  {
   "id": "m55",
+  "metro": "mia",
   "name": "Kujo's Coffee Shop",
   "neighborhood": null,
   "city": "Hialeah",
@@ -8964,6 +9343,7 @@ window.FYR = {
  },
  {
   "id": "m56",
+  "metro": "mia",
   "name": "La Bottega Caffè",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -8988,6 +9368,7 @@ window.FYR = {
  },
  {
   "id": "m57",
+  "metro": "mia",
   "name": "Latti - Matcha & Coffee",
   "neighborhood": null,
   "city": "Sunrise",
@@ -9008,6 +9389,7 @@ window.FYR = {
  },
  {
   "id": "m58",
+  "metro": "mia",
   "name": "Lazy Coffee Co.",
   "neighborhood": null,
   "city": "Southwest Ranches",
@@ -9028,6 +9410,7 @@ window.FYR = {
  },
  {
   "id": "m59",
+  "metro": "mia",
   "name": "Libertino Cafe",
   "neighborhood": "Wynwood",
   "city": "Miami",
@@ -9048,6 +9431,7 @@ window.FYR = {
  },
  {
   "id": "m60",
+  "metro": "mia",
   "name": "Longshot Specialty Cold Brew Coffee",
   "neighborhood": null,
   "city": "Hollywood",
@@ -9068,6 +9452,7 @@ window.FYR = {
  },
  {
   "id": "m61",
+  "metro": "mia",
   "name": "Lucky's Espresso and Matcha Bar",
   "neighborhood": null,
   "city": "North Miami Beach",
@@ -9088,6 +9473,7 @@ window.FYR = {
  },
  {
   "id": "m62",
+  "metro": "mia",
   "name": "Luxho Cafe at Mookah",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -9108,6 +9494,7 @@ window.FYR = {
  },
  {
   "id": "m63",
+  "metro": "mia",
   "name": "MINS Coffeehouse",
   "neighborhood": "Wynwood",
   "city": "Miami",
@@ -9128,6 +9515,7 @@ window.FYR = {
  },
  {
   "id": "m64",
+  "metro": "mia",
   "name": "Macondo Coffee Roasters",
   "neighborhood": null,
   "city": "Doral",
@@ -9148,6 +9536,7 @@ window.FYR = {
  },
  {
   "id": "m65",
+  "metro": "mia",
   "name": "Macondo Coffee Roasters - Downtown",
   "neighborhood": "Downtown",
   "city": "Miami",
@@ -9168,6 +9557,7 @@ window.FYR = {
  },
  {
   "id": "m66",
+  "metro": "mia",
   "name": "Macondo Coffee Roasters - Kendall",
   "neighborhood": null,
   "city": "Miami",
@@ -9188,6 +9578,7 @@ window.FYR = {
  },
  {
   "id": "m67",
+  "metro": "mia",
   "name": "Macondo Coffee Roasters - Little Havana",
   "neighborhood": "Little Havana",
   "city": "Miami",
@@ -9208,6 +9599,7 @@ window.FYR = {
  },
  {
   "id": "m68",
+  "metro": "mia",
   "name": "Macondo Coffee Roasters - Pinecrest",
   "neighborhood": null,
   "city": "Miami",
@@ -9228,6 +9620,7 @@ window.FYR = {
  },
  {
   "id": "m69",
+  "metro": "mia",
   "name": "Magdalena Coffee & Houseplants",
   "neighborhood": "Edgewater",
   "city": "Miami",
@@ -9248,6 +9641,7 @@ window.FYR = {
  },
  {
   "id": "m70",
+  "metro": "mia",
   "name": "Melbean Coffee Shop",
   "neighborhood": null,
   "city": "Hollywood",
@@ -9268,6 +9662,7 @@ window.FYR = {
  },
  {
   "id": "m71",
+  "metro": "mia",
   "name": "Miami Coffee Shop",
   "neighborhood": null,
   "city": "Miami",
@@ -9288,6 +9683,7 @@ window.FYR = {
  },
  {
   "id": "m72",
+  "metro": "mia",
   "name": "Miami Grind Coffee",
   "neighborhood": "Downtown",
   "city": "Miami",
@@ -9308,6 +9704,7 @@ window.FYR = {
  },
  {
   "id": "m73",
+  "metro": "mia",
   "name": "Moh Café Portuguese Coffee House",
   "neighborhood": null,
   "city": "Dania Beach",
@@ -9328,6 +9725,7 @@ window.FYR = {
  },
  {
   "id": "m74",
+  "metro": "mia",
   "name": "Moon Shine Coffee",
   "neighborhood": null,
   "city": "Homestead",
@@ -9348,6 +9746,7 @@ window.FYR = {
  },
  {
   "id": "m75",
+  "metro": "mia",
   "name": "Mystic Coffee",
   "neighborhood": null,
   "city": "Hollywood",
@@ -9368,6 +9767,7 @@ window.FYR = {
  },
  {
   "id": "m76",
+  "metro": "mia",
   "name": "Naughty Coffee",
   "neighborhood": "Downtown",
   "city": "Miami",
@@ -9390,6 +9790,7 @@ window.FYR = {
  },
  {
   "id": "m77",
+  "metro": "mia",
   "name": "Naughty Coffee (Aventura Mall)",
   "neighborhood": null,
   "city": "Aventura",
@@ -9410,6 +9811,7 @@ window.FYR = {
  },
  {
   "id": "m78",
+  "metro": "mia",
   "name": "Naughty Coffee (Dadeland Mall)",
   "neighborhood": null,
   "city": "Miami",
@@ -9430,6 +9832,7 @@ window.FYR = {
  },
  {
   "id": "m79",
+  "metro": "mia",
   "name": "Navi Coffee & Flowers",
   "neighborhood": "Coconut Grove",
   "city": "Miami",
@@ -9452,6 +9855,7 @@ window.FYR = {
  },
  {
   "id": "m80",
+  "metro": "mia",
   "name": "Neo Coffee and Kava",
   "neighborhood": null,
   "city": "Plantation",
@@ -9479,6 +9883,7 @@ window.FYR = {
  },
  {
   "id": "m81",
+  "metro": "mia",
   "name": "Neverland Coffee Bar",
   "neighborhood": null,
   "city": "North Miami Beach",
@@ -9504,6 +9909,7 @@ window.FYR = {
  },
  {
   "id": "m82",
+  "metro": "mia",
   "name": "No Limits Coffee Shop",
   "neighborhood": null,
   "city": "Miami",
@@ -9527,6 +9933,7 @@ window.FYR = {
  },
  {
   "id": "m83",
+  "metro": "mia",
   "name": "Obsidian Coffee",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -9557,6 +9964,7 @@ window.FYR = {
  },
  {
   "id": "m84",
+  "metro": "mia",
   "name": "On the Run Coffee Bar",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -9583,6 +9991,7 @@ window.FYR = {
  },
  {
   "id": "m85",
+  "metro": "mia",
   "name": "PEP Bakehouse and Coffee Shop",
   "neighborhood": null,
   "city": "Hollywood",
@@ -9603,6 +10012,7 @@ window.FYR = {
  },
  {
   "id": "m86",
+  "metro": "mia",
   "name": "Panther Coffee",
   "neighborhood": "Coconut Grove",
   "city": "Miami",
@@ -9623,6 +10033,7 @@ window.FYR = {
  },
  {
   "id": "m87",
+  "metro": "mia",
   "name": "Panther Coffee - Little Haiti",
   "neighborhood": "Little Haiti",
   "city": "Miami",
@@ -9643,6 +10054,7 @@ window.FYR = {
  },
  {
   "id": "m88",
+  "metro": "mia",
   "name": "Panther Coffee - Wynwood",
   "neighborhood": "Wynwood",
   "city": "Miami",
@@ -9663,6 +10075,7 @@ window.FYR = {
  },
  {
   "id": "m89",
+  "metro": "mia",
   "name": "Panther Coffee MiMo",
   "neighborhood": "MiMo",
   "city": "Miami",
@@ -9683,6 +10096,7 @@ window.FYR = {
  },
  {
   "id": "m90",
+  "metro": "mia",
   "name": "Pistacchio Pane e Caffe",
   "neighborhood": "Edgewater",
   "city": "Miami",
@@ -9703,6 +10117,7 @@ window.FYR = {
  },
  {
   "id": "m91",
+  "metro": "mia",
   "name": "Porfa Coffee",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -9731,6 +10146,7 @@ window.FYR = {
  },
  {
   "id": "m92",
+  "metro": "mia",
   "name": "Professor Perk's Coffee Works",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -9751,6 +10167,7 @@ window.FYR = {
  },
  {
   "id": "m93",
+  "metro": "mia",
   "name": "Puro Tinto Coffee",
   "neighborhood": null,
   "city": "Hollywood",
@@ -9771,6 +10188,7 @@ window.FYR = {
  },
  {
   "id": "m94",
+  "metro": "mia",
   "name": "Puroast Coffeehouse Miami",
   "neighborhood": "Brickell",
   "city": "Miami",
@@ -9791,6 +10209,7 @@ window.FYR = {
  },
  {
   "id": "m95",
+  "metro": "mia",
   "name": "Raposa Coffee Wynwood",
   "neighborhood": "Wynwood",
   "city": "Miami",
@@ -9813,6 +10232,7 @@ window.FYR = {
  },
  {
   "id": "m96",
+  "metro": "mia",
   "name": "Ren Coffee",
   "neighborhood": null,
   "city": "Davie",
@@ -9833,6 +10253,7 @@ window.FYR = {
  },
  {
   "id": "m97",
+  "metro": "mia",
   "name": "Resurrection Cup Coffee",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -9853,6 +10274,7 @@ window.FYR = {
  },
  {
   "id": "m98",
+  "metro": "mia",
   "name": "Roasting Buddies",
   "neighborhood": null,
   "city": "Pembroke Pines",
@@ -9883,6 +10305,7 @@ window.FYR = {
  },
  {
   "id": "m99",
+  "metro": "mia",
   "name": "Rockfe | Music Academy & Coffee Shop",
   "neighborhood": null,
   "city": "Doral",
@@ -9903,6 +10326,7 @@ window.FYR = {
  },
  {
   "id": "m100",
+  "metro": "mia",
   "name": "Rosso Coffee Club",
   "neighborhood": null,
   "city": "Davie",
@@ -9923,6 +10347,7 @@ window.FYR = {
  },
  {
   "id": "m101",
+  "metro": "mia",
   "name": "Rutina Coffee",
   "neighborhood": "Edgewater",
   "city": "Miami",
@@ -9943,6 +10368,7 @@ window.FYR = {
  },
  {
   "id": "m102",
+  "metro": "mia",
   "name": "SAE Cafe - Coffee & Matcha",
   "neighborhood": null,
   "city": "Hollywood",
@@ -9963,6 +10389,7 @@ window.FYR = {
  },
  {
   "id": "m103",
+  "metro": "mia",
   "name": "Shepherd Artisan Coffee",
   "neighborhood": null,
   "city": "Miami Beach",
@@ -9988,6 +10415,7 @@ window.FYR = {
  },
  {
   "id": "m104",
+  "metro": "mia",
   "name": "Si Buenas Café",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -10008,6 +10436,7 @@ window.FYR = {
  },
  {
   "id": "m105",
+  "metro": "mia",
   "name": "Sippin' On Saigon",
   "neighborhood": "Downtown",
   "city": "Miami",
@@ -10028,6 +10457,7 @@ window.FYR = {
  },
  {
   "id": "m106",
+  "metro": "mia",
   "name": "Sofi Coffee",
   "neighborhood": null,
   "city": "Miami Beach",
@@ -10048,6 +10478,7 @@ window.FYR = {
  },
  {
   "id": "m107",
+  "metro": "mia",
   "name": "Spud's Coffee",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -10070,6 +10501,7 @@ window.FYR = {
  },
  {
   "id": "m108",
+  "metro": "mia",
   "name": "Studio 24 Artful Coffee",
   "neighborhood": "Brickell",
   "city": "Miami",
@@ -10090,6 +10522,7 @@ window.FYR = {
  },
  {
   "id": "m109",
+  "metro": "mia",
   "name": "Sunny Folk Coffee",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -10110,6 +10543,7 @@ window.FYR = {
  },
  {
   "id": "m110",
+  "metro": "mia",
   "name": "Sunshine Coffee",
   "neighborhood": null,
   "city": "Miami Beach",
@@ -10135,6 +10569,7 @@ window.FYR = {
  },
  {
   "id": "m111",
+  "metro": "mia",
   "name": "Sunshine Coffee (North Beach)",
   "neighborhood": null,
   "city": "Miami Beach",
@@ -10157,6 +10592,7 @@ window.FYR = {
  },
  {
   "id": "m112",
+  "metro": "mia",
   "name": "Superwow Coffee",
   "neighborhood": null,
   "city": "Hollywood",
@@ -10177,6 +10613,7 @@ window.FYR = {
  },
  {
   "id": "m113",
+  "metro": "mia",
   "name": "Surry Hills Coffee & Brunch Miami",
   "neighborhood": "Little River",
   "city": "Miami",
@@ -10197,6 +10634,7 @@ window.FYR = {
  },
  {
   "id": "m114",
+  "metro": "mia",
   "name": "Tarrazu Coffee Co.",
   "neighborhood": null,
   "city": "Coconut Creek",
@@ -10217,6 +10655,7 @@ window.FYR = {
  },
  {
   "id": "m115",
+  "metro": "mia",
   "name": "The Bean Espresso Bar",
   "neighborhood": null,
   "city": "Wilton Manors",
@@ -10237,6 +10676,7 @@ window.FYR = {
  },
  {
   "id": "m116",
+  "metro": "mia",
   "name": "The Bean Jar",
   "neighborhood": null,
   "city": "Miramar",
@@ -10257,6 +10697,7 @@ window.FYR = {
  },
  {
   "id": "m117",
+  "metro": "mia",
   "name": "The Bread & The Cup Café",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -10284,6 +10725,7 @@ window.FYR = {
  },
  {
   "id": "m118",
+  "metro": "mia",
   "name": "The Coffee Culture",
   "neighborhood": null,
   "city": "Fort Lauderdale",
@@ -10315,6 +10757,7 @@ window.FYR = {
  },
  {
   "id": "m119",
+  "metro": "mia",
   "name": "The Gathering Grounds Coffee Co.",
   "neighborhood": null,
   "city": "Deerfield Beach",
@@ -10343,6 +10786,7 @@ window.FYR = {
  },
  {
   "id": "m120",
+  "metro": "mia",
   "name": "The Groves Coffee House",
   "neighborhood": null,
   "city": "Davie",
@@ -10368,6 +10812,7 @@ window.FYR = {
  },
  {
   "id": "m121",
+  "metro": "mia",
   "name": "The Little Coffee Shoppe",
   "neighborhood": null,
   "city": "Coral Springs",
@@ -10393,6 +10838,7 @@ window.FYR = {
  },
  {
   "id": "m122",
+  "metro": "mia",
   "name": "The Little Coffee Shoppe",
   "neighborhood": null,
   "city": "Pompano Beach",
@@ -10418,6 +10864,7 @@ window.FYR = {
  },
  {
   "id": "m123",
+  "metro": "mia",
   "name": "The Wild Mug Coffee Bar",
   "neighborhood": null,
   "city": "Davie",
@@ -10448,6 +10895,7 @@ window.FYR = {
  },
  {
   "id": "m124",
+  "metro": "mia",
   "name": "True Baristas Coffee",
   "neighborhood": "Brickell",
   "city": "Miami",
@@ -10476,6 +10924,7 @@ window.FYR = {
  },
  {
   "id": "m125",
+  "metro": "mia",
   "name": "Twenty9 Coffee",
   "neighborhood": null,
   "city": "Davie",
@@ -10496,6 +10945,7 @@ window.FYR = {
  },
  {
   "id": "m126",
+  "metro": "mia",
   "name": "Un Attimo Specialty Coffee",
   "neighborhood": null,
   "city": "Plantation",
@@ -10523,6 +10973,7 @@ window.FYR = {
  },
  {
   "id": "m127",
+  "metro": "mia",
   "name": "Vaella Coffee & Tea",
   "neighborhood": null,
   "city": "Oakland Park",
@@ -10543,6 +10994,7 @@ window.FYR = {
  },
  {
   "id": "m128",
+  "metro": "mia",
   "name": "Vice City Bean",
   "neighborhood": "Edgewater",
   "city": "Miami",
@@ -10563,6 +11015,7 @@ window.FYR = {
  },
  {
   "id": "m129",
+  "metro": "mia",
   "name": "Vice City Bean",
   "neighborhood": "Brickell",
   "city": "Miami",
@@ -10583,6 +11036,7 @@ window.FYR = {
  },
  {
   "id": "m130",
+  "metro": "mia",
   "name": "Vice City Bean (The Citadel)",
   "neighborhood": "Little River",
   "city": "Miami",
@@ -10607,6 +11061,7 @@ window.FYR = {
  },
  {
   "id": "m131",
+  "metro": "mia",
   "name": "Wells Coffee - Flagler Village",
   "neighborhood": "Flagler Village",
   "city": "Fort Lauderdale",
@@ -10627,6 +11082,7 @@ window.FYR = {
  },
  {
   "id": "m132",
+  "metro": "mia",
   "name": "Wells Coffee - Tarpon River",
   "neighborhood": "Tarpon River",
   "city": "Fort Lauderdale",
@@ -10647,6 +11103,7 @@ window.FYR = {
  },
  {
   "id": "m133",
+  "metro": "mia",
   "name": "White Rose Coffee",
   "neighborhood": null,
   "city": "Miami",
@@ -10674,6 +11131,7 @@ window.FYR = {
  },
  {
   "id": "m134",
+  "metro": "mia",
   "name": "Whole Latte Monkeys",
   "neighborhood": null,
   "city": "Davie",
@@ -10694,6 +11152,7 @@ window.FYR = {
  },
  {
   "id": "m135",
+  "metro": "mia",
   "name": "XO Espresso Bar",
   "neighborhood": null,
   "city": "Miami Beach",
@@ -10723,6 +11182,7 @@ window.FYR = {
  },
  {
   "id": "m136",
+  "metro": "mia",
   "name": "i think she is (ITSI)",
   "neighborhood": "Brickell",
   "city": "Miami",
@@ -10751,6 +11211,7 @@ window.FYR = {
  },
  {
   "id": "n1",
+  "metro": "nyc",
   "name": "11:11 Cafe",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -10771,6 +11232,7 @@ window.FYR = {
  },
  {
   "id": "n2",
+  "metro": "nyc",
   "name": "1982 Coffee Roasters",
   "neighborhood": "Borough Park",
   "city": "Brooklyn",
@@ -10798,6 +11260,7 @@ window.FYR = {
  },
  {
   "id": "n3",
+  "metro": "nyc",
   "name": "7 Spring",
   "neighborhood": "Nolita",
   "city": "Manhattan",
@@ -10824,6 +11287,7 @@ window.FYR = {
  },
  {
   "id": "n4",
+  "metro": "nyc",
   "name": ":3Coffee Astoria",
   "neighborhood": "Astoria",
   "city": "Astoria",
@@ -10844,6 +11308,7 @@ window.FYR = {
  },
  {
   "id": "n5",
+  "metro": "nyc",
   "name": ":3Coffee Roasters",
   "neighborhood": "Flatiron",
   "city": "Manhattan",
@@ -10864,6 +11329,7 @@ window.FYR = {
  },
  {
   "id": "n6",
+  "metro": "nyc",
   "name": "ARVACI Coffee",
   "neighborhood": "Crown Heights",
   "city": "Brooklyn",
@@ -10884,6 +11350,7 @@ window.FYR = {
  },
  {
   "id": "n7",
+  "metro": "nyc",
   "name": "ARVACI Coffee",
   "neighborhood": "Greenwich Village",
   "city": "Manhattan",
@@ -10904,6 +11371,7 @@ window.FYR = {
  },
  {
   "id": "n8",
+  "metro": "nyc",
   "name": "ARVACI coffee",
   "neighborhood": "Midtown",
   "city": "Manhattan",
@@ -10924,6 +11392,7 @@ window.FYR = {
  },
  {
   "id": "n9",
+  "metro": "nyc",
   "name": "Abeja Coffee",
   "neighborhood": "East Williamsburg",
   "city": "Brooklyn",
@@ -10947,6 +11416,7 @@ window.FYR = {
  },
  {
   "id": "n10",
+  "metro": "nyc",
   "name": "About Coffee",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -10974,6 +11444,7 @@ window.FYR = {
  },
  {
   "id": "n11",
+  "metro": "nyc",
   "name": "Abraço",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -10994,6 +11465,7 @@ window.FYR = {
  },
  {
   "id": "n12",
+  "metro": "nyc",
   "name": "Absolute Coffee",
   "neighborhood": "Boerum Hill",
   "city": "Brooklyn",
@@ -11014,6 +11486,7 @@ window.FYR = {
  },
  {
   "id": "n13",
+  "metro": "nyc",
   "name": "Ademi Coffee and Tea",
   "neighborhood": "SoHo",
   "city": "Manhattan",
@@ -11034,6 +11507,7 @@ window.FYR = {
  },
  {
   "id": "n14",
+  "metro": "nyc",
   "name": "Afficionado Coffee Roasters",
   "neighborhood": "Hell's Kitchen",
   "city": "Manhattan",
@@ -11054,6 +11528,7 @@ window.FYR = {
  },
  {
   "id": "n15",
+  "metro": "nyc",
   "name": "Alden's Coffee",
   "neighborhood": "Nolita",
   "city": "Manhattan",
@@ -11082,6 +11557,7 @@ window.FYR = {
  },
  {
   "id": "n16",
+  "metro": "nyc",
   "name": "Aleef Coffeehouse",
   "neighborhood": "Garment District",
   "city": "Manhattan",
@@ -11102,6 +11578,7 @@ window.FYR = {
  },
  {
   "id": "n17",
+  "metro": "nyc",
   "name": "Align Coffee/Crepe Master",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -11122,6 +11599,7 @@ window.FYR = {
  },
  {
   "id": "n18",
+  "metro": "nyc",
   "name": "Alita Cafe",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -11146,6 +11624,7 @@ window.FYR = {
  },
  {
   "id": "n19",
+  "metro": "nyc",
   "name": "Americas Coffee",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -11166,6 +11645,7 @@ window.FYR = {
  },
  {
   "id": "n20",
+  "metro": "nyc",
   "name": "Antilles Cafe",
   "neighborhood": "Prospect Lefferts Gardens",
   "city": "Brooklyn",
@@ -11186,6 +11666,7 @@ window.FYR = {
  },
  {
   "id": "n21",
+  "metro": "nyc",
   "name": "Ants Coffee",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -11206,6 +11687,7 @@ window.FYR = {
  },
  {
   "id": "n22",
+  "metro": "nyc",
   "name": "Ants Coffee",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -11226,6 +11708,7 @@ window.FYR = {
  },
  {
   "id": "n23",
+  "metro": "nyc",
   "name": "Arcane Estate Coffee",
   "neighborhood": "West Village",
   "city": "Manhattan",
@@ -11246,6 +11729,7 @@ window.FYR = {
  },
  {
   "id": "n24",
+  "metro": "nyc",
   "name": "Art Collective Cafe",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -11273,6 +11757,7 @@ window.FYR = {
  },
  {
   "id": "n25",
+  "metro": "nyc",
   "name": "Artara Coffee",
   "neighborhood": "Yorkville",
   "city": "Manhattan",
@@ -11293,6 +11778,7 @@ window.FYR = {
  },
  {
   "id": "n26",
+  "metro": "nyc",
   "name": "Artbean Coffee",
   "neighborhood": "Chinatown",
   "city": "Manhattan",
@@ -11321,6 +11807,7 @@ window.FYR = {
  },
  {
   "id": "n27",
+  "metro": "nyc",
   "name": "Artshack Cafe/ Bar",
   "neighborhood": "Bed-Stuy",
   "city": "Brooklyn",
@@ -11341,6 +11828,7 @@ window.FYR = {
  },
  {
   "id": "n28",
+  "metro": "nyc",
   "name": "As you like",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -11361,6 +11849,7 @@ window.FYR = {
  },
  {
   "id": "n29",
+  "metro": "nyc",
   "name": "Aura Coffee",
   "neighborhood": "Crown Heights",
   "city": "Brooklyn",
@@ -11381,6 +11870,7 @@ window.FYR = {
  },
  {
   "id": "n30",
+  "metro": "nyc",
   "name": "Oren's Coffee",
   "neighborhood": "Downtown Brooklyn",
   "city": "Brooklyn",
@@ -11401,6 +11891,7 @@ window.FYR = {
  },
  {
   "id": "n31",
+  "metro": "nyc",
   "name": "BAZU! by Superwow Coffee",
   "neighborhood": "Lower East Side",
   "city": "Manhattan",
@@ -11421,6 +11912,7 @@ window.FYR = {
  },
  {
   "id": "n32",
+  "metro": "nyc",
   "name": "BEEPUBLIC",
   "neighborhood": "DUMBO",
   "city": "Brooklyn",
@@ -11441,6 +11933,7 @@ window.FYR = {
  },
  {
   "id": "n33",
+  "metro": "nyc",
   "name": "BLND Coffee Studio",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -11461,6 +11954,7 @@ window.FYR = {
  },
  {
   "id": "n34",
+  "metro": "nyc",
   "name": "BROOKLYN PERK Coffee",
   "neighborhood": "Flatbush",
   "city": "Brooklyn",
@@ -11481,6 +11975,7 @@ window.FYR = {
  },
  {
   "id": "n35",
+  "metro": "nyc",
   "name": "BROOKLYN PERK Coffee",
   "neighborhood": "Flatbush",
   "city": "Brooklyn",
@@ -11501,6 +11996,7 @@ window.FYR = {
  },
  {
   "id": "n36",
+  "metro": "nyc",
   "name": "BUNGEE Coffee",
   "neighborhood": "Lower East Side",
   "city": "Manhattan",
@@ -11521,6 +12017,7 @@ window.FYR = {
  },
  {
   "id": "n37",
+  "metro": "nyc",
   "name": "Bean & Bean",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -11541,6 +12038,7 @@ window.FYR = {
  },
  {
   "id": "n38",
+  "metro": "nyc",
   "name": "Bean & Bean Coffee Roasters",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
@@ -11561,6 +12059,7 @@ window.FYR = {
  },
  {
   "id": "n39",
+  "metro": "nyc",
   "name": "Beanmonger Coffee",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -11581,6 +12080,7 @@ window.FYR = {
  },
  {
   "id": "n40",
+  "metro": "nyc",
   "name": "Before Coffee",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -11601,6 +12101,7 @@ window.FYR = {
  },
  {
   "id": "n41",
+  "metro": "nyc",
   "name": "Bel Ami Cafe",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -11621,6 +12122,7 @@ window.FYR = {
  },
  {
   "id": "n42",
+  "metro": "nyc",
   "name": "Best Coffee In Town",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -11641,6 +12143,7 @@ window.FYR = {
  },
  {
   "id": "n43",
+  "metro": "nyc",
   "name": "Bianca Espresso Cafe",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -11661,6 +12164,7 @@ window.FYR = {
  },
  {
   "id": "n44",
+  "metro": "nyc",
   "name": "Bien Cuit",
   "neighborhood": "Crown Heights",
   "city": "Brooklyn",
@@ -11688,6 +12192,7 @@ window.FYR = {
  },
  {
   "id": "n45",
+  "metro": "nyc",
   "name": "Bilqis Coffee",
   "neighborhood": "Bay Ridge",
   "city": "Brooklyn",
@@ -11708,6 +12213,7 @@ window.FYR = {
  },
  {
   "id": "n46",
+  "metro": "nyc",
   "name": "Birch Coffee",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -11728,6 +12234,7 @@ window.FYR = {
  },
  {
   "id": "n47",
+  "metro": "nyc",
   "name": "Birch Coffee",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -11748,6 +12255,7 @@ window.FYR = {
  },
  {
   "id": "n48",
+  "metro": "nyc",
   "name": "Birch Coffee",
   "neighborhood": "West Village",
   "city": "Manhattan",
@@ -11768,6 +12276,7 @@ window.FYR = {
  },
  {
   "id": "n49",
+  "metro": "nyc",
   "name": "Birch Coffee",
   "neighborhood": "Murray Hill",
   "city": "Manhattan",
@@ -11788,6 +12297,7 @@ window.FYR = {
  },
  {
   "id": "n50",
+  "metro": "nyc",
   "name": "Birch Coffee",
   "neighborhood": "Midtown East",
   "city": "Manhattan",
@@ -11808,6 +12318,7 @@ window.FYR = {
  },
  {
   "id": "n51",
+  "metro": "nyc",
   "name": "Birch Coffee",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -11828,6 +12339,7 @@ window.FYR = {
  },
  {
   "id": "n52",
+  "metro": "nyc",
   "name": "Birch Coffee",
   "neighborhood": "Hell's Kitchen",
   "city": "Manhattan",
@@ -11848,6 +12360,7 @@ window.FYR = {
  },
  {
   "id": "n53",
+  "metro": "nyc",
   "name": "Birch Coffee",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -11868,6 +12381,7 @@ window.FYR = {
  },
  {
   "id": "n54",
+  "metro": "nyc",
   "name": "Birch Coffee",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -11888,6 +12402,7 @@ window.FYR = {
  },
  {
   "id": "n55",
+  "metro": "nyc",
   "name": "Bird & Branch Coffee Roasters",
   "neighborhood": "Hell's Kitchen",
   "city": "Manhattan",
@@ -11908,6 +12423,7 @@ window.FYR = {
  },
  {
   "id": "n56",
+  "metro": "nyc",
   "name": "Bittersweet",
   "neighborhood": "Fort Greene",
   "city": "Brooklyn",
@@ -11928,6 +12444,7 @@ window.FYR = {
  },
  {
   "id": "n57",
+  "metro": "nyc",
   "name": "Black Brick Coffee",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -11948,6 +12465,7 @@ window.FYR = {
  },
  {
   "id": "n58",
+  "metro": "nyc",
   "name": "Black Fox Coffee",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -11968,6 +12486,7 @@ window.FYR = {
  },
  {
   "id": "n59",
+  "metro": "nyc",
   "name": "Black Fox Coffee",
   "neighborhood": "Midtown East",
   "city": "Manhattan",
@@ -11988,6 +12507,7 @@ window.FYR = {
  },
  {
   "id": "n60",
+  "metro": "nyc",
   "name": "Black Fox Coffee Co.",
   "neighborhood": "Midtown East",
   "city": "Manhattan",
@@ -12008,6 +12528,7 @@ window.FYR = {
  },
  {
   "id": "n61",
+  "metro": "nyc",
   "name": "Black Milk Coffee and Crepe",
   "neighborhood": "Crown Heights",
   "city": "Brooklyn",
@@ -12028,6 +12549,7 @@ window.FYR = {
  },
  {
   "id": "n62",
+  "metro": "nyc",
   "name": "Black Press Coffee",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -12056,6 +12578,7 @@ window.FYR = {
  },
  {
   "id": "n63",
+  "metro": "nyc",
   "name": "Black Press Coffee",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -12084,6 +12607,7 @@ window.FYR = {
  },
  {
   "id": "n64",
+  "metro": "nyc",
   "name": "Black Star Bakery & Cafe",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -12104,6 +12628,7 @@ window.FYR = {
  },
  {
   "id": "n65",
+  "metro": "nyc",
   "name": "Blue Spoon Coffee Company",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -12133,6 +12658,7 @@ window.FYR = {
  },
  {
   "id": "n66",
+  "metro": "nyc",
   "name": "Bolo Bolo Café & Bakery",
   "neighborhood": "Cobble Hill",
   "city": "Brooklyn",
@@ -12153,6 +12679,7 @@ window.FYR = {
  },
  {
   "id": "n67",
+  "metro": "nyc",
   "name": "Bond St Coffee and Goods",
   "neighborhood": "Gowanus",
   "city": "Brooklyn",
@@ -12175,6 +12702,7 @@ window.FYR = {
  },
  {
   "id": "n68",
+  "metro": "nyc",
   "name": "bótani café",
   "neighborhood": "Bed-Stuy",
   "city": "Brooklyn",
@@ -12195,6 +12723,7 @@ window.FYR = {
  },
  {
   "id": "n69",
+  "metro": "nyc",
   "name": "Brew Memories",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -12215,6 +12744,7 @@ window.FYR = {
  },
  {
   "id": "n70",
+  "metro": "nyc",
   "name": "BrewBrew Cafe Greenpoint",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -12235,6 +12765,7 @@ window.FYR = {
  },
  {
   "id": "n71",
+  "metro": "nyc",
   "name": "Brooklyn Brew Cafe",
   "neighborhood": "Bay Ridge",
   "city": "Brooklyn",
@@ -12259,6 +12790,7 @@ window.FYR = {
  },
  {
   "id": "n72",
+  "metro": "nyc",
   "name": "Brooklyn Roasting Company",
   "neighborhood": "Brooklyn Heights",
   "city": "Brooklyn",
@@ -12279,6 +12811,7 @@ window.FYR = {
  },
  {
   "id": "n73",
+  "metro": "nyc",
   "name": "Brooklyn Roasting Company",
   "neighborhood": "Fort Greene",
   "city": "Brooklyn",
@@ -12299,6 +12832,7 @@ window.FYR = {
  },
  {
   "id": "n74",
+  "metro": "nyc",
   "name": "Brooklyn Roasting Company",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -12319,6 +12853,7 @@ window.FYR = {
  },
  {
   "id": "n75",
+  "metro": "nyc",
   "name": "Brut Orchard Coffee",
   "neighborhood": "Lower East Side",
   "city": "Manhattan",
@@ -12339,6 +12874,7 @@ window.FYR = {
  },
  {
   "id": "n76",
+  "metro": "nyc",
   "name": "Bunny&Bro Coffee",
   "neighborhood": "Midtown",
   "city": "Manhattan",
@@ -12359,6 +12895,7 @@ window.FYR = {
  },
  {
   "id": "n77",
+  "metro": "nyc",
   "name": "Burly Coffee",
   "neighborhood": "Prospect Heights",
   "city": "Brooklyn",
@@ -12379,6 +12916,7 @@ window.FYR = {
  },
  {
   "id": "n78",
+  "metro": "nyc",
   "name": "Butler",
   "neighborhood": "DUMBO",
   "city": "Brooklyn",
@@ -12399,6 +12937,7 @@ window.FYR = {
  },
  {
   "id": "n79",
+  "metro": "nyc",
   "name": "Butler",
   "neighborhood": "SoHo",
   "city": "Manhattan",
@@ -12427,6 +12966,7 @@ window.FYR = {
  },
  {
   "id": "n80",
+  "metro": "nyc",
   "name": "Buunni Coffee - Haven Plaza",
   "neighborhood": "Washington Heights",
   "city": "Manhattan",
@@ -12447,6 +12987,7 @@ window.FYR = {
  },
  {
   "id": "n81",
+  "metro": "nyc",
   "name": "Buunni Coffee - Inwood",
   "neighborhood": "Inwood",
   "city": "Manhattan",
@@ -12467,6 +13008,7 @@ window.FYR = {
  },
  {
   "id": "n82",
+  "metro": "nyc",
   "name": "Buunni Coffee - Pinehurst",
   "neighborhood": "Washington Heights",
   "city": "Manhattan",
@@ -12487,6 +13029,7 @@ window.FYR = {
  },
  {
   "id": "n83",
+  "metro": "nyc",
   "name": "COFFEED",
   "neighborhood": "Koreatown",
   "city": "Manhattan",
@@ -12507,6 +13050,7 @@ window.FYR = {
  },
  {
   "id": "n84",
+  "metro": "nyc",
   "name": "Cabuc Coffee",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -12527,6 +13071,7 @@ window.FYR = {
  },
  {
   "id": "n85",
+  "metro": "nyc",
   "name": "Cafe By The Girls",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -12559,6 +13104,7 @@ window.FYR = {
  },
  {
   "id": "n86",
+  "metro": "nyc",
   "name": "Cafe Cotton Bean",
   "neighborhood": "Carroll Gardens",
   "city": "Brooklyn",
@@ -12579,6 +13125,7 @@ window.FYR = {
  },
  {
   "id": "n87",
+  "metro": "nyc",
   "name": "Cafe Grumpy (Fashion District)",
   "neighborhood": "Midtown",
   "city": "Manhattan",
@@ -12601,6 +13148,7 @@ window.FYR = {
  },
  {
   "id": "n88",
+  "metro": "nyc",
   "name": "Cafe Here",
   "neighborhood": "Red Hook",
   "city": "Brooklyn",
@@ -12628,6 +13176,7 @@ window.FYR = {
  },
  {
   "id": "n89",
+  "metro": "nyc",
   "name": "Cafe Martin",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -12648,6 +13197,7 @@ window.FYR = {
  },
  {
   "id": "n90",
+  "metro": "nyc",
   "name": "Cafe Mia",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -12675,6 +13225,7 @@ window.FYR = {
  },
  {
   "id": "n91",
+  "metro": "nyc",
   "name": "Cafe Regular",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -12695,6 +13246,7 @@ window.FYR = {
  },
  {
   "id": "n92",
+  "metro": "nyc",
   "name": "Cafecito Social",
   "neighborhood": "Gowanus",
   "city": "Brooklyn",
@@ -12723,6 +13275,7 @@ window.FYR = {
  },
  {
   "id": "n93",
+  "metro": "nyc",
   "name": "Caffe Aronne",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -12751,6 +13304,7 @@ window.FYR = {
  },
  {
   "id": "n94",
+  "metro": "nyc",
   "name": "Caffe Aronne",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -12779,6 +13333,7 @@ window.FYR = {
  },
  {
   "id": "n95",
+  "metro": "nyc",
   "name": "Caffè Reggio",
   "neighborhood": "Greenwich Village",
   "city": "Manhattan",
@@ -12803,6 +13358,7 @@ window.FYR = {
  },
  {
   "id": "n96",
+  "metro": "nyc",
   "name": "Caffe Vita",
   "neighborhood": "Lower East Side",
   "city": "Manhattan",
@@ -12823,6 +13379,7 @@ window.FYR = {
  },
  {
   "id": "n97",
+  "metro": "nyc",
   "name": "Caffetto",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -12843,6 +13400,7 @@ window.FYR = {
  },
  {
   "id": "n98",
+  "metro": "nyc",
   "name": "Caffè Bacio",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -12863,6 +13421,7 @@ window.FYR = {
  },
  {
   "id": "n99",
+  "metro": "nyc",
   "name": "Grancaffé de Martini",
   "neighborhood": "Prospect Heights",
   "city": "Brooklyn",
@@ -12890,6 +13449,7 @@ window.FYR = {
  },
  {
   "id": "n100",
+  "metro": "nyc",
   "name": "Caffè Palermo",
   "neighborhood": "Little Italy",
   "city": "Manhattan",
@@ -12916,6 +13476,7 @@ window.FYR = {
  },
  {
   "id": "n101",
+  "metro": "nyc",
   "name": "Caffè Valencia",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -12936,6 +13497,7 @@ window.FYR = {
  },
  {
   "id": "n102",
+  "metro": "nyc",
   "name": "Café Calaca",
   "neighborhood": "Bed-Stuy",
   "city": "Brooklyn",
@@ -12956,6 +13518,7 @@ window.FYR = {
  },
  {
   "id": "n103",
+  "metro": "nyc",
   "name": "Café Grumpy Greenpoint",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -12976,6 +13539,7 @@ window.FYR = {
  },
  {
   "id": "n104",
+  "metro": "nyc",
   "name": "Café Grumpy - Lower East Side",
   "neighborhood": "Lower East Side",
   "city": "Manhattan",
@@ -12996,6 +13560,7 @@ window.FYR = {
  },
  {
   "id": "n105",
+  "metro": "nyc",
   "name": "Café Habibti",
   "neighborhood": "Greenwich Village",
   "city": "Manhattan",
@@ -13016,6 +13581,7 @@ window.FYR = {
  },
  {
   "id": "n106",
+  "metro": "nyc",
   "name": "Café Integral",
   "neighborhood": "Nolita",
   "city": "Manhattan",
@@ -13036,6 +13602,7 @@ window.FYR = {
  },
  {
   "id": "n107",
+  "metro": "nyc",
   "name": "Café Leon Dore",
   "neighborhood": "Nolita",
   "city": "Manhattan",
@@ -13056,6 +13623,7 @@ window.FYR = {
  },
  {
   "id": "n108",
+  "metro": "nyc",
   "name": "Café Lyria",
   "neighborhood": "SoHo",
   "city": "Manhattan",
@@ -13076,6 +13644,7 @@ window.FYR = {
  },
  {
   "id": "n109",
+  "metro": "nyc",
   "name": "Café Patoro",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -13096,6 +13665,7 @@ window.FYR = {
  },
  {
   "id": "n110",
+  "metro": "nyc",
   "name": "Café d’Avignon",
   "neighborhood": "Lower East Side",
   "city": "Manhattan",
@@ -13116,6 +13686,7 @@ window.FYR = {
  },
  {
   "id": "n111",
+  "metro": "nyc",
   "name": "Calyer",
   "neighborhood": "Clinton Hill",
   "city": "Brooklyn",
@@ -13144,6 +13715,7 @@ window.FYR = {
  },
  {
   "id": "n112",
+  "metro": "nyc",
   "name": "Canyon Coffee",
   "neighborhood": "Prospect Heights",
   "city": "Brooklyn",
@@ -13170,6 +13742,7 @@ window.FYR = {
  },
  {
   "id": "n113",
+  "metro": "nyc",
   "name": "Casita of Brooklyn",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -13190,6 +13763,7 @@ window.FYR = {
  },
  {
   "id": "n114",
+  "metro": "nyc",
   "name": "Casita of Brooklyn",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -13210,6 +13784,7 @@ window.FYR = {
  },
  {
   "id": "n115",
+  "metro": "nyc",
   "name": "Chaotic Good Cafe",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -13233,6 +13808,7 @@ window.FYR = {
  },
  {
   "id": "n116",
+  "metro": "nyc",
   "name": "Charlotte Cafe",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -13253,6 +13829,7 @@ window.FYR = {
  },
  {
   "id": "n117",
+  "metro": "nyc",
   "name": "Chocolatte Espresso Bar",
   "neighborhood": "Crown Heights",
   "city": "Brooklyn",
@@ -13273,6 +13850,7 @@ window.FYR = {
  },
  {
   "id": "n118",
+  "metro": "nyc",
   "name": "Ciao Bella Coffee",
   "neighborhood": "Prospect Lefferts Gardens",
   "city": "Brooklyn",
@@ -13293,6 +13871,7 @@ window.FYR = {
  },
  {
   "id": "n119",
+  "metro": "nyc",
   "name": "City League Coffee Roasters",
   "neighborhood": "Bay Ridge",
   "city": "Brooklyn",
@@ -13318,6 +13897,7 @@ window.FYR = {
  },
  {
   "id": "n120",
+  "metro": "nyc",
   "name": "Classic Cups",
   "neighborhood": "Crown Heights",
   "city": "Brooklyn",
@@ -13338,6 +13918,7 @@ window.FYR = {
  },
  {
   "id": "n121",
+  "metro": "nyc",
   "name": "Clientele Cafe",
   "neighborhood": "Bowery",
   "city": "Manhattan",
@@ -13365,6 +13946,7 @@ window.FYR = {
  },
  {
   "id": "n122",
+  "metro": "nyc",
   "name": "Clockface coffee",
   "neighborhood": "Bay Ridge",
   "city": "Brooklyn",
@@ -13385,6 +13967,7 @@ window.FYR = {
  },
  {
   "id": "n123",
+  "metro": "nyc",
   "name": "Coffee & Chisme",
   "neighborhood": "South Slope",
   "city": "Brooklyn",
@@ -13405,6 +13988,7 @@ window.FYR = {
  },
  {
   "id": "n124",
+  "metro": "nyc",
   "name": "Coffee Break Cafe",
   "neighborhood": "Flatbush",
   "city": "Brooklyn",
@@ -13425,6 +14009,7 @@ window.FYR = {
  },
  {
   "id": "n125",
+  "metro": "nyc",
   "name": "Coffee Check",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -13445,6 +14030,7 @@ window.FYR = {
  },
  {
   "id": "n126",
+  "metro": "nyc",
   "name": "Coffee Land",
   "neighborhood": "Crown Heights",
   "city": "Brooklyn",
@@ -13465,6 +14051,7 @@ window.FYR = {
  },
  {
   "id": "n127",
+  "metro": "nyc",
   "name": "Coffee Land",
   "neighborhood": "Crown Heights",
   "city": "Brooklyn",
@@ -13485,6 +14072,7 @@ window.FYR = {
  },
  {
   "id": "n128",
+  "metro": "nyc",
   "name": "Coffee Land",
   "neighborhood": "Crown Heights",
   "city": "Brooklyn",
@@ -13505,6 +14093,7 @@ window.FYR = {
  },
  {
   "id": "n129",
+  "metro": "nyc",
   "name": "Coffee Mob",
   "neighborhood": "Flatbush",
   "city": "Brooklyn",
@@ -13525,6 +14114,7 @@ window.FYR = {
  },
  {
   "id": "n130",
+  "metro": "nyc",
   "name": "Coffee Noah",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -13545,6 +14135,7 @@ window.FYR = {
  },
  {
   "id": "n131",
+  "metro": "nyc",
   "name": "Coffee Project New York",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -13575,6 +14166,7 @@ window.FYR = {
  },
  {
   "id": "n132",
+  "metro": "nyc",
   "name": "Coffee Project New York",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
@@ -13595,6 +14187,7 @@ window.FYR = {
  },
  {
   "id": "n133",
+  "metro": "nyc",
   "name": "Coffee Project New York",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -13615,6 +14208,7 @@ window.FYR = {
  },
  {
   "id": "n134",
+  "metro": "nyc",
   "name": "Coffee Project New York (FiDi)",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -13635,6 +14229,7 @@ window.FYR = {
  },
  {
   "id": "n135",
+  "metro": "nyc",
   "name": "Coffee Project New York (Fort Greene, Brooklyn)",
   "neighborhood": "Fort Greene",
   "city": "Brooklyn",
@@ -13664,6 +14259,7 @@ window.FYR = {
  },
  {
   "id": "n136",
+  "metro": "nyc",
   "name": "Coffee Project New York (Tribeca)",
   "neighborhood": "Tribeca",
   "city": "Manhattan",
@@ -13684,6 +14280,7 @@ window.FYR = {
  },
  {
   "id": "n137",
+  "metro": "nyc",
   "name": "Coffee Rx",
   "neighborhood": "Bay Ridge",
   "city": "Brooklyn",
@@ -13704,6 +14301,7 @@ window.FYR = {
  },
  {
   "id": "n138",
+  "metro": "nyc",
   "name": "Coffee Rx",
   "neighborhood": "Greenwich Village",
   "city": "Manhattan",
@@ -13724,6 +14322,7 @@ window.FYR = {
  },
  {
   "id": "n139",
+  "metro": "nyc",
   "name": "Coffee Stain",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -13744,6 +14343,7 @@ window.FYR = {
  },
  {
   "id": "n140",
+  "metro": "nyc",
   "name": "Coffee Time",
   "neighborhood": "Borough Park",
   "city": "Brooklyn",
@@ -13764,6 +14364,7 @@ window.FYR = {
  },
  {
   "id": "n141",
+  "metro": "nyc",
   "name": "Colomba Bakery",
   "neighborhood": "Greenwich Village",
   "city": "Manhattan",
@@ -13784,6 +14385,7 @@ window.FYR = {
  },
  {
   "id": "n142",
+  "metro": "nyc",
   "name": "Colomba Bakery",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -13804,6 +14406,7 @@ window.FYR = {
  },
  {
   "id": "n143",
+  "metro": "nyc",
   "name": "Compilation Coffee Roasters @ Ft. Greene",
   "neighborhood": "Fort Greene",
   "city": "Brooklyn",
@@ -13824,6 +14427,7 @@ window.FYR = {
  },
  {
   "id": "n144",
+  "metro": "nyc",
   "name": "Copper Mug Coffee",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -13844,6 +14448,7 @@ window.FYR = {
  },
  {
   "id": "n145",
+  "metro": "nyc",
   "name": "Copper Mug Coffee",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -13864,6 +14469,7 @@ window.FYR = {
  },
  {
   "id": "n146",
+  "metro": "nyc",
   "name": "Copper Mug Coffee",
   "neighborhood": "Koreatown",
   "city": "Manhattan",
@@ -13884,6 +14490,7 @@ window.FYR = {
  },
  {
   "id": "n147",
+  "metro": "nyc",
   "name": "Corto",
   "neighborhood": "Bed-Stuy",
   "city": "Brooklyn",
@@ -13904,6 +14511,7 @@ window.FYR = {
  },
  {
   "id": "n148",
+  "metro": "nyc",
   "name": "Corvo Coffee",
   "neighborhood": "Garment District",
   "city": "Manhattan",
@@ -13924,6 +14532,7 @@ window.FYR = {
  },
  {
   "id": "n149",
+  "metro": "nyc",
   "name": "Covert BK",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -13944,6 +14553,7 @@ window.FYR = {
  },
  {
   "id": "n150",
+  "metro": "nyc",
   "name": "Cream Coffee & Tea Shop",
   "neighborhood": "Bay Ridge",
   "city": "Brooklyn",
@@ -13964,6 +14574,7 @@ window.FYR = {
  },
  {
   "id": "n151",
+  "metro": "nyc",
   "name": "Crema Brooklyn",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -13984,6 +14595,7 @@ window.FYR = {
  },
  {
   "id": "n152",
+  "metro": "nyc",
   "name": "Crossroads Cafe",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -14012,6 +14624,7 @@ window.FYR = {
  },
  {
   "id": "n153",
+  "metro": "nyc",
   "name": "Culture Espresso",
   "neighborhood": "Midtown",
   "city": "Manhattan",
@@ -14032,6 +14645,7 @@ window.FYR = {
  },
  {
   "id": "n154",
+  "metro": "nyc",
   "name": "CupSoul Cafe",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -14059,6 +14673,7 @@ window.FYR = {
  },
  {
   "id": "n155",
+  "metro": "nyc",
   "name": "Cuppa Hive Coffee",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -14079,6 +14694,7 @@ window.FYR = {
  },
  {
   "id": "n156",
+  "metro": "nyc",
   "name": "Cuppa Hive Coffee",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -14099,6 +14715,7 @@ window.FYR = {
  },
  {
   "id": "n157",
+  "metro": "nyc",
   "name": "Current Coffee",
   "neighborhood": "Murray Hill",
   "city": "Manhattan",
@@ -14119,6 +14736,7 @@ window.FYR = {
  },
  {
   "id": "n158",
+  "metro": "nyc",
   "name": "Cusp Crepe and Espresso Bar",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -14139,6 +14757,7 @@ window.FYR = {
  },
  {
   "id": "n159",
+  "metro": "nyc",
   "name": "D'Amico Coffee",
   "neighborhood": "Carroll Gardens",
   "city": "Brooklyn",
@@ -14159,6 +14778,7 @@ window.FYR = {
  },
  {
   "id": "n160",
+  "metro": "nyc",
   "name": "DNA Coffee",
   "neighborhood": "Sunset Park",
   "city": "Brooklyn",
@@ -14179,6 +14799,7 @@ window.FYR = {
  },
  {
   "id": "n161",
+  "metro": "nyc",
   "name": "Dae Day Coffee",
   "neighborhood": "Midtown East",
   "city": "Manhattan",
@@ -14199,6 +14820,7 @@ window.FYR = {
  },
  {
   "id": "n162",
+  "metro": "nyc",
   "name": "Dan Jones Coffee Bar",
   "neighborhood": "Sutton Place",
   "city": "Manhattan",
@@ -14227,6 +14849,7 @@ window.FYR = {
  },
  {
   "id": "n163",
+  "metro": "nyc",
   "name": "Daniel's Coffee and More",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -14247,6 +14870,7 @@ window.FYR = {
  },
  {
   "id": "n164",
+  "metro": "nyc",
   "name": "Dark Matter Coffee - Adios Amigos",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -14276,6 +14900,7 @@ window.FYR = {
  },
  {
   "id": "n165",
+  "metro": "nyc",
   "name": "Dark necessity",
   "neighborhood": "Crown Heights",
   "city": "Brooklyn",
@@ -14296,6 +14921,7 @@ window.FYR = {
  },
  {
   "id": "n166",
+  "metro": "nyc",
   "name": "Dear Coffee",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
@@ -14316,6 +14942,7 @@ window.FYR = {
  },
  {
   "id": "n167",
+  "metro": "nyc",
   "name": "Dear Coffee",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -14343,6 +14970,7 @@ window.FYR = {
  },
  {
   "id": "n168",
+  "metro": "nyc",
   "name": "Dell'Aria - Italian Love for Coffee",
   "neighborhood": "East Harlem",
   "city": "Manhattan",
@@ -14363,6 +14991,7 @@ window.FYR = {
  },
  {
   "id": "n169",
+  "metro": "nyc",
   "name": "Derby Cup Coffee",
   "neighborhood": "Little Italy",
   "city": "Manhattan",
@@ -14391,6 +15020,7 @@ window.FYR = {
  },
  {
   "id": "n170",
+  "metro": "nyc",
   "name": "Devoción",
   "neighborhood": "DUMBO",
   "city": "Brooklyn",
@@ -14419,6 +15049,7 @@ window.FYR = {
  },
  {
   "id": "n171",
+  "metro": "nyc",
   "name": "Devoción",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -14447,6 +15078,7 @@ window.FYR = {
  },
  {
   "id": "n172",
+  "metro": "nyc",
   "name": "Devoción",
   "neighborhood": "Flatiron",
   "city": "Manhattan",
@@ -14475,6 +15107,7 @@ window.FYR = {
  },
  {
   "id": "n173",
+  "metro": "nyc",
   "name": "Devoción",
   "neighborhood": "NoMad",
   "city": "Manhattan",
@@ -14503,6 +15136,7 @@ window.FYR = {
  },
  {
   "id": "n174",
+  "metro": "nyc",
   "name": "Dialogue Coffee & Flowers",
   "neighborhood": "Lower East Side",
   "city": "Manhattan",
@@ -14523,6 +15157,7 @@ window.FYR = {
  },
  {
   "id": "n175",
+  "metro": "nyc",
   "name": "Diem Eatery",
   "neighborhood": "Brooklyn Heights",
   "city": "Brooklyn",
@@ -14550,6 +15185,7 @@ window.FYR = {
  },
  {
   "id": "n176",
+  "metro": "nyc",
   "name": "Do Not Feed Alligators",
   "neighborhood": "West Village",
   "city": "Manhattan",
@@ -14570,6 +15206,7 @@ window.FYR = {
  },
  {
   "id": "n177",
+  "metro": "nyc",
   "name": "Double Dutch Espresso",
   "neighborhood": "Harlem",
   "city": "Manhattan",
@@ -14590,6 +15227,7 @@ window.FYR = {
  },
  {
   "id": "n178",
+  "metro": "nyc",
   "name": "Down Under Coffee",
   "neighborhood": "Midtown West",
   "city": "Manhattan",
@@ -14610,6 +15248,7 @@ window.FYR = {
  },
  {
   "id": "n179",
+  "metro": "nyc",
   "name": "Dreamers Coffee",
   "neighborhood": "Two Bridges",
   "city": "Manhattan",
@@ -14630,6 +15269,7 @@ window.FYR = {
  },
  {
   "id": "n180",
+  "metro": "nyc",
   "name": "Drip & Blend",
   "neighborhood": "South Slope",
   "city": "Brooklyn",
@@ -14650,6 +15290,7 @@ window.FYR = {
  },
  {
   "id": "n181",
+  "metro": "nyc",
   "name": "Durar caffe",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -14670,6 +15311,7 @@ window.FYR = {
  },
  {
   "id": "n182",
+  "metro": "nyc",
   "name": "Early",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -14690,6 +15332,7 @@ window.FYR = {
  },
  {
   "id": "n183",
+  "metro": "nyc",
   "name": "Early Yves Cafe",
   "neighborhood": "Bed-Stuy",
   "city": "Brooklyn",
@@ -14710,6 +15353,7 @@ window.FYR = {
  },
  {
   "id": "n184",
+  "metro": "nyc",
   "name": "East Light Coffee",
   "neighborhood": "South Slope",
   "city": "Brooklyn",
@@ -14730,6 +15374,7 @@ window.FYR = {
  },
  {
   "id": "n185",
+  "metro": "nyc",
   "name": "El Greco - The Art of Coffee",
   "neighborhood": "Astoria",
   "city": "Astoria",
@@ -14758,6 +15403,7 @@ window.FYR = {
  },
  {
   "id": "n186",
+  "metro": "nyc",
   "name": "Ellie's Cafe by O' Rita's Roasters",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -14778,6 +15424,7 @@ window.FYR = {
  },
  {
   "id": "n187",
+  "metro": "nyc",
   "name": "Elsewhere Espresso",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -14798,6 +15445,7 @@ window.FYR = {
  },
  {
   "id": "n188",
+  "metro": "nyc",
   "name": "Embriago Coffee",
   "neighborhood": "Lower East Side",
   "city": "Manhattan",
@@ -14818,6 +15466,7 @@ window.FYR = {
  },
  {
   "id": "n189",
+  "metro": "nyc",
   "name": "Enso Cafe",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -14838,6 +15487,7 @@ window.FYR = {
  },
  {
   "id": "n190",
+  "metro": "nyc",
   "name": "Espresso Heights",
   "neighborhood": "Washington Heights",
   "city": "Manhattan",
@@ -14858,6 +15508,7 @@ window.FYR = {
  },
  {
   "id": "n191",
+  "metro": "nyc",
   "name": "Everbean",
   "neighborhood": "Prospect Heights",
   "city": "Brooklyn",
@@ -14878,6 +15529,7 @@ window.FYR = {
  },
  {
   "id": "n192",
+  "metro": "nyc",
   "name": "Everyman Espresso",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -14898,6 +15550,7 @@ window.FYR = {
  },
  {
   "id": "n193",
+  "metro": "nyc",
   "name": "Familiars Vegan Coffee Shop",
   "neighborhood": "Bed-Stuy",
   "city": "Brooklyn",
@@ -14918,6 +15571,7 @@ window.FYR = {
  },
  {
   "id": "n194",
+  "metro": "nyc",
   "name": "Family Coffee Truck",
   "neighborhood": "Harlem",
   "city": "Manhattan",
@@ -14938,6 +15592,7 @@ window.FYR = {
  },
  {
   "id": "n195",
+  "metro": "nyc",
   "name": "Felix Roasting Co.",
   "neighborhood": "SoHo",
   "city": "Manhattan",
@@ -14958,6 +15613,7 @@ window.FYR = {
  },
  {
   "id": "n196",
+  "metro": "nyc",
   "name": "Felix Roasting Co.",
   "neighborhood": "Flatiron",
   "city": "Manhattan",
@@ -14978,6 +15634,7 @@ window.FYR = {
  },
  {
   "id": "n197",
+  "metro": "nyc",
   "name": "Felix Roasting Co.",
   "neighborhood": "Midtown East",
   "city": "Manhattan",
@@ -14998,6 +15655,7 @@ window.FYR = {
  },
  {
   "id": "n198",
+  "metro": "nyc",
   "name": "Fellini Coffee",
   "neighborhood": "Meatpacking",
   "city": "Manhattan",
@@ -15025,6 +15683,7 @@ window.FYR = {
  },
  {
   "id": "n199",
+  "metro": "nyc",
   "name": "Fellini Coffee",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
@@ -15052,6 +15711,7 @@ window.FYR = {
  },
  {
   "id": "n200",
+  "metro": "nyc",
   "name": "Fellini Coffee",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -15072,6 +15732,7 @@ window.FYR = {
  },
  {
   "id": "n201",
+  "metro": "nyc",
   "name": "Fellini Coffee",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -15092,6 +15753,7 @@ window.FYR = {
  },
  {
   "id": "n202",
+  "metro": "nyc",
   "name": "Fellini Coffee (SoHo)",
   "neighborhood": "SoHo",
   "city": "Manhattan",
@@ -15112,6 +15774,7 @@ window.FYR = {
  },
  {
   "id": "n203",
+  "metro": "nyc",
   "name": "Fiorella Coffee & Flower Shop",
   "neighborhood": "South Slope",
   "city": "Brooklyn",
@@ -15132,6 +15795,7 @@ window.FYR = {
  },
  {
   "id": "n204",
+  "metro": "nyc",
   "name": "Fishs Eddy Coffee Bar",
   "neighborhood": "DUMBO",
   "city": "Brooklyn",
@@ -15152,6 +15816,7 @@ window.FYR = {
  },
  {
   "id": "n205",
+  "metro": "nyc",
   "name": "Five Flies Coffee",
   "neighborhood": "Washington Heights",
   "city": "Manhattan",
@@ -15172,6 +15837,7 @@ window.FYR = {
  },
  {
   "id": "n206",
+  "metro": "nyc",
   "name": "For The Record",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -15200,6 +15866,7 @@ window.FYR = {
  },
  {
   "id": "n207",
+  "metro": "nyc",
   "name": "Foreigner NYC",
   "neighborhood": "Flatiron",
   "city": "Manhattan",
@@ -15227,6 +15894,7 @@ window.FYR = {
  },
  {
   "id": "n208",
+  "metro": "nyc",
   "name": "Forever Coffee",
   "neighborhood": "Washington Heights",
   "city": "Manhattan",
@@ -15247,6 +15915,7 @@ window.FYR = {
  },
  {
   "id": "n209",
+  "metro": "nyc",
   "name": "Frame",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -15267,6 +15936,7 @@ window.FYR = {
  },
  {
   "id": "n210",
+  "metro": "nyc",
   "name": "Frenchy Coffee NYC",
   "neighborhood": "East Harlem",
   "city": "Manhattan",
@@ -15295,6 +15965,7 @@ window.FYR = {
  },
  {
   "id": "n211",
+  "metro": "nyc",
   "name": "Ganache Coffee",
   "neighborhood": "Harlem",
   "city": "Manhattan",
@@ -15315,6 +15986,7 @@ window.FYR = {
  },
  {
   "id": "n212",
+  "metro": "nyc",
   "name": "Gasoline Alley Coffee",
   "neighborhood": "NoLita",
   "city": "Manhattan",
@@ -15335,6 +16007,7 @@ window.FYR = {
  },
  {
   "id": "n213",
+  "metro": "nyc",
   "name": "Georgie's",
   "neighborhood": "Lower East Side",
   "city": "Manhattan",
@@ -15361,6 +16034,7 @@ window.FYR = {
  },
  {
   "id": "n214",
+  "metro": "nyc",
   "name": "Glasshaus Cafe",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -15381,6 +16055,7 @@ window.FYR = {
  },
  {
   "id": "n215",
+  "metro": "nyc",
   "name": "Gold Coffee",
   "neighborhood": "Murray Hill",
   "city": "Manhattan",
@@ -15401,6 +16076,7 @@ window.FYR = {
  },
  {
   "id": "n216",
+  "metro": "nyc",
   "name": "Gotham Coffee Roasters",
   "neighborhood": "Flatiron",
   "city": "Manhattan",
@@ -15421,6 +16097,7 @@ window.FYR = {
  },
  {
   "id": "n217",
+  "metro": "nyc",
   "name": "Green Lane Coffee",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -15450,6 +16127,7 @@ window.FYR = {
  },
  {
   "id": "n218",
+  "metro": "nyc",
   "name": "Greenburg Café",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -15470,6 +16148,7 @@ window.FYR = {
  },
  {
   "id": "n219",
+  "metro": "nyc",
   "name": "Greenhill Coffee",
   "neighborhood": "Murray Hill",
   "city": "Manhattan",
@@ -15490,6 +16169,7 @@ window.FYR = {
  },
  {
   "id": "n220",
+  "metro": "nyc",
   "name": "Greta",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -15510,6 +16190,7 @@ window.FYR = {
  },
  {
   "id": "n221",
+  "metro": "nyc",
   "name": "Grey Heron Apéro Café",
   "neighborhood": "NoHo",
   "city": "Manhattan",
@@ -15536,6 +16217,7 @@ window.FYR = {
  },
  {
   "id": "n222",
+  "metro": "nyc",
   "name": "Ground Central Coffee Company",
   "neighborhood": "NoMad",
   "city": "Manhattan",
@@ -15556,6 +16238,7 @@ window.FYR = {
  },
  {
   "id": "n223",
+  "metro": "nyc",
   "name": "Ground Central Coffee Company",
   "neighborhood": "Midtown",
   "city": "Manhattan",
@@ -15576,6 +16259,7 @@ window.FYR = {
  },
  {
   "id": "n224",
+  "metro": "nyc",
   "name": "Ground Central Coffee Company",
   "neighborhood": "NoMad",
   "city": "Manhattan",
@@ -15596,6 +16280,7 @@ window.FYR = {
  },
  {
   "id": "n225",
+  "metro": "nyc",
   "name": "Ground Central Coffee Company",
   "neighborhood": "Midtown East",
   "city": "Manhattan",
@@ -15616,6 +16301,7 @@ window.FYR = {
  },
  {
   "id": "n226",
+  "metro": "nyc",
   "name": "Ground Central Coffee Company",
   "neighborhood": "Turtle Bay",
   "city": "Manhattan",
@@ -15636,6 +16322,7 @@ window.FYR = {
  },
  {
   "id": "n227",
+  "metro": "nyc",
   "name": "Ground Central Coffee Company",
   "neighborhood": "Midtown",
   "city": "Manhattan",
@@ -15656,6 +16343,7 @@ window.FYR = {
  },
  {
   "id": "n228",
+  "metro": "nyc",
   "name": "Ground Central Coffee Company",
   "neighborhood": "Midtown East",
   "city": "Manhattan",
@@ -15676,6 +16364,7 @@ window.FYR = {
  },
  {
   "id": "n229",
+  "metro": "nyc",
   "name": "Gumption Coffee",
   "neighborhood": "Sunset Park",
   "city": "Brooklyn",
@@ -15696,6 +16385,7 @@ window.FYR = {
  },
  {
   "id": "n230",
+  "metro": "nyc",
   "name": "Gumption Coffee",
   "neighborhood": "Flatiron",
   "city": "Manhattan",
@@ -15716,6 +16406,7 @@ window.FYR = {
  },
  {
   "id": "n231",
+  "metro": "nyc",
   "name": "Gumption Coffee",
   "neighborhood": "Midtown",
   "city": "Manhattan",
@@ -15736,6 +16427,7 @@ window.FYR = {
  },
  {
   "id": "n232",
+  "metro": "nyc",
   "name": "H-bond coffee",
   "neighborhood": "Bay Ridge",
   "city": "Brooklyn",
@@ -15756,6 +16448,7 @@ window.FYR = {
  },
  {
   "id": "n233",
+  "metro": "nyc",
   "name": "HEADREST COFFEE ROASTERS",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -15776,6 +16469,7 @@ window.FYR = {
  },
  {
   "id": "n234",
+  "metro": "nyc",
   "name": "Happy Coffee Shop INC.",
   "neighborhood": "East New York",
   "city": "Brooklyn",
@@ -15796,6 +16490,7 @@ window.FYR = {
  },
  {
   "id": "n235",
+  "metro": "nyc",
   "name": "Head Hi",
   "neighborhood": "Fort Greene",
   "city": "Brooklyn",
@@ -15816,6 +16511,7 @@ window.FYR = {
  },
  {
   "id": "n236",
+  "metro": "nyc",
   "name": "Healing Bean Cafe",
   "neighborhood": "Bay Ridge",
   "city": "Brooklyn",
@@ -15836,6 +16532,7 @@ window.FYR = {
  },
  {
   "id": "n237",
+  "metro": "nyc",
   "name": "Hidden Grounds Chai & Coffee House",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -15856,6 +16553,7 @@ window.FYR = {
  },
  {
   "id": "n238",
+  "metro": "nyc",
   "name": "Hidden Grounds Chai & Coffee House - Brooklyn",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -15879,6 +16577,7 @@ window.FYR = {
  },
  {
   "id": "n239",
+  "metro": "nyc",
   "name": "Hide & Seek",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -15899,6 +16598,7 @@ window.FYR = {
  },
  {
   "id": "n240",
+  "metro": "nyc",
   "name": "High & Dry Coffee Bar",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -15919,6 +16619,7 @@ window.FYR = {
  },
  {
   "id": "n241",
+  "metro": "nyc",
   "name": "High Beam Coffee",
   "neighborhood": "Carroll Gardens",
   "city": "Brooklyn",
@@ -15939,6 +16640,7 @@ window.FYR = {
  },
  {
   "id": "n242",
+  "metro": "nyc",
   "name": "High Beam Coffee Roastery",
   "neighborhood": "Red Hook",
   "city": "Brooklyn",
@@ -15959,6 +16661,7 @@ window.FYR = {
  },
  {
   "id": "n243",
+  "metro": "nyc",
   "name": "Honeybird Coffee",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -15979,6 +16682,7 @@ window.FYR = {
  },
  {
   "id": "n244",
+  "metro": "nyc",
   "name": "Hungry Ghost",
   "neighborhood": "Prospect Heights",
   "city": "Brooklyn",
@@ -16006,6 +16710,7 @@ window.FYR = {
  },
  {
   "id": "n245",
+  "metro": "nyc",
   "name": "Hungry Ghost Coffee",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -16033,6 +16738,7 @@ window.FYR = {
  },
  {
   "id": "n246",
+  "metro": "nyc",
   "name": "Hungry Ghost Coffee",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -16060,6 +16766,7 @@ window.FYR = {
  },
  {
   "id": "n247",
+  "metro": "nyc",
   "name": "Hungry Ghost Coffee",
   "neighborhood": "Clinton Hill",
   "city": "Brooklyn",
@@ -16087,6 +16794,7 @@ window.FYR = {
  },
  {
   "id": "n248",
+  "metro": "nyc",
   "name": "Hungry Ghost Coffee",
   "neighborhood": "Fort Greene",
   "city": "Brooklyn",
@@ -16114,6 +16822,7 @@ window.FYR = {
  },
  {
   "id": "n249",
+  "metro": "nyc",
   "name": "Hungry Ghost Coffee",
   "neighborhood": "Fort Greene",
   "city": "Brooklyn",
@@ -16141,6 +16850,7 @@ window.FYR = {
  },
  {
   "id": "n250",
+  "metro": "nyc",
   "name": "Hungry Ghost Coffee",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -16168,6 +16878,7 @@ window.FYR = {
  },
  {
   "id": "n251",
+  "metro": "nyc",
   "name": "Hungry Ghost Coffee",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -16195,6 +16906,7 @@ window.FYR = {
  },
  {
   "id": "n252",
+  "metro": "nyc",
   "name": "Hungry Ghost Coffee",
   "neighborhood": "Tribeca",
   "city": "Manhattan",
@@ -16222,6 +16934,7 @@ window.FYR = {
  },
  {
   "id": "n253",
+  "metro": "nyc",
   "name": "Hungry Ghost Coffee",
   "neighborhood": "Carroll Gardens",
   "city": "Brooklyn",
@@ -16242,6 +16955,7 @@ window.FYR = {
  },
  {
   "id": "n254",
+  "metro": "nyc",
   "name": "Hutch + Waldo",
   "neighborhood": "Battery Park City",
   "city": "Manhattan",
@@ -16270,6 +16984,7 @@ window.FYR = {
  },
  {
   "id": "n255",
+  "metro": "nyc",
   "name": "IXV coffee",
   "neighborhood": "Boerum Hill",
   "city": "Brooklyn",
@@ -16290,6 +17005,7 @@ window.FYR = {
  },
  {
   "id": "n256",
+  "metro": "nyc",
   "name": "IndiCo Coffee Co",
   "neighborhood": "Sutton Place",
   "city": "Manhattan",
@@ -16310,6 +17026,7 @@ window.FYR = {
  },
  {
   "id": "n257",
+  "metro": "nyc",
   "name": "IndiCo Coffee Co.",
   "neighborhood": "Midtown",
   "city": "Manhattan",
@@ -16330,6 +17047,7 @@ window.FYR = {
  },
  {
   "id": "n258",
+  "metro": "nyc",
   "name": "Indomable Coffee",
   "neighborhood": "East Harlem",
   "city": "Manhattan",
@@ -16350,6 +17068,7 @@ window.FYR = {
  },
  {
   "id": "n259",
+  "metro": "nyc",
   "name": "Interlude Coffee & Tea",
   "neighborhood": "Tribeca",
   "city": "Manhattan",
@@ -16370,6 +17089,7 @@ window.FYR = {
  },
  {
   "id": "n260",
+  "metro": "nyc",
   "name": "Interlude Coffee & Tea",
   "neighborhood": "Tribeca",
   "city": "Manhattan",
@@ -16390,6 +17110,7 @@ window.FYR = {
  },
  {
   "id": "n261",
+  "metro": "nyc",
   "name": "Internet and Coffee",
   "neighborhood": "Sunset Park",
   "city": "Brooklyn",
@@ -16410,6 +17131,7 @@ window.FYR = {
  },
  {
   "id": "n262",
+  "metro": "nyc",
   "name": "Ioannis Coffee Chef",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -16430,6 +17152,7 @@ window.FYR = {
  },
  {
   "id": "n263",
+  "metro": "nyc",
   "name": "Irving Farm Coffee",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -16456,6 +17179,7 @@ window.FYR = {
  },
  {
   "id": "n264",
+  "metro": "nyc",
   "name": "Irving Farm Coffee",
   "neighborhood": "Gramercy",
   "city": "Manhattan",
@@ -16482,6 +17206,7 @@ window.FYR = {
  },
  {
   "id": "n265",
+  "metro": "nyc",
   "name": "Irving Farm Coffee",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -16508,6 +17233,7 @@ window.FYR = {
  },
  {
   "id": "n266",
+  "metro": "nyc",
   "name": "Irving Farm Coffee (Washington Square)",
   "neighborhood": "Greenwich Village",
   "city": "Manhattan",
@@ -16533,6 +17259,7 @@ window.FYR = {
  },
  {
   "id": "n267",
+  "metro": "nyc",
   "name": "Irving Farm New York",
   "neighborhood": "Midtown East",
   "city": "Manhattan",
@@ -16558,6 +17285,7 @@ window.FYR = {
  },
  {
   "id": "n268",
+  "metro": "nyc",
   "name": "JJ Brown Cup",
   "neighborhood": "Yorkville",
   "city": "Manhattan",
@@ -16578,6 +17306,7 @@ window.FYR = {
  },
  {
   "id": "n269",
+  "metro": "nyc",
   "name": "Jack's Stir Brew Coffee",
   "neighborhood": "West Village",
   "city": "Manhattan",
@@ -16598,6 +17327,7 @@ window.FYR = {
  },
  {
   "id": "n270",
+  "metro": "nyc",
   "name": "Java Girl",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -16618,6 +17348,7 @@ window.FYR = {
  },
  {
   "id": "n271",
+  "metro": "nyc",
   "name": "Judy's",
   "neighborhood": "Sunset Park",
   "city": "Brooklyn",
@@ -16645,6 +17376,7 @@ window.FYR = {
  },
  {
   "id": "n272",
+  "metro": "nyc",
   "name": "Keemoff",
   "neighborhood": "Yorkville",
   "city": "Manhattan",
@@ -16665,6 +17397,7 @@ window.FYR = {
  },
  {
   "id": "n273",
+  "metro": "nyc",
   "name": "Kaafi By Chaiguy",
   "neighborhood": "Lower East Side",
   "city": "Manhattan",
@@ -16685,6 +17418,7 @@ window.FYR = {
  },
  {
   "id": "n274",
+  "metro": "nyc",
   "name": "Kaafi by Chaiguy",
   "neighborhood": "Harlem",
   "city": "Manhattan",
@@ -16709,6 +17443,7 @@ window.FYR = {
  },
  {
   "id": "n275",
+  "metro": "nyc",
   "name": "Kaffe Landskap",
   "neighborhood": "Tribeca",
   "city": "Manhattan",
@@ -16729,6 +17464,7 @@ window.FYR = {
  },
  {
   "id": "n276",
+  "metro": "nyc",
   "name": "Kaffe Åre",
   "neighborhood": "Tribeca",
   "city": "Manhattan",
@@ -16749,6 +17485,7 @@ window.FYR = {
  },
  {
   "id": "n277",
+  "metro": "nyc",
   "name": "Kaida Coffee and Bakery",
   "neighborhood": "Lower East Side",
   "city": "Manhattan",
@@ -16769,6 +17506,7 @@ window.FYR = {
  },
  {
   "id": "n278",
+  "metro": "nyc",
   "name": "Kaigo Coffee Room",
   "neighborhood": "Brooklyn Heights",
   "city": "Brooklyn",
@@ -16798,6 +17536,7 @@ window.FYR = {
  },
  {
   "id": "n279",
+  "metro": "nyc",
   "name": "King's Street Coffee",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
@@ -16818,6 +17557,7 @@ window.FYR = {
  },
  {
   "id": "n280",
+  "metro": "nyc",
   "name": "Kinhfolk",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -16838,6 +17578,7 @@ window.FYR = {
  },
  {
   "id": "n281",
+  "metro": "nyc",
   "name": "Kinship Coffee (Broadway)",
   "neighborhood": "Astoria",
   "city": "Astoria",
@@ -16858,6 +17599,7 @@ window.FYR = {
  },
  {
   "id": "n282",
+  "metro": "nyc",
   "name": "Kinship Coffee (Steinway Street)",
   "neighborhood": "Astoria",
   "city": "Astoria",
@@ -16878,6 +17620,7 @@ window.FYR = {
  },
  {
   "id": "n283",
+  "metro": "nyc",
   "name": "Kinship Coffee Roasters",
   "neighborhood": "Astoria",
   "city": "Astoria",
@@ -16898,6 +17641,7 @@ window.FYR = {
  },
  {
   "id": "n284",
+  "metro": "nyc",
   "name": "Knock Out Cafe",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -16920,6 +17664,7 @@ window.FYR = {
  },
  {
   "id": "n285",
+  "metro": "nyc",
   "name": "Kona Coffee Roasters",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -16940,6 +17685,7 @@ window.FYR = {
  },
  {
   "id": "n286",
+  "metro": "nyc",
   "name": "Kona Coffee Roasters",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
@@ -16960,6 +17706,7 @@ window.FYR = {
  },
  {
   "id": "n287",
+  "metro": "nyc",
   "name": "Kona Coffee Roasters",
   "neighborhood": "Midtown",
   "city": "Manhattan",
@@ -16980,6 +17727,7 @@ window.FYR = {
  },
  {
   "id": "n288",
+  "metro": "nyc",
   "name": "Konditori",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -17006,6 +17754,7 @@ window.FYR = {
  },
  {
   "id": "n289",
+  "metro": "nyc",
   "name": "Konditori",
   "neighborhood": "Cobble Hill",
   "city": "Brooklyn",
@@ -17032,6 +17781,7 @@ window.FYR = {
  },
  {
   "id": "n290",
+  "metro": "nyc",
   "name": "Koré Coffee",
   "neighborhood": "Chinatown",
   "city": "Manhattan",
@@ -17052,6 +17802,7 @@ window.FYR = {
  },
  {
   "id": "n291",
+  "metro": "nyc",
   "name": "Kos Kaffe",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -17078,6 +17829,7 @@ window.FYR = {
  },
  {
   "id": "n292",
+  "metro": "nyc",
   "name": "Koukla Espresso Bar",
   "neighborhood": "Astoria",
   "city": "Astoria",
@@ -17105,6 +17857,7 @@ window.FYR = {
  },
  {
   "id": "n293",
+  "metro": "nyc",
   "name": "Kuro Kirin Espresso & Coffee",
   "neighborhood": "Inwood",
   "city": "Manhattan",
@@ -17125,6 +17878,7 @@ window.FYR = {
  },
  {
   "id": "n294",
+  "metro": "nyc",
   "name": "Kuro Kuma",
   "neighborhood": "Morningside Heights",
   "city": "Manhattan",
@@ -17145,6 +17899,7 @@ window.FYR = {
  },
  {
   "id": "n295",
+  "metro": "nyc",
   "name": "LARK Cafe",
   "neighborhood": "Kensington",
   "city": "Brooklyn",
@@ -17173,6 +17928,7 @@ window.FYR = {
  },
  {
   "id": "n296",
+  "metro": "nyc",
   "name": "LOKL Cafe SoHo",
   "neighborhood": "SoHo",
   "city": "Manhattan",
@@ -17193,6 +17949,7 @@ window.FYR = {
  },
  {
   "id": "n297",
+  "metro": "nyc",
   "name": "La Bomboniera",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -17213,6 +17970,7 @@ window.FYR = {
  },
  {
   "id": "n298",
+  "metro": "nyc",
   "name": "La Cabra",
   "neighborhood": "SoHo",
   "city": "Manhattan",
@@ -17233,6 +17991,7 @@ window.FYR = {
  },
  {
   "id": "n299",
+  "metro": "nyc",
   "name": "La Cabra",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -17253,6 +18012,7 @@ window.FYR = {
  },
  {
   "id": "n300",
+  "metro": "nyc",
   "name": "Lalin's",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -17273,6 +18033,7 @@ window.FYR = {
  },
  {
   "id": "n301",
+  "metro": "nyc",
   "name": "Latte Da",
   "neighborhood": "Bay Ridge",
   "city": "Brooklyn",
@@ -17301,6 +18062,7 @@ window.FYR = {
  },
  {
   "id": "n302",
+  "metro": "nyc",
   "name": "The Laughing Man Coffee Company",
   "neighborhood": "Tribeca",
   "city": "Manhattan",
@@ -17321,6 +18083,7 @@ window.FYR = {
  },
  {
   "id": "n303",
+  "metro": "nyc",
   "name": "Le Reveil Coffee",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -17341,6 +18104,7 @@ window.FYR = {
  },
  {
   "id": "n304",
+  "metro": "nyc",
   "name": "Lerivez",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -17361,6 +18125,7 @@ window.FYR = {
  },
  {
   "id": "n305",
+  "metro": "nyc",
   "name": "Liebre Cafe",
   "neighborhood": "Sunset Park",
   "city": "Brooklyn",
@@ -17381,6 +18146,7 @@ window.FYR = {
  },
  {
   "id": "n306",
+  "metro": "nyc",
   "name": "Lily's Roasters",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -17401,6 +18167,7 @@ window.FYR = {
  },
  {
   "id": "n307",
+  "metro": "nyc",
   "name": "Little Collins",
   "neighborhood": "Midtown East",
   "city": "Manhattan",
@@ -17429,6 +18196,7 @@ window.FYR = {
  },
  {
   "id": "n308",
+  "metro": "nyc",
   "name": "Little Roy Coffee Co.",
   "neighborhood": "Flatbush",
   "city": "Brooklyn",
@@ -17449,6 +18217,7 @@ window.FYR = {
  },
  {
   "id": "n309",
+  "metro": "nyc",
   "name": "Little Roy Coffee Co.",
   "neighborhood": "Bed-Stuy",
   "city": "Brooklyn",
@@ -17469,6 +18238,7 @@ window.FYR = {
  },
  {
   "id": "n310",
+  "metro": "nyc",
   "name": "Little Zelda",
   "neighborhood": "Crown Heights",
   "city": "Brooklyn",
@@ -17489,6 +18259,7 @@ window.FYR = {
  },
  {
   "id": "n311",
+  "metro": "nyc",
   "name": "Long Shadow",
   "neighborhood": "Gowanus",
   "city": "Brooklyn",
@@ -17509,6 +18280,7 @@ window.FYR = {
  },
  {
   "id": "n312",
+  "metro": "nyc",
   "name": "Loved Ones Coffee",
   "neighborhood": "Boerum Hill",
   "city": "Brooklyn",
@@ -17537,6 +18309,7 @@ window.FYR = {
  },
  {
   "id": "n313",
+  "metro": "nyc",
   "name": "Loveless Coffees",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -17557,6 +18330,7 @@ window.FYR = {
  },
  {
   "id": "n314",
+  "metro": "nyc",
   "name": "Lowlife Coffee",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -17577,6 +18351,7 @@ window.FYR = {
  },
  {
   "id": "n315",
+  "metro": "nyc",
   "name": "Lucid Cafe",
   "neighborhood": "Murray Hill",
   "city": "Manhattan",
@@ -17597,6 +18372,7 @@ window.FYR = {
  },
  {
   "id": "n316",
+  "metro": "nyc",
   "name": "Lucy's coffee",
   "neighborhood": "Brownsville",
   "city": "Brooklyn",
@@ -17617,6 +18393,7 @@ window.FYR = {
  },
  {
   "id": "n317",
+  "metro": "nyc",
   "name": "Ludlow Coffee Supply",
   "neighborhood": "Lower East Side",
   "city": "Manhattan",
@@ -17637,6 +18414,7 @@ window.FYR = {
  },
  {
   "id": "n318",
+  "metro": "nyc",
   "name": "MCM coffee",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -17657,6 +18435,7 @@ window.FYR = {
  },
  {
   "id": "n319",
+  "metro": "nyc",
   "name": "MUG & CUP coffee",
   "neighborhood": "Flatbush",
   "city": "Brooklyn",
@@ -17677,6 +18456,7 @@ window.FYR = {
  },
  {
   "id": "n320",
+  "metro": "nyc",
   "name": "Macchiato Espresso Bar",
   "neighborhood": "Midtown East",
   "city": "Manhattan",
@@ -17697,6 +18477,7 @@ window.FYR = {
  },
  {
   "id": "n321",
+  "metro": "nyc",
   "name": "Madame Bonté Cafe",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -17717,6 +18498,7 @@ window.FYR = {
  },
  {
   "id": "n322",
+  "metro": "nyc",
   "name": "Madame Bonté Café",
   "neighborhood": "Yorkville",
   "city": "Manhattan",
@@ -17745,6 +18527,7 @@ window.FYR = {
  },
  {
   "id": "n323",
+  "metro": "nyc",
   "name": "Mademoiselle’s Coffee",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -17765,6 +18548,7 @@ window.FYR = {
  },
  {
   "id": "n324",
+  "metro": "nyc",
   "name": "Madman Espresso",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -17785,6 +18569,7 @@ window.FYR = {
  },
  {
   "id": "n325",
+  "metro": "nyc",
   "name": "Madman Espresso & Bakery",
   "neighborhood": "West Village",
   "city": "Manhattan",
@@ -17805,6 +18590,7 @@ window.FYR = {
  },
  {
   "id": "n326",
+  "metro": "nyc",
   "name": "Madman Espresso (Garment District)",
   "neighborhood": "Garment District",
   "city": "Manhattan",
@@ -17825,6 +18611,7 @@ window.FYR = {
  },
  {
   "id": "n327",
+  "metro": "nyc",
   "name": "Madman Espresso (Hudson Yards)",
   "neighborhood": "Hudson Yards",
   "city": "Manhattan",
@@ -17845,6 +18632,7 @@ window.FYR = {
  },
  {
   "id": "n328",
+  "metro": "nyc",
   "name": "Maison Brew",
   "neighborhood": "Yorkville",
   "city": "Manhattan",
@@ -17865,6 +18653,7 @@ window.FYR = {
  },
  {
   "id": "n329",
+  "metro": "nyc",
   "name": "Malta Coffee NYC",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -17885,6 +18674,7 @@ window.FYR = {
  },
  {
   "id": "n330",
+  "metro": "nyc",
   "name": "Malta Coffee NYC",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -17905,6 +18695,7 @@ window.FYR = {
  },
  {
   "id": "n331",
+  "metro": "nyc",
   "name": "Manhattan Espresso Cafe",
   "neighborhood": "Midtown East",
   "city": "Manhattan",
@@ -17925,6 +18716,7 @@ window.FYR = {
  },
  {
   "id": "n332",
+  "metro": "nyc",
   "name": "Manhattanville Coffee",
   "neighborhood": "Hamilton Heights",
   "city": "Manhattan",
@@ -17945,6 +18737,7 @@ window.FYR = {
  },
  {
   "id": "n333",
+  "metro": "nyc",
   "name": "Manhattanville Coffee",
   "neighborhood": "Hamilton Heights",
   "city": "Manhattan",
@@ -17965,6 +18758,7 @@ window.FYR = {
  },
  {
   "id": "n334",
+  "metro": "nyc",
   "name": "Manjul Coffee & Clothing",
   "neighborhood": "SoHo",
   "city": "Manhattan",
@@ -17985,6 +18779,7 @@ window.FYR = {
  },
  {
   "id": "n335",
+  "metro": "nyc",
   "name": "Marathon Coffee",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -18013,6 +18808,7 @@ window.FYR = {
  },
  {
   "id": "n336",
+  "metro": "nyc",
   "name": "Marine Park Coffee",
   "neighborhood": "Marine Park",
   "city": "Brooklyn",
@@ -18033,6 +18829,7 @@ window.FYR = {
  },
  {
   "id": "n337",
+  "metro": "nyc",
   "name": "Masseria Caffè",
   "neighborhood": "Midtown",
   "city": "Manhattan",
@@ -18059,6 +18856,7 @@ window.FYR = {
  },
  {
   "id": "n338",
+  "metro": "nyc",
   "name": "Masseria Caffè",
   "neighborhood": "Hell's Kitchen",
   "city": "Manhattan",
@@ -18079,6 +18877,7 @@ window.FYR = {
  },
  {
   "id": "n339",
+  "metro": "nyc",
   "name": "Mermaid Coffee",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -18099,6 +18898,7 @@ window.FYR = {
  },
  {
   "id": "n340",
+  "metro": "nyc",
   "name": "Mighty Oak Roasters",
   "neighborhood": "Astoria",
   "city": "Astoria",
@@ -18121,6 +18921,7 @@ window.FYR = {
  },
  {
   "id": "n341",
+  "metro": "nyc",
   "name": "Milk Crate Coffee",
   "neighborhood": "Borough Park",
   "city": "Brooklyn",
@@ -18148,6 +18949,7 @@ window.FYR = {
  },
  {
   "id": "n342",
+  "metro": "nyc",
   "name": "Moa Coffee (30th Ave)",
   "neighborhood": "Astoria",
   "city": "Astoria",
@@ -18168,6 +18970,7 @@ window.FYR = {
  },
  {
   "id": "n343",
+  "metro": "nyc",
   "name": "Moa Coffee (Broadway)",
   "neighborhood": "Astoria",
   "city": "Astoria",
@@ -18188,6 +18991,7 @@ window.FYR = {
  },
  {
   "id": "n344",
+  "metro": "nyc",
   "name": "Moka Mo - Williamsburg",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -18208,6 +19012,7 @@ window.FYR = {
  },
  {
   "id": "n345",
+  "metro": "nyc",
   "name": "Moka Mo Coffee House",
   "neighborhood": "SoHo",
   "city": "Manhattan",
@@ -18228,6 +19033,7 @@ window.FYR = {
  },
  {
   "id": "n346",
+  "metro": "nyc",
   "name": "Mokafé",
   "neighborhood": "Hell's Kitchen",
   "city": "Manhattan",
@@ -18248,6 +19054,7 @@ window.FYR = {
  },
  {
   "id": "n347",
+  "metro": "nyc",
   "name": "Molly's Coffee House",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -18268,6 +19075,7 @@ window.FYR = {
  },
  {
   "id": "n348",
+  "metro": "nyc",
   "name": "Monoblend Coffee",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
@@ -18288,6 +19096,7 @@ window.FYR = {
  },
  {
   "id": "n349",
+  "metro": "nyc",
   "name": "Montemug Coffee",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -18308,6 +19117,7 @@ window.FYR = {
  },
  {
   "id": "n350",
+  "metro": "nyc",
   "name": "Moon Coffee Lab",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -18334,6 +19144,7 @@ window.FYR = {
  },
  {
   "id": "n351",
+  "metro": "nyc",
   "name": "Mori Coffee",
   "neighborhood": "Murray Hill",
   "city": "Manhattan",
@@ -18354,6 +19165,7 @@ window.FYR = {
  },
  {
   "id": "n352",
+  "metro": "nyc",
   "name": "Moshava Coffee",
   "neighborhood": "Greenwich Village",
   "city": "Manhattan",
@@ -18383,6 +19195,7 @@ window.FYR = {
  },
  {
   "id": "n353",
+  "metro": "nyc",
   "name": "Myhouse Coffee",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -18403,6 +19216,7 @@ window.FYR = {
  },
  {
   "id": "n354",
+  "metro": "nyc",
   "name": "NY SOHO COFFEE",
   "neighborhood": "SoHo",
   "city": "Manhattan",
@@ -18423,6 +19237,7 @@ window.FYR = {
  },
  {
   "id": "n355",
+  "metro": "nyc",
   "name": "Nerd Be Cool - Coffee & Espresso Lab",
   "neighborhood": "Cobble Hill",
   "city": "Brooklyn",
@@ -18443,6 +19258,7 @@ window.FYR = {
  },
  {
   "id": "n356",
+  "metro": "nyc",
   "name": "Nerd be cool. Espresso Lab",
   "neighborhood": "Cobble Hill",
   "city": "Brooklyn",
@@ -18463,6 +19279,7 @@ window.FYR = {
  },
  {
   "id": "n357",
+  "metro": "nyc",
   "name": "Nicoletti Coffee Roasters",
   "neighborhood": "Borough Park",
   "city": "Brooklyn",
@@ -18483,6 +19300,7 @@ window.FYR = {
  },
  {
   "id": "n358",
+  "metro": "nyc",
   "name": "Niko Coffee + more",
   "neighborhood": "Morningside Heights",
   "city": "Manhattan",
@@ -18503,6 +19321,7 @@ window.FYR = {
  },
  {
   "id": "n359",
+  "metro": "nyc",
   "name": "Ninth Street Espresso",
   "neighborhood": "Gowanus",
   "city": "Brooklyn",
@@ -18523,6 +19342,7 @@ window.FYR = {
  },
  {
   "id": "n360",
+  "metro": "nyc",
   "name": "Ninth Street Espresso",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -18543,6 +19363,7 @@ window.FYR = {
  },
  {
   "id": "n361",
+  "metro": "nyc",
   "name": "Ninth Street Espresso",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -18563,6 +19384,7 @@ window.FYR = {
  },
  {
   "id": "n362",
+  "metro": "nyc",
   "name": "No Plates Coffee",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -18586,6 +19408,7 @@ window.FYR = {
  },
  {
   "id": "n363",
+  "metro": "nyc",
   "name": "Nook",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -18606,6 +19429,7 @@ window.FYR = {
  },
  {
   "id": "n364",
+  "metro": "nyc",
   "name": "Nostrand Coffee Roaster",
   "neighborhood": "Clinton Hill",
   "city": "Brooklyn",
@@ -18626,6 +19450,7 @@ window.FYR = {
  },
  {
   "id": "n365",
+  "metro": "nyc",
   "name": "Nostrand Coffee Roaster",
   "neighborhood": "Bed-Stuy",
   "city": "Brooklyn",
@@ -18646,6 +19471,7 @@ window.FYR = {
  },
  {
   "id": "n366",
+  "metro": "nyc",
   "name": "Nostrand Coffee Roasters",
   "neighborhood": "Clinton Hill",
   "city": "Brooklyn",
@@ -18666,6 +19492,7 @@ window.FYR = {
  },
  {
   "id": "n367",
+  "metro": "nyc",
   "name": "Not As Bitter",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -18686,6 +19513,7 @@ window.FYR = {
  },
  {
   "id": "n368",
+  "metro": "nyc",
   "name": "Now or Never Coffee",
   "neighborhood": "SoHo",
   "city": "Manhattan",
@@ -18706,6 +19534,7 @@ window.FYR = {
  },
  {
   "id": "n369",
+  "metro": "nyc",
   "name": "O Cafe",
   "neighborhood": "West Village",
   "city": "Manhattan",
@@ -18726,6 +19555,7 @@ window.FYR = {
  },
  {
   "id": "n370",
+  "metro": "nyc",
   "name": "Obscure Coffee Roasters",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -18746,6 +19576,7 @@ window.FYR = {
  },
  {
   "id": "n371",
+  "metro": "nyc",
   "name": "Odd Fox Coffee",
   "neighborhood": "Bed-Stuy",
   "city": "Brooklyn",
@@ -18766,6 +19597,7 @@ window.FYR = {
  },
  {
   "id": "n372",
+  "metro": "nyc",
   "name": "Odd Fox Coffee",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -18786,6 +19618,7 @@ window.FYR = {
  },
  {
   "id": "n373",
+  "metro": "nyc",
   "name": "Olas Coffee Company",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -18806,6 +19639,7 @@ window.FYR = {
  },
  {
   "id": "n374",
+  "metro": "nyc",
   "name": "Old Country Coffee",
   "neighborhood": "Hudson Yards",
   "city": "Manhattan",
@@ -18831,6 +19665,7 @@ window.FYR = {
  },
  {
   "id": "n375",
+  "metro": "nyc",
   "name": "OneTwoOne Café",
   "neighborhood": "Bed-Stuy",
   "city": "Brooklyn",
@@ -18851,6 +19686,7 @@ window.FYR = {
  },
  {
   "id": "n376",
+  "metro": "nyc",
   "name": "Orange Moon Cafè",
   "neighborhood": "Sutton Place",
   "city": "Manhattan",
@@ -18871,6 +19707,7 @@ window.FYR = {
  },
  {
   "id": "n377",
+  "metro": "nyc",
   "name": "Oren's Coffee",
   "neighborhood": "Morningside Heights",
   "city": "Manhattan",
@@ -18891,6 +19728,7 @@ window.FYR = {
  },
  {
   "id": "n378",
+  "metro": "nyc",
   "name": "Orso Coffee",
   "neighborhood": "Sheepshead Bay",
   "city": "Brooklyn",
@@ -18911,6 +19749,7 @@ window.FYR = {
  },
  {
   "id": "n379",
+  "metro": "nyc",
   "name": "Oslo Coffee Roasters",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -18931,6 +19770,7 @@ window.FYR = {
  },
  {
   "id": "n380",
+  "metro": "nyc",
   "name": "Oslo Coffee Roasters",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -18951,6 +19791,7 @@ window.FYR = {
  },
  {
   "id": "n381",
+  "metro": "nyc",
   "name": "Oslo Coffee Roasters (West Village)",
   "neighborhood": "West Village",
   "city": "Manhattan",
@@ -18973,6 +19814,7 @@ window.FYR = {
  },
  {
   "id": "n382",
+  "metro": "nyc",
   "name": "Outro",
   "neighborhood": "Greenwich Village",
   "city": "Manhattan",
@@ -18993,6 +19835,7 @@ window.FYR = {
  },
  {
   "id": "n383",
+  "metro": "nyc",
   "name": "PAPER Coffee",
   "neighborhood": "NoMad",
   "city": "Manhattan",
@@ -19013,6 +19856,7 @@ window.FYR = {
  },
  {
   "id": "n384",
+  "metro": "nyc",
   "name": "PHiL Cafe",
   "neighborhood": "Bed-Stuy",
   "city": "Brooklyn",
@@ -19033,6 +19877,7 @@ window.FYR = {
  },
  {
   "id": "n385",
+  "metro": "nyc",
   "name": "Pacha Cafe",
   "neighborhood": "Crown Heights",
   "city": "Brooklyn",
@@ -19053,6 +19898,7 @@ window.FYR = {
  },
  {
   "id": "n386",
+  "metro": "nyc",
   "name": "Pachanga Coffee",
   "neighborhood": "Prospect Heights",
   "city": "Brooklyn",
@@ -19073,6 +19919,7 @@ window.FYR = {
  },
  {
   "id": "n387",
+  "metro": "nyc",
   "name": "Pairing Café",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -19093,6 +19940,7 @@ window.FYR = {
  },
  {
   "id": "n388",
+  "metro": "nyc",
   "name": "Paloma Coffee & Bakery",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -19113,6 +19961,7 @@ window.FYR = {
  },
  {
   "id": "n389",
+  "metro": "nyc",
   "name": "Paloma Coffee & Bakery, Williamsburg",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -19133,6 +19982,7 @@ window.FYR = {
  },
  {
   "id": "n390",
+  "metro": "nyc",
   "name": "Partners Coffee - West Village",
   "neighborhood": "West Village",
   "city": "Manhattan",
@@ -19153,6 +20003,7 @@ window.FYR = {
  },
  {
   "id": "n391",
+  "metro": "nyc",
   "name": "Pasha Coffee House",
   "neighborhood": "Midwood",
   "city": "Brooklyn",
@@ -19173,6 +20024,7 @@ window.FYR = {
  },
  {
   "id": "n392",
+  "metro": "nyc",
   "name": "Patent Coffee",
   "neighborhood": "NoMad",
   "city": "Manhattan",
@@ -19193,6 +20045,7 @@ window.FYR = {
  },
  {
   "id": "n393",
+  "metro": "nyc",
   "name": "Peckish",
   "neighborhood": "Clinton Hill",
   "city": "Brooklyn",
@@ -19221,6 +20074,7 @@ window.FYR = {
  },
  {
   "id": "n394",
+  "metro": "nyc",
   "name": "Pennylane Coffee",
   "neighborhood": "Turtle Bay",
   "city": "Manhattan",
@@ -19241,6 +20095,7 @@ window.FYR = {
  },
  {
   "id": "n395",
+  "metro": "nyc",
   "name": "Picky Barista",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -19268,6 +20123,7 @@ window.FYR = {
  },
  {
   "id": "n396",
+  "metro": "nyc",
   "name": "Picky Barista",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -19295,6 +20151,7 @@ window.FYR = {
  },
  {
   "id": "n397",
+  "metro": "nyc",
   "name": "Picky Barista",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -19322,6 +20179,7 @@ window.FYR = {
  },
  {
   "id": "n398",
+  "metro": "nyc",
   "name": "Picky Barista",
   "neighborhood": "Morningside Heights",
   "city": "Manhattan",
@@ -19349,6 +20207,7 @@ window.FYR = {
  },
  {
   "id": "n399",
+  "metro": "nyc",
   "name": "Playground Cafe & Bar",
   "neighborhood": "Bed-Stuy",
   "city": "Brooklyn",
@@ -19369,6 +20228,7 @@ window.FYR = {
  },
  {
   "id": "n400",
+  "metro": "nyc",
   "name": "Plowshares Coffee Roasters",
   "neighborhood": "West Harlem",
   "city": "Manhattan",
@@ -19389,6 +20249,7 @@ window.FYR = {
  },
  {
   "id": "n401",
+  "metro": "nyc",
   "name": "Poetica Coffee",
   "neighborhood": "Windsor Terrace",
   "city": "Brooklyn",
@@ -19409,6 +20270,7 @@ window.FYR = {
  },
  {
   "id": "n402",
+  "metro": "nyc",
   "name": "Poetica Coffee",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -19429,6 +20291,7 @@ window.FYR = {
  },
  {
   "id": "n403",
+  "metro": "nyc",
   "name": "Poetica Coffee",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -19449,6 +20312,7 @@ window.FYR = {
  },
  {
   "id": "n404",
+  "metro": "nyc",
   "name": "Poetica Coffee",
   "neighborhood": "Carroll Gardens",
   "city": "Brooklyn",
@@ -19469,6 +20333,7 @@ window.FYR = {
  },
  {
   "id": "n405",
+  "metro": "nyc",
   "name": "Poetica Coffee",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -19489,6 +20354,7 @@ window.FYR = {
  },
  {
   "id": "n406",
+  "metro": "nyc",
   "name": "Poetica Coffee",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -19509,6 +20375,7 @@ window.FYR = {
  },
  {
   "id": "n407",
+  "metro": "nyc",
   "name": "Polly's Cafe",
   "neighborhood": "Crown Heights",
   "city": "Brooklyn",
@@ -19529,6 +20396,7 @@ window.FYR = {
  },
  {
   "id": "n408",
+  "metro": "nyc",
   "name": "Pollys Cafe",
   "neighborhood": "Crown Heights",
   "city": "Brooklyn",
@@ -19553,6 +20421,7 @@ window.FYR = {
  },
  {
   "id": "n409",
+  "metro": "nyc",
   "name": "Porta coffee",
   "neighborhood": "Crown Heights",
   "city": "Brooklyn",
@@ -19573,6 +20442,7 @@ window.FYR = {
  },
  {
   "id": "n410",
+  "metro": "nyc",
   "name": "Porto Rico Importing Co.",
   "neighborhood": "Greenwich Village",
   "city": "Manhattan",
@@ -19593,6 +20463,7 @@ window.FYR = {
  },
  {
   "id": "n411",
+  "metro": "nyc",
   "name": "Porto Rico Importing Co.",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -19613,6 +20484,7 @@ window.FYR = {
  },
  {
   "id": "n412",
+  "metro": "nyc",
   "name": "Postmark Cafe",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -19633,6 +20505,7 @@ window.FYR = {
  },
  {
   "id": "n413",
+  "metro": "nyc",
   "name": "Prima Brooklyn",
   "neighborhood": "Clinton Hill",
   "city": "Brooklyn",
@@ -19653,6 +20526,7 @@ window.FYR = {
  },
  {
   "id": "n414",
+  "metro": "nyc",
   "name": "Prime Grind coffee & espresso",
   "neighborhood": "Flatbush",
   "city": "Brooklyn",
@@ -19673,6 +20547,7 @@ window.FYR = {
  },
  {
   "id": "n415",
+  "metro": "nyc",
   "name": "Principles GI Coffee House",
   "neighborhood": "Gowanus",
   "city": "Brooklyn",
@@ -19700,6 +20575,7 @@ window.FYR = {
  },
  {
   "id": "n416",
+  "metro": "nyc",
   "name": "Pueblo Querido Coffee Roasters",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -19720,6 +20596,7 @@ window.FYR = {
  },
  {
   "id": "n417",
+  "metro": "nyc",
   "name": "Pueblo Querido Coffee Roasters",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -19740,6 +20617,7 @@ window.FYR = {
  },
  {
   "id": "n418",
+  "metro": "nyc",
   "name": "Pueblo Querido Coffee Roasters Cafe de Colombia 2",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -19760,6 +20638,7 @@ window.FYR = {
  },
  {
   "id": "n419",
+  "metro": "nyc",
   "name": "Pulley Coffee Bar",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
@@ -19780,6 +20659,7 @@ window.FYR = {
  },
  {
   "id": "n420",
+  "metro": "nyc",
   "name": "Pulse Coffee",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -19800,6 +20680,7 @@ window.FYR = {
  },
  {
   "id": "n421",
+  "metro": "nyc",
   "name": "Qahwah Time specialty coffee",
   "neighborhood": "Brooklyn Heights",
   "city": "Brooklyn",
@@ -19820,6 +20701,7 @@ window.FYR = {
  },
  {
   "id": "n422",
+  "metro": "nyc",
   "name": "Qahwah Valley",
   "neighborhood": "Kips Bay",
   "city": "Manhattan",
@@ -19844,6 +20726,7 @@ window.FYR = {
  },
  {
   "id": "n423",
+  "metro": "nyc",
   "name": "REGULAR",
   "neighborhood": "SoHo",
   "city": "Manhattan",
@@ -19872,6 +20755,7 @@ window.FYR = {
  },
  {
   "id": "n424",
+  "metro": "nyc",
   "name": "Red Beard Coffee & Bakery",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -19892,6 +20776,7 @@ window.FYR = {
  },
  {
   "id": "n425",
+  "metro": "nyc",
   "name": "Red Coffee Stand",
   "neighborhood": "DUMBO",
   "city": "Brooklyn",
@@ -19912,6 +20797,7 @@ window.FYR = {
  },
  {
   "id": "n426",
+  "metro": "nyc",
   "name": "Red's Coffee & Bakery",
   "neighborhood": "Yorkville",
   "city": "Manhattan",
@@ -19932,6 +20818,7 @@ window.FYR = {
  },
  {
   "id": "n427",
+  "metro": "nyc",
   "name": "Remi Flower & Coffee",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -19952,6 +20839,7 @@ window.FYR = {
  },
  {
   "id": "n428",
+  "metro": "nyc",
   "name": "Remi Flower Coffee",
   "neighborhood": "Murray Hill",
   "city": "Manhattan",
@@ -19972,6 +20860,7 @@ window.FYR = {
  },
  {
   "id": "n429",
+  "metro": "nyc",
   "name": "Rex",
   "neighborhood": "Hell's Kitchen",
   "city": "Manhattan",
@@ -19999,6 +20888,7 @@ window.FYR = {
  },
  {
   "id": "n430",
+  "metro": "nyc",
   "name": "Ricotta Coffee",
   "neighborhood": "Crown Heights",
   "city": "Brooklyn",
@@ -20021,6 +20911,7 @@ window.FYR = {
  },
  {
   "id": "n431",
+  "metro": "nyc",
   "name": "Rito Espresso Bar",
   "neighborhood": "NoMad",
   "city": "Manhattan",
@@ -20041,6 +20932,7 @@ window.FYR = {
  },
  {
   "id": "n432",
+  "metro": "nyc",
   "name": "Roast Coffee",
   "neighborhood": "Murray Hill",
   "city": "Manhattan",
@@ -20061,6 +20953,7 @@ window.FYR = {
  },
  {
   "id": "n433",
+  "metro": "nyc",
   "name": "Roasting Plant Coffee",
   "neighborhood": "Lower East Side",
   "city": "Manhattan",
@@ -20081,6 +20974,7 @@ window.FYR = {
  },
  {
   "id": "n434",
+  "metro": "nyc",
   "name": "Romeo & Juliet Colombian Coffee",
   "neighborhood": "Hell's Kitchen",
   "city": "Manhattan",
@@ -20101,6 +20995,7 @@ window.FYR = {
  },
  {
   "id": "n435",
+  "metro": "nyc",
   "name": "Root Hill Cafe",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -20121,6 +21016,7 @@ window.FYR = {
  },
  {
   "id": "n436",
+  "metro": "nyc",
   "name": "Roots Cafe",
   "neighborhood": "South Slope",
   "city": "Brooklyn",
@@ -20141,6 +21037,7 @@ window.FYR = {
  },
  {
   "id": "n437",
+  "metro": "nyc",
   "name": "Rose Wolf Coffee",
   "neighborhood": "East Williamsburg",
   "city": "Brooklyn",
@@ -20161,6 +21058,7 @@ window.FYR = {
  },
  {
   "id": "n438",
+  "metro": "nyc",
   "name": "Round K Coffee Roasters",
   "neighborhood": "Lower East Side",
   "city": "Manhattan",
@@ -20181,6 +21079,7 @@ window.FYR = {
  },
  {
   "id": "n439",
+  "metro": "nyc",
   "name": "Royal Coffee",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -20201,6 +21100,7 @@ window.FYR = {
  },
  {
   "id": "n440",
+  "metro": "nyc",
   "name": "Rule 25/7",
   "neighborhood": "Chinatown",
   "city": "Manhattan",
@@ -20229,6 +21129,7 @@ window.FYR = {
  },
  {
   "id": "n441",
+  "metro": "nyc",
   "name": "Rêve Coffee",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
@@ -20249,6 +21150,7 @@ window.FYR = {
  },
  {
   "id": "n442",
+  "metro": "nyc",
   "name": "SEY Coffee",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -20269,6 +21171,7 @@ window.FYR = {
  },
  {
   "id": "n443",
+  "metro": "nyc",
   "name": "Saint Coffee Bar",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
@@ -20289,6 +21192,7 @@ window.FYR = {
  },
  {
   "id": "n444",
+  "metro": "nyc",
   "name": "Saltwater Coffee",
   "neighborhood": "West Village",
   "city": "Manhattan",
@@ -20309,6 +21213,7 @@ window.FYR = {
  },
  {
   "id": "n445",
+  "metro": "nyc",
   "name": "Saltwater Coffee",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -20329,6 +21234,7 @@ window.FYR = {
  },
  {
   "id": "n446",
+  "metro": "nyc",
   "name": "Sammy L Coffee",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -20349,6 +21255,7 @@ window.FYR = {
  },
  {
   "id": "n447",
+  "metro": "nyc",
   "name": "Samrah Coffee",
   "neighborhood": "Astoria",
   "city": "Astoria",
@@ -20369,6 +21276,7 @@ window.FYR = {
  },
  {
   "id": "n448",
+  "metro": "nyc",
   "name": "Saturn Road",
   "neighborhood": "Cobble Hill",
   "city": "Brooklyn",
@@ -20397,6 +21305,7 @@ window.FYR = {
  },
  {
   "id": "n449",
+  "metro": "nyc",
   "name": "Savor Coffee & More 2",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -20417,6 +21326,7 @@ window.FYR = {
  },
  {
   "id": "n450",
+  "metro": "nyc",
   "name": "Sawada Coffee",
   "neighborhood": "SoHo",
   "city": "Manhattan",
@@ -20445,6 +21355,7 @@ window.FYR = {
  },
  {
   "id": "n451",
+  "metro": "nyc",
   "name": "Say Coffee",
   "neighborhood": "Sutton Place",
   "city": "Manhattan",
@@ -20465,6 +21376,7 @@ window.FYR = {
  },
  {
   "id": "n452",
+  "metro": "nyc",
   "name": "Secret Coffee",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -20485,6 +21397,7 @@ window.FYR = {
  },
  {
   "id": "n453",
+  "metro": "nyc",
   "name": "Sensuous Bean",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -20505,6 +21418,7 @@ window.FYR = {
  },
  {
   "id": "n454",
+  "metro": "nyc",
   "name": "Seven Grams Caffé",
   "neighborhood": "Flatiron",
   "city": "Manhattan",
@@ -20525,6 +21439,7 @@ window.FYR = {
  },
  {
   "id": "n455",
+  "metro": "nyc",
   "name": "Seven Grams Caffé (Hudson Square)",
   "neighborhood": "Hudson Square",
   "city": "Manhattan",
@@ -20545,6 +21460,7 @@ window.FYR = {
  },
  {
   "id": "n456",
+  "metro": "nyc",
   "name": "Simpl Coffee",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -20565,6 +21481,7 @@ window.FYR = {
  },
  {
   "id": "n457",
+  "metro": "nyc",
   "name": "Simpl Coffee",
   "neighborhood": "Midtown East",
   "city": "Manhattan",
@@ -20585,6 +21502,7 @@ window.FYR = {
  },
  {
   "id": "n458",
+  "metro": "nyc",
   "name": "Sippy Cafe",
   "neighborhood": "Brooklyn Heights",
   "city": "Brooklyn",
@@ -20605,6 +21523,7 @@ window.FYR = {
  },
  {
   "id": "n459",
+  "metro": "nyc",
   "name": "Sit & Wonder Cafe",
   "neighborhood": "Prospect Heights",
   "city": "Brooklyn",
@@ -20625,6 +21544,7 @@ window.FYR = {
  },
  {
   "id": "n460",
+  "metro": "nyc",
   "name": "Sky Moka",
   "neighborhood": "Brighton Beach",
   "city": "Brooklyn",
@@ -20653,6 +21573,7 @@ window.FYR = {
  },
  {
   "id": "n461",
+  "metro": "nyc",
   "name": "Slate Cafe NoMad",
   "neighborhood": "NoMad",
   "city": "Manhattan",
@@ -20680,6 +21601,7 @@ window.FYR = {
  },
  {
   "id": "n462",
+  "metro": "nyc",
   "name": "So Good Coffee",
   "neighborhood": "Greenwich Village",
   "city": "Manhattan",
@@ -20700,6 +21622,7 @@ window.FYR = {
  },
  {
   "id": "n463",
+  "metro": "nyc",
   "name": "Social House Café",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -20720,6 +21643,7 @@ window.FYR = {
  },
  {
   "id": "n464",
+  "metro": "nyc",
   "name": "Sojourner Coffee",
   "neighborhood": "Harlem",
   "city": "Manhattan",
@@ -20740,6 +21664,7 @@ window.FYR = {
  },
  {
   "id": "n465",
+  "metro": "nyc",
   "name": "Solid State Coffee",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -20769,6 +21694,7 @@ window.FYR = {
  },
  {
   "id": "n466",
+  "metro": "nyc",
   "name": "Sote Coffee Roasters",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -20789,6 +21715,7 @@ window.FYR = {
  },
  {
   "id": "n467",
+  "metro": "nyc",
   "name": "Soul Cafe Coffee Roasters",
   "neighborhood": "Bed-Stuy",
   "city": "Brooklyn",
@@ -20809,6 +21736,7 @@ window.FYR = {
  },
  {
   "id": "n468",
+  "metro": "nyc",
   "name": "Spitfire Coffee & Sandwiches",
   "neighborhood": "Flatiron",
   "city": "Manhattan",
@@ -20829,6 +21757,7 @@ window.FYR = {
  },
  {
   "id": "n469",
+  "metro": "nyc",
   "name": "Square Coffee",
   "neighborhood": "Sunset Park",
   "city": "Brooklyn",
@@ -20849,6 +21778,7 @@ window.FYR = {
  },
  {
   "id": "n470",
+  "metro": "nyc",
   "name": "Square Coffee",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -20869,6 +21799,7 @@ window.FYR = {
  },
  {
   "id": "n471",
+  "metro": "nyc",
   "name": "St Kilda Coffee",
   "neighborhood": "Hell's Kitchen",
   "city": "Manhattan",
@@ -20889,6 +21820,7 @@ window.FYR = {
  },
  {
   "id": "n472",
+  "metro": "nyc",
   "name": "St Mark's Coffee & Tea",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -20909,6 +21841,7 @@ window.FYR = {
  },
  {
   "id": "n473",
+  "metro": "nyc",
   "name": "Starstruck Coffee",
   "neighborhood": "Hell's Kitchen",
   "city": "Manhattan",
@@ -20929,6 +21862,7 @@ window.FYR = {
  },
  {
   "id": "n474",
+  "metro": "nyc",
   "name": "Starz Coffee Cafe",
   "neighborhood": "Sunset Park",
   "city": "Brooklyn",
@@ -20949,6 +21883,7 @@ window.FYR = {
  },
  {
   "id": "n475",
+  "metro": "nyc",
   "name": "Steeplechase Coffee",
   "neighborhood": "Windsor Terrace",
   "city": "Brooklyn",
@@ -20969,6 +21904,7 @@ window.FYR = {
  },
  {
   "id": "n476",
+  "metro": "nyc",
   "name": "Stone Street Cafe (SoHo)",
   "neighborhood": "SoHo",
   "city": "Manhattan",
@@ -20989,6 +21925,7 @@ window.FYR = {
  },
  {
   "id": "n477",
+  "metro": "nyc",
   "name": "Suited NYC",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -21009,6 +21946,7 @@ window.FYR = {
  },
  {
   "id": "n478",
+  "metro": "nyc",
   "name": "Sump Coffee Brooklyn",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -21029,6 +21967,7 @@ window.FYR = {
  },
  {
   "id": "n479",
+  "metro": "nyc",
   "name": "Sunflower Espresso Bar",
   "neighborhood": "Midtown",
   "city": "Manhattan",
@@ -21049,6 +21988,7 @@ window.FYR = {
  },
  {
   "id": "n480",
+  "metro": "nyc",
   "name": "Super Nice Coffee and Bakery",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -21069,6 +22009,7 @@ window.FYR = {
  },
  {
   "id": "n481",
+  "metro": "nyc",
   "name": "Super Nice Coffee and Bakery",
   "neighborhood": "East Harlem",
   "city": "Manhattan",
@@ -21089,6 +22030,7 @@ window.FYR = {
  },
  {
   "id": "n482",
+  "metro": "nyc",
   "name": "Swallow Cafe",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -21115,6 +22057,7 @@ window.FYR = {
  },
  {
   "id": "n483",
+  "metro": "nyc",
   "name": "Sweetleaf Coffee Roasters",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -21135,6 +22078,7 @@ window.FYR = {
  },
  {
   "id": "n484",
+  "metro": "nyc",
   "name": "Techne Kafe",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -21155,6 +22099,7 @@ window.FYR = {
  },
  {
   "id": "n485",
+  "metro": "nyc",
   "name": "Ten Thousand Coffee",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -21175,6 +22120,7 @@ window.FYR = {
  },
  {
   "id": "n486",
+  "metro": "nyc",
   "name": "Ten Thousand Coffee",
   "neighborhood": "Midtown",
   "city": "Manhattan",
@@ -21195,6 +22141,7 @@ window.FYR = {
  },
  {
   "id": "n487",
+  "metro": "nyc",
   "name": "Ten Thousand Coffee",
   "neighborhood": "Midtown East",
   "city": "Manhattan",
@@ -21215,6 +22162,7 @@ window.FYR = {
  },
  {
   "id": "n488",
+  "metro": "nyc",
   "name": "Tenpa’s Coffee",
   "neighborhood": "Sutton Place",
   "city": "Manhattan",
@@ -21235,6 +22183,7 @@ window.FYR = {
  },
  {
   "id": "n489",
+  "metro": "nyc",
   "name": "Terremoto Coffee",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
@@ -21255,6 +22204,7 @@ window.FYR = {
  },
  {
   "id": "n490",
+  "metro": "nyc",
   "name": "The Bean",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -21275,6 +22225,7 @@ window.FYR = {
  },
  {
   "id": "n491",
+  "metro": "nyc",
   "name": "The Block Coffee",
   "neighborhood": "Gowanus",
   "city": "Brooklyn",
@@ -21295,6 +22246,7 @@ window.FYR = {
  },
  {
   "id": "n492",
+  "metro": "nyc",
   "name": "The Coffee Haus",
   "neighborhood": "Murray Hill",
   "city": "Manhattan",
@@ -21315,6 +22267,7 @@ window.FYR = {
  },
  {
   "id": "n493",
+  "metro": "nyc",
   "name": "The Coffee Inn",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -21335,6 +22288,7 @@ window.FYR = {
  },
  {
   "id": "n494",
+  "metro": "nyc",
   "name": "The Concrete Jungle - Coffee & Plant Shop",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -21355,6 +22309,7 @@ window.FYR = {
  },
  {
   "id": "n495",
+  "metro": "nyc",
   "name": "The Jolly Goat Coffee Bar",
   "neighborhood": "Hell's Kitchen",
   "city": "Manhattan",
@@ -21383,6 +22338,7 @@ window.FYR = {
  },
  {
   "id": "n496",
+  "metro": "nyc",
   "name": "The Lazy Llama Coffee Bar",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -21403,6 +22359,7 @@ window.FYR = {
  },
  {
   "id": "n497",
+  "metro": "nyc",
   "name": "The Oma Shop",
   "neighborhood": "Harlem",
   "city": "Manhattan",
@@ -21423,6 +22380,7 @@ window.FYR = {
  },
  {
   "id": "n498",
+  "metro": "nyc",
   "name": "The Walkers Espresso",
   "neighborhood": "West Village",
   "city": "Manhattan",
@@ -21443,6 +22401,7 @@ window.FYR = {
  },
  {
   "id": "n499",
+  "metro": "nyc",
   "name": "Think Coffee",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -21463,6 +22422,7 @@ window.FYR = {
  },
  {
   "id": "n500",
+  "metro": "nyc",
   "name": "Think Coffee",
   "neighborhood": "SoHo",
   "city": "Manhattan",
@@ -21483,6 +22443,7 @@ window.FYR = {
  },
  {
   "id": "n501",
+  "metro": "nyc",
   "name": "Think Coffee",
   "neighborhood": "SoHo",
   "city": "Manhattan",
@@ -21503,6 +22464,7 @@ window.FYR = {
  },
  {
   "id": "n502",
+  "metro": "nyc",
   "name": "Think Coffee",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -21523,6 +22485,7 @@ window.FYR = {
  },
  {
   "id": "n503",
+  "metro": "nyc",
   "name": "Think Coffee",
   "neighborhood": "West Village",
   "city": "Manhattan",
@@ -21543,6 +22506,7 @@ window.FYR = {
  },
  {
   "id": "n504",
+  "metro": "nyc",
   "name": "Think Coffee",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
@@ -21563,6 +22527,7 @@ window.FYR = {
  },
  {
   "id": "n505",
+  "metro": "nyc",
   "name": "Think Coffee",
   "neighborhood": "NoMad",
   "city": "Manhattan",
@@ -21583,6 +22548,7 @@ window.FYR = {
  },
  {
   "id": "n506",
+  "metro": "nyc",
   "name": "Think Coffee",
   "neighborhood": "Gramercy",
   "city": "Manhattan",
@@ -21603,6 +22569,7 @@ window.FYR = {
  },
  {
   "id": "n507",
+  "metro": "nyc",
   "name": "Think Coffee",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
@@ -21623,6 +22590,7 @@ window.FYR = {
  },
  {
   "id": "n508",
+  "metro": "nyc",
   "name": "Think Coffee (Bleecker St)",
   "neighborhood": "NoHo",
   "city": "Manhattan",
@@ -21645,6 +22613,7 @@ window.FYR = {
  },
  {
   "id": "n509",
+  "metro": "nyc",
   "name": "Think Coffee (Mercer St)",
   "neighborhood": "Greenwich Village",
   "city": "Manhattan",
@@ -21667,6 +22636,7 @@ window.FYR = {
  },
  {
   "id": "n510",
+  "metro": "nyc",
   "name": "Third Rail Coffee",
   "neighborhood": "Greenwich Village",
   "city": "Manhattan",
@@ -21694,6 +22664,7 @@ window.FYR = {
  },
  {
   "id": "n511",
+  "metro": "nyc",
   "name": "Tiny Dancer Coffee",
   "neighborhood": "Midtown",
   "city": "Manhattan",
@@ -21722,6 +22693,7 @@ window.FYR = {
  },
  {
   "id": "n512",
+  "metro": "nyc",
   "name": "Twist Coffee",
   "neighborhood": "Dyker Heights",
   "city": "Brooklyn",
@@ -21742,6 +22714,7 @@ window.FYR = {
  },
  {
   "id": "n513",
+  "metro": "nyc",
   "name": "Under Pressure Coffee (31st Ave)",
   "neighborhood": "Astoria",
   "city": "Astoria",
@@ -21769,6 +22742,7 @@ window.FYR = {
  },
  {
   "id": "n514",
+  "metro": "nyc",
   "name": "Under Pressure Coffee (31st St)",
   "neighborhood": "Astoria",
   "city": "Astoria",
@@ -21796,6 +22770,7 @@ window.FYR = {
  },
  {
   "id": "n515",
+  "metro": "nyc",
   "name": "Uro Cafe",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -21816,6 +22791,7 @@ window.FYR = {
  },
  {
   "id": "n516",
+  "metro": "nyc",
   "name": "V-Nam Cafe",
   "neighborhood": "East Village",
   "city": "Manhattan",
@@ -21836,6 +22812,7 @@ window.FYR = {
  },
  {
   "id": "n517",
+  "metro": "nyc",
   "name": "Vanilla Gorilla Cafe",
   "neighborhood": "Garment District",
   "city": "Manhattan",
@@ -21861,6 +22838,7 @@ window.FYR = {
  },
  {
   "id": "n518",
+  "metro": "nyc",
   "name": "Variety Coffee",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -21881,6 +22859,7 @@ window.FYR = {
  },
  {
   "id": "n519",
+  "metro": "nyc",
   "name": "Variety Coffee Roasters",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -21901,6 +22880,7 @@ window.FYR = {
  },
  {
   "id": "n520",
+  "metro": "nyc",
   "name": "Variety Coffee Roasters",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -21921,6 +22901,7 @@ window.FYR = {
  },
  {
   "id": "n521",
+  "metro": "nyc",
   "name": "Variety Coffee Roasters",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -21941,6 +22922,7 @@ window.FYR = {
  },
  {
   "id": "n522",
+  "metro": "nyc",
   "name": "Variety Coffee Roasters",
   "neighborhood": "Greenpoint",
   "city": "Brooklyn",
@@ -21961,6 +22943,7 @@ window.FYR = {
  },
  {
   "id": "n523",
+  "metro": "nyc",
   "name": "Variety Coffee Roasters",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -21981,6 +22964,7 @@ window.FYR = {
  },
  {
   "id": "n524",
+  "metro": "nyc",
   "name": "Variety Coffee Roasters",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
@@ -22001,6 +22985,7 @@ window.FYR = {
  },
  {
   "id": "n525",
+  "metro": "nyc",
   "name": "Variety Coffee Roasters",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -22021,6 +23006,7 @@ window.FYR = {
  },
  {
   "id": "n526",
+  "metro": "nyc",
   "name": "Variety Coffee Roasters",
   "neighborhood": "Upper East Side",
   "city": "Manhattan",
@@ -22041,6 +23027,7 @@ window.FYR = {
  },
  {
   "id": "n527",
+  "metro": "nyc",
   "name": "Velvette Black",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -22061,6 +23048,7 @@ window.FYR = {
  },
  {
   "id": "n528",
+  "metro": "nyc",
   "name": "Velvette Brew",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -22081,6 +23069,7 @@ window.FYR = {
  },
  {
   "id": "n529",
+  "metro": "nyc",
   "name": "Velvette Espresso Bar",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
@@ -22101,6 +23090,7 @@ window.FYR = {
  },
  {
   "id": "n530",
+  "metro": "nyc",
   "name": "Volare Espresso Bar",
   "neighborhood": "Park Slope",
   "city": "Brooklyn",
@@ -22121,6 +23111,7 @@ window.FYR = {
  },
  {
   "id": "n531",
+  "metro": "nyc",
   "name": "Voyager Espresso",
   "neighborhood": "Financial District",
   "city": "Manhattan",
@@ -22141,6 +23132,7 @@ window.FYR = {
  },
  {
   "id": "n532",
+  "metro": "nyc",
   "name": "Werkshop Coffee Co.",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -22161,6 +23153,7 @@ window.FYR = {
  },
  {
   "id": "n533",
+  "metro": "nyc",
   "name": "Whistle & Fizz",
   "neighborhood": "Greenwich Village",
   "city": "Manhattan",
@@ -22181,6 +23174,7 @@ window.FYR = {
  },
  {
   "id": "n534",
+  "metro": "nyc",
   "name": "White Noise Coffee",
   "neighborhood": "Hell's Kitchen",
   "city": "Manhattan",
@@ -22209,6 +23203,7 @@ window.FYR = {
  },
  {
   "id": "n535",
+  "metro": "nyc",
   "name": "White Noise Coffee - Coffee Shop & Roastery",
   "neighborhood": "Boerum Hill",
   "city": "Brooklyn",
@@ -22237,6 +23232,7 @@ window.FYR = {
  },
  {
   "id": "n536",
+  "metro": "nyc",
   "name": "Windsor Coffee",
   "neighborhood": "Kensington",
   "city": "Brooklyn",
@@ -22257,6 +23253,7 @@ window.FYR = {
  },
  {
   "id": "n537",
+  "metro": "nyc",
   "name": "Xoco-Latte",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -22277,6 +23274,7 @@ window.FYR = {
  },
  {
   "id": "n538",
+  "metro": "nyc",
   "name": "Yanni’s Coffee",
   "neighborhood": "Chelsea",
   "city": "Manhattan",
@@ -22297,6 +23295,7 @@ window.FYR = {
  },
  {
   "id": "n539",
+  "metro": "nyc",
   "name": "YellowSun Coffee",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -22317,6 +23316,7 @@ window.FYR = {
  },
  {
   "id": "n540",
+  "metro": "nyc",
   "name": "Yohevet Coffee Shop Brooklyn (Kosher)",
   "neighborhood": "Downtown Brooklyn",
   "city": "Brooklyn",
@@ -22343,6 +23343,7 @@ window.FYR = {
  },
  {
   "id": "n541",
+  "metro": "nyc",
   "name": "Zaruma Gold Coffee",
   "neighborhood": "DUMBO",
   "city": "Brooklyn",
@@ -22363,6 +23364,7 @@ window.FYR = {
  },
  {
   "id": "n542",
+  "metro": "nyc",
   "name": "Zelma's Caffe",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -22383,6 +23385,7 @@ window.FYR = {
  },
  {
   "id": "n543",
+  "metro": "nyc",
   "name": "Zibetto Espresso Bar",
   "neighborhood": "Midtown",
   "city": "Manhattan",
@@ -22403,6 +23406,7 @@ window.FYR = {
  },
  {
   "id": "n544",
+  "metro": "nyc",
   "name": "Zibetto Espresso Bar",
   "neighborhood": "Midtown West",
   "city": "Manhattan",
@@ -22423,6 +23427,7 @@ window.FYR = {
  },
  {
   "id": "n545",
+  "metro": "nyc",
   "name": "Züri Coffee",
   "neighborhood": "Sutton Place",
   "city": "Manhattan",
@@ -22443,6 +23448,7 @@ window.FYR = {
  },
  {
   "id": "n546",
+  "metro": "nyc",
   "name": "Züri Coffee",
   "neighborhood": "Upper West Side",
   "city": "Manhattan",
@@ -22463,6 +23469,7 @@ window.FYR = {
  },
  {
   "id": "n547",
+  "metro": "nyc",
   "name": "hamlet coffee company",
   "neighborhood": "Flatbush",
   "city": "Brooklyn",
@@ -22483,6 +23490,7 @@ window.FYR = {
  },
  {
   "id": "n548",
+  "metro": "nyc",
   "name": "noa, a café",
   "neighborhood": "Midtown",
   "city": "Manhattan",
@@ -22503,6 +23511,7 @@ window.FYR = {
  },
  {
   "id": "n549",
+  "metro": "nyc",
   "name": "rite. coffee",
   "neighborhood": "Williamsburg",
   "city": "Brooklyn",
@@ -22523,6 +23532,7 @@ window.FYR = {
  },
  {
   "id": "n550",
+  "metro": "nyc",
   "name": "september",
   "neighborhood": "Bed-Stuy",
   "city": "Brooklyn",
@@ -22543,6 +23553,7 @@ window.FYR = {
  },
  {
   "id": "n551",
+  "metro": "nyc",
   "name": "three legged cat",
   "neighborhood": "East Williamsburg",
   "city": "Brooklyn",
@@ -22566,6 +23577,7 @@ window.FYR = {
  },
  {
   "id": "n552",
+  "metro": "nyc",
   "name": "tikal cafe",
   "neighborhood": "Bushwick",
   "city": "Brooklyn",
@@ -22590,6 +23602,7 @@ window.FYR = {
  },
  {
   "id": "p4",
+  "metro": "pgh",
   "name": "Afters Cafe",
   "neighborhood": "Lawrenceville",
   "city": "Pittsburgh",
@@ -22612,6 +23625,7 @@ window.FYR = {
  },
  {
   "id": "p5",
+  "metro": "pgh",
   "name": "Allegheny Coffee & Tea Exchange",
   "neighborhood": "Strip District",
   "city": "Pittsburgh",
@@ -22638,6 +23652,7 @@ window.FYR = {
  },
  {
   "id": "p7",
+  "metro": "pgh",
   "name": "Arabica Robusta Coffee House",
   "neighborhood": "Homestead",
   "city": "Homestead, PA",
@@ -22665,6 +23680,7 @@ window.FYR = {
  },
  {
   "id": "p11",
+  "metro": "pgh",
   "name": "BeanThru",
   "neighborhood": null,
   "city": "Pittsburgh",
@@ -22685,6 +23701,7 @@ window.FYR = {
  },
  {
   "id": "p12",
+  "metro": "pgh",
   "name": "Biddle's Escape",
   "neighborhood": "Regent Square",
   "city": "Wilkinsburg",
@@ -22705,6 +23722,7 @@ window.FYR = {
  },
  {
   "id": "p13",
+  "metro": "pgh",
   "name": "Big Dog Coffee",
   "neighborhood": "South Side",
   "city": "Pittsburgh",
@@ -22725,6 +23743,7 @@ window.FYR = {
  },
  {
   "id": "p14",
+  "metro": "pgh",
   "name": "Brave Bean Coffee Company",
   "neighborhood": "North Shore",
   "city": "Pittsburgh",
@@ -22745,6 +23764,7 @@ window.FYR = {
  },
  {
   "id": "p16",
+  "metro": "pgh",
   "name": "Brewberry Pittsburgh",
   "neighborhood": "East Liberty",
   "city": "Pittsburgh",
@@ -22770,6 +23790,7 @@ window.FYR = {
  },
  {
   "id": "p17",
+  "metro": "pgh",
   "name": "Brother Andre's Cafe",
   "neighborhood": "Downtown",
   "city": "Pittsburgh",
@@ -22796,6 +23817,7 @@ window.FYR = {
  },
  {
   "id": "p18",
+  "metro": "pgh",
   "name": "Cafe Americano",
   "neighborhood": "Mt. Lebanon",
   "city": "Pittsburgh",
@@ -22823,6 +23845,7 @@ window.FYR = {
  },
  {
   "id": "p20",
+  "metro": "pgh",
   "name": "Caffè D'Amore",
   "neighborhood": "Lawrenceville",
   "city": "Pittsburgh",
@@ -22843,6 +23866,7 @@ window.FYR = {
  },
  {
   "id": "p22",
+  "metro": "pgh",
   "name": "Café Cravings",
   "neighborhood": "Mount Washington",
   "city": "Pittsburgh",
@@ -22863,6 +23887,7 @@ window.FYR = {
  },
  {
   "id": "p24",
+  "metro": "pgh",
   "name": "California Coffee Bar",
   "neighborhood": "Brighton Heights",
   "city": "Pittsburgh",
@@ -22887,6 +23912,7 @@ window.FYR = {
  },
  {
   "id": "p26",
+  "metro": "pgh",
   "name": "Carnegie Coffee Company",
   "neighborhood": "Carnegie",
   "city": "Carnegie",
@@ -22907,6 +23933,7 @@ window.FYR = {
  },
  {
   "id": "p28",
+  "metro": "pgh",
   "name": "Coffee, Etc.",
   "neighborhood": null,
   "city": "Castle Shannon",
@@ -22930,6 +23957,7 @@ window.FYR = {
  },
  {
   "id": "p29",
+  "metro": "pgh",
   "name": "COLOMBINO Coffee",
   "neighborhood": "North Side",
   "city": "Pittsburgh",
@@ -22958,6 +23986,7 @@ window.FYR = {
  },
  {
   "id": "p30",
+  "metro": "pgh",
   "name": "Commonplace Coffee",
   "neighborhood": "North Side",
   "city": "Pittsburgh",
@@ -22985,6 +24014,7 @@ window.FYR = {
  },
  {
   "id": "p31",
+  "metro": "pgh",
   "name": "Commonplace Coffee",
   "neighborhood": "South Side",
   "city": "Pittsburgh",
@@ -23012,6 +24042,7 @@ window.FYR = {
  },
  {
   "id": "p32",
+  "metro": "pgh",
   "name": "Commonplace Coffee",
   "neighborhood": "Garfield",
   "city": "Pittsburgh",
@@ -23035,6 +24066,7 @@ window.FYR = {
  },
  {
   "id": "p33",
+  "metro": "pgh",
   "name": "Commonplace Coffee",
   "neighborhood": "Shadyside",
   "city": "Pittsburgh",
@@ -23062,6 +24094,7 @@ window.FYR = {
  },
  {
   "id": "p34",
+  "metro": "pgh",
   "name": "Commonplace Coffee",
   "neighborhood": "Squirrel Hill",
   "city": "Pittsburgh",
@@ -23089,6 +24122,7 @@ window.FYR = {
  },
  {
   "id": "p35",
+  "metro": "pgh",
   "name": "Commonplace Coffee (Rockwell Park)",
   "neighborhood": "Point Breeze",
   "city": "Pittsburgh",
@@ -23116,6 +24150,7 @@ window.FYR = {
  },
  {
   "id": "p36",
+  "metro": "pgh",
   "name": "Constellation Coffee",
   "neighborhood": "Lawrenceville",
   "city": "Pittsburgh",
@@ -23138,6 +24173,7 @@ window.FYR = {
  },
  {
   "id": "p37",
+  "metro": "pgh",
   "name": "Convive Coffee",
   "neighborhood": "North Shore",
   "city": "Pittsburgh",
@@ -23166,6 +24202,7 @@ window.FYR = {
  },
  {
   "id": "p38",
+  "metro": "pgh",
   "name": "Convive Coffee Roastery",
   "neighborhood": "Lawrenceville",
   "city": "Pittsburgh",
@@ -23194,6 +24231,7 @@ window.FYR = {
  },
  {
   "id": "p41",
+  "metro": "pgh",
   "name": "De Fer Coffee & Tea",
   "neighborhood": "Troy Hill",
   "city": "Pittsburgh",
@@ -23214,6 +24252,7 @@ window.FYR = {
  },
  {
   "id": "p42",
+  "metro": "pgh",
   "name": "De Fer Coffee & Tea",
   "neighborhood": "Strip District",
   "city": "Pittsburgh",
@@ -23245,6 +24284,7 @@ window.FYR = {
  },
  {
   "id": "p44",
+  "metro": "pgh",
   "name": "De Fer Coffee & Tea",
   "neighborhood": "Downtown",
   "city": "Pittsburgh",
@@ -23269,6 +24309,7 @@ window.FYR = {
  },
  {
   "id": "p47",
+  "metro": "pgh",
   "name": "Divvy Coffee & Buns",
   "neighborhood": "Oakland",
   "city": "Pittsburgh",
@@ -23293,6 +24334,7 @@ window.FYR = {
  },
  {
   "id": "p48",
+  "metro": "pgh",
   "name": "Dynamic Coffee La Galeria",
   "neighborhood": "East Liberty",
   "city": "Pittsburgh",
@@ -23313,6 +24355,7 @@ window.FYR = {
  },
  {
   "id": "p49",
+  "metro": "pgh",
   "name": "Dynamic Coffee Roasters",
   "neighborhood": "South Side",
   "city": "Pittsburgh",
@@ -23333,6 +24376,7 @@ window.FYR = {
  },
  {
   "id": "p50",
+  "metro": "pgh",
   "name": "ECHT Coffee House",
   "neighborhood": null,
   "city": "Pittsburgh",
@@ -23358,6 +24402,7 @@ window.FYR = {
  },
  {
   "id": "p51",
+  "metro": "pgh",
   "name": "Espresso a Mano",
   "neighborhood": "Dormont",
   "city": "Pittsburgh",
@@ -23381,6 +24426,7 @@ window.FYR = {
  },
  {
   "id": "p52",
+  "metro": "pgh",
   "name": "Espresso A Mano",
   "neighborhood": "Lawrenceville",
   "city": "Pittsburgh",
@@ -23401,6 +24447,7 @@ window.FYR = {
  },
  {
   "id": "p53",
+  "metro": "pgh",
   "name": "Espresso a Mano",
   "neighborhood": "Squirrel Hill",
   "city": "Pittsburgh",
@@ -23421,6 +24468,7 @@ window.FYR = {
  },
  {
   "id": "p54",
+  "metro": "pgh",
   "name": "Fig Tree Coffee",
   "neighborhood": "Crafton",
   "city": "Pittsburgh",
@@ -23449,6 +24497,7 @@ window.FYR = {
  },
  {
   "id": "p56",
+  "metro": "pgh",
   "name": "Gasoline Street Coffee Company",
   "neighborhood": "Downtown",
   "city": "Pittsburgh",
@@ -23477,6 +24526,7 @@ window.FYR = {
  },
  {
   "id": "p57",
+  "metro": "pgh",
   "name": "Grim Wizard Coffee",
   "neighborhood": "Allentown",
   "city": "Pittsburgh",
@@ -23505,6 +24555,7 @@ window.FYR = {
  },
  {
   "id": "p58",
+  "metro": "pgh",
   "name": "Happenstance Cafe",
   "neighborhood": "Lawrenceville",
   "city": "Pittsburgh",
@@ -23532,6 +24583,7 @@ window.FYR = {
  },
  {
   "id": "p60",
+  "metro": "pgh",
   "name": "Hilltop Coffee & Tea",
   "neighborhood": "Allentown",
   "city": "Pittsburgh",
@@ -23560,6 +24612,7 @@ window.FYR = {
  },
  {
   "id": "p62",
+  "metro": "pgh",
   "name": "Inkwell Coffee Shop",
   "neighborhood": "Lawrenceville",
   "city": "Pittsburgh",
@@ -23580,6 +24633,7 @@ window.FYR = {
  },
  {
   "id": "p63",
+  "metro": "pgh",
   "name": "Jitters Cafe",
   "neighborhood": "Shadyside",
   "city": "Pittsburgh",
@@ -23607,6 +24661,7 @@ window.FYR = {
  },
  {
   "id": "p64",
+  "metro": "pgh",
   "name": "Ka-Fair",
   "neighborhood": "Morningside",
   "city": "Pittsburgh",
@@ -23627,6 +24682,7 @@ window.FYR = {
  },
  {
   "id": "p65",
+  "metro": "pgh",
   "name": "Kaibur Coffee",
   "neighborhood": "Polish Hill",
   "city": "Pittsburgh",
@@ -23654,6 +24710,7 @@ window.FYR = {
  },
  {
   "id": "p68",
+  "metro": "pgh",
   "name": "La Prima Espresso Co.",
   "neighborhood": "Downtown",
   "city": "Pittsburgh",
@@ -23674,6 +24731,7 @@ window.FYR = {
  },
  {
   "id": "p69",
+  "metro": "pgh",
   "name": "La Prima Espresso Co.",
   "neighborhood": "Strip District",
   "city": "Pittsburgh",
@@ -23694,6 +24752,7 @@ window.FYR = {
  },
  {
   "id": "p70",
+  "metro": "pgh",
   "name": "La Prima Espresso Co.",
   "neighborhood": "Oakland",
   "city": "Pittsburgh",
@@ -23714,6 +24773,7 @@ window.FYR = {
  },
  {
   "id": "p71",
+  "metro": "pgh",
   "name": "Lemon Tree PGH",
   "neighborhood": null,
   "city": "Millvale",
@@ -23734,6 +24794,7 @@ window.FYR = {
  },
  {
   "id": "p73",
+  "metro": "pgh",
   "name": "Mediterra Cafe",
   "neighborhood": "Lawrenceville",
   "city": "Pittsburgh",
@@ -23761,6 +24822,7 @@ window.FYR = {
  },
  {
   "id": "p74",
+  "metro": "pgh",
   "name": "Mr. Smalls Café",
   "neighborhood": null,
   "city": "Millvale",
@@ -23784,6 +24846,7 @@ window.FYR = {
  },
  {
   "id": "p75",
+  "metro": "pgh",
   "name": "Needle & Bean",
   "neighborhood": null,
   "city": "Pittsburgh",
@@ -23804,6 +24867,7 @@ window.FYR = {
  },
  {
   "id": "p76",
+  "metro": "pgh",
   "name": "Nicholas Coffee & Tea Co.",
   "neighborhood": "Downtown",
   "city": "Pittsburgh",
@@ -23827,6 +24891,7 @@ window.FYR = {
  },
  {
   "id": "p77",
+  "metro": "pgh",
   "name": "Novaria Coffee Co",
   "neighborhood": "Strip District",
   "city": "Pittsburgh",
@@ -23852,6 +24917,7 @@ window.FYR = {
  },
  {
   "id": "p78",
+  "metro": "pgh",
   "name": "Orbis Caffe",
   "neighborhood": "Mt. Lebanon",
   "city": "Pittsburgh",
@@ -23874,6 +24940,7 @@ window.FYR = {
  },
  {
   "id": "p79",
+  "metro": "pgh",
   "name": "Origin Story Coffee",
   "neighborhood": "Downtown",
   "city": "Pittsburgh",
@@ -23901,6 +24968,7 @@ window.FYR = {
  },
  {
   "id": "p82",
+  "metro": "pgh",
   "name": "Pre Amp Coffee Studio",
   "neighborhood": "Squirrel Hill",
   "city": "Pittsburgh",
@@ -23930,6 +24998,7 @@ window.FYR = {
  },
  {
   "id": "p83",
+  "metro": "pgh",
   "name": "Prestogeorge Coffee & Tea",
   "neighborhood": "Strip District",
   "city": "Pittsburgh",
@@ -23950,6 +25019,7 @@ window.FYR = {
  },
  {
   "id": "p84",
+  "metro": "pgh",
   "name": "Redhawk Coffee",
   "neighborhood": null,
   "city": "Sharpsburg",
@@ -23972,6 +25042,7 @@ window.FYR = {
  },
  {
   "id": "p85",
+  "metro": "pgh",
   "name": "Redhawk Coffee",
   "neighborhood": "Oakland",
   "city": "Pittsburgh",
@@ -23992,6 +25063,7 @@ window.FYR = {
  },
  {
   "id": "p86",
+  "metro": "pgh",
   "name": "Redhawk Coffee",
   "neighborhood": "Uptown",
   "city": "Pittsburgh",
@@ -24012,6 +25084,7 @@ window.FYR = {
  },
  {
   "id": "p87",
+  "metro": "pgh",
   "name": "Redstart Roasters",
   "neighborhood": "East Liberty",
   "city": "Pittsburgh",
@@ -24032,6 +25105,7 @@ window.FYR = {
  },
  {
   "id": "p88",
+  "metro": "pgh",
   "name": "Rockin' Cat Organic Cafe & Roastery",
   "neighborhood": null,
   "city": "Bellevue, PA",
@@ -24055,6 +25129,7 @@ window.FYR = {
  },
  {
   "id": "p90",
+  "metro": "pgh",
   "name": "Ruckus Cafe",
   "neighborhood": null,
   "city": "Pittsburgh",
@@ -24082,6 +25157,7 @@ window.FYR = {
  },
  {
   "id": "p91",
+  "metro": "pgh",
   "name": "Ruckus Café",
   "neighborhood": "Downtown",
   "city": "Pittsburgh",
@@ -24108,6 +25184,7 @@ window.FYR = {
  },
  {
   "id": "p92",
+  "metro": "pgh",
   "name": "Sidecar Coffee and Bake Shop",
   "neighborhood": "Oakland",
   "city": "Pittsburgh",
@@ -24130,6 +25207,7 @@ window.FYR = {
  },
  {
   "id": "p94",
+  "metro": "pgh",
   "name": "Spot Of Coffee",
   "neighborhood": "East Liberty",
   "city": "Pittsburgh",
@@ -24150,6 +25228,7 @@ window.FYR = {
  },
  {
   "id": "p95",
+  "metro": "pgh",
   "name": "Tazza D'Oro",
   "neighborhood": "Highland Park",
   "city": "Pittsburgh",
@@ -24170,6 +25249,7 @@ window.FYR = {
  },
  {
   "id": "p97",
+  "metro": "pgh",
   "name": "The Boredom Set",
   "neighborhood": "Downtown",
   "city": "Pittsburgh",
@@ -24198,6 +25278,7 @@ window.FYR = {
  },
  {
   "id": "p98",
+  "metro": "pgh",
   "name": "The Coffee Village",
   "neighborhood": "Downtown",
   "city": "Pittsburgh",
@@ -24218,6 +25299,7 @@ window.FYR = {
  },
  {
   "id": "p99",
+  "metro": "pgh",
   "name": "The Garden Cafe",
   "neighborhood": "Spring Garden",
   "city": "Pittsburgh",
@@ -24245,6 +25327,7 @@ window.FYR = {
  },
  {
   "id": "p100",
+  "metro": "pgh",
   "name": "The James Cafe",
   "neighborhood": "Strip District",
   "city": "Pittsburgh",
@@ -24274,6 +25357,7 @@ window.FYR = {
  },
  {
   "id": "p102",
+  "metro": "pgh",
   "name": "The Soft Spot",
   "neighborhood": "Garfield",
   "city": "Pittsburgh",
@@ -24294,6 +25378,7 @@ window.FYR = {
  },
  {
   "id": "p104",
+  "metro": "pgh",
   "name": "Uptown Coffee",
   "neighborhood": "Mt. Lebanon",
   "city": "Mt. Lebanon",
@@ -24322,6 +25407,7 @@ window.FYR = {
  },
  {
   "id": "p105",
+  "metro": "pgh",
   "name": "Wunderbar Coffee and Bistro",
   "neighborhood": null,
   "city": "Bellevue, PA",
@@ -24350,6 +25436,7 @@ window.FYR = {
  },
  {
   "id": "p106",
+  "metro": "pgh",
   "name": "YINZ Coffee",
   "neighborhood": "Downtown",
   "city": "Pittsburgh",
@@ -24376,6 +25463,7 @@ window.FYR = {
  },
  {
   "id": "p107",
+  "metro": "pgh",
   "name": "Yinz Coffee",
   "neighborhood": "North Side",
   "city": "Pittsburgh",
@@ -24402,6 +25490,7 @@ window.FYR = {
  },
  {
   "id": "p108",
+  "metro": "pgh",
   "name": "Yinz Coffee",
   "neighborhood": "Station Square",
   "city": "Pittsburgh",
@@ -24424,6 +25513,7 @@ window.FYR = {
  },
  {
   "id": "p109",
+  "metro": "pgh",
   "name": "YINZ Coffee",
   "neighborhood": "Downtown",
   "city": "Pittsburgh",
@@ -24450,6 +25540,7 @@ window.FYR = {
  },
  {
   "id": "p110",
+  "metro": "pgh",
   "name": "Yinz Coffee",
   "neighborhood": "Oakland",
   "city": "Pittsburgh",
@@ -24476,6 +25567,7 @@ window.FYR = {
  },
  {
   "id": "p111",
+  "metro": "pgh",
   "name": "YINZ Coffee",
   "neighborhood": "Bloomfield",
   "city": "Pittsburgh",
@@ -24498,6 +25590,7 @@ window.FYR = {
  },
  {
   "id": "p112",
+  "metro": "pgh",
   "name": "YINZ Coffee",
   "neighborhood": "Friendship",
   "city": "Pittsburgh",
@@ -24520,6 +25613,7 @@ window.FYR = {
  },
  {
   "id": "s2",
+  "metro": "sea",
   "name": "203°F Coffee - South Lake Union",
   "neighborhood": "South Lake Union",
   "city": "Seattle",
@@ -24540,6 +25634,7 @@ window.FYR = {
  },
  {
   "id": "s3",
+  "metro": "sea",
   "name": "203°F Coffee Co",
   "neighborhood": "Totem Lake",
   "city": "Kirkland",
@@ -24568,6 +25663,7 @@ window.FYR = {
  },
  {
   "id": "s4",
+  "metro": "sea",
   "name": "36 Streets Vietnamese Coffee",
   "neighborhood": "Juanita",
   "city": "Kirkland",
@@ -24588,6 +25684,7 @@ window.FYR = {
  },
  {
   "id": "s5",
+  "metro": "sea",
   "name": "5 Stones Coffee Co",
   "neighborhood": "Eastgate",
   "city": "Bellevue",
@@ -24615,6 +25712,7 @@ window.FYR = {
  },
  {
   "id": "s6",
+  "metro": "sea",
   "name": "5 Stones Coffee Co",
   "neighborhood": "Downtown Kirkland",
   "city": "Kirkland",
@@ -24642,6 +25740,7 @@ window.FYR = {
  },
  {
   "id": "s7",
+  "metro": "sea",
   "name": "5 Stones Coffee Co",
   "neighborhood": "Downtown Redmond",
   "city": "Redmond",
@@ -24669,6 +25768,7 @@ window.FYR = {
  },
  {
   "id": "s13",
+  "metro": "sea",
   "name": "Alki Coffee Co.",
   "neighborhood": "Alki",
   "city": "Seattle",
@@ -24696,6 +25796,7 @@ window.FYR = {
  },
  {
   "id": "s16",
+  "metro": "sea",
   "name": "Amoré Coffee",
   "neighborhood": "Bel-Red",
   "city": "Bellevue",
@@ -24716,6 +25817,7 @@ window.FYR = {
  },
  {
   "id": "s18",
+  "metro": "sea",
   "name": "Analog Coffee",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -24736,6 +25838,7 @@ window.FYR = {
  },
  {
   "id": "s21",
+  "metro": "sea",
   "name": "Anchorhead Coffee",
   "neighborhood": "West Seattle Junction",
   "city": "Seattle",
@@ -24763,6 +25866,7 @@ window.FYR = {
  },
  {
   "id": "s23",
+  "metro": "sea",
   "name": "Anchorhead Coffee (Pike Place Market)",
   "neighborhood": "Pike Place Market",
   "city": "Seattle",
@@ -24790,6 +25894,7 @@ window.FYR = {
  },
  {
   "id": "s24",
+  "metro": "sea",
   "name": "Anchorhead Coffee - Capitol Hill",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -24817,6 +25922,7 @@ window.FYR = {
  },
  {
   "id": "s25",
+  "metro": "sea",
   "name": "Anchorhead Coffee - Downtown Seattle",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -24844,6 +25950,7 @@ window.FYR = {
  },
  {
   "id": "s26",
+  "metro": "sea",
   "name": "Ancient Gate Coffee",
   "neighborhood": "University District",
   "city": "Seattle",
@@ -24870,6 +25977,7 @@ window.FYR = {
  },
  {
   "id": "s27",
+  "metro": "sea",
   "name": "Armistice Coffee (Roosevelt)",
   "neighborhood": "Roosevelt",
   "city": "Seattle",
@@ -24890,6 +25998,7 @@ window.FYR = {
  },
  {
   "id": "s28",
+  "metro": "sea",
   "name": "Armistice Coffee Roaster - Eastlake",
   "neighborhood": "Eastlake",
   "city": "Seattle",
@@ -24910,6 +26019,7 @@ window.FYR = {
  },
  {
   "id": "s30",
+  "metro": "sea",
   "name": "Aroom Fremont",
   "neighborhood": "Fremont",
   "city": "Seattle",
@@ -24933,6 +26043,7 @@ window.FYR = {
  },
  {
   "id": "s31",
+  "metro": "sea",
   "name": "Aroom Waterfront",
   "neighborhood": "Waterfront",
   "city": "Seattle",
@@ -24953,6 +26064,7 @@ window.FYR = {
  },
  {
   "id": "s35",
+  "metro": "sea",
   "name": "Artisan Cafe",
   "neighborhood": "Belltown",
   "city": "Seattle",
@@ -24979,6 +26091,7 @@ window.FYR = {
  },
  {
   "id": "s37",
+  "metro": "sea",
   "name": "Avole",
   "neighborhood": "University District",
   "city": "Seattle",
@@ -25004,6 +26117,7 @@ window.FYR = {
  },
  {
   "id": "s39",
+  "metro": "sea",
   "name": "Avole Ethiopian Coffee",
   "neighborhood": "Central District",
   "city": "Seattle",
@@ -25024,6 +26138,7 @@ window.FYR = {
  },
  {
   "id": "s41",
+  "metro": "sea",
   "name": "BARK! espresso",
   "neighborhood": "Pinehurst",
   "city": "Seattle",
@@ -25049,6 +26164,7 @@ window.FYR = {
  },
  {
   "id": "s46",
+  "metro": "sea",
   "name": "Bellden Cafe",
   "neighborhood": "Old Bellevue",
   "city": "Bellevue",
@@ -25069,6 +26185,7 @@ window.FYR = {
  },
  {
   "id": "s47",
+  "metro": "sea",
   "name": "Bequest Coffee Co",
   "neighborhood": "Madison Valley",
   "city": "Seattle",
@@ -25089,6 +26206,7 @@ window.FYR = {
  },
  {
   "id": "s48",
+  "metro": "sea",
   "name": "Black Arrows Coffee",
   "neighborhood": "Belltown",
   "city": "Seattle",
@@ -25118,6 +26236,7 @@ window.FYR = {
  },
  {
   "id": "s52",
+  "metro": "sea",
   "name": "Blissfull Cup Co.",
   "neighborhood": "Totem Lake",
   "city": "Kirkland",
@@ -25138,6 +26257,7 @@ window.FYR = {
  },
  {
   "id": "s58",
+  "metro": "sea",
   "name": "Boon Boona Coffee (Overlook Walk)",
   "neighborhood": "Waterfront",
   "city": "Seattle",
@@ -25158,6 +26278,7 @@ window.FYR = {
  },
  {
   "id": "s59",
+  "metro": "sea",
   "name": "Boon Boona Coffee - Capitol Hill",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -25178,6 +26299,7 @@ window.FYR = {
  },
  {
   "id": "s60",
+  "metro": "sea",
   "name": "Boon Boona Coffee - UW Book Store",
   "neighborhood": "University District",
   "city": "Seattle",
@@ -25201,6 +26323,7 @@ window.FYR = {
  },
  {
   "id": "s61",
+  "metro": "sea",
   "name": "Bright Spot",
   "neighborhood": "Mount Baker",
   "city": "Seattle",
@@ -25227,6 +26350,7 @@ window.FYR = {
  },
  {
   "id": "s62",
+  "metro": "sea",
   "name": "Broadcast Coffee (Yesler Cafe)",
   "neighborhood": "Central District",
   "city": "Seattle",
@@ -25247,6 +26371,7 @@ window.FYR = {
  },
  {
   "id": "s63",
+  "metro": "sea",
   "name": "Broadcast Coffee at Temple Pastries",
   "neighborhood": "Central District",
   "city": "Seattle",
@@ -25267,6 +26392,7 @@ window.FYR = {
  },
  {
   "id": "s64",
+  "metro": "sea",
   "name": "Broadview Diva Espresso",
   "neighborhood": "Broadview",
   "city": "Seattle",
@@ -25287,6 +26413,7 @@ window.FYR = {
  },
  {
   "id": "s65",
+  "metro": "sea",
   "name": "Brother Joe",
   "neighborhood": "Georgetown",
   "city": "Seattle",
@@ -25309,6 +26436,7 @@ window.FYR = {
  },
  {
   "id": "s66",
+  "metro": "sea",
   "name": "Brown Study Coffee Space",
   "neighborhood": "Meadowbrook",
   "city": "Seattle",
@@ -25335,6 +26463,7 @@ window.FYR = {
  },
  {
   "id": "s67",
+  "metro": "sea",
   "name": "C & P Coffee Company",
   "neighborhood": "Morgan Junction",
   "city": "Seattle",
@@ -25355,6 +26484,7 @@ window.FYR = {
  },
  {
   "id": "s68",
+  "metro": "sea",
   "name": "Cafe Allegro",
   "neighborhood": "University District",
   "city": "Seattle",
@@ -25375,6 +26505,7 @@ window.FYR = {
  },
  {
   "id": "s69",
+  "metro": "sea",
   "name": "Cafe Aloe",
   "neighborhood": "Downtown Bellevue",
   "city": "Bellevue",
@@ -25395,6 +26526,7 @@ window.FYR = {
  },
  {
   "id": "s78",
+  "metro": "sea",
   "name": "Cafe Hagen - Queen Anne",
   "neighborhood": "Upper Queen Anne",
   "city": "Seattle",
@@ -25415,6 +26547,7 @@ window.FYR = {
  },
  {
   "id": "s79",
+  "metro": "sea",
   "name": "Cafe Hagen - SLU",
   "neighborhood": "South Lake Union",
   "city": "Seattle",
@@ -25435,6 +26568,7 @@ window.FYR = {
  },
  {
   "id": "s80",
+  "metro": "sea",
   "name": "Cafe Javasti - Maple Leaf",
   "neighborhood": "Maple Leaf",
   "city": "Seattle",
@@ -25455,6 +26589,7 @@ window.FYR = {
  },
  {
   "id": "s81",
+  "metro": "sea",
   "name": "Cafe Javasti - Wedgwood",
   "neighborhood": "Wedgwood",
   "city": "Seattle",
@@ -25475,6 +26610,7 @@ window.FYR = {
  },
  {
   "id": "s84",
+  "metro": "sea",
   "name": "Cafe Lulu",
   "neighborhood": "Green Lake",
   "city": "Seattle",
@@ -25495,6 +26631,7 @@ window.FYR = {
  },
  {
   "id": "s91",
+  "metro": "sea",
   "name": "Caffe Appassionato",
   "neighborhood": "Interbay",
   "city": "Seattle",
@@ -25515,6 +26652,7 @@ window.FYR = {
  },
  {
   "id": "s95",
+  "metro": "sea",
   "name": "Caffe Ladro",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -25537,6 +26675,7 @@ window.FYR = {
  },
  {
   "id": "s96",
+  "metro": "sea",
   "name": "Caffe Ladro (Ravenna)",
   "neighborhood": "Roosevelt",
   "city": "Seattle",
@@ -25559,6 +26698,7 @@ window.FYR = {
  },
  {
   "id": "s97",
+  "metro": "sea",
   "name": "Caffe Ladro - Ballard",
   "neighborhood": "Ballard",
   "city": "Seattle",
@@ -25581,6 +26721,7 @@ window.FYR = {
  },
  {
   "id": "s98",
+  "metro": "sea",
   "name": "Caffe Ladro - Bellevue",
   "neighborhood": "Downtown Bellevue",
   "city": "Bellevue",
@@ -25603,6 +26744,7 @@ window.FYR = {
  },
  {
   "id": "s99",
+  "metro": "sea",
   "name": "Caffe Ladro - Capitol Hill",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -25625,6 +26767,7 @@ window.FYR = {
  },
  {
   "id": "s100",
+  "metro": "sea",
   "name": "Caffe Ladro - Downtown 2+U",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -25645,6 +26788,7 @@ window.FYR = {
  },
  {
   "id": "s102",
+  "metro": "sea",
   "name": "Caffe Ladro - Kirkland Urban",
   "neighborhood": "Downtown Kirkland",
   "city": "Kirkland",
@@ -25667,6 +26811,7 @@ window.FYR = {
  },
  {
   "id": "s103",
+  "metro": "sea",
   "name": "Caffe Ladro - Lower Queen Anne",
   "neighborhood": "Lower Queen Anne",
   "city": "Seattle",
@@ -25689,6 +26834,7 @@ window.FYR = {
  },
  {
   "id": "s104",
+  "metro": "sea",
   "name": "Caffe Ladro - South Lake Union Fairview",
   "neighborhood": "South Lake Union",
   "city": "Seattle",
@@ -25709,6 +26855,7 @@ window.FYR = {
  },
  {
   "id": "s105",
+  "metro": "sea",
   "name": "Caffe Ladro - Upper Queen Anne",
   "neighborhood": "Upper Queen Anne",
   "city": "Seattle",
@@ -25729,6 +26876,7 @@ window.FYR = {
  },
  {
   "id": "s106",
+  "metro": "sea",
   "name": "Caffe Ladro - West Seattle",
   "neighborhood": "Morgan Junction",
   "city": "Seattle",
@@ -25756,6 +26904,7 @@ window.FYR = {
  },
  {
   "id": "s110",
+  "metro": "sea",
   "name": "Caffe Vita",
   "neighborhood": "Seward Park",
   "city": "Seattle",
@@ -25783,6 +26932,7 @@ window.FYR = {
  },
  {
   "id": "s112",
+  "metro": "sea",
   "name": "Caffe Vita - Capitol Hill",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -25810,6 +26960,7 @@ window.FYR = {
  },
  {
   "id": "s113",
+  "metro": "sea",
   "name": "Caffe Vita - Fremont",
   "neighborhood": "Fremont",
   "city": "Seattle",
@@ -25830,6 +26981,7 @@ window.FYR = {
  },
  {
   "id": "s114",
+  "metro": "sea",
   "name": "Caffe Vita - KEXP",
   "neighborhood": "Uptown",
   "city": "Seattle",
@@ -25850,6 +27002,7 @@ window.FYR = {
  },
  {
   "id": "s115",
+  "metro": "sea",
   "name": "Caffe Vita - Queen Anne",
   "neighborhood": "Queen Anne",
   "city": "Seattle",
@@ -25870,6 +27023,7 @@ window.FYR = {
  },
  {
   "id": "s118",
+  "metro": "sea",
   "name": "Caffè Umbria",
   "neighborhood": "Pioneer Square",
   "city": "Seattle",
@@ -25892,6 +27046,7 @@ window.FYR = {
  },
  {
   "id": "s120",
+  "metro": "sea",
   "name": "Caffè Umbria - Ballard Café",
   "neighborhood": "Ballard",
   "city": "Seattle",
@@ -25912,6 +27067,7 @@ window.FYR = {
  },
  {
   "id": "s121",
+  "metro": "sea",
   "name": "Caffè Umbria - Olive Way Café",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -25934,6 +27090,7 @@ window.FYR = {
  },
  {
   "id": "s122",
+  "metro": "sea",
   "name": "Caffè Umbria - Westlake Café",
   "neighborhood": "Westlake",
   "city": "Seattle",
@@ -25954,6 +27111,7 @@ window.FYR = {
  },
  {
   "id": "s123",
+  "metro": "sea",
   "name": "Caffé D'arte Pioneer Square Café",
   "neighborhood": "Pioneer Square",
   "city": "Seattle",
@@ -25974,6 +27132,7 @@ window.FYR = {
  },
  {
   "id": "s124",
+  "metro": "sea",
   "name": "Café Calaveras",
   "neighborhood": "Yesler Terrace",
   "city": "Seattle",
@@ -25998,6 +27157,7 @@ window.FYR = {
  },
  {
   "id": "s125",
+  "metro": "sea",
   "name": "Café Hagen (Kirkland)",
   "neighborhood": "Downtown Kirkland",
   "city": "Kirkland",
@@ -26018,6 +27178,7 @@ window.FYR = {
  },
  {
   "id": "s126",
+  "metro": "sea",
   "name": "Café Hagen Dexter (Jewel Box Café)",
   "neighborhood": "Westlake",
   "city": "Seattle",
@@ -26038,6 +27199,7 @@ window.FYR = {
  },
  {
   "id": "s127",
+  "metro": "sea",
   "name": "Café Hagen Uptown (Café + Coffee Roasters)",
   "neighborhood": "Lower Queen Anne",
   "city": "Seattle",
@@ -26058,6 +27220,7 @@ window.FYR = {
  },
  {
   "id": "s128",
+  "metro": "sea",
   "name": "Café Hagen Waterfront",
   "neighborhood": "Interbay",
   "city": "Seattle",
@@ -26078,6 +27241,7 @@ window.FYR = {
  },
  {
   "id": "s129",
+  "metro": "sea",
   "name": "Café Opla",
   "neighborhood": "Belltown",
   "city": "Seattle",
@@ -26104,6 +27268,7 @@ window.FYR = {
  },
  {
   "id": "s130",
+  "metro": "sea",
   "name": "Café Verde Espresso Bar & Roaster Works",
   "neighborhood": "Sunrise Heights",
   "city": "Seattle",
@@ -26124,6 +27289,7 @@ window.FYR = {
  },
  {
   "id": "s131",
+  "metro": "sea",
   "name": "Cardoon",
   "neighborhood": "Ballard",
   "city": "Seattle",
@@ -26152,6 +27318,7 @@ window.FYR = {
  },
  {
   "id": "s143",
+  "metro": "sea",
   "name": "City Grind Espresso",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -26172,6 +27339,7 @@ window.FYR = {
  },
  {
   "id": "s144",
+  "metro": "sea",
   "name": "City Grind Espresso",
   "neighborhood": "University District",
   "city": "Seattle",
@@ -26198,6 +27366,7 @@ window.FYR = {
  },
  {
   "id": "s145",
+  "metro": "sea",
   "name": "City Grind Espresso - Henry Art Gallery",
   "neighborhood": "University District",
   "city": "Seattle",
@@ -26224,6 +27393,7 @@ window.FYR = {
  },
  {
   "id": "s146",
+  "metro": "sea",
   "name": "Cloud City Coffee",
   "neighborhood": "Maple Leaf",
   "city": "Seattle",
@@ -26246,6 +27416,7 @@ window.FYR = {
  },
  {
   "id": "s151",
+  "metro": "sea",
   "name": "Coffee TAB",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -26268,6 +27439,7 @@ window.FYR = {
  },
  {
   "id": "s152",
+  "metro": "sea",
   "name": "Coffee Tree & Bop",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -26294,6 +27466,7 @@ window.FYR = {
  },
  {
   "id": "s153",
+  "metro": "sea",
   "name": "Coffee Tree & Poke",
   "neighborhood": "First Hill",
   "city": "Seattle",
@@ -26314,6 +27487,7 @@ window.FYR = {
  },
  {
   "id": "s154",
+  "metro": "sea",
   "name": "Coffee Tree Seattle",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -26340,6 +27514,7 @@ window.FYR = {
  },
  {
   "id": "s161",
+  "metro": "sea",
   "name": "Corner 8",
   "neighborhood": "Denny Triangle",
   "city": "Seattle",
@@ -26366,6 +27541,7 @@ window.FYR = {
  },
  {
   "id": "s163",
+  "metro": "sea",
   "name": "Cowgirls Espresso Seattle #2",
   "neighborhood": "South Park",
   "city": "Seattle",
@@ -26388,6 +27564,7 @@ window.FYR = {
  },
  {
   "id": "s166",
+  "metro": "sea",
   "name": "Current Coffee",
   "neighborhood": "Admiral",
   "city": "Seattle",
@@ -26408,6 +27585,7 @@ window.FYR = {
  },
  {
   "id": "s177",
+  "metro": "sea",
   "name": "Diva Espresso (Chinook)",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -26428,6 +27606,7 @@ window.FYR = {
  },
  {
   "id": "s178",
+  "metro": "sea",
   "name": "Diva Espresso (Greenwood)",
   "neighborhood": "Greenwood",
   "city": "Seattle",
@@ -26448,6 +27627,7 @@ window.FYR = {
  },
  {
   "id": "s180",
+  "metro": "sea",
   "name": "Diwan Coffee House",
   "neighborhood": "Spring District",
   "city": "Bellevue",
@@ -26473,6 +27653,7 @@ window.FYR = {
  },
  {
   "id": "s182",
+  "metro": "sea",
   "name": "DOTE Coffee Bar",
   "neighborhood": "Downtown Bellevue",
   "city": "Bellevue",
@@ -26495,6 +27676,7 @@ window.FYR = {
  },
  {
   "id": "s183",
+  "metro": "sea",
   "name": "DOTE Coffee Bar - Redmond Technology Station",
   "neighborhood": "Overlake",
   "city": "Redmond",
@@ -26517,6 +27699,7 @@ window.FYR = {
  },
  {
   "id": "s184",
+  "metro": "sea",
   "name": "DOTE Coffee Bar - Spring District",
   "neighborhood": "Spring District",
   "city": "Bellevue",
@@ -26537,6 +27720,7 @@ window.FYR = {
  },
  {
   "id": "s186",
+  "metro": "sea",
   "name": "Drip Drip Coffeehouse",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -26562,6 +27746,7 @@ window.FYR = {
  },
  {
   "id": "s187",
+  "metro": "sea",
   "name": "Dubsea Coffee",
   "neighborhood": "White Center",
   "city": "Seattle",
@@ -26587,6 +27772,7 @@ window.FYR = {
  },
  {
   "id": "s189",
+  "metro": "sea",
   "name": "Eastlake Coffee + Cafe",
   "neighborhood": "Eastlake",
   "city": "Seattle",
@@ -26610,6 +27796,7 @@ window.FYR = {
  },
  {
   "id": "s191",
+  "metro": "sea",
   "name": "El Cerro",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -26637,6 +27824,7 @@ window.FYR = {
  },
  {
   "id": "s199",
+  "metro": "sea",
   "name": "Espresso Vivace - Alley 24",
   "neighborhood": "South Lake Union",
   "city": "Seattle",
@@ -26657,6 +27845,7 @@ window.FYR = {
  },
  {
   "id": "s200",
+  "metro": "sea",
   "name": "Espresso Vivace - Brix",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -26677,6 +27866,7 @@ window.FYR = {
  },
  {
   "id": "s202",
+  "metro": "sea",
   "name": "Evergreen Blendz Coffee",
   "neighborhood": "Totem Lake",
   "city": "Kirkland",
@@ -26704,6 +27894,7 @@ window.FYR = {
  },
  {
   "id": "s205",
+  "metro": "sea",
   "name": "Fable All Day Cafe",
   "neighborhood": "Beacon Hill",
   "city": "Seattle",
@@ -26731,6 +27922,7 @@ window.FYR = {
  },
  {
   "id": "s208",
+  "metro": "sea",
   "name": "FareStart Café",
   "neighborhood": "South Lake Union",
   "city": "Seattle",
@@ -26751,6 +27943,7 @@ window.FYR = {
  },
  {
   "id": "s214",
+  "metro": "sea",
   "name": "Fonté Café - Seattle 1st Ave",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -26779,6 +27972,7 @@ window.FYR = {
  },
  {
   "id": "s220",
+  "metro": "sea",
   "name": "Fremont Coffee Company",
   "neighborhood": "Fremont",
   "city": "Seattle",
@@ -26802,6 +27996,7 @@ window.FYR = {
  },
  {
   "id": "s221",
+  "metro": "sea",
   "name": "Freshy's",
   "neighborhood": "Admiral",
   "city": "Seattle",
@@ -26822,6 +28017,7 @@ window.FYR = {
  },
  {
   "id": "s224",
+  "metro": "sea",
   "name": "Fulcrum Café",
   "neighborhood": "Belltown",
   "city": "Seattle",
@@ -26850,6 +28046,7 @@ window.FYR = {
  },
  {
   "id": "s228",
+  "metro": "sea",
   "name": "Ghost Note Coffee",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -26875,6 +28072,7 @@ window.FYR = {
  },
  {
   "id": "s229",
+  "metro": "sea",
   "name": "Ghost Note Coffee - Downtown Seattle",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -26901,6 +28099,7 @@ window.FYR = {
  },
  {
   "id": "s230",
+  "metro": "sea",
   "name": "Giddy Sloth Coffee",
   "neighborhood": "Pinehurst",
   "city": "Seattle",
@@ -26929,6 +28128,7 @@ window.FYR = {
  },
  {
   "id": "s231",
+  "metro": "sea",
   "name": "Ginkgo Coffee Camper",
   "neighborhood": "Newport Hills",
   "city": "Bellevue",
@@ -26949,6 +28149,7 @@ window.FYR = {
  },
  {
   "id": "s232",
+  "metro": "sea",
   "name": "Gloom Coffee",
   "neighborhood": "Pioneer Square",
   "city": "Seattle",
@@ -26969,6 +28170,7 @@ window.FYR = {
  },
  {
   "id": "s234",
+  "metro": "sea",
   "name": "Greenlake Zoka",
   "neighborhood": "Tangletown",
   "city": "Seattle",
@@ -26991,6 +28193,7 @@ window.FYR = {
  },
  {
   "id": "s239",
+  "metro": "sea",
   "name": "Grumpy Bean",
   "neighborhood": "Denny Triangle",
   "city": "Seattle",
@@ -27017,6 +28220,7 @@ window.FYR = {
  },
  {
   "id": "s241",
+  "metro": "sea",
   "name": "Hagosa’s House",
   "neighborhood": "Delridge",
   "city": "Seattle",
@@ -27041,6 +28245,7 @@ window.FYR = {
  },
  {
   "id": "s249",
+  "metro": "sea",
   "name": "Herkimer Coffee (Phinney Ridge)",
   "neighborhood": "Phinney Ridge",
   "city": "Seattle",
@@ -27061,6 +28266,7 @@ window.FYR = {
  },
  {
   "id": "s250",
+  "metro": "sea",
   "name": "Herkimer Coffee (Ravenna)",
   "neighborhood": "Ravenna",
   "city": "Seattle",
@@ -27081,6 +28287,7 @@ window.FYR = {
  },
  {
   "id": "s252",
+  "metro": "sea",
   "name": "Highlands Diva Espresso",
   "neighborhood": "Bitter Lake",
   "city": "Seattle",
@@ -27101,6 +28308,7 @@ window.FYR = {
  },
  {
   "id": "s253",
+  "metro": "sea",
   "name": "Himalayan Coffee",
   "neighborhood": "Downtown Bellevue",
   "city": "Bellevue",
@@ -27127,6 +28335,7 @@ window.FYR = {
  },
  {
   "id": "s254",
+  "metro": "sea",
   "name": "Himalayan Coffee Seattle",
   "neighborhood": "Belltown",
   "city": "Seattle",
@@ -27151,6 +28360,7 @@ window.FYR = {
  },
  {
   "id": "s261",
+  "metro": "sea",
   "name": "Howdy Y'all Coffee",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -27171,6 +28381,7 @@ window.FYR = {
  },
  {
   "id": "s263",
+  "metro": "sea",
   "name": "Inkling Art Cafe",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -27191,6 +28402,7 @@ window.FYR = {
  },
  {
   "id": "s272",
+  "metro": "sea",
   "name": "Jewel Box Cafe",
   "neighborhood": "Northgate",
   "city": "Seattle",
@@ -27217,6 +28429,7 @@ window.FYR = {
  },
  {
   "id": "s280",
+  "metro": "sea",
   "name": "kakáo",
   "neighborhood": "South Lake Union",
   "city": "Seattle",
@@ -27243,6 +28456,7 @@ window.FYR = {
  },
  {
   "id": "s282",
+  "metro": "sea",
   "name": "Katy's Corner Cafe",
   "neighborhood": "Central District",
   "city": "Seattle",
@@ -27269,6 +28483,7 @@ window.FYR = {
  },
  {
   "id": "s287",
+  "metro": "sea",
   "name": "Kirkland Zoka",
   "neighborhood": "Downtown Kirkland",
   "city": "Kirkland",
@@ -27291,6 +28506,7 @@ window.FYR = {
  },
  {
   "id": "s290",
+  "metro": "sea",
   "name": "KONVENE",
   "neighborhood": "Uptown",
   "city": "Seattle",
@@ -27319,6 +28535,7 @@ window.FYR = {
  },
  {
   "id": "s291",
+  "metro": "sea",
   "name": "La Copa Cafe",
   "neighborhood": "Loyal Heights",
   "city": "Seattle",
@@ -27339,6 +28556,7 @@ window.FYR = {
  },
  {
   "id": "s296",
+  "metro": "sea",
   "name": "Last Frontier Coffee",
   "neighborhood": "Eastgate",
   "city": "Bellevue",
@@ -27367,6 +28585,7 @@ window.FYR = {
  },
  {
   "id": "s297",
+  "metro": "sea",
   "name": "Leon Coffee House",
   "neighborhood": "University District",
   "city": "Seattle",
@@ -27392,6 +28611,7 @@ window.FYR = {
  },
  {
   "id": "s300",
+  "metro": "sea",
   "name": "Lighthouse Roasters",
   "neighborhood": "Fremont",
   "city": "Seattle",
@@ -27414,6 +28634,7 @@ window.FYR = {
  },
  {
   "id": "s308",
+  "metro": "sea",
   "name": "Lula Coffee Co",
   "neighborhood": "SoDo",
   "city": "Seattle",
@@ -27434,6 +28655,7 @@ window.FYR = {
  },
  {
   "id": "s309",
+  "metro": "sea",
   "name": "Lula Coffee Co",
   "neighborhood": "West Seattle Junction",
   "city": "Seattle",
@@ -27454,6 +28676,7 @@ window.FYR = {
  },
  {
   "id": "s310",
+  "metro": "sea",
   "name": "Mabel Coffee",
   "neighborhood": "Ballard",
   "city": "Seattle",
@@ -27482,6 +28705,7 @@ window.FYR = {
  },
  {
   "id": "s316",
+  "metro": "sea",
   "name": "Miero Coffee Bar",
   "neighborhood": "Chinatown-International District",
   "city": "Seattle",
@@ -27508,6 +28732,7 @@ window.FYR = {
  },
  {
   "id": "s317",
+  "metro": "sea",
   "name": "Mighty Mugs Coffee",
   "neighborhood": "Delridge",
   "city": "Seattle",
@@ -27532,6 +28757,7 @@ window.FYR = {
  },
  {
   "id": "s319",
+  "metro": "sea",
   "name": "Mintish Coffee House",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -27559,6 +28785,7 @@ window.FYR = {
  },
  {
   "id": "s320",
+  "metro": "sea",
   "name": "Mixify Coffee",
   "neighborhood": "Factoria",
   "city": "Bellevue",
@@ -27583,6 +28810,7 @@ window.FYR = {
  },
  {
   "id": "s326",
+  "metro": "sea",
   "name": "Monorail Espresso",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -27603,6 +28831,7 @@ window.FYR = {
  },
  {
   "id": "s327",
+  "metro": "sea",
   "name": "Monorail Espresso",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -27623,6 +28852,7 @@ window.FYR = {
  },
  {
   "id": "s328",
+  "metro": "sea",
   "name": "Monorail Espresso - 4th Ave",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -27643,6 +28873,7 @@ window.FYR = {
  },
  {
   "id": "s329",
+  "metro": "sea",
   "name": "Monorail Espresso - Pike St",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -27663,6 +28894,7 @@ window.FYR = {
  },
  {
   "id": "s330",
+  "metro": "sea",
   "name": "Monorail Espresso - Westlake Ave",
   "neighborhood": "Denny Triangle",
   "city": "Seattle",
@@ -27683,6 +28915,7 @@ window.FYR = {
  },
  {
   "id": "s332",
+  "metro": "sea",
   "name": "Moonshot Coffee",
   "neighborhood": "White Center",
   "city": "Seattle",
@@ -27710,6 +28943,7 @@ window.FYR = {
  },
  {
   "id": "s334",
+  "metro": "sea",
   "name": "Moore Coffee Shop",
   "neighborhood": "Belltown",
   "city": "Seattle",
@@ -27730,6 +28964,7 @@ window.FYR = {
  },
  {
   "id": "s335",
+  "metro": "sea",
   "name": "Moore Coffee Shop (Stewart St.)",
   "neighborhood": "Belltown",
   "city": "Seattle",
@@ -27750,6 +28985,7 @@ window.FYR = {
  },
  {
   "id": "s339",
+  "metro": "sea",
   "name": "Narrative Coffee - Seattle",
   "neighborhood": "Denny Triangle",
   "city": "Seattle",
@@ -27770,6 +29006,7 @@ window.FYR = {
  },
  {
   "id": "s341",
+  "metro": "sea",
   "name": "Nudibranch Coffee",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -27796,6 +29033,7 @@ window.FYR = {
  },
  {
   "id": "s343",
+  "metro": "sea",
   "name": "offline coffee co.",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -27816,6 +29054,7 @@ window.FYR = {
  },
  {
   "id": "s345",
+  "metro": "sea",
   "name": "Olympia Coffee - Downtown Seattle",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -27842,6 +29081,7 @@ window.FYR = {
  },
  {
   "id": "s346",
+  "metro": "sea",
   "name": "Olympia Coffee Roasting",
   "neighborhood": "West Seattle",
   "city": "Seattle",
@@ -27862,6 +29102,7 @@ window.FYR = {
  },
  {
   "id": "s347",
+  "metro": "sea",
   "name": "Olympia Coffee Roasting",
   "neighborhood": "Columbia City",
   "city": "Seattle",
@@ -27882,6 +29123,7 @@ window.FYR = {
  },
  {
   "id": "s348",
+  "metro": "sea",
   "name": "On Safari Espresso Bar",
   "neighborhood": "SoDo",
   "city": "Seattle",
@@ -27907,6 +29149,7 @@ window.FYR = {
  },
  {
   "id": "s349",
+  "metro": "sea",
   "name": "Onda Origins",
   "neighborhood": "Hillman City",
   "city": "Seattle",
@@ -27927,6 +29170,7 @@ window.FYR = {
  },
  {
   "id": "s350",
+  "metro": "sea",
   "name": "Orange Goose Coffee",
   "neighborhood": "Lower Queen Anne",
   "city": "Seattle",
@@ -27947,6 +29191,7 @@ window.FYR = {
  },
  {
   "id": "s352",
+  "metro": "sea",
   "name": "Overcast Coffee Company",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -27967,6 +29212,7 @@ window.FYR = {
  },
  {
   "id": "s353",
+  "metro": "sea",
   "name": "Overcast Coffee Company",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -27987,6 +29233,7 @@ window.FYR = {
  },
  {
   "id": "s356",
+  "metro": "sea",
   "name": "Phin vietnamese coffee & etc.",
   "neighborhood": "Chinatown-International District",
   "city": "Seattle",
@@ -28009,6 +29256,7 @@ window.FYR = {
  },
  {
   "id": "s358",
+  "metro": "sea",
   "name": "Piedmont Café",
   "neighborhood": "First Hill",
   "city": "Seattle",
@@ -28037,6 +29285,7 @@ window.FYR = {
  },
  {
   "id": "s359",
+  "metro": "sea",
   "name": "Pike Street Coffee",
   "neighborhood": "Pike Place Market",
   "city": "Seattle",
@@ -28057,6 +29306,7 @@ window.FYR = {
  },
  {
   "id": "s360",
+  "metro": "sea",
   "name": "Pilgrim Coffeehouse",
   "neighborhood": "North Aurora (NORA)",
   "city": "Seattle",
@@ -28083,6 +29333,7 @@ window.FYR = {
  },
  {
   "id": "s361",
+  "metro": "sea",
   "name": "PLUS84 Coffee & Tea",
   "neighborhood": "Belltown",
   "city": "Seattle",
@@ -28108,6 +29359,7 @@ window.FYR = {
  },
  {
   "id": "s363",
+  "metro": "sea",
   "name": "Porchlight Coffee & Records",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -28128,6 +29380,7 @@ window.FYR = {
  },
  {
   "id": "s367",
+  "metro": "sea",
   "name": "QED Coffee",
   "neighborhood": "Mount Baker",
   "city": "Seattle",
@@ -28153,6 +29406,7 @@ window.FYR = {
  },
  {
   "id": "s369",
+  "metro": "sea",
   "name": "QED Coffee - West Seattle",
   "neighborhood": "High Point",
   "city": "Seattle",
@@ -28173,6 +29427,7 @@ window.FYR = {
  },
  {
   "id": "s370",
+  "metro": "sea",
   "name": "Queen Anne Coffee Co.",
   "neighborhood": "Upper Queen Anne",
   "city": "Seattle",
@@ -28198,6 +29453,7 @@ window.FYR = {
  },
  {
   "id": "s372",
+  "metro": "sea",
   "name": "Realfine Coffee",
   "neighborhood": "Fauntleroy",
   "city": "Seattle",
@@ -28218,6 +29474,7 @@ window.FYR = {
  },
  {
   "id": "s373",
+  "metro": "sea",
   "name": "Realfine Coffee",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -28238,6 +29495,7 @@ window.FYR = {
  },
  {
   "id": "s374",
+  "metro": "sea",
   "name": "Realfine Coffee",
   "neighborhood": "Sunrise Heights",
   "city": "Seattle",
@@ -28258,6 +29516,7 @@ window.FYR = {
  },
  {
   "id": "s375",
+  "metro": "sea",
   "name": "Red Arrow Coffee",
   "neighborhood": "Ballard",
   "city": "Seattle",
@@ -28285,6 +29544,7 @@ window.FYR = {
  },
  {
   "id": "s376",
+  "metro": "sea",
   "name": "Redwing Cafe",
   "neighborhood": "Rainier Beach",
   "city": "Seattle",
@@ -28310,6 +29570,7 @@ window.FYR = {
  },
  {
   "id": "s378",
+  "metro": "sea",
   "name": "Retreat",
   "neighborhood": "Green Lake",
   "city": "Seattle",
@@ -28336,6 +29597,7 @@ window.FYR = {
  },
  {
   "id": "s380",
+  "metro": "sea",
   "name": "Revolutions Coffee",
   "neighborhood": "Green Lake",
   "city": "Seattle",
@@ -28356,6 +29618,7 @@ window.FYR = {
  },
  {
   "id": "s385",
+  "metro": "sea",
   "name": "Samra Cafe & Baklava",
   "neighborhood": "Rainier Valley",
   "city": "Seattle",
@@ -28382,6 +29645,7 @@ window.FYR = {
  },
  {
   "id": "s387",
+  "metro": "sea",
   "name": "Santo Coffee Co.",
   "neighborhood": "Roosevelt",
   "city": "Seattle",
@@ -28402,6 +29666,7 @@ window.FYR = {
  },
  {
   "id": "s389",
+  "metro": "sea",
   "name": "Seasmith",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -28422,6 +29687,7 @@ window.FYR = {
  },
  {
   "id": "s391",
+  "metro": "sea",
   "name": "Seattle Sunshine Coffee",
   "neighborhood": "Bryant",
   "city": "Seattle",
@@ -28444,6 +29710,7 @@ window.FYR = {
  },
  {
   "id": "s394",
+  "metro": "sea",
   "name": "Seven Market & Cafe",
   "neighborhood": "Ravenna",
   "city": "Seattle",
@@ -28466,6 +29733,7 @@ window.FYR = {
  },
  {
   "id": "s396",
+  "metro": "sea",
   "name": "Sip and Ship (Greenwood)",
   "neighborhood": "Greenwood",
   "city": "Seattle",
@@ -28490,6 +29758,7 @@ window.FYR = {
  },
  {
   "id": "s397",
+  "metro": "sea",
   "name": "Sip House",
   "neighborhood": "University District",
   "city": "Seattle",
@@ -28515,6 +29784,7 @@ window.FYR = {
  },
  {
   "id": "s401",
+  "metro": "sea",
   "name": "slow day coffee",
   "neighborhood": "Belltown",
   "city": "Seattle",
@@ -28539,6 +29809,7 @@ window.FYR = {
  },
  {
   "id": "s403",
+  "metro": "sea",
   "name": "SoulFood CoffeeHouse",
   "neighborhood": "Downtown Redmond",
   "city": "Redmond",
@@ -28565,6 +29836,7 @@ window.FYR = {
  },
  {
   "id": "s404",
+  "metro": "sea",
   "name": "SOUND & FOG",
   "neighborhood": "West Seattle Junction",
   "city": "Seattle",
@@ -28585,6 +29857,7 @@ window.FYR = {
  },
  {
   "id": "s405",
+  "metro": "sea",
   "name": "South Lake Union Zoka",
   "neighborhood": "South Lake Union",
   "city": "Seattle",
@@ -28608,6 +29881,7 @@ window.FYR = {
  },
  {
   "id": "s406",
+  "metro": "sea",
   "name": "Squirrel Chops",
   "neighborhood": "Central District",
   "city": "Seattle",
@@ -28634,6 +29908,7 @@ window.FYR = {
  },
  {
   "id": "s408",
+  "metro": "sea",
   "name": "Stone Way Cafe",
   "neighborhood": "Fremont",
   "city": "Seattle",
@@ -28656,6 +29931,7 @@ window.FYR = {
  },
  {
   "id": "s409",
+  "metro": "sea",
   "name": "Stone Way Diva Espresso",
   "neighborhood": "Wallingford",
   "city": "Seattle",
@@ -28676,6 +29952,7 @@ window.FYR = {
  },
  {
   "id": "s410",
+  "metro": "sea",
   "name": "Stones Throw Coffee & Market",
   "neighborhood": "Wallingford",
   "city": "Seattle",
@@ -28696,6 +29973,7 @@ window.FYR = {
  },
  {
   "id": "s411",
+  "metro": "sea",
   "name": "Story Coffee",
   "neighborhood": "Downtown Bellevue",
   "city": "Bellevue",
@@ -28718,6 +29996,7 @@ window.FYR = {
  },
  {
   "id": "s412",
+  "metro": "sea",
   "name": "Storyville Coffee",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -28744,6 +30023,7 @@ window.FYR = {
  },
  {
   "id": "s413",
+  "metro": "sea",
   "name": "Storyville Coffee - Pike Place Market",
   "neighborhood": "Pike Place Market",
   "city": "Seattle",
@@ -28771,6 +30051,7 @@ window.FYR = {
  },
  {
   "id": "s414",
+  "metro": "sea",
   "name": "Street Bean Cafe",
   "neighborhood": "Belltown",
   "city": "Seattle",
@@ -28791,6 +30072,7 @@ window.FYR = {
  },
  {
   "id": "s415",
+  "metro": "sea",
   "name": "Sundays Coffee",
   "neighborhood": "Fremont",
   "city": "Seattle",
@@ -28811,6 +30093,7 @@ window.FYR = {
  },
  {
   "id": "s416",
+  "metro": "sea",
   "name": "Sweet Caffeine",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -28831,6 +30114,7 @@ window.FYR = {
  },
  {
   "id": "s421",
+  "metro": "sea",
   "name": "The Birdhouse",
   "neighborhood": "Fauntleroy",
   "city": "Seattle",
@@ -28858,6 +30142,7 @@ window.FYR = {
  },
  {
   "id": "s425",
+  "metro": "sea",
   "name": "The Good Coffee Company",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -28885,6 +30170,7 @@ window.FYR = {
  },
  {
   "id": "s427",
+  "metro": "sea",
   "name": "The Groundskeeper - Coffee & Provisions",
   "neighborhood": "Seattle Center",
   "city": "Seattle",
@@ -28907,6 +30193,7 @@ window.FYR = {
  },
  {
   "id": "s428",
+  "metro": "sea",
   "name": "The Jibe Cafe",
   "neighborhood": "Shilshole",
   "city": "Seattle",
@@ -28934,6 +30221,7 @@ window.FYR = {
  },
  {
   "id": "s430",
+  "metro": "sea",
   "name": "The Outer Rim",
   "neighborhood": "Interbay",
   "city": "Seattle",
@@ -28954,6 +30242,7 @@ window.FYR = {
  },
  {
   "id": "s431",
+  "metro": "sea",
   "name": "The Seattle Grind",
   "neighborhood": "Lower Queen Anne",
   "city": "Seattle",
@@ -28980,6 +30269,7 @@ window.FYR = {
  },
  {
   "id": "s433",
+  "metro": "sea",
   "name": "The Spot Capitol Hill",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -29002,6 +30292,7 @@ window.FYR = {
  },
  {
   "id": "s434",
+  "metro": "sea",
   "name": "The Station Coffee Shop",
   "neighborhood": "Beacon Hill",
   "city": "Seattle",
@@ -29028,6 +30319,7 @@ window.FYR = {
  },
  {
   "id": "s435",
+  "metro": "sea",
   "name": "The Station Coffee Shop",
   "neighborhood": "Beacon Hill",
   "city": "Seattle",
@@ -29054,6 +30346,7 @@ window.FYR = {
  },
  {
   "id": "s437",
+  "metro": "sea",
   "name": "The Wick",
   "neighborhood": "Green Lake",
   "city": "Seattle",
@@ -29074,6 +30367,7 @@ window.FYR = {
  },
  {
   "id": "s440",
+  "metro": "sea",
   "name": "Third Culture Coffee",
   "neighborhood": "Old Bellevue",
   "city": "Bellevue",
@@ -29098,6 +30392,7 @@ window.FYR = {
  },
  {
   "id": "s441",
+  "metro": "sea",
   "name": "Thruline Coffee Co.",
   "neighborhood": "Downtown Kirkland",
   "city": "Kirkland",
@@ -29118,6 +30413,7 @@ window.FYR = {
  },
  {
   "id": "s449",
+  "metro": "sea",
   "name": "Two Kick Coffee",
   "neighborhood": "North Queen Anne",
   "city": "Seattle",
@@ -29144,6 +30440,7 @@ window.FYR = {
  },
  {
   "id": "s451",
+  "metro": "sea",
   "name": "Ugly Mug Cafe & Coffee Roasters",
   "neighborhood": "University District",
   "city": "Seattle",
@@ -29167,6 +30464,7 @@ window.FYR = {
  },
  {
   "id": "s453",
+  "metro": "sea",
   "name": "University Zoka",
   "neighborhood": "University Village",
   "city": "Seattle",
@@ -29189,6 +30487,7 @@ window.FYR = {
  },
  {
   "id": "s455",
+  "metro": "sea",
   "name": "Uptown Espresso",
   "neighborhood": "West Seattle Junction",
   "city": "Seattle",
@@ -29209,6 +30508,7 @@ window.FYR = {
  },
  {
   "id": "s458",
+  "metro": "sea",
   "name": "Uptown Espresso - Belltown",
   "neighborhood": "Belltown",
   "city": "Seattle",
@@ -29229,6 +30529,7 @@ window.FYR = {
  },
  {
   "id": "s459",
+  "metro": "sea",
   "name": "Uptown Espresso - Magnolia",
   "neighborhood": "Magnolia",
   "city": "Seattle",
@@ -29249,6 +30550,7 @@ window.FYR = {
  },
  {
   "id": "s461",
+  "metro": "sea",
   "name": "urban COFFEE lounge",
   "neighborhood": "Juanita Village",
   "city": "Kirkland",
@@ -29272,6 +30574,7 @@ window.FYR = {
  },
  {
   "id": "s464",
+  "metro": "sea",
   "name": "URL",
   "neighborhood": "First Hill",
   "city": "Seattle",
@@ -29300,6 +30603,7 @@ window.FYR = {
  },
  {
   "id": "s465",
+  "metro": "sea",
   "name": "Valentina's",
   "neighborhood": "Ballard",
   "city": "Seattle",
@@ -29325,6 +30629,7 @@ window.FYR = {
  },
  {
   "id": "s470",
+  "metro": "sea",
   "name": "Victors Celtic Coffee & Roasters",
   "neighborhood": "Downtown Redmond",
   "city": "Redmond",
@@ -29347,6 +30652,7 @@ window.FYR = {
  },
  {
   "id": "s471",
+  "metro": "sea",
   "name": "Victrola Coffee Roasters",
   "neighborhood": "Beacon Hill",
   "city": "Seattle",
@@ -29374,6 +30680,7 @@ window.FYR = {
  },
  {
   "id": "s472",
+  "metro": "sea",
   "name": "Victrola Coffee Roasters - 15th Ave. E. Cafe",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -29394,6 +30701,7 @@ window.FYR = {
  },
  {
   "id": "s473",
+  "metro": "sea",
   "name": "Victrola Coffee Roasters - 3rd & Pine",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -29414,6 +30722,7 @@ window.FYR = {
  },
  {
   "id": "s474",
+  "metro": "sea",
   "name": "Victrola Coffee Roasters - NW Market St Ballard",
   "neighborhood": "Ballard",
   "city": "Seattle",
@@ -29434,6 +30743,7 @@ window.FYR = {
  },
  {
   "id": "s475",
+  "metro": "sea",
   "name": "Victrola Coffee Roasters - Pike St. Cafe",
   "neighborhood": "Capitol Hill",
   "city": "Seattle",
@@ -29461,6 +30771,7 @@ window.FYR = {
  },
  {
   "id": "s476",
+  "metro": "sea",
   "name": "Victrola Coffee Roasters - Pine Street Downtown",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -29481,6 +30792,7 @@ window.FYR = {
  },
  {
   "id": "s477",
+  "metro": "sea",
   "name": "Victrola Coffee Roasters - Thomas St",
   "neighborhood": "South Lake Union",
   "city": "Seattle",
@@ -29501,6 +30813,7 @@ window.FYR = {
  },
  {
   "id": "s478",
+  "metro": "sea",
   "name": "Visible Coffee Roasters",
   "neighborhood": "Madison Valley",
   "city": "Seattle",
@@ -29521,6 +30834,7 @@ window.FYR = {
  },
  {
   "id": "s479",
+  "metro": "sea",
   "name": "Voi Cà Phê",
   "neighborhood": "Georgetown",
   "city": "Seattle",
@@ -29546,6 +30860,7 @@ window.FYR = {
  },
  {
   "id": "s481",
+  "metro": "sea",
   "name": "Voxx Coffee",
   "neighborhood": "Downtown",
   "city": "Seattle",
@@ -29566,6 +30881,7 @@ window.FYR = {
  },
  {
   "id": "s483",
+  "metro": "sea",
   "name": "West Seattle Grounds",
   "neighborhood": "Admiral",
   "city": "Seattle",
@@ -29586,6 +30902,7 @@ window.FYR = {
  },
  {
   "id": "s489",
+  "metro": "sea",
   "name": "Zeitgeist Coffee",
   "neighborhood": "Pioneer Square",
   "city": "Seattle",
@@ -29606,6 +30923,7 @@ window.FYR = {
  },
  {
   "id": "o1",
+  "metro": "pdx",
   "name": "40 LBS Coffee Bar (2nd Avenue)",
   "neighborhood": "Downtown",
   "city": "Portland",
@@ -29633,6 +30951,7 @@ window.FYR = {
  },
  {
   "id": "o2",
+  "metro": "pdx",
   "name": "40 LBS Coffee Bar (Washington)",
   "neighborhood": "Downtown",
   "city": "Portland",
@@ -29660,6 +30979,7 @@ window.FYR = {
  },
  {
   "id": "o4",
+  "metro": "pdx",
   "name": "A Plus Coffee Company",
   "neighborhood": "Arbor Lodge",
   "city": "Portland",
@@ -29686,6 +31006,7 @@ window.FYR = {
  },
  {
   "id": "o5",
+  "metro": "pdx",
   "name": "Abba Coffee Roasters",
   "neighborhood": "Pearl District",
   "city": "Portland",
@@ -29706,6 +31027,7 @@ window.FYR = {
  },
  {
   "id": "o8",
+  "metro": "pdx",
   "name": "Adapt",
   "neighborhood": "Brooklyn",
   "city": "Portland",
@@ -29726,6 +31048,7 @@ window.FYR = {
  },
  {
   "id": "o9",
+  "metro": "pdx",
   "name": "Affogato",
   "neighborhood": "St. Johns",
   "city": "Portland",
@@ -29746,6 +31069,7 @@ window.FYR = {
  },
  {
   "id": "o16",
+  "metro": "pdx",
   "name": "All Your Heart Coffee",
   "neighborhood": "South Waterfront",
   "city": "Portland",
@@ -29773,6 +31097,7 @@ window.FYR = {
  },
  {
   "id": "o20",
+  "metro": "pdx",
   "name": "Annex Coffee",
   "neighborhood": "Buckman",
   "city": "Portland",
@@ -29801,6 +31126,7 @@ window.FYR = {
  },
  {
   "id": "o25",
+  "metro": "pdx",
   "name": "Autumn Coffee Roasting (Concordia)",
   "neighborhood": "Concordia",
   "city": "Portland",
@@ -29821,6 +31147,7 @@ window.FYR = {
  },
  {
   "id": "o27",
+  "metro": "pdx",
   "name": "AVA Roasteria",
   "neighborhood": "Old Town",
   "city": "Beaverton",
@@ -29847,6 +31174,7 @@ window.FYR = {
  },
  {
   "id": "o30",
+  "metro": "pdx",
   "name": "Barbur Brews LLC",
   "neighborhood": null,
   "city": "Portland",
@@ -29867,6 +31195,7 @@ window.FYR = {
  },
  {
   "id": "o35",
+  "metro": "pdx",
   "name": "Baristopia Coffee",
   "neighborhood": null,
   "city": "Beaverton",
@@ -29894,6 +31223,7 @@ window.FYR = {
  },
  {
   "id": "o37",
+  "metro": "pdx",
   "name": "Bee Grounded Coffee Company",
   "neighborhood": null,
   "city": "Portland",
@@ -29919,6 +31249,7 @@ window.FYR = {
  },
  {
   "id": "o42",
+  "metro": "pdx",
   "name": "Bipartisan Cafe",
   "neighborhood": "Montavilla",
   "city": "Portland",
@@ -29939,6 +31270,7 @@ window.FYR = {
  },
  {
   "id": "o50",
+  "metro": "pdx",
   "name": "Blue Kangaroo Coffee Roasters",
   "neighborhood": "Sellwood",
   "city": "Portland",
@@ -29965,6 +31297,7 @@ window.FYR = {
  },
  {
   "id": "o52",
+  "metro": "pdx",
   "name": "Bold Coffee & Books",
   "neighborhood": "Goose Hollow",
   "city": "Portland",
@@ -29992,6 +31325,7 @@ window.FYR = {
  },
  {
   "id": "o57",
+  "metro": "pdx",
   "name": "Brewed Awakenings - Fisher’s Landing",
   "neighborhood": "Fisher's Landing",
   "city": "Vancouver",
@@ -30016,6 +31350,7 @@ window.FYR = {
  },
  {
   "id": "o58",
+  "metro": "pdx",
   "name": "Brewed Cafe & Pub",
   "neighborhood": "Downtown Vancouver",
   "city": "Vancouver",
@@ -30046,6 +31381,7 @@ window.FYR = {
  },
  {
   "id": "o70",
+  "metro": "pdx",
   "name": "Cafe Cinco Siete PDX",
   "neighborhood": "Sellwood",
   "city": "Portland",
@@ -30073,6 +31409,7 @@ window.FYR = {
  },
  {
   "id": "o71",
+  "metro": "pdx",
   "name": "Cafe Eleven",
   "neighborhood": "Woodlawn",
   "city": "Portland",
@@ -30099,6 +31436,7 @@ window.FYR = {
  },
  {
   "id": "o74",
+  "metro": "pdx",
   "name": "Cafe Rosetta",
   "neighborhood": "Boise",
   "city": "Portland",
@@ -30124,6 +31462,7 @@ window.FYR = {
  },
  {
   "id": "o78",
+  "metro": "pdx",
   "name": "Cafe Ume",
   "neighborhood": "Hollywood",
   "city": "Portland",
@@ -30144,6 +31483,7 @@ window.FYR = {
  },
  {
   "id": "o80",
+  "metro": "pdx",
   "name": "Cafe Zamora",
   "neighborhood": "Creston-Kenilworth",
   "city": "Portland",
@@ -30168,6 +31508,7 @@ window.FYR = {
  },
  {
   "id": "o84",
+  "metro": "pdx",
   "name": "Caffè Umbria - Madison Café",
   "neighborhood": "Downtown",
   "city": "Portland",
@@ -30192,6 +31533,7 @@ window.FYR = {
  },
  {
   "id": "o85",
+  "metro": "pdx",
   "name": "Caffè Umbria - Pearl District Café",
   "neighborhood": "Pearl District",
   "city": "Portland",
@@ -30216,6 +31558,7 @@ window.FYR = {
  },
  {
   "id": "o91",
+  "metro": "pdx",
   "name": "Capitola Coffee",
   "neighborhood": "Boise",
   "city": "Portland",
@@ -30242,6 +31585,7 @@ window.FYR = {
  },
  {
   "id": "o92",
+  "metro": "pdx",
   "name": "Cariño Coffeehouse",
   "neighborhood": "Downtown Vancouver",
   "city": "Vancouver",
@@ -30267,6 +31611,7 @@ window.FYR = {
  },
  {
   "id": "o93",
+  "metro": "pdx",
   "name": "Carnelian Coffee",
   "neighborhood": "Mt. Scott-Arleta",
   "city": "Portland",
@@ -30293,6 +31638,7 @@ window.FYR = {
  },
  {
   "id": "o95",
+  "metro": "pdx",
   "name": "Case Study Coffee Roasters",
   "neighborhood": "Northwest",
   "city": "Portland",
@@ -30313,6 +31659,7 @@ window.FYR = {
  },
  {
   "id": "o96",
+  "metro": "pdx",
   "name": "Case Study Coffee Roasters",
   "neighborhood": "Hollywood",
   "city": "Portland",
@@ -30333,6 +31680,7 @@ window.FYR = {
  },
  {
   "id": "o97",
+  "metro": "pdx",
   "name": "Case Study Coffee Roasters",
   "neighborhood": "Downtown",
   "city": "Portland",
@@ -30353,6 +31701,7 @@ window.FYR = {
  },
  {
   "id": "o99",
+  "metro": "pdx",
   "name": "Case Study Coffee Roasters (Alberta)",
   "neighborhood": "Alberta Arts District",
   "city": "Portland",
@@ -30373,6 +31722,7 @@ window.FYR = {
  },
  {
   "id": "o100",
+  "metro": "pdx",
   "name": "Cathedral Coffee",
   "neighborhood": "University Park",
   "city": "Portland",
@@ -30393,6 +31743,7 @@ window.FYR = {
  },
  {
   "id": "o102",
+  "metro": "pdx",
   "name": "Chik & Chuck’s Coffee LLC",
   "neighborhood": "Parkrose",
   "city": "Portland",
@@ -30415,6 +31766,7 @@ window.FYR = {
  },
  {
   "id": "o104",
+  "metro": "pdx",
   "name": "Clark's Coffee",
   "neighborhood": "Sunnyside",
   "city": "Portland",
@@ -30435,6 +31787,7 @@ window.FYR = {
  },
  {
   "id": "o105",
+  "metro": "pdx",
   "name": "Coava Coffee Roasters, Cafe & Roastery (Public Brew Bar)",
   "neighborhood": "Buckman",
   "city": "Portland",
@@ -30459,6 +31812,7 @@ window.FYR = {
  },
  {
   "id": "o106",
+  "metro": "pdx",
   "name": "Coava Espresso Bar",
   "neighborhood": "Hawthorne",
   "city": "Portland",
@@ -30481,6 +31835,7 @@ window.FYR = {
  },
  {
   "id": "o109",
+  "metro": "pdx",
   "name": "COFFEE BEER",
   "neighborhood": "Creston-Kenilworth",
   "city": "Portland",
@@ -30507,6 +31862,7 @@ window.FYR = {
  },
  {
   "id": "o116",
+  "metro": "pdx",
   "name": "Coffee Shak",
   "neighborhood": "Cascade Park",
   "city": "Vancouver",
@@ -30530,6 +31886,7 @@ window.FYR = {
  },
  {
   "id": "o117",
+  "metro": "pdx",
   "name": "Coffee Time",
   "neighborhood": "Northwest",
   "city": "Portland",
@@ -30556,6 +31913,7 @@ window.FYR = {
  },
  {
   "id": "o123",
+  "metro": "pdx",
   "name": "Common Grounds Coffeehouse",
   "neighborhood": "Sunnyside",
   "city": "Portland",
@@ -30581,6 +31939,7 @@ window.FYR = {
  },
  {
   "id": "o135",
+  "metro": "pdx",
   "name": "Crema at Tabor Space",
   "neighborhood": "Mt. Tabor",
   "city": "Portland",
@@ -30607,6 +31966,7 @@ window.FYR = {
  },
  {
   "id": "o136",
+  "metro": "pdx",
   "name": "Crema at the Fair-Haired Dumbell",
   "neighborhood": "Kerns",
   "city": "Portland",
@@ -30633,6 +31993,7 @@ window.FYR = {
  },
  {
   "id": "o137",
+  "metro": "pdx",
   "name": "Crema Coffee + Bakery",
   "neighborhood": "Kerns",
   "city": "Portland",
@@ -30659,6 +32020,7 @@ window.FYR = {
  },
  {
   "id": "o139",
+  "metro": "pdx",
   "name": "Cunningham Coffee Roasters",
   "neighborhood": "Richmond",
   "city": "Portland",
@@ -30681,6 +32043,7 @@ window.FYR = {
  },
  {
   "id": "o141",
+  "metro": "pdx",
   "name": "Cup As You Are",
   "neighborhood": "West Slope",
   "city": "Portland",
@@ -30709,6 +32072,7 @@ window.FYR = {
  },
  {
   "id": "o143",
+  "metro": "pdx",
   "name": "Cycle Town Coffee Roasters",
   "neighborhood": "Slabtown",
   "city": "Portland",
@@ -30734,6 +32098,7 @@ window.FYR = {
  },
  {
   "id": "o147",
+  "metro": "pdx",
   "name": "Daydreamer Coffee & Public House",
   "neighborhood": "St. Johns",
   "city": "Portland",
@@ -30762,6 +32127,7 @@ window.FYR = {
  },
  {
   "id": "o150",
+  "metro": "pdx",
   "name": "Di Tazza",
   "neighborhood": null,
   "city": "Vancouver",
@@ -30785,6 +32151,7 @@ window.FYR = {
  },
  {
   "id": "o163",
+  "metro": "pdx",
   "name": "Euko Coffee & Company",
   "neighborhood": "Boise",
   "city": "Portland",
@@ -30805,6 +32172,7 @@ window.FYR = {
  },
  {
   "id": "o165",
+  "metro": "pdx",
   "name": "Exquisite Creatures",
   "neighborhood": "Buckman",
   "city": "Portland",
@@ -30831,6 +32199,7 @@ window.FYR = {
  },
  {
   "id": "o166",
+  "metro": "pdx",
   "name": "Extracto Coffee Roasters",
   "neighborhood": "Concordia",
   "city": "Portland",
@@ -30851,6 +32220,7 @@ window.FYR = {
  },
  {
   "id": "o168",
+  "metro": "pdx",
   "name": "FAIRLANE COFFEE",
   "neighborhood": "Westmoreland",
   "city": "Portland",
@@ -30880,6 +32250,7 @@ window.FYR = {
  },
  {
   "id": "o169",
+  "metro": "pdx",
   "name": "Fehrenbacher Hof",
   "neighborhood": "Goose Hollow",
   "city": "Portland",
@@ -30906,6 +32277,7 @@ window.FYR = {
  },
  {
   "id": "o170",
+  "metro": "pdx",
   "name": "Fetch Coffee Roasters",
   "neighborhood": "Sellwood-Moreland",
   "city": "Portland",
@@ -30926,6 +32298,7 @@ window.FYR = {
  },
  {
   "id": "o175",
+  "metro": "pdx",
   "name": "Forte",
   "neighborhood": "Downtown",
   "city": "Portland",
@@ -30948,6 +32321,7 @@ window.FYR = {
  },
  {
   "id": "o179",
+  "metro": "pdx",
   "name": "Futura Coffee Roasters",
   "neighborhood": "Montavilla",
   "city": "Portland",
@@ -30976,6 +32350,7 @@ window.FYR = {
  },
  {
   "id": "o180",
+  "metro": "pdx",
   "name": "Futura Coffee Roasters - Arbor Lodge",
   "neighborhood": "Arbor Lodge",
   "city": "Portland",
@@ -31004,6 +32379,7 @@ window.FYR = {
  },
  {
   "id": "o182",
+  "metro": "pdx",
   "name": "Golden Hour Coffee Co.",
   "neighborhood": "Sunnyside",
   "city": "Portland",
@@ -31030,6 +32406,7 @@ window.FYR = {
  },
  {
   "id": "o183",
+  "metro": "pdx",
   "name": "Good Coffee",
   "neighborhood": "Pearl District",
   "city": "Portland",
@@ -31056,6 +32433,7 @@ window.FYR = {
  },
  {
   "id": "o184",
+  "metro": "pdx",
   "name": "Good Coffee",
   "neighborhood": "Cedar Hills",
   "city": "Beaverton",
@@ -31082,6 +32460,7 @@ window.FYR = {
  },
  {
   "id": "o185",
+  "metro": "pdx",
   "name": "Good Coffee",
   "neighborhood": "Richmond",
   "city": "Portland",
@@ -31109,6 +32488,7 @@ window.FYR = {
  },
  {
   "id": "o186",
+  "metro": "pdx",
   "name": "Good Coffee (Buckman)",
   "neighborhood": "Buckman",
   "city": "Portland",
@@ -31135,6 +32515,7 @@ window.FYR = {
  },
  {
   "id": "o187",
+  "metro": "pdx",
   "name": "Good Coffee - Slabtown",
   "neighborhood": "Slabtown",
   "city": "Portland",
@@ -31161,6 +32542,7 @@ window.FYR = {
  },
  {
   "id": "o188",
+  "metro": "pdx",
   "name": "Great American Video & Espresso",
   "neighborhood": null,
   "city": "Milwaukie",
@@ -31186,6 +32568,7 @@ window.FYR = {
  },
  {
   "id": "o189",
+  "metro": "pdx",
   "name": "Great North Coffee",
   "neighborhood": null,
   "city": "Vancouver",
@@ -31213,6 +32596,7 @@ window.FYR = {
  },
  {
   "id": "o190",
+  "metro": "pdx",
   "name": "Green Bridge Coffee",
   "neighborhood": "Lloyd District",
   "city": "Portland",
@@ -31235,6 +32619,7 @@ window.FYR = {
  },
  {
   "id": "o191",
+  "metro": "pdx",
   "name": "Grendel's Coffee House",
   "neighborhood": "Buckman",
   "city": "Portland",
@@ -31259,6 +32644,7 @@ window.FYR = {
  },
  {
   "id": "o192",
+  "metro": "pdx",
   "name": "GrindHouse Coffee",
   "neighborhood": "Arbor Lodge",
   "city": "Portland",
@@ -31286,6 +32672,7 @@ window.FYR = {
  },
  {
   "id": "o194",
+  "metro": "pdx",
   "name": "Guilder",
   "neighborhood": "Alameda",
   "city": "Portland",
@@ -31313,6 +32700,7 @@ window.FYR = {
  },
  {
   "id": "o195",
+  "metro": "pdx",
   "name": "Guilder Coffee Co. (Cully)",
   "neighborhood": "Cully",
   "city": "Portland",
@@ -31340,6 +32728,7 @@ window.FYR = {
  },
  {
   "id": "o200",
+  "metro": "pdx",
   "name": "Harder Day Coffee",
   "neighborhood": "Eliot",
   "city": "Portland",
@@ -31367,6 +32756,7 @@ window.FYR = {
  },
  {
   "id": "o201",
+  "metro": "pdx",
   "name": "Harder Day Coffee",
   "neighborhood": "Hollywood",
   "city": "Portland",
@@ -31394,6 +32784,7 @@ window.FYR = {
  },
  {
   "id": "o203",
+  "metro": "pdx",
   "name": "Harder Day Coffee Company",
   "neighborhood": "Sunnyside",
   "city": "Portland",
@@ -31422,6 +32813,7 @@ window.FYR = {
  },
  {
   "id": "o204",
+  "metro": "pdx",
   "name": "Harder Day Coffee Company (SW Macadam)",
   "neighborhood": "Johns Landing",
   "city": "Portland",
@@ -31449,6 +32841,7 @@ window.FYR = {
  },
  {
   "id": "o205",
+  "metro": "pdx",
   "name": "Harder Day Coffee Company (Woodstock)",
   "neighborhood": "Woodstock",
   "city": "Portland",
@@ -31476,6 +32869,7 @@ window.FYR = {
  },
  {
   "id": "o206",
+  "metro": "pdx",
   "name": "Haven Coffee Co.",
   "neighborhood": "Northwest District",
   "city": "Portland",
@@ -31502,6 +32896,7 @@ window.FYR = {
  },
  {
   "id": "o207",
+  "metro": "pdx",
   "name": "Haven Coffee Co.",
   "neighborhood": "Cedar Mill",
   "city": "Portland",
@@ -31522,6 +32917,7 @@ window.FYR = {
  },
  {
   "id": "o209",
+  "metro": "pdx",
   "name": "Heart Coffee Roasters (Burnside)",
   "neighborhood": "Kerns",
   "city": "Portland",
@@ -31542,6 +32938,7 @@ window.FYR = {
  },
  {
   "id": "o210",
+  "metro": "pdx",
   "name": "Heart Coffee Roasters (Woodstock)",
   "neighborhood": "Woodstock",
   "city": "Portland",
@@ -31562,6 +32959,7 @@ window.FYR = {
  },
  {
   "id": "o212",
+  "metro": "pdx",
   "name": "Heretic Coffee Co.",
   "neighborhood": "Reed",
   "city": "Portland",
@@ -31582,6 +32980,7 @@ window.FYR = {
  },
  {
   "id": "o214",
+  "metro": "pdx",
   "name": "Honey Latte Cafe",
   "neighborhood": "Buckman",
   "city": "Portland",
@@ -31602,6 +33001,7 @@ window.FYR = {
  },
  {
   "id": "o216",
+  "metro": "pdx",
   "name": "HYPNOS - Nob Hill",
   "neighborhood": "Nob Hill",
   "city": "Portland",
@@ -31630,6 +33030,7 @@ window.FYR = {
  },
  {
   "id": "o218",
+  "metro": "pdx",
   "name": "Insomnia Coffee Co - Cedar Mill",
   "neighborhood": "Cedar Mill",
   "city": "Portland",
@@ -31657,6 +33058,7 @@ window.FYR = {
  },
  {
   "id": "o219",
+  "metro": "pdx",
   "name": "Insomnia Coffee Co. - Murrayhill",
   "neighborhood": "Murrayhill",
   "city": "Beaverton",
@@ -31684,6 +33086,7 @@ window.FYR = {
  },
  {
   "id": "o221",
+  "metro": "pdx",
   "name": "J Café",
   "neighborhood": "Lloyd District",
   "city": "Portland",
@@ -31710,6 +33113,7 @@ window.FYR = {
  },
  {
   "id": "o228",
+  "metro": "pdx",
   "name": "Jet Black Coffee Company",
   "neighborhood": "Gateway",
   "city": "Portland",
@@ -31730,6 +33134,7 @@ window.FYR = {
  },
  {
   "id": "o229",
+  "metro": "pdx",
   "name": "Jet Black Coffee Company (Concordia)",
   "neighborhood": "Concordia",
   "city": "Portland",
@@ -31750,6 +33155,7 @@ window.FYR = {
  },
  {
   "id": "o236",
+  "metro": "pdx",
   "name": "JoLa",
   "neighborhood": "Johns Landing",
   "city": "Portland",
@@ -31770,6 +33176,7 @@ window.FYR = {
  },
  {
   "id": "o240",
+  "metro": "pdx",
   "name": "Just Bob",
   "neighborhood": "Alberta Arts District",
   "city": "Portland",
@@ -31790,6 +33197,7 @@ window.FYR = {
  },
  {
   "id": "o242",
+  "metro": "pdx",
   "name": "Kafiex Roasters - Gastro Café",
   "neighborhood": "Vancouver Waterfront",
   "city": "Vancouver",
@@ -31813,6 +33221,7 @@ window.FYR = {
  },
  {
   "id": "o247",
+  "metro": "pdx",
   "name": "Kalesa",
   "neighborhood": "Eliot",
   "city": "Portland",
@@ -31833,6 +33242,7 @@ window.FYR = {
  },
  {
   "id": "o249",
+  "metro": "pdx",
   "name": "Keeper Coffee",
   "neighborhood": "Downtown Milwaukie",
   "city": "Milwaukie",
@@ -31853,6 +33263,7 @@ window.FYR = {
  },
  {
   "id": "o250",
+  "metro": "pdx",
   "name": "Keeper Coffee",
   "neighborhood": null,
   "city": "Portland",
@@ -31873,6 +33284,7 @@ window.FYR = {
  },
  {
   "id": "o253",
+  "metro": "pdx",
   "name": "Ki Coffee",
   "neighborhood": null,
   "city": "Beaverton",
@@ -31902,6 +33314,7 @@ window.FYR = {
  },
  {
   "id": "o254",
+  "metro": "pdx",
   "name": "Kilo D'Cofi",
   "neighborhood": "Vernon",
   "city": "Portland",
@@ -31929,6 +33342,7 @@ window.FYR = {
  },
  {
   "id": "o255",
+  "metro": "pdx",
   "name": "Kilo D'Cofi",
   "neighborhood": "Downtown",
   "city": "Portland",
@@ -31953,6 +33367,7 @@ window.FYR = {
  },
  {
   "id": "o256",
+  "metro": "pdx",
   "name": "KISS Coffee",
   "neighborhood": "Concordia",
   "city": "Portland",
@@ -31979,6 +33394,7 @@ window.FYR = {
  },
  {
   "id": "o259",
+  "metro": "pdx",
   "name": "La Floridita PDX",
   "neighborhood": "Old Town",
   "city": "Beaverton",
@@ -32003,6 +33419,7 @@ window.FYR = {
  },
  {
   "id": "o260",
+  "metro": "pdx",
   "name": "La Lucha Coffee",
   "neighborhood": "Buckman",
   "city": "Portland",
@@ -32023,6 +33440,7 @@ window.FYR = {
  },
  {
   "id": "o262",
+  "metro": "pdx",
   "name": "Latte Da Coffeehouse and Wine Bar",
   "neighborhood": null,
   "city": "Vancouver",
@@ -32047,6 +33465,7 @@ window.FYR = {
  },
  {
   "id": "o264",
+  "metro": "pdx",
   "name": "Lionheart Coffee Co.",
   "neighborhood": null,
   "city": "Beaverton",
@@ -32079,6 +33498,7 @@ window.FYR = {
  },
  {
   "id": "o265",
+  "metro": "pdx",
   "name": "Lionheart Coffee Co.",
   "neighborhood": "Old Town",
   "city": "Beaverton",
@@ -32111,6 +33531,7 @@ window.FYR = {
  },
  {
   "id": "o268",
+  "metro": "pdx",
   "name": "LoRo Coffee",
   "neighborhood": "Central Beaverton",
   "city": "Beaverton",
@@ -32131,6 +33552,7 @@ window.FYR = {
  },
  {
   "id": "o269",
+  "metro": "pdx",
   "name": "LoRo Coffee",
   "neighborhood": "Downtown Vancouver",
   "city": "Vancouver",
@@ -32151,6 +33573,7 @@ window.FYR = {
  },
  {
   "id": "o276",
+  "metro": "pdx",
   "name": "Madrona Hill Cafe",
   "neighborhood": "Overlook",
   "city": "Portland",
@@ -32177,6 +33600,7 @@ window.FYR = {
  },
  {
   "id": "o278",
+  "metro": "pdx",
   "name": "Maplewood Coffee and Tea",
   "neighborhood": "Maplewood",
   "city": "Portland",
@@ -32199,6 +33623,7 @@ window.FYR = {
  },
  {
   "id": "o279",
+  "metro": "pdx",
   "name": "Matta Cafe",
   "neighborhood": "Pearl District",
   "city": "Portland",
@@ -32225,6 +33650,7 @@ window.FYR = {
  },
  {
   "id": "o294",
+  "metro": "pdx",
   "name": "Mudd Works",
   "neighborhood": "Montavilla",
   "city": "Portland",
@@ -32245,6 +33671,7 @@ window.FYR = {
  },
  {
   "id": "o297",
+  "metro": "pdx",
   "name": "Mutts Coffee",
   "neighborhood": "Central Beaverton",
   "city": "Beaverton",
@@ -32265,6 +33692,7 @@ window.FYR = {
  },
  {
   "id": "o299",
+  "metro": "pdx",
   "name": "Neighbour's Table",
   "neighborhood": "Kerns",
   "city": "Portland",
@@ -32291,6 +33719,7 @@ window.FYR = {
  },
  {
   "id": "o301",
+  "metro": "pdx",
   "name": "Never Coffee",
   "neighborhood": "Downtown",
   "city": "Portland",
@@ -32313,6 +33742,7 @@ window.FYR = {
  },
  {
   "id": "o302",
+  "metro": "pdx",
   "name": "Never Coffee (Never Belmont)",
   "neighborhood": "Sunnyside",
   "city": "Portland",
@@ -32335,6 +33765,7 @@ window.FYR = {
  },
  {
   "id": "o310",
+  "metro": "pdx",
   "name": "Nossa Familia Coffee - Seven Corners Café",
   "neighborhood": "Ladd's Addition",
   "city": "Portland",
@@ -32355,6 +33786,7 @@ window.FYR = {
  },
  {
   "id": "o311",
+  "metro": "pdx",
   "name": "Nossa Familia Coffee, Central Eastside Cafe",
   "neighborhood": "Central Eastside",
   "city": "Portland",
@@ -32379,6 +33811,7 @@ window.FYR = {
  },
  {
   "id": "o312",
+  "metro": "pdx",
   "name": "Nova Coffee",
   "neighborhood": "Kerns",
   "city": "Portland",
@@ -32406,6 +33839,7 @@ window.FYR = {
  },
  {
   "id": "o315",
+  "metro": "pdx",
   "name": "Oblique Coffee Roasters",
   "neighborhood": "Sunnyside",
   "city": "Portland",
@@ -32426,6 +33860,7 @@ window.FYR = {
  },
  {
   "id": "o319",
+  "metro": "pdx",
   "name": "One Moto Cafe",
   "neighborhood": "Kerns",
   "city": "Portland",
@@ -32446,6 +33881,7 @@ window.FYR = {
  },
  {
   "id": "o323",
+  "metro": "pdx",
   "name": "Ovation Coffee & Tea",
   "neighborhood": "South Waterfront",
   "city": "Portland",
@@ -32473,6 +33909,7 @@ window.FYR = {
  },
  {
   "id": "o324",
+  "metro": "pdx",
   "name": "Ovation Coffee & Tea",
   "neighborhood": "Pearl District",
   "city": "Portland",
@@ -32501,6 +33938,7 @@ window.FYR = {
  },
  {
   "id": "o325",
+  "metro": "pdx",
   "name": "Overflow Coffee",
   "neighborhood": "Multnomah Village",
   "city": "Portland",
@@ -32528,6 +33966,7 @@ window.FYR = {
  },
  {
   "id": "o335",
+  "metro": "pdx",
   "name": "PDX Coffee Club Hillsdale",
   "neighborhood": "Hillsdale",
   "city": "Portland",
@@ -32556,6 +33995,7 @@ window.FYR = {
  },
  {
   "id": "o344",
+  "metro": "pdx",
   "name": "Portland Coffee Roasters (Oak Street)",
   "neighborhood": "Buckman",
   "city": "Portland",
@@ -32576,6 +34016,7 @@ window.FYR = {
  },
  {
   "id": "o345",
+  "metro": "pdx",
   "name": "Portland Coffee Shop",
   "neighborhood": "Hazelwood",
   "city": "Portland",
@@ -32601,6 +34042,7 @@ window.FYR = {
  },
  {
   "id": "o346",
+  "metro": "pdx",
   "name": "Portland Cà Phê",
   "neighborhood": "Eliot",
   "city": "Portland",
@@ -32621,6 +34063,7 @@ window.FYR = {
  },
  {
   "id": "o347",
+  "metro": "pdx",
   "name": "Portland Cà Phê",
   "neighborhood": null,
   "city": "Portland",
@@ -32641,6 +34084,7 @@ window.FYR = {
  },
  {
   "id": "o348",
+  "metro": "pdx",
   "name": "Portland Cà Phê (NW Portland)",
   "neighborhood": "Northwest",
   "city": "Portland",
@@ -32661,6 +34105,7 @@ window.FYR = {
  },
  {
   "id": "o353",
+  "metro": "pdx",
   "name": "Presso Coffee Co.",
   "neighborhood": null,
   "city": "Camas",
@@ -32688,6 +34133,7 @@ window.FYR = {
  },
  {
   "id": "o355",
+  "metro": "pdx",
   "name": "Prince Coffee",
   "neighborhood": "Beaumont",
   "city": "Portland",
@@ -32716,6 +34162,7 @@ window.FYR = {
  },
  {
   "id": "o356",
+  "metro": "pdx",
   "name": "Prince Coffee (Killingsworth)",
   "neighborhood": "Overlook",
   "city": "Portland",
@@ -32744,6 +34191,7 @@ window.FYR = {
  },
  {
   "id": "o357",
+  "metro": "pdx",
   "name": "Prince Coffee - Northwest",
   "neighborhood": "Northwest",
   "city": "Portland",
@@ -32772,6 +34220,7 @@ window.FYR = {
  },
  {
   "id": "o358",
+  "metro": "pdx",
   "name": "Proud Mary Cafe - PDX",
   "neighborhood": "Alberta Arts District",
   "city": "Portland",
@@ -32798,6 +34247,7 @@ window.FYR = {
  },
  {
   "id": "o361",
+  "metro": "pdx",
   "name": "PUSH PULL | STARK",
   "neighborhood": "Buckman",
   "city": "Portland",
@@ -32818,6 +34268,7 @@ window.FYR = {
  },
  {
   "id": "o362",
+  "metro": "pdx",
   "name": "PUSH PULL | VILLAGE",
   "neighborhood": "Multnomah Village",
   "city": "Portland",
@@ -32838,6 +34289,7 @@ window.FYR = {
  },
  {
   "id": "o364",
+  "metro": "pdx",
   "name": "Queer Plants Cafe",
   "neighborhood": "Cully",
   "city": "Portland",
@@ -32865,6 +34317,7 @@ window.FYR = {
  },
  {
   "id": "o365",
+  "metro": "pdx",
   "name": "Rain or Shine Coffee House",
   "neighborhood": "Mt. Tabor",
   "city": "Portland",
@@ -32885,6 +34338,7 @@ window.FYR = {
  },
  {
   "id": "o369",
+  "metro": "pdx",
   "name": "red e café - coffee roasters",
   "neighborhood": "Overlook",
   "city": "Portland",
@@ -32905,6 +34359,7 @@ window.FYR = {
  },
  {
   "id": "o370",
+  "metro": "pdx",
   "name": "Red Square Cafe",
   "neighborhood": "Sunnyside",
   "city": "Portland",
@@ -32930,6 +34385,7 @@ window.FYR = {
  },
  {
   "id": "o371",
+  "metro": "pdx",
   "name": "Refuge Coffee House",
   "neighborhood": "Lents",
   "city": "Portland",
@@ -32958,6 +34414,7 @@ window.FYR = {
  },
  {
   "id": "o372",
+  "metro": "pdx",
   "name": "Relevant Coffee",
   "neighborhood": "Uptown Village",
   "city": "Vancouver",
@@ -32986,6 +34443,7 @@ window.FYR = {
  },
  {
   "id": "o374",
+  "metro": "pdx",
   "name": "RichlandHub",
   "neighborhood": "Uptown Village",
   "city": "Vancouver",
@@ -33009,6 +34467,7 @@ window.FYR = {
  },
  {
   "id": "o376",
+  "metro": "pdx",
   "name": "Rip City Coffee",
   "neighborhood": "Lents",
   "city": "Portland",
@@ -33033,6 +34492,7 @@ window.FYR = {
  },
  {
   "id": "o379",
+  "metro": "pdx",
   "name": "River Maiden",
   "neighborhood": null,
   "city": "Vancouver",
@@ -33058,6 +34518,7 @@ window.FYR = {
  },
  {
   "id": "o383",
+  "metro": "pdx",
   "name": "Rose City Coffee Co.",
   "neighborhood": "Brooklyn",
   "city": "Portland",
@@ -33080,6 +34541,7 @@ window.FYR = {
  },
  {
   "id": "o385",
+  "metro": "pdx",
   "name": "Roseline Coffee (Alberta)",
   "neighborhood": "Alberta Arts District",
   "city": "Portland",
@@ -33104,6 +34566,7 @@ window.FYR = {
  },
  {
   "id": "o386",
+  "metro": "pdx",
   "name": "Roseline Coffee (Davis Flagship Cafe)",
   "neighborhood": "Kerns",
   "city": "Portland",
@@ -33131,6 +34594,7 @@ window.FYR = {
  },
  {
   "id": "o387",
+  "metro": "pdx",
   "name": "Roseline Coffee (Goat Blocks)",
   "neighborhood": "Buckman",
   "city": "Portland",
@@ -33158,6 +34622,7 @@ window.FYR = {
  },
  {
   "id": "o388",
+  "metro": "pdx",
   "name": "Roseline Coffee (KOIN Tower)",
   "neighborhood": "Downtown",
   "city": "Portland",
@@ -33178,6 +34643,7 @@ window.FYR = {
  },
  {
   "id": "o389",
+  "metro": "pdx",
   "name": "Roseline Coffee Montgomery Park",
   "neighborhood": "Northwest Industrial",
   "city": "Portland",
@@ -33205,6 +34671,7 @@ window.FYR = {
  },
  {
   "id": "o393",
+  "metro": "pdx",
   "name": "Salsman Coffee Roasters",
   "neighborhood": "Lower Albina",
   "city": "Portland",
@@ -33230,6 +34697,7 @@ window.FYR = {
  },
  {
   "id": "o397",
+  "metro": "pdx",
   "name": "Savona Coffee House",
   "neighborhood": null,
   "city": "Vancouver",
@@ -33255,6 +34723,7 @@ window.FYR = {
  },
  {
   "id": "o399",
+  "metro": "pdx",
   "name": "Seven Virtues Coffee Roasters at the Zipper",
   "neighborhood": "Kerns",
   "city": "Portland",
@@ -33283,6 +34752,7 @@ window.FYR = {
  },
  {
   "id": "o400",
+  "metro": "pdx",
   "name": "Seven Virtues Coffee Roasters on Glisan",
   "neighborhood": "North Tabor",
   "city": "Portland",
@@ -33311,6 +34781,7 @@ window.FYR = {
  },
  {
   "id": "o407",
+  "metro": "pdx",
   "name": "Sinister Coffee and Creamery",
   "neighborhood": "Downtown",
   "city": "Portland",
@@ -33331,6 +34802,7 @@ window.FYR = {
  },
  {
   "id": "o409",
+  "metro": "pdx",
   "name": "Sisters Coffee Company - Pearl Cafe",
   "neighborhood": "Pearl District",
   "city": "Portland",
@@ -33351,6 +34823,7 @@ window.FYR = {
  },
  {
   "id": "o410",
+  "metro": "pdx",
   "name": "Slow Haste",
   "neighborhood": "Kerns",
   "city": "Portland",
@@ -33378,6 +34851,7 @@ window.FYR = {
  },
  {
   "id": "o411",
+  "metro": "pdx",
   "name": "Slow Pour Coffee + Bar",
   "neighborhood": "Sellwood",
   "city": "Portland",
@@ -33405,6 +34879,7 @@ window.FYR = {
  },
  {
   "id": "o415",
+  "metro": "pdx",
   "name": "Soro Soro Coffee & Dessert",
   "neighborhood": "Buckman",
   "city": "Portland",
@@ -33430,6 +34905,7 @@ window.FYR = {
  },
  {
   "id": "o417",
+  "metro": "pdx",
   "name": "Space Monkey Coffee",
   "neighborhood": "Mt. Scott-Arleta",
   "city": "Portland",
@@ -33454,6 +34930,7 @@ window.FYR = {
  },
  {
   "id": "o424",
+  "metro": "pdx",
   "name": "Sterling Coffee Roasters",
   "neighborhood": "Northwest",
   "city": "Portland",
@@ -33474,6 +34951,7 @@ window.FYR = {
  },
  {
   "id": "o432",
+  "metro": "pdx",
   "name": "Symposium Coffee",
   "neighborhood": "Downtown Tigard",
   "city": "Tigard",
@@ -33501,6 +34979,7 @@ window.FYR = {
  },
  {
   "id": "o433",
+  "metro": "pdx",
   "name": "Taborhood Cafe",
   "neighborhood": "Mt. Tabor",
   "city": "Portland",
@@ -33525,6 +35004,7 @@ window.FYR = {
  },
  {
   "id": "o437",
+  "metro": "pdx",
   "name": "Terrain Coffee Project",
   "neighborhood": "Downtown Vancouver",
   "city": "Vancouver",
@@ -33545,6 +35025,7 @@ window.FYR = {
  },
  {
   "id": "o438",
+  "metro": "pdx",
   "name": "Thatcher's Coffee",
   "neighborhood": "Grand Central",
   "city": "Vancouver",
@@ -33571,6 +35052,7 @@ window.FYR = {
  },
  {
   "id": "o443",
+  "metro": "pdx",
   "name": "The Coffee Shop",
   "neighborhood": "Raleigh Hills",
   "city": "Portland",
@@ -33598,6 +35080,7 @@ window.FYR = {
  },
  {
   "id": "o444",
+  "metro": "pdx",
   "name": "The Dragonfly Coffee House",
   "neighborhood": "Northwest District",
   "city": "Portland",
@@ -33623,6 +35106,7 @@ window.FYR = {
  },
  {
   "id": "o445",
+  "metro": "pdx",
   "name": "The Fresh Pot",
   "neighborhood": "Sunnyside",
   "city": "Portland",
@@ -33650,6 +35134,7 @@ window.FYR = {
  },
  {
   "id": "o446",
+  "metro": "pdx",
   "name": "The Fresh Pot",
   "neighborhood": "Boise",
   "city": "Portland",
@@ -33677,6 +35162,7 @@ window.FYR = {
  },
  {
   "id": "o448",
+  "metro": "pdx",
   "name": "The Great North",
   "neighborhood": "St. Johns",
   "city": "Portland",
@@ -33704,6 +35190,7 @@ window.FYR = {
  },
  {
   "id": "o449",
+  "metro": "pdx",
   "name": "The Great North (Coffee Shop & Roastery)",
   "neighborhood": "Alberta Arts District",
   "city": "Portland",
@@ -33731,6 +35218,7 @@ window.FYR = {
  },
  {
   "id": "o456",
+  "metro": "pdx",
   "name": "The Porch",
   "neighborhood": "Foster-Powell",
   "city": "Portland",
@@ -33757,6 +35245,7 @@ window.FYR = {
  },
  {
   "id": "o459",
+  "metro": "pdx",
   "name": "The Stacks Coffeehouse",
   "neighborhood": "Overlook",
   "city": "Portland",
@@ -33784,6 +35273,7 @@ window.FYR = {
  },
  {
   "id": "o462",
+  "metro": "pdx",
   "name": "Thornton Family Coffee Roasters",
   "neighborhood": null,
   "city": "Beaverton",
@@ -33807,6 +35297,7 @@ window.FYR = {
  },
  {
   "id": "o465",
+  "metro": "pdx",
   "name": "Tiny's Coffee",
   "neighborhood": "Buckman",
   "city": "Portland",
@@ -33832,6 +35323,7 @@ window.FYR = {
  },
  {
   "id": "o470",
+  "metro": "pdx",
   "name": "TwentySix Cafe",
   "neighborhood": "Irvington",
   "city": "Portland",
@@ -33852,6 +35344,7 @@ window.FYR = {
  },
  {
   "id": "o475",
+  "metro": "pdx",
   "name": "Two Stroke Coffee Co.",
   "neighborhood": "St. Johns",
   "city": "Portland",
@@ -33872,6 +35365,7 @@ window.FYR = {
  },
  {
   "id": "o477",
+  "metro": "pdx",
   "name": "Universal Coffee",
   "neighborhood": null,
   "city": "Beaverton",
@@ -33899,6 +35393,7 @@ window.FYR = {
  },
  {
   "id": "o479",
+  "metro": "pdx",
   "name": "Upper Left Roasters, Ladd's Addition Cafe",
   "neighborhood": "Ladd's Addition",
   "city": "Portland",
@@ -33927,6 +35422,7 @@ window.FYR = {
  },
  {
   "id": "o487",
+  "metro": "pdx",
   "name": "Wallflower Coffee Company",
   "neighborhood": "Richmond",
   "city": "Portland",
@@ -33953,6 +35449,7 @@ window.FYR = {
  },
  {
   "id": "o488",
+  "metro": "pdx",
   "name": "Water Avenue Coffee",
   "neighborhood": "Central Eastside",
   "city": "Portland",
@@ -33973,6 +35470,7 @@ window.FYR = {
  },
  {
   "id": "o490",
+  "metro": "pdx",
   "name": "Water Avenue Coffee (Wells Fargo Cafe)",
   "neighborhood": "Downtown",
   "city": "Portland",
@@ -34000,6 +35498,7 @@ window.FYR = {
  },
  {
   "id": "o494",
+  "metro": "pdx",
   "name": "Wild Rose Coffee",
   "neighborhood": "Downtown",
   "city": "Portland",
@@ -34026,6 +35525,7 @@ window.FYR = {
  },
  {
   "id": "l1",
+  "metro": "la",
   "name": "...And Destroy Coffee",
   "neighborhood": "Glassell Park",
   "city": "Los Angeles",
@@ -34046,6 +35546,7 @@ window.FYR = {
  },
  {
   "id": "l3",
+  "metro": "la",
   "name": "10 Speed Coffee",
   "neighborhood": "Mid-City",
   "city": "Santa Monica",
@@ -34073,6 +35574,7 @@ window.FYR = {
  },
  {
   "id": "l4",
+  "metro": "la",
   "name": "10 Speed Coffee",
   "neighborhood": "Sawtelle",
   "city": "Los Angeles",
@@ -34100,6 +35602,7 @@ window.FYR = {
  },
  {
   "id": "l5",
+  "metro": "la",
   "name": "10 Speed Coffee Frogtown",
   "neighborhood": "Frogtown",
   "city": "Los Angeles",
@@ -34127,6 +35630,7 @@ window.FYR = {
  },
  {
   "id": "l6",
+  "metro": "la",
   "name": "1802 Roasters",
   "neighborhood": "Cypress Park",
   "city": "Los Angeles",
@@ -34147,6 +35651,7 @@ window.FYR = {
  },
  {
   "id": "l9",
+  "metro": "la",
   "name": "310 Coffee Company",
   "neighborhood": "Mar Vista",
   "city": "Los Angeles",
@@ -34170,6 +35675,7 @@ window.FYR = {
  },
  {
   "id": "l13",
+  "metro": "la",
   "name": "7even Seas Coffee Co.",
   "neighborhood": "Mid-City",
   "city": "Santa Monica",
@@ -34197,6 +35703,7 @@ window.FYR = {
  },
  {
   "id": "l19",
+  "metro": "la",
   "name": "Aharon Coffee & Roasting",
   "neighborhood": null,
   "city": "Beverly Hills",
@@ -34217,6 +35724,7 @@ window.FYR = {
  },
  {
   "id": "l20",
+  "metro": "la",
   "name": "Alana's Mar Vista",
   "neighborhood": "Mar Vista",
   "city": "Los Angeles",
@@ -34237,6 +35745,7 @@ window.FYR = {
  },
  {
   "id": "l21",
+  "metro": "la",
   "name": "Alana's West Hollywood",
   "neighborhood": null,
   "city": "West Hollywood",
@@ -34257,6 +35766,7 @@ window.FYR = {
  },
  {
   "id": "l22",
+  "metro": "la",
   "name": "Alchemist Coffee Project",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
@@ -34283,6 +35793,7 @@ window.FYR = {
  },
  {
   "id": "l23",
+  "metro": "la",
   "name": "Alchemist Coffee Project (The Cumulus)",
   "neighborhood": "West Adams",
   "city": "Los Angeles",
@@ -34309,6 +35820,7 @@ window.FYR = {
  },
  {
   "id": "l24",
+  "metro": "la",
   "name": "Alchemist Coffee Project (The Pearl)",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
@@ -34335,6 +35847,7 @@ window.FYR = {
  },
  {
   "id": "l25",
+  "metro": "la",
   "name": "Alibi Coffee Co.",
   "neighborhood": "West Adams",
   "city": "Los Angeles",
@@ -34359,6 +35872,7 @@ window.FYR = {
  },
  {
   "id": "l49",
+  "metro": "la",
   "name": "Awaken Cafe",
   "neighborhood": "Mar Vista",
   "city": "Los Angeles",
@@ -34379,6 +35893,7 @@ window.FYR = {
  },
  {
   "id": "l50",
+  "metro": "la",
   "name": "Awakening",
   "neighborhood": null,
   "city": "Inglewood",
@@ -34405,6 +35920,7 @@ window.FYR = {
  },
  {
   "id": "l55",
+  "metro": "la",
   "name": "Baja Beans Coffeehouse",
   "neighborhood": null,
   "city": "Burbank",
@@ -34434,6 +35950,7 @@ window.FYR = {
  },
  {
   "id": "l65",
+  "metro": "la",
   "name": "Be Bright Coffee",
   "neighborhood": "Fairfax District",
   "city": "Los Angeles",
@@ -34462,6 +35979,7 @@ window.FYR = {
  },
  {
   "id": "l72",
+  "metro": "la",
   "name": "Bevel Coffee",
   "neighborhood": null,
   "city": "Pasadena",
@@ -34491,6 +36009,7 @@ window.FYR = {
  },
  {
   "id": "l80",
+  "metro": "la",
   "name": "Black Cherry Cafe",
   "neighborhood": null,
   "city": "Los Angeles",
@@ -34517,6 +36036,7 @@ window.FYR = {
  },
  {
   "id": "l82",
+  "metro": "la",
   "name": "Black Elephant Coffee",
   "neighborhood": "Atwater Village",
   "city": "Los Angeles",
@@ -34545,6 +36065,7 @@ window.FYR = {
  },
  {
   "id": "l83",
+  "metro": "la",
   "name": "Black Elephant Coffee",
   "neighborhood": "Magnolia Park",
   "city": "Burbank",
@@ -34573,6 +36094,7 @@ window.FYR = {
  },
  {
   "id": "l84",
+  "metro": "la",
   "name": "Black Rabbit Cafe",
   "neighborhood": "Valley Village",
   "city": "Los Angeles",
@@ -34597,6 +36119,7 @@ window.FYR = {
  },
  {
   "id": "l86",
+  "metro": "la",
   "name": "BLACKL!NE Coffee",
   "neighborhood": "Harvard Heights",
   "city": "Los Angeles",
@@ -34621,6 +36144,7 @@ window.FYR = {
  },
  {
   "id": "l87",
+  "metro": "la",
   "name": "Blackwood Coffee Bar",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
@@ -34644,6 +36168,7 @@ window.FYR = {
  },
  {
   "id": "l89",
+  "metro": "la",
   "name": "Blue Elephant Café",
   "neighborhood": "Harvard Heights",
   "city": "Los Angeles",
@@ -34669,6 +36194,7 @@ window.FYR = {
  },
  {
   "id": "l92",
+  "metro": "la",
   "name": "Board House Coffee",
   "neighborhood": "Sawtelle",
   "city": "Los Angeles",
@@ -34697,6 +36223,7 @@ window.FYR = {
  },
  {
   "id": "l97",
+  "metro": "la",
   "name": "Bonsai Coffee Bar",
   "neighborhood": "Sawtelle",
   "city": "Los Angeles",
@@ -34721,6 +36248,7 @@ window.FYR = {
  },
  {
   "id": "l100",
+  "metro": "la",
   "name": "Boulevard",
   "neighborhood": "Venice",
   "city": "Los Angeles",
@@ -34749,6 +36277,7 @@ window.FYR = {
  },
  {
   "id": "l101",
+  "metro": "la",
   "name": "Boxx Coffee Roasters",
   "neighborhood": "Arts District",
   "city": "Los Angeles",
@@ -34778,6 +36307,7 @@ window.FYR = {
  },
  {
   "id": "l103",
+  "metro": "la",
   "name": "Breakroom Coffee And Food",
   "neighborhood": "Century City",
   "city": "Los Angeles",
@@ -34805,6 +36335,7 @@ window.FYR = {
  },
  {
   "id": "l108",
+  "metro": "la",
   "name": "Brū Coffeebar",
   "neighborhood": "Los Feliz",
   "city": "Los Angeles",
@@ -34825,6 +36356,7 @@ window.FYR = {
  },
  {
   "id": "l122",
+  "metro": "la",
   "name": "Cafe Calle",
   "neighborhood": "Historic South-Central",
   "city": "Los Angeles",
@@ -34851,6 +36383,7 @@ window.FYR = {
  },
  {
   "id": "l133",
+  "metro": "la",
   "name": "Cafe Grano",
   "neighborhood": "Downtown Burbank",
   "city": "Burbank",
@@ -34878,6 +36411,7 @@ window.FYR = {
  },
  {
   "id": "l144",
+  "metro": "la",
   "name": "Cafe Milan",
   "neighborhood": "Playa del Rey",
   "city": "Los Angeles",
@@ -34902,6 +36436,7 @@ window.FYR = {
  },
  {
   "id": "l147",
+  "metro": "la",
   "name": "Cafe Nido",
   "neighborhood": "East Hollywood",
   "city": "Los Angeles",
@@ -34930,6 +36465,7 @@ window.FYR = {
  },
  {
   "id": "l151",
+  "metro": "la",
   "name": "Cafe Ruisseau",
   "neighborhood": "Playa Vista",
   "city": "Los Angeles",
@@ -34957,6 +36493,7 @@ window.FYR = {
  },
  {
   "id": "l152",
+  "metro": "la",
   "name": "Cafe Ruisseau",
   "neighborhood": "Mid-City",
   "city": "Santa Monica",
@@ -34983,6 +36520,7 @@ window.FYR = {
  },
  {
   "id": "l153",
+  "metro": "la",
   "name": "Cafe Ruisseau",
   "neighborhood": null,
   "city": "Beverly Hills",
@@ -35010,6 +36548,7 @@ window.FYR = {
  },
  {
   "id": "l160",
+  "metro": "la",
   "name": "CAFE/5",
   "neighborhood": "Jefferson Park",
   "city": "Los Angeles",
@@ -35037,6 +36576,7 @@ window.FYR = {
  },
  {
   "id": "l163",
+  "metro": "la",
   "name": "Cafecito Organico Silver Lake",
   "neighborhood": "Silver Lake",
   "city": "Los Angeles",
@@ -35065,6 +36605,7 @@ window.FYR = {
  },
  {
   "id": "l171",
+  "metro": "la",
   "name": "Caffe Kiosk",
   "neighborhood": "South Los Angeles",
   "city": "Los Angeles",
@@ -35088,6 +36629,7 @@ window.FYR = {
  },
  {
   "id": "l172",
+  "metro": "la",
   "name": "Caffe Luxxe",
   "neighborhood": "Brentwood",
   "city": "Los Angeles",
@@ -35113,6 +36655,7 @@ window.FYR = {
  },
  {
   "id": "l173",
+  "metro": "la",
   "name": "Caffe Luxxe",
   "neighborhood": "Brentwood",
   "city": "Santa Monica",
@@ -35138,6 +36681,7 @@ window.FYR = {
  },
  {
   "id": "l174",
+  "metro": "la",
   "name": "Caffe Luxxe",
   "neighborhood": "Montana Avenue",
   "city": "Santa Monica",
@@ -35166,6 +36710,7 @@ window.FYR = {
  },
  {
   "id": "l180",
+  "metro": "la",
   "name": "Caffeineicide",
   "neighborhood": "Highland Park",
   "city": "Los Angeles",
@@ -35186,6 +36731,7 @@ window.FYR = {
  },
  {
   "id": "l184",
+  "metro": "la",
   "name": "Café de Leche",
   "neighborhood": "Highland Park",
   "city": "Los Angeles",
@@ -35206,6 +36752,7 @@ window.FYR = {
  },
  {
   "id": "l187",
+  "metro": "la",
   "name": "Café Telegrama",
   "neighborhood": "East Hollywood",
   "city": "Los Angeles",
@@ -35233,6 +36780,7 @@ window.FYR = {
  },
  {
   "id": "l192",
+  "metro": "la",
   "name": "Canyon Echo Park",
   "neighborhood": "Echo Park",
   "city": "Los Angeles",
@@ -35260,6 +36808,7 @@ window.FYR = {
  },
  {
   "id": "l194",
+  "metro": "la",
   "name": "Carrera Cafe",
   "neighborhood": "Melrose",
   "city": "Los Angeles",
@@ -35284,6 +36833,7 @@ window.FYR = {
  },
  {
   "id": "l197",
+  "metro": "la",
   "name": "Caspian Coast Coffee",
   "neighborhood": "Venice",
   "city": "Los Angeles",
@@ -35308,6 +36858,7 @@ window.FYR = {
  },
  {
   "id": "l198",
+  "metro": "la",
   "name": "Castanea Sicilian Cafe Beverly Hills",
   "neighborhood": null,
   "city": "Beverly Hills",
@@ -35330,6 +36881,7 @@ window.FYR = {
  },
  {
   "id": "l201",
+  "metro": "la",
   "name": "Chimney Coffee House",
   "neighborhood": "Chinatown",
   "city": "Los Angeles",
@@ -35358,6 +36910,7 @@ window.FYR = {
  },
  {
   "id": "l202",
+  "metro": "la",
   "name": "Chitchat Coffee & Matcha",
   "neighborhood": "Sawtelle",
   "city": "Los Angeles",
@@ -35378,6 +36931,7 @@ window.FYR = {
  },
  {
   "id": "l205",
+  "metro": "la",
   "name": "City Bean Roasters (The Shop at City Bean)",
   "neighborhood": "West Adams",
   "city": "Los Angeles",
@@ -35400,6 +36954,7 @@ window.FYR = {
  },
  {
   "id": "l206",
+  "metro": "la",
   "name": "Civil Coffee",
   "neighborhood": null,
   "city": "Los Angeles",
@@ -35428,6 +36983,7 @@ window.FYR = {
  },
  {
   "id": "l207",
+  "metro": "la",
   "name": "Civil Coffee",
   "neighborhood": "Highland Park",
   "city": "Los Angeles",
@@ -35448,6 +37004,7 @@ window.FYR = {
  },
  {
   "id": "l208",
+  "metro": "la",
   "name": "Civil Coffee (Studio City)",
   "neighborhood": "Studio City",
   "city": "Los Angeles",
@@ -35468,6 +37025,7 @@ window.FYR = {
  },
  {
   "id": "l210",
+  "metro": "la",
   "name": "Civilization Coffee Plus Kitchen",
   "neighborhood": "Downtown",
   "city": "Los Angeles",
@@ -35492,6 +37050,7 @@ window.FYR = {
  },
  {
   "id": "l211",
+  "metro": "la",
   "name": "Cofax",
   "neighborhood": null,
   "city": "Culver City",
@@ -35518,6 +37077,7 @@ window.FYR = {
  },
  {
   "id": "l212",
+  "metro": "la",
   "name": "Cofax",
   "neighborhood": "Fairfax District",
   "city": "Los Angeles",
@@ -35544,6 +37104,7 @@ window.FYR = {
  },
  {
   "id": "l216",
+  "metro": "la",
   "name": "Coffee and Plants",
   "neighborhood": "Studio City",
   "city": "Los Angeles",
@@ -35569,6 +37130,7 @@ window.FYR = {
  },
  {
   "id": "l222",
+  "metro": "la",
   "name": "Coffee Commissary",
   "neighborhood": "Del Rey",
   "city": "Los Angeles",
@@ -35597,6 +37159,7 @@ window.FYR = {
  },
  {
   "id": "l223",
+  "metro": "la",
   "name": "Coffee Commissary",
   "neighborhood": "Mid-City",
   "city": "Santa Monica",
@@ -35617,6 +37180,7 @@ window.FYR = {
  },
  {
   "id": "l224",
+  "metro": "la",
   "name": "Coffee Commissary",
   "neighborhood": null,
   "city": "Burbank",
@@ -35645,6 +37209,7 @@ window.FYR = {
  },
  {
   "id": "l225",
+  "metro": "la",
   "name": "Coffee Commissary Beverly Center",
   "neighborhood": "Beverly Grove",
   "city": "Los Angeles",
@@ -35665,6 +37230,7 @@ window.FYR = {
  },
  {
   "id": "l226",
+  "metro": "la",
   "name": "Coffee Commissary Fairfax",
   "neighborhood": "Fairfax",
   "city": "Los Angeles",
@@ -35685,6 +37251,7 @@ window.FYR = {
  },
  {
   "id": "l227",
+  "metro": "la",
   "name": "Coffee Commissary Glendale",
   "neighborhood": "Kenneth Village",
   "city": "Glendale",
@@ -35713,6 +37280,7 @@ window.FYR = {
  },
  {
   "id": "l228",
+  "metro": "la",
   "name": "Coffee Commissary Motor",
   "neighborhood": "Palms",
   "city": "Los Angeles",
@@ -35733,6 +37301,7 @@ window.FYR = {
  },
  {
   "id": "l229",
+  "metro": "la",
   "name": "Coffee Confessionals",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
@@ -35760,6 +37329,7 @@ window.FYR = {
  },
  {
   "id": "l234",
+  "metro": "la",
   "name": "Coffee for Sasquatch",
   "neighborhood": "Melrose",
   "city": "Los Angeles",
@@ -35787,6 +37357,7 @@ window.FYR = {
  },
  {
   "id": "l236",
+  "metro": "la",
   "name": "Coffee MCO",
   "neighborhood": "Pico-Union",
   "city": "Los Angeles",
@@ -35807,6 +37378,7 @@ window.FYR = {
  },
  {
   "id": "l248",
+  "metro": "la",
   "name": "Cognoscenti Coffee",
   "neighborhood": "Culver City Arts District",
   "city": "Culver City",
@@ -35827,6 +37399,7 @@ window.FYR = {
  },
  {
   "id": "l250",
+  "metro": "la",
   "name": "Cognoscenti Coffee Roasters",
   "neighborhood": "Fashion District",
   "city": "Los Angeles",
@@ -35847,6 +37420,7 @@ window.FYR = {
  },
  {
   "id": "l252",
+  "metro": "la",
   "name": "Collage Coffee",
   "neighborhood": "Highland Park",
   "city": "Los Angeles",
@@ -35873,6 +37447,7 @@ window.FYR = {
  },
  {
   "id": "l253",
+  "metro": "la",
   "name": "Community Goods",
   "neighborhood": null,
   "city": "West Hollywood",
@@ -35899,6 +37474,7 @@ window.FYR = {
  },
  {
   "id": "l254",
+  "metro": "la",
   "name": "Comoncy",
   "neighborhood": "Westwood",
   "city": "Los Angeles",
@@ -35919,6 +37495,7 @@ window.FYR = {
  },
  {
   "id": "l256",
+  "metro": "la",
   "name": "Comoncy",
   "neighborhood": null,
   "city": "Beverly Hills",
@@ -35939,6 +37516,7 @@ window.FYR = {
  },
  {
   "id": "l259",
+  "metro": "la",
   "name": "Compelling Coffee Lincoln Heights",
   "neighborhood": "Lincoln Heights",
   "city": "Los Angeles",
@@ -35963,6 +37541,7 @@ window.FYR = {
  },
  {
   "id": "l260",
+  "metro": "la",
   "name": "Compelling Coffee Roasters",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
@@ -35986,6 +37565,7 @@ window.FYR = {
  },
  {
   "id": "l261",
+  "metro": "la",
   "name": "Compelling Coffee Roasters Valley Village",
   "neighborhood": "Valley Village",
   "city": "Los Angeles",
@@ -36010,6 +37590,7 @@ window.FYR = {
  },
  {
   "id": "l262",
+  "metro": "la",
   "name": "Concierge Coffee",
   "neighborhood": "Arts District",
   "city": "Los Angeles",
@@ -36034,6 +37615,7 @@ window.FYR = {
  },
  {
   "id": "l265",
+  "metro": "la",
   "name": "Constellation Coffee",
   "neighborhood": "Silver Lake",
   "city": "Los Angeles",
@@ -36062,6 +37644,7 @@ window.FYR = {
  },
  {
   "id": "l266",
+  "metro": "la",
   "name": "Constellation Coffee",
   "neighborhood": null,
   "city": "La Cañada Flintridge",
@@ -36090,6 +37673,7 @@ window.FYR = {
  },
  {
   "id": "l268",
+  "metro": "la",
   "name": "Copa Vida",
   "neighborhood": "Old Pasadena",
   "city": "Pasadena",
@@ -36116,6 +37700,7 @@ window.FYR = {
  },
  {
   "id": "l269",
+  "metro": "la",
   "name": "Cordova Cafe & Bottleshop",
   "neighborhood": null,
   "city": "Pasadena",
@@ -36142,6 +37727,7 @@ window.FYR = {
  },
  {
   "id": "l270",
+  "metro": "la",
   "name": "Couplet Coffee",
   "neighborhood": "Echo Park",
   "city": "Los Angeles",
@@ -36162,6 +37748,7 @@ window.FYR = {
  },
  {
   "id": "l271",
+  "metro": "la",
   "name": "Couplet Coffee",
   "neighborhood": "Downtown Santa Monica",
   "city": "Santa Monica",
@@ -36184,6 +37771,7 @@ window.FYR = {
  },
  {
   "id": "l273",
+  "metro": "la",
   "name": "Couplet Coffee",
   "neighborhood": null,
   "city": "West Hollywood",
@@ -36206,6 +37794,7 @@ window.FYR = {
  },
  {
   "id": "l276",
+  "metro": "la",
   "name": "Creature's Plants & Coffee",
   "neighborhood": "Eagle Rock",
   "city": "Los Angeles",
@@ -36234,6 +37823,7 @@ window.FYR = {
  },
  {
   "id": "l284",
+  "metro": "la",
   "name": "Daily Drip Coffee",
   "neighborhood": null,
   "city": "Lynwood",
@@ -36260,6 +37850,7 @@ window.FYR = {
  },
  {
   "id": "l285",
+  "metro": "la",
   "name": "Dalian's Café",
   "neighborhood": "Financial District",
   "city": "Los Angeles",
@@ -36287,6 +37878,7 @@ window.FYR = {
  },
  {
   "id": "l289",
+  "metro": "la",
   "name": "Dash Coffee Bar",
   "neighborhood": null,
   "city": "Pasadena",
@@ -36315,6 +37907,7 @@ window.FYR = {
  },
  {
   "id": "l296",
+  "metro": "la",
   "name": "Demitasse",
   "neighborhood": "Downtown Santa Monica",
   "city": "Santa Monica",
@@ -36335,6 +37928,7 @@ window.FYR = {
  },
  {
   "id": "l306",
+  "metro": "la",
   "name": "Dogtown Coffee",
   "neighborhood": "Ocean Park",
   "city": "Santa Monica",
@@ -36362,6 +37956,7 @@ window.FYR = {
  },
  {
   "id": "l308",
+  "metro": "la",
   "name": "Doubting Thomas",
   "neighborhood": "Echo Park",
   "city": "Los Angeles",
@@ -36390,6 +37985,7 @@ window.FYR = {
  },
  {
   "id": "l309",
+  "metro": "la",
   "name": "Dragon Alley Coffee Shop",
   "neighborhood": "Downtown Santa Monica",
   "city": "Santa Monica",
@@ -36415,6 +38011,7 @@ window.FYR = {
  },
  {
   "id": "l316",
+  "metro": "la",
   "name": "Earth Bean Coffee",
   "neighborhood": "Fashion District",
   "city": "Los Angeles",
@@ -36443,6 +38040,7 @@ window.FYR = {
  },
  {
   "id": "l318",
+  "metro": "la",
   "name": "Eightfold Coffee",
   "neighborhood": "Echo Park",
   "city": "Los Angeles",
@@ -36470,6 +38068,7 @@ window.FYR = {
  },
  {
   "id": "l319",
+  "metro": "la",
   "name": "Eightfold Coffee",
   "neighborhood": "Arts District",
   "city": "Los Angeles",
@@ -36497,6 +38096,7 @@ window.FYR = {
  },
  {
   "id": "l323",
+  "metro": "la",
   "name": "Elabrew Coffee",
   "neighborhood": "Mid-City",
   "city": "Santa Monica",
@@ -36526,6 +38126,7 @@ window.FYR = {
  },
  {
   "id": "l330",
+  "metro": "la",
   "name": "Endorffeine Coffee",
   "neighborhood": "Chinatown",
   "city": "Los Angeles",
@@ -36548,6 +38149,7 @@ window.FYR = {
  },
  {
   "id": "l333",
+  "metro": "la",
   "name": "Enigma Coffee Sunset",
   "neighborhood": null,
   "city": "Los Angeles",
@@ -36570,6 +38172,7 @@ window.FYR = {
  },
  {
   "id": "l336",
+  "metro": "la",
   "name": "Espresso Cielo",
   "neighborhood": "Downtown Santa Monica",
   "city": "Santa Monica",
@@ -36598,6 +38201,7 @@ window.FYR = {
  },
  {
   "id": "l342",
+  "metro": "la",
   "name": "Established Today",
   "neighborhood": "Fairfax District",
   "city": "Los Angeles",
@@ -36618,6 +38222,7 @@ window.FYR = {
  },
  {
   "id": "l346",
+  "metro": "la",
   "name": "Etiquette Coffee",
   "neighborhood": "Arts District",
   "city": "Los Angeles",
@@ -36645,6 +38250,7 @@ window.FYR = {
  },
  {
   "id": "l349",
+  "metro": "la",
   "name": "Familysh Coffee & Organics",
   "neighborhood": null,
   "city": "Glendale",
@@ -36669,6 +38275,7 @@ window.FYR = {
  },
  {
   "id": "l350",
+  "metro": "la",
   "name": "FAN GIRL CAFE",
   "neighborhood": null,
   "city": "West Hollywood",
@@ -36691,6 +38298,7 @@ window.FYR = {
  },
  {
   "id": "l351",
+  "metro": "la",
   "name": "Farm Cup Coffee",
   "neighborhood": null,
   "city": "West Hollywood",
@@ -36711,6 +38319,7 @@ window.FYR = {
  },
  {
   "id": "l352",
+  "metro": "la",
   "name": "Fast Times",
   "neighborhood": "Venice",
   "city": "Los Angeles",
@@ -36731,6 +38340,7 @@ window.FYR = {
  },
  {
   "id": "l355",
+  "metro": "la",
   "name": "Ferrarini Cafe",
   "neighborhood": null,
   "city": "Beverly Hills",
@@ -36757,6 +38367,7 @@ window.FYR = {
  },
  {
   "id": "l358",
+  "metro": "la",
   "name": "Fika Fika Coffee",
   "neighborhood": null,
   "city": "Arcadia",
@@ -36783,6 +38394,7 @@ window.FYR = {
  },
  {
   "id": "l359",
+  "metro": "la",
   "name": "Fika Fika Coffee",
   "neighborhood": null,
   "city": "Pasadena",
@@ -36809,6 +38421,7 @@ window.FYR = {
  },
  {
   "id": "l360",
+  "metro": "la",
   "name": "Fika Fika Coffee",
   "neighborhood": "South Park",
   "city": "Los Angeles",
@@ -36834,6 +38447,7 @@ window.FYR = {
  },
  {
   "id": "l361",
+  "metro": "la",
   "name": "File Systems of Coffee",
   "neighborhood": "Melrose",
   "city": "Los Angeles",
@@ -36854,6 +38468,7 @@ window.FYR = {
  },
  {
   "id": "l367",
+  "metro": "la",
   "name": "Flō Coffee Bar",
   "neighborhood": "Venice",
   "city": "Los Angeles",
@@ -36876,6 +38491,7 @@ window.FYR = {
  },
  {
   "id": "l369",
+  "metro": "la",
   "name": "Foleo Coffee",
   "neighborhood": "NoHo",
   "city": "Los Angeles",
@@ -36903,6 +38519,7 @@ window.FYR = {
  },
  {
   "id": "l371",
+  "metro": "la",
   "name": "Found Coffee",
   "neighborhood": "Eagle Rock",
   "city": "Los Angeles",
@@ -36932,6 +38549,7 @@ window.FYR = {
  },
  {
   "id": "l373",
+  "metro": "la",
   "name": "Frank Coffee",
   "neighborhood": "Historic Core",
   "city": "Los Angeles",
@@ -36960,6 +38578,7 @@ window.FYR = {
  },
  {
   "id": "l376",
+  "metro": "la",
   "name": "Fresh Tribe LA",
   "neighborhood": "Windsor Hills",
   "city": "Los Angeles",
@@ -36980,6 +38599,7 @@ window.FYR = {
  },
  {
   "id": "l378",
+  "metro": "la",
   "name": "Full Service Coffee Co.",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
@@ -37007,6 +38627,7 @@ window.FYR = {
  },
  {
   "id": "l379",
+  "metro": "la",
   "name": "Galvin Coffee & Bakery",
   "neighborhood": "Montana Avenue",
   "city": "Santa Monica",
@@ -37027,6 +38648,7 @@ window.FYR = {
  },
  {
   "id": "l384",
+  "metro": "la",
   "name": "Gnarwhal Coffee Co.",
   "neighborhood": "Ocean Park",
   "city": "Santa Monica",
@@ -37047,6 +38669,7 @@ window.FYR = {
  },
  {
   "id": "l385",
+  "metro": "la",
   "name": "Go Get Em Tiger",
   "neighborhood": "Downtown Culver City",
   "city": "Culver City",
@@ -37074,6 +38697,7 @@ window.FYR = {
  },
  {
   "id": "l387",
+  "metro": "la",
   "name": "Go Get Em Tiger",
   "neighborhood": "Larchmont Village",
   "city": "Los Angeles",
@@ -37101,6 +38725,7 @@ window.FYR = {
  },
  {
   "id": "l389",
+  "metro": "la",
   "name": "Go Get Em Tiger",
   "neighborhood": "Historic Core",
   "city": "Los Angeles",
@@ -37128,6 +38753,7 @@ window.FYR = {
  },
  {
   "id": "l390",
+  "metro": "la",
   "name": "Go Get Em Tiger",
   "neighborhood": "Los Feliz",
   "city": "Los Angeles",
@@ -37155,6 +38781,7 @@ window.FYR = {
  },
  {
   "id": "l391",
+  "metro": "la",
   "name": "Go Get Em Tiger",
   "neighborhood": "Highland Park",
   "city": "Los Angeles",
@@ -37182,6 +38809,7 @@ window.FYR = {
  },
  {
   "id": "l392",
+  "metro": "la",
   "name": "Go Get Em Tiger",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
@@ -37202,6 +38830,7 @@ window.FYR = {
  },
  {
   "id": "l394",
+  "metro": "la",
   "name": "Go Get Em Tiger",
   "neighborhood": "Arts District",
   "city": "Los Angeles",
@@ -37229,6 +38858,7 @@ window.FYR = {
  },
  {
   "id": "l402",
+  "metro": "la",
   "name": "Good Friend Coffee",
   "neighborhood": "East Hollywood",
   "city": "Los Angeles",
@@ -37255,6 +38885,7 @@ window.FYR = {
  },
  {
   "id": "l403",
+  "metro": "la",
   "name": "Good Intentions Coffee",
   "neighborhood": "Miracle Mile",
   "city": "Los Angeles",
@@ -37284,6 +38915,7 @@ window.FYR = {
  },
  {
   "id": "l404",
+  "metro": "la",
   "name": "goodboybob",
   "neighborhood": "Venice",
   "city": "Los Angeles",
@@ -37306,6 +38938,7 @@ window.FYR = {
  },
  {
   "id": "l405",
+  "metro": "la",
   "name": "goodboybob coffee roasters",
   "neighborhood": "Mid-City",
   "city": "Santa Monica",
@@ -37334,6 +38967,7 @@ window.FYR = {
  },
  {
   "id": "l407",
+  "metro": "la",
   "name": "GoodPeople Coffee Co",
   "neighborhood": "West LA",
   "city": "Los Angeles",
@@ -37354,6 +38988,7 @@ window.FYR = {
  },
  {
   "id": "l417",
+  "metro": "la",
   "name": "Groundwork Coffee",
   "neighborhood": "North Hollywood",
   "city": "Los Angeles",
@@ -37374,6 +39009,7 @@ window.FYR = {
  },
  {
   "id": "l419",
+  "metro": "la",
   "name": "Groundwork Coffee",
   "neighborhood": "Larchmont Village",
   "city": "Los Angeles",
@@ -37394,6 +39030,7 @@ window.FYR = {
  },
  {
   "id": "l420",
+  "metro": "la",
   "name": "Groundwork Coffee",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
@@ -37414,6 +39051,7 @@ window.FYR = {
  },
  {
   "id": "l421",
+  "metro": "la",
   "name": "Groundwork Coffee",
   "neighborhood": "Ocean Park",
   "city": "Santa Monica",
@@ -37434,6 +39072,7 @@ window.FYR = {
  },
  {
   "id": "l422",
+  "metro": "la",
   "name": "Groundwork Coffee",
   "neighborhood": "Venice Beach",
   "city": "Los Angeles",
@@ -37454,6 +39093,7 @@ window.FYR = {
  },
  {
   "id": "l423",
+  "metro": "la",
   "name": "Groundwork Coffee",
   "neighborhood": "Venice",
   "city": "Los Angeles",
@@ -37482,6 +39122,7 @@ window.FYR = {
  },
  {
   "id": "l424",
+  "metro": "la",
   "name": "Groundwork Coffee",
   "neighborhood": "Arts District",
   "city": "Los Angeles",
@@ -37502,6 +39143,7 @@ window.FYR = {
  },
  {
   "id": "l430",
+  "metro": "la",
   "name": "Habitat Coffee Shop",
   "neighborhood": "Glassell Park",
   "city": "Los Angeles",
@@ -37529,6 +39171,7 @@ window.FYR = {
  },
  {
   "id": "l439",
+  "metro": "la",
   "name": "Heavy Water Coffee Shop",
   "neighborhood": "Chinatown",
   "city": "Los Angeles",
@@ -37549,6 +39192,7 @@ window.FYR = {
  },
  {
   "id": "l440",
+  "metro": "la",
   "name": "Helios Coffee Roasters",
   "neighborhood": "Melrose",
   "city": "Los Angeles",
@@ -37577,6 +39221,7 @@ window.FYR = {
  },
  {
   "id": "l443",
+  "metro": "la",
   "name": "Hilltop Coffee + Kitchen",
   "neighborhood": null,
   "city": "Inglewood",
@@ -37605,6 +39250,7 @@ window.FYR = {
  },
  {
   "id": "l445",
+  "metro": "la",
   "name": "Hollywood Coffee House",
   "neighborhood": "East Hollywood",
   "city": "Los Angeles",
@@ -37629,6 +39275,7 @@ window.FYR = {
  },
  {
   "id": "l448",
+  "metro": "la",
   "name": "Home Brewed Bar",
   "neighborhood": "Playhouse Village",
   "city": "Pasadena",
@@ -37657,6 +39304,7 @@ window.FYR = {
  },
  {
   "id": "l450",
+  "metro": "la",
   "name": "Horror Vibes Coffee",
   "neighborhood": "NoHo Arts District",
   "city": "Los Angeles",
@@ -37683,6 +39331,7 @@ window.FYR = {
  },
  {
   "id": "l451",
+  "metro": "la",
   "name": "House Coffee",
   "neighborhood": "Beachwood Canyon",
   "city": "Los Angeles",
@@ -37708,6 +39357,7 @@ window.FYR = {
  },
  {
   "id": "l452",
+  "metro": "la",
   "name": "House Coffee Co",
   "neighborhood": "West Adams",
   "city": "Los Angeles",
@@ -37737,6 +39387,7 @@ window.FYR = {
  },
  {
   "id": "l461",
+  "metro": "la",
   "name": "ilcaffe",
   "neighborhood": null,
   "city": "Los Angeles",
@@ -37763,6 +39414,7 @@ window.FYR = {
  },
  {
   "id": "l468",
+  "metro": "la",
   "name": "Jameson Brown Coffee Roasters",
   "neighborhood": null,
   "city": "Pasadena",
@@ -37783,6 +39435,7 @@ window.FYR = {
  },
  {
   "id": "l470",
+  "metro": "la",
   "name": "Javista Coffee - West Hollywood",
   "neighborhood": null,
   "city": "West Hollywood",
@@ -37806,6 +39459,7 @@ window.FYR = {
  },
  {
   "id": "l478",
+  "metro": "la",
   "name": "Jones Coffee Roasters (Raymond)",
   "neighborhood": null,
   "city": "Pasadena",
@@ -37826,6 +39480,7 @@ window.FYR = {
  },
  {
   "id": "l479",
+  "metro": "la",
   "name": "Jones Coffee Roasters (South Pas)",
   "neighborhood": "South Pasadena",
   "city": "South Pasadena",
@@ -37846,6 +39501,7 @@ window.FYR = {
  },
  {
   "id": "l480",
+  "metro": "la",
   "name": "Jones Coffee Roasters The Hut Drive-Thru",
   "neighborhood": null,
   "city": "Pasadena",
@@ -37866,6 +39522,7 @@ window.FYR = {
  },
  {
   "id": "l482",
+  "metro": "la",
   "name": "Jurassic Magic",
   "neighborhood": "Mid-City",
   "city": "Los Angeles",
@@ -37894,6 +39551,7 @@ window.FYR = {
  },
  {
   "id": "l485",
+  "metro": "la",
   "name": "Kaffee Bohnen",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
@@ -37922,6 +39580,7 @@ window.FYR = {
  },
  {
   "id": "l486",
+  "metro": "la",
   "name": "Kafn Coffee Bar",
   "neighborhood": null,
   "city": "Glendale",
@@ -37944,6 +39603,7 @@ window.FYR = {
  },
  {
   "id": "l496",
+  "metro": "la",
   "name": "Kind Grounds",
   "neighborhood": "Mar Vista",
   "city": "Los Angeles",
@@ -37972,6 +39632,7 @@ window.FYR = {
  },
  {
   "id": "l498",
+  "metro": "la",
   "name": "KISSA",
   "neighborhood": null,
   "city": "Glendale",
@@ -37997,6 +39658,7 @@ window.FYR = {
  },
  {
   "id": "l505",
+  "metro": "la",
   "name": "Kumquat Coffee",
   "neighborhood": "Highland Park",
   "city": "Los Angeles",
@@ -38017,6 +39679,7 @@ window.FYR = {
  },
  {
   "id": "l506",
+  "metro": "la",
   "name": "Kumquat Coffee",
   "neighborhood": "Financial District",
   "city": "Los Angeles",
@@ -38043,6 +39706,7 @@ window.FYR = {
  },
  {
   "id": "l513",
+  "metro": "la",
   "name": "La Goccia Espresso Bar",
   "neighborhood": null,
   "city": "Glendale",
@@ -38067,6 +39731,7 @@ window.FYR = {
  },
  {
   "id": "l515",
+  "metro": "la",
   "name": "LaB Coffee & Roasters",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
@@ -38087,6 +39752,7 @@ window.FYR = {
  },
  {
   "id": "l516",
+  "metro": "la",
   "name": "Laidrey Coffee Roasters",
   "neighborhood": "Encino",
   "city": "Los Angeles",
@@ -38115,6 +39781,7 @@ window.FYR = {
  },
  {
   "id": "l518",
+  "metro": "la",
   "name": "LAMILL Coffee - Silver Lake",
   "neighborhood": "Silver Lake",
   "city": "Los Angeles",
@@ -38135,6 +39802,7 @@ window.FYR = {
  },
  {
   "id": "l525",
+  "metro": "la",
   "name": "Leilo Coffee",
   "neighborhood": null,
   "city": "Culver City",
@@ -38160,6 +39828,7 @@ window.FYR = {
  },
  {
   "id": "l526",
+  "metro": "la",
   "name": "Level Up Coffee Shop",
   "neighborhood": null,
   "city": "Glendale",
@@ -38185,6 +39854,7 @@ window.FYR = {
  },
  {
   "id": "l527",
+  "metro": "la",
   "name": "Liberation Coffee House",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
@@ -38213,6 +39883,7 @@ window.FYR = {
  },
  {
   "id": "l537",
+  "metro": "la",
   "name": "little lunch",
   "neighborhood": null,
   "city": "Santa Monica",
@@ -38241,6 +39912,7 @@ window.FYR = {
  },
  {
   "id": "l538",
+  "metro": "la",
   "name": "little lunch",
   "neighborhood": "Venice",
   "city": "Los Angeles",
@@ -38269,6 +39941,7 @@ window.FYR = {
  },
  {
   "id": "l539",
+  "metro": "la",
   "name": "Little Miss Cafe",
   "neighborhood": "Mid-City",
   "city": "Los Angeles",
@@ -38297,6 +39970,7 @@ window.FYR = {
  },
  {
   "id": "l543",
+  "metro": "la",
   "name": "Loop Espresso Club",
   "neighborhood": "Eagle Rock",
   "city": "Los Angeles",
@@ -38317,6 +39991,7 @@ window.FYR = {
  },
  {
   "id": "l546",
+  "metro": "la",
   "name": "Love Coffee Bar",
   "neighborhood": "Ocean Park",
   "city": "Santa Monica",
@@ -38337,6 +40012,7 @@ window.FYR = {
  },
  {
   "id": "l547",
+  "metro": "la",
   "name": "Love Coffee Bar",
   "neighborhood": "Mar Vista",
   "city": "Los Angeles",
@@ -38357,6 +40033,7 @@ window.FYR = {
  },
  {
   "id": "l548",
+  "metro": "la",
   "name": "Love You Latte",
   "neighborhood": null,
   "city": "Glendale",
@@ -38383,6 +40060,7 @@ window.FYR = {
  },
  {
   "id": "l550",
+  "metro": "la",
   "name": "Lumen Coffee",
   "neighborhood": "Highland Park",
   "city": "Los Angeles",
@@ -38403,6 +40081,7 @@ window.FYR = {
  },
  {
   "id": "l551",
+  "metro": "la",
   "name": "Lumen x Karmir",
   "neighborhood": "Frogtown",
   "city": "Los Angeles",
@@ -38423,6 +40102,7 @@ window.FYR = {
  },
  {
   "id": "l552",
+  "metro": "la",
   "name": "Lunas.LA",
   "neighborhood": "Miracle Mile",
   "city": "Los Angeles",
@@ -38450,6 +40130,7 @@ window.FYR = {
  },
  {
   "id": "l553",
+  "metro": "la",
   "name": "LUTIE CAFE",
   "neighborhood": "Sunset Strip",
   "city": "West Hollywood",
@@ -38479,6 +40160,7 @@ window.FYR = {
  },
  {
   "id": "l554",
+  "metro": "la",
   "name": "Luua Caffe",
   "neighborhood": null,
   "city": "Inglewood",
@@ -38506,6 +40188,7 @@ window.FYR = {
  },
  {
   "id": "l555",
+  "metro": "la",
   "name": "Lynx Coffee",
   "neighborhood": "Sherman Oaks",
   "city": "Los Angeles",
@@ -38534,6 +40217,7 @@ window.FYR = {
  },
  {
   "id": "l556",
+  "metro": "la",
   "name": "M Street Coffee",
   "neighborhood": "Sherman Oaks",
   "city": "Los Angeles",
@@ -38554,6 +40238,7 @@ window.FYR = {
  },
  {
   "id": "l557",
+  "metro": "la",
   "name": "Mad Lab Coffee",
   "neighborhood": "Del Rey",
   "city": "Los Angeles",
@@ -38574,6 +40259,7 @@ window.FYR = {
  },
  {
   "id": "l558",
+  "metro": "la",
   "name": "Mad Lab Coffee",
   "neighborhood": "Mid-City",
   "city": "Los Angeles",
@@ -38599,6 +40285,7 @@ window.FYR = {
  },
  {
   "id": "l559",
+  "metro": "la",
   "name": "Mad Lab Coffee",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
@@ -38619,6 +40306,7 @@ window.FYR = {
  },
  {
   "id": "l562",
+  "metro": "la",
   "name": "Maison Amour Café",
   "neighborhood": "Fairfax",
   "city": "Los Angeles",
@@ -38644,6 +40332,7 @@ window.FYR = {
  },
  {
   "id": "l564",
+  "metro": "la",
   "name": "Makisupa Coffee Bar",
   "neighborhood": "Silver Lake",
   "city": "Los Angeles",
@@ -38664,6 +40353,7 @@ window.FYR = {
  },
  {
   "id": "l566",
+  "metro": "la",
   "name": "Malou Coffee",
   "neighborhood": "Brentwood",
   "city": "Los Angeles",
@@ -38693,6 +40383,7 @@ window.FYR = {
  },
  {
   "id": "l572",
+  "metro": "la",
   "name": "Marlowe Coffee & Eatery",
   "neighborhood": "Miracle Mile",
   "city": "Los Angeles",
@@ -38721,6 +40412,7 @@ window.FYR = {
  },
  {
   "id": "l573",
+  "metro": "la",
   "name": "Maru Coffee",
   "neighborhood": "Los Feliz",
   "city": "Los Angeles",
@@ -38741,6 +40433,7 @@ window.FYR = {
  },
  {
   "id": "l574",
+  "metro": "la",
   "name": "Maru Coffee (Arts District)",
   "neighborhood": "Arts District",
   "city": "Los Angeles",
@@ -38761,6 +40454,7 @@ window.FYR = {
  },
  {
   "id": "l575",
+  "metro": "la",
   "name": "Maru Coffee (Beverly Hills)",
   "neighborhood": null,
   "city": "Beverly Hills",
@@ -38781,6 +40475,7 @@ window.FYR = {
  },
  {
   "id": "l581",
+  "metro": "la",
   "name": "Menotti's Coffee Stop",
   "neighborhood": "West LA",
   "city": "Los Angeles",
@@ -38804,6 +40499,7 @@ window.FYR = {
  },
  {
   "id": "l583",
+  "metro": "la",
   "name": "Menotti's Coffee Stop",
   "neighborhood": "Venice",
   "city": "Los Angeles",
@@ -38829,6 +40525,7 @@ window.FYR = {
  },
  {
   "id": "l586",
+  "metro": "la",
   "name": "Miffies Coffee",
   "neighborhood": "South Park",
   "city": "Los Angeles",
@@ -38857,6 +40554,7 @@ window.FYR = {
  },
  {
   "id": "l587",
+  "metro": "la",
   "name": "Milk Brew",
   "neighborhood": null,
   "city": "Pasadena",
@@ -38877,6 +40575,7 @@ window.FYR = {
  },
  {
   "id": "l588",
+  "metro": "la",
   "name": "MillCross Coffee Bar & Kitchen",
   "neighborhood": null,
   "city": "Culver City",
@@ -38906,6 +40605,7 @@ window.FYR = {
  },
  {
   "id": "l590",
+  "metro": "la",
   "name": "Ministry of Coffee - DTLA",
   "neighborhood": "South Park",
   "city": "Los Angeles",
@@ -38934,6 +40634,7 @@ window.FYR = {
  },
  {
   "id": "l591",
+  "metro": "la",
   "name": "Ministry of Coffee Westwood",
   "neighborhood": "Westwood Village",
   "city": "Los Angeles",
@@ -38962,6 +40663,7 @@ window.FYR = {
  },
  {
   "id": "l595",
+  "metro": "la",
   "name": "Miss Melbourne Coffee - Havenhurst",
   "neighborhood": null,
   "city": "West Hollywood",
@@ -38989,6 +40691,7 @@ window.FYR = {
  },
  {
   "id": "l596",
+  "metro": "la",
   "name": "Moby's Coffee & Tea",
   "neighborhood": "NoHo",
   "city": "Los Angeles",
@@ -39009,6 +40712,7 @@ window.FYR = {
  },
  {
   "id": "l598",
+  "metro": "la",
   "name": "Modu Cafe",
   "neighborhood": "Highland Park",
   "city": "Los Angeles",
@@ -39029,6 +40733,7 @@ window.FYR = {
  },
  {
   "id": "l604",
+  "metro": "la",
   "name": "Moxie Coffee Bar",
   "neighborhood": "NoHo Arts District",
   "city": "Los Angeles",
@@ -39056,6 +40761,7 @@ window.FYR = {
  },
  {
   "id": "l607",
+  "metro": "la",
   "name": "mu.sō",
   "neighborhood": "West Adams",
   "city": "Los Angeles",
@@ -39084,6 +40790,7 @@ window.FYR = {
  },
  {
   "id": "l608",
+  "metro": "la",
   "name": "Mud Coffee",
   "neighborhood": "Los Feliz",
   "city": "Los Angeles",
@@ -39104,6 +40811,7 @@ window.FYR = {
  },
  {
   "id": "l615",
+  "metro": "la",
   "name": "Nature's Brew by Bacari",
   "neighborhood": "University Park",
   "city": "Los Angeles",
@@ -39132,6 +40840,7 @@ window.FYR = {
  },
  {
   "id": "l616",
+  "metro": "la",
   "name": "Neighborhood",
   "neighborhood": "Mid-Wilshire",
   "city": "Los Angeles",
@@ -39163,6 +40872,7 @@ window.FYR = {
  },
  {
   "id": "l617",
+  "metro": "la",
   "name": "Neighborhood",
   "neighborhood": "Beverly Grove",
   "city": "Los Angeles",
@@ -39194,6 +40904,7 @@ window.FYR = {
  },
  {
   "id": "l621",
+  "metro": "la",
   "name": "Nice Coffee DTLA",
   "neighborhood": "Financial District",
   "city": "Los Angeles",
@@ -39222,6 +40933,7 @@ window.FYR = {
  },
  {
   "id": "l623",
+  "metro": "la",
   "name": "Nostalgic Cafe",
   "neighborhood": "Old Pasadena",
   "city": "Pasadena",
@@ -39248,6 +40960,7 @@ window.FYR = {
  },
  {
   "id": "l624",
+  "metro": "la",
   "name": "Noun Coffee & Wine",
   "neighborhood": null,
   "city": "Marina del Rey",
@@ -39271,6 +40984,7 @@ window.FYR = {
  },
  {
   "id": "l634",
+  "metro": "la",
   "name": "Obet & Del's Coffee",
   "neighborhood": "East Hollywood",
   "city": "Los Angeles",
@@ -39299,6 +41013,7 @@ window.FYR = {
  },
  {
   "id": "l635",
+  "metro": "la",
   "name": "Obet & Dels Coffee",
   "neighborhood": "Cypress Park",
   "city": "Los Angeles",
@@ -39319,6 +41034,7 @@ window.FYR = {
  },
  {
   "id": "l637",
+  "metro": "la",
   "name": "Ondo Coffee Company",
   "neighborhood": "East Hollywood",
   "city": "Los Angeles",
@@ -39346,6 +41062,7 @@ window.FYR = {
  },
  {
   "id": "l638",
+  "metro": "la",
   "name": "ONE:SCAPE",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
@@ -39374,6 +41091,7 @@ window.FYR = {
  },
  {
   "id": "l639",
+  "metro": "la",
   "name": "Onething Coffee",
   "neighborhood": "Little Tokyo",
   "city": "Los Angeles",
@@ -39398,6 +41116,7 @@ window.FYR = {
  },
  {
   "id": "l645",
+  "metro": "la",
   "name": "Paisita Cafe",
   "neighborhood": "Venice",
   "city": "Los Angeles",
@@ -39426,6 +41145,7 @@ window.FYR = {
  },
  {
   "id": "l646",
+  "metro": "la",
   "name": "Palm Grove Social",
   "neighborhood": "Mid-City",
   "city": "Los Angeles",
@@ -39453,6 +41173,7 @@ window.FYR = {
  },
  {
   "id": "l648",
+  "metro": "la",
   "name": "Pantheon Coffee House",
   "neighborhood": null,
   "city": "West Hollywood",
@@ -39481,6 +41202,7 @@ window.FYR = {
  },
  {
   "id": "l649",
+  "metro": "la",
   "name": "Paper or Plastik Cafe",
   "neighborhood": "Mid-City",
   "city": "Los Angeles",
@@ -39508,6 +41230,7 @@ window.FYR = {
  },
  {
   "id": "l654",
+  "metro": "la",
   "name": "Picaresca Tio Pepe",
   "neighborhood": "Boyle Heights",
   "city": "Los Angeles",
@@ -39536,6 +41259,7 @@ window.FYR = {
  },
  {
   "id": "l656",
+  "metro": "la",
   "name": "Pillow Talk",
   "neighborhood": "South Lake Avenue",
   "city": "Pasadena",
@@ -39562,6 +41286,7 @@ window.FYR = {
  },
  {
   "id": "l659",
+  "metro": "la",
   "name": "Ponsonby",
   "neighborhood": "Beverly Grove",
   "city": "Los Angeles",
@@ -39589,6 +41314,7 @@ window.FYR = {
  },
  {
   "id": "l664",
+  "metro": "la",
   "name": "Primo Passo Coffee Roasters",
   "neighborhood": "Montana Avenue",
   "city": "Santa Monica",
@@ -39613,6 +41339,7 @@ window.FYR = {
  },
  {
   "id": "l666",
+  "metro": "la",
   "name": "Priscilla's Coffee",
   "neighborhood": "Toluca Lake",
   "city": "Burbank",
@@ -39640,6 +41367,7 @@ window.FYR = {
  },
  {
   "id": "l668",
+  "metro": "la",
   "name": "Project Bloom Coffee",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
@@ -39660,6 +41388,7 @@ window.FYR = {
  },
  {
   "id": "l671",
+  "metro": "la",
   "name": "Quat LA",
   "neighborhood": "Glassell Park",
   "city": "Los Angeles",
@@ -39680,6 +41409,7 @@ window.FYR = {
  },
  {
   "id": "l679",
+  "metro": "la",
   "name": "Regent Coffee: Brew and Bottle House",
   "neighborhood": "Eagle Rock",
   "city": "Los Angeles",
@@ -39700,6 +41430,7 @@ window.FYR = {
  },
  {
   "id": "l680",
+  "metro": "la",
   "name": "Regent Coffee: Roasters and Brew Bar",
   "neighborhood": null,
   "city": "Glendale",
@@ -39720,6 +41451,7 @@ window.FYR = {
  },
  {
   "id": "l682",
+  "metro": "la",
   "name": "Republik Coffee Lounge",
   "neighborhood": "Playhouse Village",
   "city": "Pasadena",
@@ -39748,6 +41480,7 @@ window.FYR = {
  },
  {
   "id": "l683",
+  "metro": "la",
   "name": "Reunion & Company",
   "neighborhood": "Los Feliz",
   "city": "Los Angeles",
@@ -39768,6 +41501,7 @@ window.FYR = {
  },
  {
   "id": "l686",
+  "metro": "la",
   "name": "RNY Coffee Studio",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
@@ -39796,6 +41530,7 @@ window.FYR = {
  },
  {
   "id": "l687",
+  "metro": "la",
   "name": "Rock Coffee",
   "neighborhood": "Eagle Rock",
   "city": "Los Angeles",
@@ -39816,6 +41551,7 @@ window.FYR = {
  },
  {
   "id": "l689",
+  "metro": "la",
   "name": "Rocky's Brews & Treats",
   "neighborhood": null,
   "city": "Santa Monica",
@@ -39842,6 +41578,7 @@ window.FYR = {
  },
  {
   "id": "l692",
+  "metro": "la",
   "name": "Romancing the Bean Café",
   "neighborhood": "Magnolia Park",
   "city": "Burbank",
@@ -39870,6 +41607,7 @@ window.FYR = {
  },
  {
   "id": "l695",
+  "metro": "la",
   "name": "Rosebud Coffee",
   "neighborhood": "East Pasadena",
   "city": "Pasadena",
@@ -39899,6 +41637,7 @@ window.FYR = {
  },
  {
   "id": "l700",
+  "metro": "la",
   "name": "Saba",
   "neighborhood": "Mar Vista",
   "city": "Los Angeles",
@@ -39919,6 +41658,7 @@ window.FYR = {
  },
  {
   "id": "l702",
+  "metro": "la",
   "name": "Saint Coffee Shop",
   "neighborhood": "Studio City",
   "city": "Los Angeles",
@@ -39947,6 +41687,7 @@ window.FYR = {
  },
  {
   "id": "l703",
+  "metro": "la",
   "name": "Saint Maxime Coffee",
   "neighborhood": "Venice",
   "city": "Los Angeles",
@@ -39975,6 +41716,7 @@ window.FYR = {
  },
  {
   "id": "l714",
+  "metro": "la",
   "name": "Sightglass Hollywood",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
@@ -40000,6 +41742,7 @@ window.FYR = {
  },
  {
   "id": "l718",
+  "metro": "la",
   "name": "Silverback Coffee of Rwanda",
   "neighborhood": "Financial District",
   "city": "Los Angeles",
@@ -40020,6 +41763,7 @@ window.FYR = {
  },
  {
   "id": "l725",
+  "metro": "la",
   "name": "Soro Coffee",
   "neighborhood": "Financial District",
   "city": "Los Angeles",
@@ -40048,6 +41792,7 @@ window.FYR = {
  },
  {
   "id": "l726",
+  "metro": "la",
   "name": "South LA Cafe - King",
   "neighborhood": "Baldwin Hills/Crenshaw",
   "city": "Los Angeles",
@@ -40074,6 +41819,7 @@ window.FYR = {
  },
  {
   "id": "l729",
+  "metro": "la",
   "name": "Spl. Coffee",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
@@ -40100,6 +41846,7 @@ window.FYR = {
  },
  {
   "id": "l731",
+  "metro": "la",
   "name": "Stagger Coffee",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
@@ -40122,6 +41869,7 @@ window.FYR = {
  },
  {
   "id": "l734",
+  "metro": "la",
   "name": "Starlet Coffee",
   "neighborhood": null,
   "city": "Pasadena",
@@ -40144,6 +41892,7 @@ window.FYR = {
  },
  {
   "id": "l736",
+  "metro": "la",
   "name": "Stella Coffee",
   "neighborhood": "Beverly Grove",
   "city": "Los Angeles",
@@ -40169,6 +41918,7 @@ window.FYR = {
  },
  {
   "id": "l737",
+  "metro": "la",
   "name": "Stella Coffee Westwood",
   "neighborhood": "Westwood",
   "city": "Los Angeles",
@@ -40194,6 +41944,7 @@ window.FYR = {
  },
  {
   "id": "l738",
+  "metro": "la",
   "name": "Stereoscope Coffee - Echo Park",
   "neighborhood": "Echo Park",
   "city": "Los Angeles",
@@ -40214,6 +41965,7 @@ window.FYR = {
  },
  {
   "id": "l739",
+  "metro": "la",
   "name": "Stereoscope Coffee - Hollywood",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
@@ -40234,6 +41986,7 @@ window.FYR = {
  },
  {
   "id": "l740",
+  "metro": "la",
   "name": "Steve's Coffee Roaster (The Coffee Roaster)",
   "neighborhood": "Sherman Oaks",
   "city": "Los Angeles",
@@ -40262,6 +42015,7 @@ window.FYR = {
  },
  {
   "id": "l747",
+  "metro": "la",
   "name": "Sweet Corner",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
@@ -40288,6 +42042,7 @@ window.FYR = {
  },
  {
   "id": "l756",
+  "metro": "la",
   "name": "Tanner's Coffee Co.",
   "neighborhood": "Playa del Rey",
   "city": "Los Angeles",
@@ -40312,6 +42067,7 @@ window.FYR = {
  },
  {
   "id": "l761",
+  "metro": "la",
   "name": "Tepito Coffee",
   "neighborhood": "Playhouse Village",
   "city": "Pasadena",
@@ -40339,6 +42095,7 @@ window.FYR = {
  },
  {
   "id": "l762",
+  "metro": "la",
   "name": "Thank You Coffee",
   "neighborhood": "Chinatown",
   "city": "Los Angeles",
@@ -40359,6 +42116,7 @@ window.FYR = {
  },
  {
   "id": "l764",
+  "metro": "la",
   "name": "The Boy & The Bear (The Casavieja Store)",
   "neighborhood": "Sherman Oaks",
   "city": "Los Angeles",
@@ -40379,6 +42137,7 @@ window.FYR = {
  },
  {
   "id": "l765",
+  "metro": "la",
   "name": "The Boy & The Bear (The Green Store)",
   "neighborhood": "Playhouse Village",
   "city": "Pasadena",
@@ -40399,6 +42158,7 @@ window.FYR = {
  },
  {
   "id": "l766",
+  "metro": "la",
   "name": "The Boy & The Bear - The Grey Store",
   "neighborhood": "Mar Vista",
   "city": "Los Angeles",
@@ -40419,6 +42179,7 @@ window.FYR = {
  },
  {
   "id": "l767",
+  "metro": "la",
   "name": "The Boy & The Bear - The White Store",
   "neighborhood": "Westchester",
   "city": "Los Angeles",
@@ -40446,6 +42207,7 @@ window.FYR = {
  },
  {
   "id": "l771",
+  "metro": "la",
   "name": "The Conservatory for Coffee, Tea & Cocoa",
   "neighborhood": "Downtown Culver City",
   "city": "Culver City",
@@ -40470,6 +42232,7 @@ window.FYR = {
  },
  {
   "id": "l778",
+  "metro": "la",
   "name": "The Little Marionette",
   "neighborhood": "Palms",
   "city": "Los Angeles",
@@ -40490,6 +42253,7 @@ window.FYR = {
  },
  {
   "id": "l779",
+  "metro": "la",
   "name": "The Moon Cafe Noho",
   "neighborhood": "NoHo Arts District",
   "city": "Los Angeles",
@@ -40515,6 +42279,7 @@ window.FYR = {
  },
  {
   "id": "l780",
+  "metro": "la",
   "name": "The One Corner Café",
   "neighborhood": "North Hollywood",
   "city": "Los Angeles",
@@ -40541,6 +42306,7 @@ window.FYR = {
  },
  {
   "id": "l782",
+  "metro": "la",
   "name": "The Palm Coffee Bar",
   "neighborhood": "Magnolia Park",
   "city": "Burbank",
@@ -40569,6 +42335,7 @@ window.FYR = {
  },
  {
   "id": "l791",
+  "metro": "la",
   "name": "The Ugly Mug Coffee House",
   "neighborhood": null,
   "city": "Burbank",
@@ -40589,6 +42356,7 @@ window.FYR = {
  },
  {
   "id": "l793",
+  "metro": "la",
   "name": "Three Sisters Coffee & Tea",
   "neighborhood": "Magnolia Park",
   "city": "Burbank",
@@ -40617,6 +42385,7 @@ window.FYR = {
  },
  {
   "id": "l794",
+  "metro": "la",
   "name": "Thunder Road Cafe",
   "neighborhood": null,
   "city": "West Hollywood",
@@ -40637,6 +42406,7 @@ window.FYR = {
  },
  {
   "id": "l795",
+  "metro": "la",
   "name": "Tiago Coffee Bar + Kitchen",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
@@ -40664,6 +42434,7 @@ window.FYR = {
  },
  {
   "id": "l801",
+  "metro": "la",
   "name": "Tortoni Caffe",
   "neighborhood": "Sherman Oaks",
   "city": "Los Angeles",
@@ -40692,6 +42463,7 @@ window.FYR = {
  },
  {
   "id": "l805",
+  "metro": "la",
   "name": "Two Kids",
   "neighborhood": "South Pasadena",
   "city": "South Pasadena",
@@ -40715,6 +42487,7 @@ window.FYR = {
  },
  {
   "id": "l808",
+  "metro": "la",
   "name": "Unincorporated Coffee Roasters #0",
   "neighborhood": "Altadena",
   "city": "Altadena",
@@ -40747,6 +42520,7 @@ window.FYR = {
  },
  {
   "id": "l809",
+  "metro": "la",
   "name": "Unincorporated Coffee Roasters #7, Eagle Rock",
   "neighborhood": "Eagle Rock",
   "city": "Los Angeles",
@@ -40778,6 +42552,7 @@ window.FYR = {
  },
  {
   "id": "l811",
+  "metro": "la",
   "name": "UnUrban Coffee House",
   "neighborhood": "Sunset Park",
   "city": "Santa Monica",
@@ -40801,6 +42576,7 @@ window.FYR = {
  },
  {
   "id": "l812",
+  "metro": "la",
   "name": "Upside Down LA",
   "neighborhood": "Westwood Village",
   "city": "Los Angeles",
@@ -40827,6 +42603,7 @@ window.FYR = {
  },
  {
   "id": "l813",
+  "metro": "la",
   "name": "Uptown Coffee",
   "neighborhood": null,
   "city": "Glendale",
@@ -40854,6 +42631,7 @@ window.FYR = {
  },
  {
   "id": "l814",
+  "metro": "la",
   "name": "Urartu Coffee",
   "neighborhood": null,
   "city": "Glendale",
@@ -40881,6 +42659,7 @@ window.FYR = {
  },
  {
   "id": "l817",
+  "metro": "la",
   "name": "Urli Bird Coffee Co.",
   "neighborhood": "Downtown",
   "city": "Los Angeles",
@@ -40901,6 +42680,7 @@ window.FYR = {
  },
  {
   "id": "l819",
+  "metro": "la",
   "name": "Valley Grounds Coffee",
   "neighborhood": "Sherman Oaks",
   "city": "Los Angeles",
@@ -40924,6 +42704,7 @@ window.FYR = {
  },
  {
   "id": "l822",
+  "metro": "la",
   "name": "Velo Coffee",
   "neighborhood": "Financial District",
   "city": "Los Angeles",
@@ -40952,6 +42733,7 @@ window.FYR = {
  },
  {
   "id": "l828",
+  "metro": "la",
   "name": "Virtu Coffee",
   "neighborhood": "South Park",
   "city": "Los Angeles",
@@ -40975,6 +42757,7 @@ window.FYR = {
  },
  {
   "id": "l830",
+  "metro": "la",
   "name": "Way Home Coffee",
   "neighborhood": "Sawtelle",
   "city": "Los Angeles",
@@ -41000,6 +42783,7 @@ window.FYR = {
  },
  {
   "id": "l834",
+  "metro": "la",
   "name": "Woodcat Coffee",
   "neighborhood": "Echo Park",
   "city": "Los Angeles",
@@ -41020,6 +42804,7 @@ window.FYR = {
  },
  {
   "id": "l836",
+  "metro": "la",
   "name": "YEEMS COFFEE",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
@@ -41047,6 +42832,7 @@ window.FYR = {
  },
  {
   "id": "l838",
+  "metro": "la",
   "name": "Zweet Cafe",
   "neighborhood": "Eagle Rock",
   "city": "Los Angeles",
