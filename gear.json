@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-14",
- "updated": "2026-12-22",
+ "updated": "2026-12-22b",
  "groups": [
   {
    "id": "espresso",
@@ -2551,6 +2551,6314 @@
    ],
    "checked": "2026-12-22",
    "suggest": false
+  }
+ ],
+ "own": [
+  {
+   "id": "1zpresso-j",
+   "kind": "grinder",
+   "name": "1Zpresso J"
+  },
+  {
+   "id": "1zpresso-j-max",
+   "kind": "grinder",
+   "name": "1Zpresso J-Max"
+  },
+  {
+   "id": "1zpresso-j-max-s",
+   "kind": "grinder",
+   "name": "1Zpresso J-Max S"
+  },
+  {
+   "id": "1zpresso-j-ultra",
+   "kind": "grinder",
+   "name": "1Zpresso J-Ultra"
+  },
+  {
+   "id": "1zpresso-jx",
+   "kind": "grinder",
+   "name": "1Zpresso JX"
+  },
+  {
+   "id": "1zpresso-jx-pro",
+   "kind": "grinder",
+   "name": "1Zpresso JX-Pro"
+  },
+  {
+   "id": "1zpresso-jx-s",
+   "kind": "grinder",
+   "name": "1Zpresso JX-S"
+  },
+  {
+   "id": "1zpresso-k-max",
+   "kind": "grinder",
+   "name": "1Zpresso K-Max"
+  },
+  {
+   "id": "1zpresso-k-plus",
+   "kind": "grinder",
+   "name": "1Zpresso K-Plus"
+  },
+  {
+   "id": "1zpresso-k-pro",
+   "kind": "grinder",
+   "name": "1Zpresso K-Pro"
+  },
+  {
+   "id": "1zpresso-q-air",
+   "kind": "grinder",
+   "name": "1Zpresso Q Air"
+  },
+  {
+   "id": "1zpresso-q2",
+   "kind": "grinder",
+   "name": "1Zpresso Q2"
+  },
+  {
+   "id": "1zpresso-q2-s",
+   "kind": "grinder",
+   "name": "1Zpresso Q2 S"
+  },
+  {
+   "id": "1zpresso-x-pro",
+   "kind": "grinder",
+   "name": "1Zpresso X-Pro"
+  },
+  {
+   "id": "1zpresso-x-pro-s",
+   "kind": "grinder",
+   "name": "1Zpresso X-Pro S"
+  },
+  {
+   "id": "1zpresso-x-ultra",
+   "kind": "grinder",
+   "name": "1Zpresso X-Ultra"
+  },
+  {
+   "id": "1zpresso-y3",
+   "kind": "grinder",
+   "name": "1Zpresso Y3"
+  },
+  {
+   "id": "1zpresso-zp6-special",
+   "kind": "grinder",
+   "name": "1Zpresso ZP6 Special"
+  },
+  {
+   "id": "9barista-espresso-machine",
+   "kind": "espresso-machine",
+   "name": "9Barista Espresso Machine",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "aarke-coffee-maker",
+   "kind": "drip",
+   "name": "Aarke Coffee Maker"
+  },
+  {
+   "id": "aarke-kettle",
+   "kind": "kettle",
+   "name": "Aarke Kettle"
+  },
+  {
+   "id": "able-disk-for-aeropress",
+   "kind": "filters",
+   "name": "Able Disk for AeroPress"
+  },
+  {
+   "id": "able-kone",
+   "kind": "pourover",
+   "name": "Able Kone"
+  },
+  {
+   "id": "able-kone-filter",
+   "kind": "filters",
+   "name": "Able Kone Filter"
+  },
+  {
+   "id": "acaia-cinco",
+   "kind": "scale",
+   "name": "Acaia Cinco"
+  },
+  {
+   "id": "acaia-lunar-2021",
+   "kind": "scale",
+   "name": "Acaia Lunar 2021"
+  },
+  {
+   "id": "acaia-orbit",
+   "kind": "grinder",
+   "name": "Acaia Orbit"
+  },
+  {
+   "id": "acaia-pearl-s",
+   "kind": "scale",
+   "name": "Acaia Pearl S"
+  },
+  {
+   "id": "acaia-pyxis",
+   "kind": "scale",
+   "name": "Acaia Pyxis"
+  },
+  {
+   "id": "aerolatte-milk-frother",
+   "kind": "frother",
+   "name": "Aerolatte Milk Frother"
+  },
+  {
+   "id": "aeropress-clear",
+   "kind": "aeropress",
+   "name": "AeroPress Clear"
+  },
+  {
+   "id": "aeropress-go",
+   "kind": "aeropress",
+   "name": "AeroPress Go"
+  },
+  {
+   "id": "aeropress-go-plus",
+   "kind": "aeropress",
+   "name": "AeroPress Go Plus"
+  },
+  {
+   "id": "aeropress-micro-filters",
+   "kind": "filters",
+   "name": "AeroPress Micro-Filters"
+  },
+  {
+   "id": "aeropress-premium",
+   "kind": "aeropress",
+   "name": "AeroPress Premium"
+  },
+  {
+   "id": "aeropress-stainless-steel-reusable-filter",
+   "kind": "filters",
+   "name": "AeroPress Stainless Steel Reusable Filter"
+  },
+  {
+   "id": "aeropress-xl",
+   "kind": "aeropress",
+   "name": "AeroPress XL"
+  },
+  {
+   "id": "aesir-aeropress-filters",
+   "kind": "filters",
+   "name": "Aesir AeroPress Filters"
+  },
+  {
+   "id": "aesir-paper-filters-58-mm",
+   "kind": "puck-screen",
+   "name": "Aesir Paper Filters 58 mm"
+  },
+  {
+   "id": "alessi-9090",
+   "kind": "moka-pot",
+   "name": "Alessi 9090"
+  },
+  {
+   "id": "alessi-la-conica",
+   "kind": "moka-pot",
+   "name": "Alessi La Conica"
+  },
+  {
+   "id": "alessi-moka",
+   "kind": "moka-pot",
+   "name": "Alessi Moka"
+  },
+  {
+   "id": "alessi-pulcina",
+   "kind": "moka-pot",
+   "name": "Alessi Pulcina"
+  },
+  {
+   "id": "american-weigh-scales-aws-600",
+   "kind": "scale",
+   "name": "American Weigh Scales AWS-600"
+  },
+  {
+   "id": "american-weigh-scales-lb-501",
+   "kind": "scale",
+   "name": "American Weigh Scales LB-501"
+  },
+  {
+   "id": "anfim-best",
+   "kind": "grinder",
+   "name": "Anfim Best"
+  },
+  {
+   "id": "anfim-luna",
+   "kind": "grinder",
+   "name": "Anfim Luna"
+  },
+  {
+   "id": "anfim-pratica",
+   "kind": "grinder",
+   "name": "Anfim Pratica"
+  },
+  {
+   "id": "anfim-sp-ii",
+   "kind": "grinder",
+   "name": "Anfim SP II"
+  },
+  {
+   "id": "anfim-super-caimano",
+   "kind": "grinder",
+   "name": "Anfim Super Caimano"
+  },
+  {
+   "id": "april-ceramic-brewer",
+   "kind": "pourover",
+   "name": "April Ceramic Brewer"
+  },
+  {
+   "id": "april-glass-brewer",
+   "kind": "pourover",
+   "name": "April Glass Brewer"
+  },
+  {
+   "id": "april-paper-filters",
+   "kind": "filters",
+   "name": "April Paper Filters"
+  },
+  {
+   "id": "april-plastic-brewer",
+   "kind": "pourover",
+   "name": "April Plastic Brewer"
+  },
+  {
+   "id": "ascaso-baby-t",
+   "kind": "espresso-machine",
+   "name": "Ascaso Baby T",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ascaso-dream",
+   "kind": "espresso-machine",
+   "name": "Ascaso Dream",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ascaso-dream-pid",
+   "kind": "espresso-machine",
+   "name": "Ascaso Dream PID",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ascaso-i-1",
+   "kind": "grinder",
+   "name": "Ascaso i-1"
+  },
+  {
+   "id": "ascaso-i-2",
+   "kind": "grinder",
+   "name": "Ascaso i-2"
+  },
+  {
+   "id": "ascaso-i-mini",
+   "kind": "grinder",
+   "name": "Ascaso i-Mini"
+  },
+  {
+   "id": "ascaso-steel-duo",
+   "kind": "espresso-machine",
+   "name": "Ascaso Steel Duo",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ascaso-steel-duo-pid",
+   "kind": "espresso-machine",
+   "name": "Ascaso Steel Duo PID",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ascaso-steel-uno",
+   "kind": "espresso-machine",
+   "name": "Ascaso Steel Uno",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ascaso-steel-uno-pid",
+   "kind": "espresso-machine",
+   "name": "Ascaso Steel Uno PID",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "asobu-cold-brew",
+   "kind": "coldbrew",
+   "name": "Asobu Cold Brew"
+  },
+  {
+   "id": "asso-the-jack-leveler",
+   "kind": "tamper",
+   "name": "Asso The Jack Leveler"
+  },
+  {
+   "id": "balmuda-the-kettle",
+   "kind": "kettle",
+   "name": "Balmuda The Kettle"
+  },
+  {
+   "id": "baratza-forte-ap",
+   "kind": "grinder",
+   "name": "Baratza Forte AP"
+  },
+  {
+   "id": "baratza-forte-bg",
+   "kind": "grinder",
+   "name": "Baratza Forte BG"
+  },
+  {
+   "id": "baratza-maestro",
+   "kind": "grinder",
+   "name": "Baratza Maestro"
+  },
+  {
+   "id": "baratza-preciso",
+   "kind": "grinder",
+   "name": "Baratza Preciso"
+  },
+  {
+   "id": "baratza-sette-270",
+   "kind": "grinder",
+   "name": "Baratza Sette 270"
+  },
+  {
+   "id": "baratza-sette-270w",
+   "kind": "grinder",
+   "name": "Baratza Sette 270W"
+  },
+  {
+   "id": "baratza-sette-270wi",
+   "kind": "grinder",
+   "name": "Baratza Sette 270Wi"
+  },
+  {
+   "id": "baratza-sette-30",
+   "kind": "grinder",
+   "name": "Baratza Sette 30"
+  },
+  {
+   "id": "baratza-sette-30-ap",
+   "kind": "grinder",
+   "name": "Baratza Sette 30 AP"
+  },
+  {
+   "id": "baratza-vario",
+   "kind": "grinder",
+   "name": "Baratza Vario"
+  },
+  {
+   "id": "baratza-vario-w-plus",
+   "kind": "grinder",
+   "name": "Baratza Vario W+"
+  },
+  {
+   "id": "baratza-vario-plus",
+   "kind": "grinder",
+   "name": "Baratza Vario+"
+  },
+  {
+   "id": "baratza-vario-w",
+   "kind": "grinder",
+   "name": "Baratza Vario-W"
+  },
+  {
+   "id": "baratza-virtuoso",
+   "kind": "grinder",
+   "name": "Baratza Virtuoso"
+  },
+  {
+   "id": "baratza-virtuoso-plus",
+   "kind": "grinder",
+   "name": "Baratza Virtuoso+"
+  },
+  {
+   "id": "barista-hustle-autocomb",
+   "kind": "wdt",
+   "name": "Barista Hustle AutoComb"
+  },
+  {
+   "id": "barista-hustle-precision-milk-pitcher",
+   "kind": "milk",
+   "name": "Barista Hustle Precision Milk Pitcher"
+  },
+  {
+   "id": "barista-hustle-the-tamper",
+   "kind": "tamper",
+   "name": "Barista Hustle The Tamper"
+  },
+  {
+   "id": "bee-house-ceramic-dripper-large",
+   "kind": "pourover",
+   "name": "Bee House Ceramic Dripper Large"
+  },
+  {
+   "id": "bee-house-ceramic-dripper-small",
+   "kind": "pourover",
+   "name": "Bee House Ceramic Dripper Small"
+  },
+  {
+   "id": "behmor-brazen-plus",
+   "kind": "drip",
+   "name": "Behmor Brazen Plus"
+  },
+  {
+   "id": "behmor-connected",
+   "kind": "drip",
+   "name": "Behmor Connected"
+  },
+  {
+   "id": "bellman-cx-25s",
+   "kind": "frother",
+   "name": "Bellman CX-25S"
+  },
+  {
+   "id": "bellman-stovetop-steamer-cx-25p",
+   "kind": "frother",
+   "name": "Bellman Stovetop Steamer CX-25P"
+  },
+  {
+   "id": "bezzera-aria",
+   "kind": "espresso-machine",
+   "name": "Bezzera Aria",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "bezzera-bb005",
+   "kind": "grinder",
+   "name": "Bezzera BB005"
+  },
+  {
+   "id": "bezzera-bz09",
+   "kind": "espresso-machine",
+   "name": "Bezzera BZ09",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "bezzera-bz10",
+   "kind": "espresso-machine",
+   "name": "Bezzera BZ10",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "bezzera-bz13",
+   "kind": "espresso-machine",
+   "name": "Bezzera BZ13",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "bezzera-duo-de",
+   "kind": "espresso-machine",
+   "name": "Bezzera Duo DE",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "bezzera-duo-mn",
+   "kind": "espresso-machine",
+   "name": "Bezzera Duo MN",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "bezzera-magica",
+   "kind": "espresso-machine",
+   "name": "Bezzera Magica",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "bezzera-matrix-de",
+   "kind": "espresso-machine",
+   "name": "Bezzera Matrix DE",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "bezzera-matrix-mn",
+   "kind": "espresso-machine",
+   "name": "Bezzera Matrix MN",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "bezzera-mitica",
+   "kind": "espresso-machine",
+   "name": "Bezzera Mitica",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "bezzera-strega",
+   "kind": "espresso-machine",
+   "name": "Bezzera Strega",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "bezzera-unica",
+   "kind": "espresso-machine",
+   "name": "Bezzera Unica",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "bialetti-brikka",
+   "kind": "moka-pot",
+   "name": "Bialetti Brikka"
+  },
+  {
+   "id": "bialetti-dama",
+   "kind": "moka-pot",
+   "name": "Bialetti Dama"
+  },
+  {
+   "id": "bialetti-kitty",
+   "kind": "moka-pot",
+   "name": "Bialetti Kitty"
+  },
+  {
+   "id": "bialetti-moka-express-1-cup",
+   "kind": "moka-pot",
+   "name": "Bialetti Moka Express 1 Cup"
+  },
+  {
+   "id": "bialetti-moka-express-12-cup",
+   "kind": "moka-pot",
+   "name": "Bialetti Moka Express 12 Cup"
+  },
+  {
+   "id": "bialetti-moka-express-6-cup",
+   "kind": "moka-pot",
+   "name": "Bialetti Moka Express 6 Cup"
+  },
+  {
+   "id": "bialetti-moka-express-9-cup",
+   "kind": "moka-pot",
+   "name": "Bialetti Moka Express 9 Cup"
+  },
+  {
+   "id": "bialetti-moka-induction",
+   "kind": "moka-pot",
+   "name": "Bialetti Moka Induction"
+  },
+  {
+   "id": "bialetti-mukka-express",
+   "kind": "moka-pot",
+   "name": "Bialetti Mukka Express"
+  },
+  {
+   "id": "bialetti-musa",
+   "kind": "moka-pot",
+   "name": "Bialetti Musa"
+  },
+  {
+   "id": "bialetti-venus",
+   "kind": "moka-pot",
+   "name": "Bialetti Venus"
+  },
+  {
+   "id": "black-plus-decker-12-cup-thermal",
+   "kind": "drip",
+   "name": "Black+Decker 12-Cup Thermal"
+  },
+  {
+   "id": "black-plus-decker-cm1160b",
+   "kind": "drip",
+   "name": "Black+Decker CM1160B"
+  },
+  {
+   "id": "black-plus-decker-dlx1050b",
+   "kind": "drip",
+   "name": "Black+Decker DLX1050B"
+  },
+  {
+   "id": "blue-bottle-coffee-dripper",
+   "kind": "pourover",
+   "name": "Blue Bottle Coffee Dripper"
+  },
+  {
+   "id": "bodum-bean",
+   "kind": "french-press",
+   "name": "Bodum Bean"
+  },
+  {
+   "id": "bodum-bean-cold-brew-press",
+   "kind": "coldbrew",
+   "name": "Bodum Bean Cold Brew Press"
+  },
+  {
+   "id": "bodum-bistro-burr-grinder",
+   "kind": "grinder",
+   "name": "Bodum Bistro Burr Grinder"
+  },
+  {
+   "id": "bodum-bistro-electric-milk-frother",
+   "kind": "frother",
+   "name": "Bodum Bistro Electric Milk Frother"
+  },
+  {
+   "id": "bodum-bistro-gooseneck",
+   "kind": "kettle",
+   "name": "Bodum Bistro Gooseneck"
+  },
+  {
+   "id": "bodum-brazil",
+   "kind": "french-press",
+   "name": "Bodum Brazil"
+  },
+  {
+   "id": "bodum-caffettiera",
+   "kind": "french-press",
+   "name": "Bodum Caffettiera"
+  },
+  {
+   "id": "bodum-chambord-12-cup",
+   "kind": "french-press",
+   "name": "Bodum Chambord 12 Cup"
+  },
+  {
+   "id": "bodum-chambord-3-cup",
+   "kind": "french-press",
+   "name": "Bodum Chambord 3 Cup"
+  },
+  {
+   "id": "bodum-columbia",
+   "kind": "french-press",
+   "name": "Bodum Columbia"
+  },
+  {
+   "id": "bodum-eileen",
+   "kind": "french-press",
+   "name": "Bodum Eileen"
+  },
+  {
+   "id": "bodum-kenya",
+   "kind": "french-press",
+   "name": "Bodum Kenya"
+  },
+  {
+   "id": "bodum-latteo",
+   "kind": "frother",
+   "name": "Bodum Latteo"
+  },
+  {
+   "id": "bodum-pour-over-coffee-maker-17-oz",
+   "kind": "pourover",
+   "name": "Bodum Pour Over Coffee Maker 17 oz"
+  },
+  {
+   "id": "bodum-pour-over-coffee-maker-34-oz",
+   "kind": "pourover",
+   "name": "Bodum Pour Over Coffee Maker 34 oz"
+  },
+  {
+   "id": "bodum-schiuma",
+   "kind": "frother",
+   "name": "Bodum Schiuma"
+  },
+  {
+   "id": "bodum-travel-press",
+   "kind": "french-press",
+   "name": "Bodum Travel Press"
+  },
+  {
+   "id": "bonavita-1-0l-variable-temperature-gooseneck",
+   "kind": "kettle",
+   "name": "Bonavita 1.0L Variable Temperature Gooseneck"
+  },
+  {
+   "id": "bonavita-1-7l-variable-temperature-gooseneck",
+   "kind": "kettle",
+   "name": "Bonavita 1.7L Variable Temperature Gooseneck"
+  },
+  {
+   "id": "bonavita-bv1500ts",
+   "kind": "drip",
+   "name": "Bonavita BV1500TS"
+  },
+  {
+   "id": "bonavita-bv1800",
+   "kind": "drip",
+   "name": "Bonavita BV1800"
+  },
+  {
+   "id": "bonavita-bv1900ts",
+   "kind": "drip",
+   "name": "Bonavita BV1900TS"
+  },
+  {
+   "id": "bonavita-enthusiast-8-cup",
+   "kind": "drip",
+   "name": "Bonavita Enthusiast 8-Cup"
+  },
+  {
+   "id": "bonavita-interurban",
+   "kind": "kettle",
+   "name": "Bonavita Interurban"
+  },
+  {
+   "id": "bonavita-one-touch-5-cup",
+   "kind": "drip",
+   "name": "Bonavita One-Touch 5-Cup"
+  },
+  {
+   "id": "bookoo-themis",
+   "kind": "scale",
+   "name": "Bookoo Themis"
+  },
+  {
+   "id": "bookoo-themis-ultra",
+   "kind": "scale",
+   "name": "Bookoo Themis Ultra"
+  },
+  {
+   "id": "bplus-lower-shower-screen",
+   "kind": "puck-screen",
+   "name": "BPlus Lower Shower Screen"
+  },
+  {
+   "id": "braun-brewsense-kf6050",
+   "kind": "drip",
+   "name": "Braun BrewSense KF6050"
+  },
+  {
+   "id": "braun-brewsense-kf7150",
+   "kind": "drip",
+   "name": "Braun BrewSense KF7150"
+  },
+  {
+   "id": "braun-multiserve-kf9170",
+   "kind": "drip",
+   "name": "Braun MultiServe KF9170"
+  },
+  {
+   "id": "braun-pureflavor",
+   "kind": "drip",
+   "name": "Braun PureFlavor"
+  },
+  {
+   "id": "breville-barista-express-impress",
+   "kind": "espresso-machine",
+   "name": "Breville Barista Express Impress",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "breville-barista-pro",
+   "kind": "espresso-machine",
+   "name": "Breville Barista Pro",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "breville-barista-touch",
+   "kind": "espresso-machine",
+   "name": "Breville Barista Touch",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "breville-barista-touch-impress",
+   "kind": "espresso-machine",
+   "name": "Breville Barista Touch Impress",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "breville-cafe-roma",
+   "kind": "espresso-machine",
+   "name": "Breville Cafe Roma",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "breville-dose-control-pro",
+   "kind": "grinder",
+   "name": "Breville Dose Control Pro"
+  },
+  {
+   "id": "breville-duo-temp-pro",
+   "kind": "espresso-machine",
+   "name": "Breville Duo-Temp Pro",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "breville-grind-control",
+   "kind": "drip",
+   "name": "Breville Grind Control"
+  },
+  {
+   "id": "breville-infuser",
+   "kind": "espresso-machine",
+   "name": "Breville Infuser",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "breville-iq-kettle",
+   "kind": "kettle",
+   "name": "Breville IQ Kettle"
+  },
+  {
+   "id": "breville-luxe-brewer-glass",
+   "kind": "drip",
+   "name": "Breville Luxe Brewer Glass"
+  },
+  {
+   "id": "breville-milk-jug",
+   "kind": "milk",
+   "name": "Breville Milk Jug"
+  },
+  {
+   "id": "breville-oracle",
+   "kind": "espresso-machine",
+   "name": "Breville Oracle",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "breville-oracle-dual-boiler",
+   "kind": "espresso-machine",
+   "name": "Breville Oracle Dual Boiler",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "breville-oracle-touch",
+   "kind": "espresso-machine",
+   "name": "Breville Oracle Touch",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "breville-precision-brewer",
+   "kind": "drip",
+   "name": "Breville Precision Brewer"
+  },
+  {
+   "id": "breville-precision-brewer-thermal",
+   "kind": "drip",
+   "name": "Breville Precision Brewer Thermal"
+  },
+  {
+   "id": "breville-smart-grinder",
+   "kind": "grinder",
+   "name": "Breville Smart Grinder"
+  },
+  {
+   "id": "breville-smart-kettle",
+   "kind": "kettle",
+   "name": "Breville Smart Kettle"
+  },
+  {
+   "id": "breville-temp-select",
+   "kind": "kettle",
+   "name": "Breville Temp Select"
+  },
+  {
+   "id": "breville-the-razor-precision-tamp",
+   "kind": "tamper",
+   "name": "Breville The Razor Precision Tamp"
+  },
+  {
+   "id": "breville-youbrew",
+   "kind": "drip",
+   "name": "Breville YouBrew"
+  },
+  {
+   "id": "brewista-artisan-1-0l",
+   "kind": "kettle",
+   "name": "Brewista Artisan 1.0L"
+  },
+  {
+   "id": "brewista-artisan-gooseneck",
+   "kind": "kettle",
+   "name": "Brewista Artisan Gooseneck"
+  },
+  {
+   "id": "brewista-ratio-scale",
+   "kind": "scale",
+   "name": "Brewista Ratio Scale"
+  },
+  {
+   "id": "brewista-smart-pour",
+   "kind": "kettle",
+   "name": "Brewista Smart Pour"
+  },
+  {
+   "id": "brewista-smart-scale-ii",
+   "kind": "scale",
+   "name": "Brewista Smart Scale II"
+  },
+  {
+   "id": "bruer-cold-drip-system",
+   "kind": "coldbrew",
+   "name": "Bruer Cold Drip System"
+  },
+  {
+   "id": "bunn-fast-coffee-grinder",
+   "kind": "grinder",
+   "name": "Bunn Fast Coffee Grinder"
+  },
+  {
+   "id": "bunn-hb-heat-n-brew",
+   "kind": "drip",
+   "name": "Bunn HB Heat N Brew"
+  },
+  {
+   "id": "bunn-lpg",
+   "kind": "grinder",
+   "name": "Bunn LPG"
+  },
+  {
+   "id": "bunn-my-cafe",
+   "kind": "drip",
+   "name": "Bunn My Cafe"
+  },
+  {
+   "id": "bunn-speed-brew-classic",
+   "kind": "drip",
+   "name": "Bunn Speed Brew Classic"
+  },
+  {
+   "id": "bunn-speed-brew-elite",
+   "kind": "drip",
+   "name": "Bunn Speed Brew Elite"
+  },
+  {
+   "id": "bunn-velocity-brew-bt",
+   "kind": "drip",
+   "name": "Bunn Velocity Brew BT"
+  },
+  {
+   "id": "bunn-velocity-brew-grb",
+   "kind": "drip",
+   "name": "Bunn Velocity Brew GRB"
+  },
+  {
+   "id": "cafe-specialty-drip",
+   "kind": "drip",
+   "name": "Cafe Specialty Drip"
+  },
+  {
+   "id": "cafe-specialty-grind-and-brew",
+   "kind": "drip",
+   "name": "Cafe Specialty Grind and Brew"
+  },
+  {
+   "id": "cafec-deep-27",
+   "kind": "pourover",
+   "name": "Cafec Deep 27"
+  },
+  {
+   "id": "cafec-flower-dripper",
+   "kind": "pourover",
+   "name": "Cafec Flower Dripper"
+  },
+  {
+   "id": "cafec-osmotic-flow-filters",
+   "kind": "filters",
+   "name": "Cafec Osmotic Flow Filters"
+  },
+  {
+   "id": "cafec-t-83-medium-roast-filters",
+   "kind": "filters",
+   "name": "Cafec T-83 Medium Roast Filters"
+  },
+  {
+   "id": "cafec-t-90-light-roast-filters",
+   "kind": "filters",
+   "name": "Cafec T-90 Light Roast Filters"
+  },
+  {
+   "id": "cafec-t-92-light-roast-filters",
+   "kind": "filters",
+   "name": "Cafec T-92 Light Roast Filters"
+  },
+  {
+   "id": "cafec-t-dripper",
+   "kind": "pourover",
+   "name": "Cafec T-Dripper"
+  },
+  {
+   "id": "cafelat-robot",
+   "kind": "espresso-machine",
+   "name": "Cafelat Robot",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "cafelat-robot-barista",
+   "kind": "espresso-machine",
+   "name": "Cafelat Robot Barista",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "cafelat-tamper",
+   "kind": "tamper",
+   "name": "Cafelat Tamper"
+  },
+  {
+   "id": "calphalon-temp-iq",
+   "kind": "espresso-machine",
+   "name": "Calphalon Temp iQ",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "calphalon-temp-iq-with-grinder",
+   "kind": "espresso-machine",
+   "name": "Calphalon Temp iQ with Grinder",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "capresso-cafe-ts",
+   "kind": "espresso-machine",
+   "name": "Capresso Cafe TS",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "capresso-coffeeteam-pro",
+   "kind": "drip",
+   "name": "Capresso CoffeeTeam Pro"
+  },
+  {
+   "id": "capresso-ec-pro",
+   "kind": "espresso-machine",
+   "name": "Capresso EC Pro",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "capresso-ec100",
+   "kind": "espresso-machine",
+   "name": "Capresso EC100",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "capresso-ec50",
+   "kind": "espresso-machine",
+   "name": "Capresso EC50",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "capresso-froth-plus",
+   "kind": "frother",
+   "name": "Capresso froth Plus"
+  },
+  {
+   "id": "capresso-froth-pro",
+   "kind": "frother",
+   "name": "Capresso froth PRO"
+  },
+  {
+   "id": "capresso-infinity",
+   "kind": "grinder",
+   "name": "Capresso Infinity"
+  },
+  {
+   "id": "capresso-infinity-plus",
+   "kind": "grinder",
+   "name": "Capresso Infinity Plus"
+  },
+  {
+   "id": "capresso-mt600-plus",
+   "kind": "drip",
+   "name": "Capresso MT600 Plus"
+  },
+  {
+   "id": "capresso-sg300",
+   "kind": "drip",
+   "name": "Capresso SG300"
+  },
+  {
+   "id": "capresso-st300",
+   "kind": "drip",
+   "name": "Capresso ST300"
+  },
+  {
+   "id": "casabrews-3700-essential",
+   "kind": "espresso-machine",
+   "name": "Casabrews 3700 Essential",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "casabrews-5700-pro",
+   "kind": "espresso-machine",
+   "name": "Casabrews 5700 Pro",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "casabrews-5700gense",
+   "kind": "espresso-machine",
+   "name": "Casabrews 5700Gense",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "casabrews-cm5418",
+   "kind": "espresso-machine",
+   "name": "Casabrews CM5418",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "casabrews-ultra",
+   "kind": "espresso-machine",
+   "name": "Casabrews Ultra",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ceado-e37j",
+   "kind": "grinder",
+   "name": "Ceado E37J"
+  },
+  {
+   "id": "ceado-e37s",
+   "kind": "grinder",
+   "name": "Ceado E37S"
+  },
+  {
+   "id": "ceado-e37sd",
+   "kind": "grinder",
+   "name": "Ceado E37SD"
+  },
+  {
+   "id": "ceado-e5p",
+   "kind": "grinder",
+   "name": "Ceado E5P"
+  },
+  {
+   "id": "ceado-e5sd",
+   "kind": "grinder",
+   "name": "Ceado E5SD"
+  },
+  {
+   "id": "ceado-e6p",
+   "kind": "grinder",
+   "name": "Ceado E6P"
+  },
+  {
+   "id": "ceado-e6x",
+   "kind": "grinder",
+   "name": "Ceado E6X"
+  },
+  {
+   "id": "ceado-e8",
+   "kind": "grinder",
+   "name": "Ceado E8"
+  },
+  {
+   "id": "ceado-hoop",
+   "kind": "grinder",
+   "name": "Ceado Hoop"
+  },
+  {
+   "id": "chefman-electric-kettle",
+   "kind": "kettle",
+   "name": "Chefman Electric Kettle"
+  },
+  {
+   "id": "chemex-classic-10-cup",
+   "kind": "pourover",
+   "name": "Chemex Classic 10 Cup"
+  },
+  {
+   "id": "chemex-classic-3-cup",
+   "kind": "pourover",
+   "name": "Chemex Classic 3 Cup"
+  },
+  {
+   "id": "chemex-classic-8-cup",
+   "kind": "pourover",
+   "name": "Chemex Classic 8 Cup"
+  },
+  {
+   "id": "chemex-glass-handle-6-cup",
+   "kind": "pourover",
+   "name": "Chemex Glass Handle 6 Cup"
+  },
+  {
+   "id": "chemex-half-moon-filters",
+   "kind": "filters",
+   "name": "Chemex Half Moon Filters"
+  },
+  {
+   "id": "chemex-handblown",
+   "kind": "pourover",
+   "name": "Chemex Handblown"
+  },
+  {
+   "id": "chemex-ottomatic",
+   "kind": "drip",
+   "name": "Chemex Ottomatic"
+  },
+  {
+   "id": "chemex-unbleached-square-filters",
+   "kind": "filters",
+   "name": "Chemex Unbleached Square Filters"
+  },
+  {
+   "id": "clever-dripper-small",
+   "kind": "pourover",
+   "name": "Clever Dripper Small"
+  },
+  {
+   "id": "coffee-gator-french-press",
+   "kind": "french-press",
+   "name": "Coffee Gator French Press"
+  },
+  {
+   "id": "comandante-c40",
+   "kind": "grinder",
+   "name": "Comandante C40"
+  },
+  {
+   "id": "comandante-c40-mk3",
+   "kind": "grinder",
+   "name": "Comandante C40 MK3"
+  },
+  {
+   "id": "comandante-c40-mk4-nitro-blade",
+   "kind": "grinder",
+   "name": "Comandante C40 MK4 Nitro Blade"
+  },
+  {
+   "id": "comandante-c60-baracuda",
+   "kind": "grinder",
+   "name": "Comandante C60 Baracuda"
+  },
+  {
+   "id": "comandante-x25-trailmaster",
+   "kind": "grinder",
+   "name": "Comandante X25 Trailmaster"
+  },
+  {
+   "id": "compak-e5",
+   "kind": "grinder",
+   "name": "Compak E5"
+  },
+  {
+   "id": "compak-e6",
+   "kind": "grinder",
+   "name": "Compak E6"
+  },
+  {
+   "id": "compak-e8",
+   "kind": "grinder",
+   "name": "Compak E8"
+  },
+  {
+   "id": "compak-k10",
+   "kind": "grinder",
+   "name": "Compak K10"
+  },
+  {
+   "id": "compak-k3-touch",
+   "kind": "grinder",
+   "name": "Compak K3 Touch"
+  },
+  {
+   "id": "compak-k3-touch-advanced",
+   "kind": "grinder",
+   "name": "Compak K3 Touch Advanced"
+  },
+  {
+   "id": "compak-k6",
+   "kind": "grinder",
+   "name": "Compak K6"
+  },
+  {
+   "id": "compak-k8-fresh",
+   "kind": "grinder",
+   "name": "Compak K8 Fresh"
+  },
+  {
+   "id": "compak-pk100",
+   "kind": "grinder",
+   "name": "Compak PK100"
+  },
+  {
+   "id": "cores-gold-filter-cone",
+   "kind": "pourover",
+   "name": "Cores Gold Filter Cone"
+  },
+  {
+   "id": "cosori-electric-gooseneck-kettle",
+   "kind": "kettle",
+   "name": "Cosori Electric Gooseneck Kettle"
+  },
+  {
+   "id": "cosori-smart-electric-gooseneck-kettle",
+   "kind": "kettle",
+   "name": "Cosori Smart Electric Gooseneck Kettle"
+  },
+  {
+   "id": "county-line-kitchen-cold-brew-mason-jar",
+   "kind": "coldbrew",
+   "name": "County Line Kitchen Cold Brew Mason Jar"
+  },
+  {
+   "id": "crem-one",
+   "kind": "espresso-machine",
+   "name": "Crem One",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "crema-coffee-products-coffee-distributor-and-tamper",
+   "kind": "tamper",
+   "name": "Crema Coffee Products Coffee Distributor and Tamper"
+  },
+  {
+   "id": "crosscreek-puck-screen",
+   "kind": "puck-screen",
+   "name": "CrossCreek Puck Screen"
+  },
+  {
+   "id": "cuisinart-cbm-20",
+   "kind": "grinder",
+   "name": "Cuisinart CBM-20"
+  },
+  {
+   "id": "cuisinart-cpk-17-perfectemp",
+   "kind": "kettle",
+   "name": "Cuisinart CPK-17 PerfecTemp"
+  },
+  {
+   "id": "cuisinart-cpo-800-pureprecision",
+   "kind": "drip",
+   "name": "Cuisinart CPO-800 PurePrecision"
+  },
+  {
+   "id": "cuisinart-dbm-8-supreme-grind",
+   "kind": "grinder",
+   "name": "Cuisinart DBM-8 Supreme Grind"
+  },
+  {
+   "id": "cuisinart-dbm-t10",
+   "kind": "grinder",
+   "name": "Cuisinart DBM-T10"
+  },
+  {
+   "id": "cuisinart-dcb-10-automatic-cold-brew",
+   "kind": "coldbrew",
+   "name": "Cuisinart DCB-10 Automatic Cold Brew"
+  },
+  {
+   "id": "cuisinart-dcc-1200-brew-central",
+   "kind": "drip",
+   "name": "Cuisinart DCC-1200 Brew Central"
+  },
+  {
+   "id": "cuisinart-dcc-3200-perfectemp",
+   "kind": "drip",
+   "name": "Cuisinart DCC-3200 PerfecTemp"
+  },
+  {
+   "id": "cuisinart-dgb-550-grind-and-brew",
+   "kind": "drip",
+   "name": "Cuisinart DGB-550 Grind and Brew"
+  },
+  {
+   "id": "cuisinart-dgb-900-burr-grind-and-brew",
+   "kind": "drip",
+   "name": "Cuisinart DGB-900 Burr Grind and Brew"
+  },
+  {
+   "id": "cuisinart-em-100",
+   "kind": "espresso-machine",
+   "name": "Cuisinart EM-100",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "cuisinart-em-15-defined",
+   "kind": "espresso-machine",
+   "name": "Cuisinart EM-15 Defined",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "cuisinart-em-160-espressoluxe",
+   "kind": "espresso-machine",
+   "name": "Cuisinart EM-160 EspressoLuxe",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "cuisinart-em-640-bar",
+   "kind": "espresso-machine",
+   "name": "Cuisinart EM-640 Bar",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "cuisinart-gk-17n-gooseneck",
+   "kind": "kettle",
+   "name": "Cuisinart GK-17N Gooseneck"
+  },
+  {
+   "id": "cuisinart-ss-10",
+   "kind": "drip",
+   "name": "Cuisinart SS-10"
+  },
+  {
+   "id": "cuisinart-ss-15-coffee-center",
+   "kind": "drip",
+   "name": "Cuisinart SS-15 Coffee Center"
+  },
+  {
+   "id": "cuisinart-ss-16-coffee-center",
+   "kind": "drip",
+   "name": "Cuisinart SS-16 Coffee Center"
+  },
+  {
+   "id": "cuisinox-roma",
+   "kind": "moka-pot",
+   "name": "Cuisinox Roma"
+  },
+  {
+   "id": "dalla-corte-mina",
+   "kind": "espresso-machine",
+   "name": "Dalla Corte Mina",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "dalla-corte-studio",
+   "kind": "espresso-machine",
+   "name": "Dalla Corte Studio",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "dash-rapid-cold-brew-maker",
+   "kind": "coldbrew",
+   "name": "Dash Rapid Cold Brew Maker"
+  },
+  {
+   "id": "delonghi-alicia-electric-moka",
+   "kind": "moka-pot",
+   "name": "De'Longhi Alicia Electric Moka"
+  },
+  {
+   "id": "delonghi-all-in-one-combination",
+   "kind": "drip",
+   "name": "De'Longhi All-in-One Combination"
+  },
+  {
+   "id": "delonghi-classic",
+   "kind": "espresso-machine",
+   "name": "De'Longhi Classic",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "delonghi-com532m",
+   "kind": "drip",
+   "name": "De'Longhi COM532M"
+  },
+  {
+   "id": "delonghi-dedica",
+   "kind": "espresso-machine",
+   "name": "De'Longhi Dedica",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "delonghi-dedica-arte",
+   "kind": "espresso-machine",
+   "name": "De'Longhi Dedica Arte",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "delonghi-dedica-conical-burr-grinder",
+   "kind": "grinder",
+   "name": "De'Longhi Dedica Conical Burr Grinder"
+  },
+  {
+   "id": "delonghi-dinamica",
+   "kind": "espresso-machine",
+   "name": "De'Longhi Dinamica",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-dinamica-plus",
+   "kind": "espresso-machine",
+   "name": "De'Longhi Dinamica Plus",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-ec155",
+   "kind": "espresso-machine",
+   "name": "De'Longhi EC155",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "delonghi-ecp3420",
+   "kind": "espresso-machine",
+   "name": "De'Longhi ECP3420",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "delonghi-ecp3630",
+   "kind": "espresso-machine",
+   "name": "De'Longhi ECP3630",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "delonghi-eletta",
+   "kind": "espresso-machine",
+   "name": "De'Longhi Eletta",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-eletta-explore",
+   "kind": "espresso-machine",
+   "name": "De'Longhi Eletta Explore",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-kg521",
+   "kind": "grinder",
+   "name": "De'Longhi KG521"
+  },
+  {
+   "id": "delonghi-kg79",
+   "kind": "grinder",
+   "name": "De'Longhi KG79"
+  },
+  {
+   "id": "delonghi-la-specialista",
+   "kind": "espresso-machine",
+   "name": "De'Longhi La Specialista",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-la-specialista-arte",
+   "kind": "espresso-machine",
+   "name": "De'Longhi La Specialista Arte",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-la-specialista-arte-evo",
+   "kind": "espresso-machine",
+   "name": "De'Longhi La Specialista Arte Evo",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-la-specialista-maestro",
+   "kind": "espresso-machine",
+   "name": "De'Longhi La Specialista Maestro",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-la-specialista-opera",
+   "kind": "espresso-machine",
+   "name": "De'Longhi La Specialista Opera",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-la-specialista-prestigio",
+   "kind": "espresso-machine",
+   "name": "De'Longhi La Specialista Prestigio",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-la-specialista-touch",
+   "kind": "espresso-machine",
+   "name": "De'Longhi La Specialista Touch",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-magnifica",
+   "kind": "espresso-machine",
+   "name": "De'Longhi Magnifica",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-magnifica-evo",
+   "kind": "espresso-machine",
+   "name": "De'Longhi Magnifica Evo",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-magnifica-plus",
+   "kind": "espresso-machine",
+   "name": "De'Longhi Magnifica Plus",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-magnifica-s",
+   "kind": "espresso-machine",
+   "name": "De'Longhi Magnifica S",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-primadonna",
+   "kind": "espresso-machine",
+   "name": "De'Longhi PrimaDonna",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-primadonna-soul",
+   "kind": "espresso-machine",
+   "name": "De'Longhi PrimaDonna Soul",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-rivelia",
+   "kind": "espresso-machine",
+   "name": "De'Longhi Rivelia",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "delonghi-stilosa",
+   "kind": "espresso-machine",
+   "name": "De'Longhi Stilosa",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "delonghi-truebrew",
+   "kind": "drip",
+   "name": "De'Longhi TrueBrew"
+  },
+  {
+   "id": "december-dripper",
+   "kind": "pourover",
+   "name": "December Dripper"
+  },
+  {
+   "id": "decent-bengle",
+   "kind": "espresso-machine",
+   "name": "Decent Bengle",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "decent-calibrated-tamper-v4",
+   "kind": "tamper",
+   "name": "Decent Calibrated Tamper V4"
+  },
+  {
+   "id": "decent-de1",
+   "kind": "espresso-machine",
+   "name": "Decent DE1",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "decent-de1pro",
+   "kind": "espresso-machine",
+   "name": "Decent DE1PRO",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "decent-de1xl",
+   "kind": "espresso-machine",
+   "name": "Decent DE1XL",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "decent-de1xxl",
+   "kind": "espresso-machine",
+   "name": "Decent DE1XXL",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "decent-half-decent-scale",
+   "kind": "scale",
+   "name": "Decent Half Decent Scale"
+  },
+  {
+   "id": "decent-scale",
+   "kind": "scale",
+   "name": "Decent Scale"
+  },
+  {
+   "id": "df64",
+   "kind": "grinder",
+   "name": "DF64"
+  },
+  {
+   "id": "df64-df83",
+   "kind": "grinder",
+   "name": "DF64 DF83"
+  },
+  {
+   "id": "df64-df83-v2",
+   "kind": "grinder",
+   "name": "DF64 DF83 V2"
+  },
+  {
+   "id": "df64-df83v",
+   "kind": "grinder",
+   "name": "DF64 DF83V"
+  },
+  {
+   "id": "df64-df83v-gen-2",
+   "kind": "grinder",
+   "name": "DF64 DF83V Gen 2"
+  },
+  {
+   "id": "df64-gen-2",
+   "kind": "grinder",
+   "name": "DF64 Gen 2"
+  },
+  {
+   "id": "df64e",
+   "kind": "grinder",
+   "name": "DF64E"
+  },
+  {
+   "id": "df64p",
+   "kind": "grinder",
+   "name": "DF64P"
+  },
+  {
+   "id": "df64v",
+   "kind": "grinder",
+   "name": "DF64V"
+  },
+  {
+   "id": "difluid-microbalance",
+   "kind": "scale",
+   "name": "DiFluid Microbalance"
+  },
+  {
+   "id": "difluid-microbalance-ti",
+   "kind": "scale",
+   "name": "DiFluid Microbalance Ti"
+  },
+  {
+   "id": "diletta-alto",
+   "kind": "espresso-machine",
+   "name": "Diletta Alto",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "diletta-bello",
+   "kind": "espresso-machine",
+   "name": "Diletta Bello",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "diletta-bello-plus",
+   "kind": "espresso-machine",
+   "name": "Diletta Bello+",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "diletta-mio",
+   "kind": "espresso-machine",
+   "name": "Diletta Mio",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "dreo-baristamaker",
+   "kind": "frother",
+   "name": "Dreo BaristaMaker"
+  },
+  {
+   "id": "dualit-milk-frother",
+   "kind": "frother",
+   "name": "Dualit Milk Frother"
+  },
+  {
+   "id": "duomo-the-eight",
+   "kind": "wdt",
+   "name": "Duomo The Eight"
+  },
+  {
+   "id": "ecm-barista",
+   "kind": "espresso-machine",
+   "name": "ECM Barista",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ecm-c-manuale-54",
+   "kind": "grinder",
+   "name": "ECM C-Manuale 54"
+  },
+  {
+   "id": "ecm-casa-v",
+   "kind": "espresso-machine",
+   "name": "ECM Casa V",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ecm-classika-pid",
+   "kind": "espresso-machine",
+   "name": "ECM Classika PID",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ecm-mechanika-iv",
+   "kind": "espresso-machine",
+   "name": "ECM Mechanika IV",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ecm-mechanika-max",
+   "kind": "espresso-machine",
+   "name": "ECM Mechanika Max",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ecm-mechanika-slim",
+   "kind": "espresso-machine",
+   "name": "ECM Mechanika Slim",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ecm-mechanika-v-slim",
+   "kind": "espresso-machine",
+   "name": "ECM Mechanika V Slim",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ecm-mechanika-vi-slim",
+   "kind": "espresso-machine",
+   "name": "ECM Mechanika VI Slim",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ecm-puristika",
+   "kind": "espresso-machine",
+   "name": "ECM Puristika",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "ecm-s-automatik-64",
+   "kind": "grinder",
+   "name": "ECM S-Automatik 64"
+  },
+  {
+   "id": "ecm-s-manuale-64",
+   "kind": "grinder",
+   "name": "ECM S-Manuale 64"
+  },
+  {
+   "id": "ecm-synchronika",
+   "kind": "espresso-machine",
+   "name": "ECM Synchronika",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ecm-synchronika-ii",
+   "kind": "espresso-machine",
+   "name": "ECM Synchronika II",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ecm-technika-iv",
+   "kind": "espresso-machine",
+   "name": "ECM Technika IV",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ecm-technika-v",
+   "kind": "espresso-machine",
+   "name": "ECM Technika V",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ecm-v-titan-64",
+   "kind": "grinder",
+   "name": "ECM V-Titan 64"
+  },
+  {
+   "id": "elektra-micro-casa-a-leva",
+   "kind": "espresso-machine",
+   "name": "Elektra Micro Casa a Leva",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "elektra-verve",
+   "kind": "espresso-machine",
+   "name": "Elektra Verve",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "escali-primo",
+   "kind": "scale",
+   "name": "Escali Primo"
+  },
+  {
+   "id": "espro-bloom",
+   "kind": "pourover",
+   "name": "Espro Bloom"
+  },
+  {
+   "id": "espro-calibrated-tamper",
+   "kind": "tamper",
+   "name": "Espro Calibrated Tamper"
+  },
+  {
+   "id": "espro-cold-brew-maker-cb1",
+   "kind": "coldbrew",
+   "name": "Espro Cold Brew Maker CB1"
+  },
+  {
+   "id": "espro-p1-travel-press",
+   "kind": "french-press",
+   "name": "Espro P1 Travel Press"
+  },
+  {
+   "id": "espro-p3",
+   "kind": "french-press",
+   "name": "Espro P3"
+  },
+  {
+   "id": "espro-p5",
+   "kind": "french-press",
+   "name": "Espro P5"
+  },
+  {
+   "id": "espro-p6",
+   "kind": "french-press",
+   "name": "Espro P6"
+  },
+  {
+   "id": "espro-p7",
+   "kind": "french-press",
+   "name": "Espro P7"
+  },
+  {
+   "id": "espro-toroid-pitcher",
+   "kind": "milk",
+   "name": "Espro Toroid Pitcher"
+  },
+  {
+   "id": "espro-ultralight",
+   "kind": "french-press",
+   "name": "Espro Ultralight"
+  },
+  {
+   "id": "etzinger-etz-i",
+   "kind": "grinder",
+   "name": "Etzinger etz-I"
+  },
+  {
+   "id": "eureka-atom-60",
+   "kind": "grinder",
+   "name": "Eureka Atom 60"
+  },
+  {
+   "id": "eureka-atom-65",
+   "kind": "grinder",
+   "name": "Eureka Atom 65"
+  },
+  {
+   "id": "eureka-atom-75",
+   "kind": "grinder",
+   "name": "Eureka Atom 75"
+  },
+  {
+   "id": "eureka-atom-specialty-65",
+   "kind": "grinder",
+   "name": "Eureka Atom Specialty 65"
+  },
+  {
+   "id": "eureka-atom-specialty-75",
+   "kind": "grinder",
+   "name": "Eureka Atom Specialty 75"
+  },
+  {
+   "id": "eureka-atom-w-65",
+   "kind": "grinder",
+   "name": "Eureka Atom W 65"
+  },
+  {
+   "id": "eureka-atom-w-75",
+   "kind": "grinder",
+   "name": "Eureka Atom W 75"
+  },
+  {
+   "id": "eureka-helios-65",
+   "kind": "grinder",
+   "name": "Eureka Helios 65"
+  },
+  {
+   "id": "eureka-mignon-bravo",
+   "kind": "grinder",
+   "name": "Eureka Mignon Bravo"
+  },
+  {
+   "id": "eureka-mignon-brew-pro",
+   "kind": "grinder",
+   "name": "Eureka Mignon Brew Pro"
+  },
+  {
+   "id": "eureka-mignon-crono",
+   "kind": "grinder",
+   "name": "Eureka Mignon Crono"
+  },
+  {
+   "id": "eureka-mignon-facile",
+   "kind": "grinder",
+   "name": "Eureka Mignon Facile"
+  },
+  {
+   "id": "eureka-mignon-filtro",
+   "kind": "grinder",
+   "name": "Eureka Mignon Filtro"
+  },
+  {
+   "id": "eureka-mignon-instantaneo",
+   "kind": "grinder",
+   "name": "Eureka Mignon Instantaneo"
+  },
+  {
+   "id": "eureka-mignon-manuale",
+   "kind": "grinder",
+   "name": "Eureka Mignon Manuale"
+  },
+  {
+   "id": "eureka-mignon-oro-single-dose",
+   "kind": "grinder",
+   "name": "Eureka Mignon Oro Single Dose"
+  },
+  {
+   "id": "eureka-mignon-oro-single-dose-pro",
+   "kind": "grinder",
+   "name": "Eureka Mignon Oro Single Dose Pro"
+  },
+  {
+   "id": "eureka-mignon-oro-xl",
+   "kind": "grinder",
+   "name": "Eureka Mignon Oro XL"
+  },
+  {
+   "id": "eureka-mignon-perfetto",
+   "kind": "grinder",
+   "name": "Eureka Mignon Perfetto"
+  },
+  {
+   "id": "eureka-mignon-perfetto-55",
+   "kind": "grinder",
+   "name": "Eureka Mignon Perfetto 55"
+  },
+  {
+   "id": "eureka-mignon-silenzio",
+   "kind": "grinder",
+   "name": "Eureka Mignon Silenzio"
+  },
+  {
+   "id": "eureka-mignon-silenzio-55",
+   "kind": "grinder",
+   "name": "Eureka Mignon Silenzio 55"
+  },
+  {
+   "id": "eureka-mignon-single-dose",
+   "kind": "grinder",
+   "name": "Eureka Mignon Single Dose"
+  },
+  {
+   "id": "eureka-mignon-turbo",
+   "kind": "grinder",
+   "name": "Eureka Mignon Turbo"
+  },
+  {
+   "id": "eureka-mignon-xl",
+   "kind": "grinder",
+   "name": "Eureka Mignon XL"
+  },
+  {
+   "id": "eureka-mignon-zero",
+   "kind": "grinder",
+   "name": "Eureka Mignon Zero"
+  },
+  {
+   "id": "eureka-olympus-75",
+   "kind": "grinder",
+   "name": "Eureka Olympus 75"
+  },
+  {
+   "id": "eureka-precisa",
+   "kind": "scale",
+   "name": "Eureka Precisa"
+  },
+  {
+   "id": "eureka-zenith-65",
+   "kind": "grinder",
+   "name": "Eureka Zenith 65"
+  },
+  {
+   "id": "expobar-brewtus-iv",
+   "kind": "espresso-machine",
+   "name": "Expobar Brewtus IV",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "expobar-office-pulser",
+   "kind": "espresso-machine",
+   "name": "Expobar Office Pulser",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "felicita-arc",
+   "kind": "scale",
+   "name": "Felicita Arc"
+  },
+  {
+   "id": "felicita-arc-2",
+   "kind": "scale",
+   "name": "Felicita Arc 2"
+  },
+  {
+   "id": "felicita-incline",
+   "kind": "scale",
+   "name": "Felicita Incline"
+  },
+  {
+   "id": "felicita-parallel",
+   "kind": "scale",
+   "name": "Felicita Parallel"
+  },
+  {
+   "id": "felicita-parallel-plus",
+   "kind": "scale",
+   "name": "Felicita Parallel Plus"
+  },
+  {
+   "id": "fellow-clara",
+   "kind": "french-press",
+   "name": "Fellow Clara"
+  },
+  {
+   "id": "fellow-clyde",
+   "kind": "kettle",
+   "name": "Fellow Clyde"
+  },
+  {
+   "id": "fellow-corvo-ekg",
+   "kind": "kettle",
+   "name": "Fellow Corvo EKG"
+  },
+  {
+   "id": "fellow-corvo-ekg-pro",
+   "kind": "kettle",
+   "name": "Fellow Corvo EKG Pro"
+  },
+  {
+   "id": "fellow-eddy-18-oz",
+   "kind": "milk",
+   "name": "Fellow Eddy 18 oz"
+  },
+  {
+   "id": "fellow-espresso-series-1",
+   "kind": "espresso-machine",
+   "name": "Fellow Espresso Series 1",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "fellow-ode",
+   "kind": "grinder",
+   "name": "Fellow Ode"
+  },
+  {
+   "id": "fellow-opus",
+   "kind": "grinder",
+   "name": "Fellow Opus"
+  },
+  {
+   "id": "fellow-raven",
+   "kind": "kettle",
+   "name": "Fellow Raven"
+  },
+  {
+   "id": "fellow-stagg-x",
+   "kind": "pourover",
+   "name": "Fellow Stagg [X]"
+  },
+  {
+   "id": "fellow-stagg-x-filters",
+   "kind": "filters",
+   "name": "Fellow Stagg [X] Filters"
+  },
+  {
+   "id": "fellow-stagg-xf",
+   "kind": "pourover",
+   "name": "Fellow Stagg [XF]"
+  },
+  {
+   "id": "fellow-stagg-xf-filters",
+   "kind": "filters",
+   "name": "Fellow Stagg [XF] Filters"
+  },
+  {
+   "id": "fellow-stagg-ekg",
+   "kind": "kettle",
+   "name": "Fellow Stagg EKG"
+  },
+  {
+   "id": "fellow-stagg-ekg-studio-edition",
+   "kind": "kettle",
+   "name": "Fellow Stagg EKG Studio Edition"
+  },
+  {
+   "id": "fellow-stagg-ekg-plus",
+   "kind": "kettle",
+   "name": "Fellow Stagg EKG+"
+  },
+  {
+   "id": "fellow-stagg-stovetop",
+   "kind": "kettle",
+   "name": "Fellow Stagg Stovetop"
+  },
+  {
+   "id": "fellow-tally-pro",
+   "kind": "scale",
+   "name": "Fellow Tally Pro"
+  },
+  {
+   "id": "fellow-tally-pro-studio",
+   "kind": "scale",
+   "name": "Fellow Tally Pro Studio"
+  },
+  {
+   "id": "femobook-a2",
+   "kind": "grinder",
+   "name": "Femobook A2"
+  },
+  {
+   "id": "femobook-a4z",
+   "kind": "grinder",
+   "name": "Femobook A4Z"
+  },
+  {
+   "id": "femobook-a5",
+   "kind": "grinder",
+   "name": "Femobook A5"
+  },
+  {
+   "id": "femobook-a68",
+   "kind": "grinder",
+   "name": "Femobook A68"
+  },
+  {
+   "id": "filtron-cold-water-coffee-concentrate-brewer",
+   "kind": "coldbrew",
+   "name": "Filtron Cold Water Coffee Concentrate Brewer"
+  },
+  {
+   "id": "fiorenzato-allground",
+   "kind": "grinder",
+   "name": "Fiorenzato AllGround"
+  },
+  {
+   "id": "fiorenzato-allground-sense",
+   "kind": "grinder",
+   "name": "Fiorenzato AllGround Sense"
+  },
+  {
+   "id": "fiorenzato-f4-e-nano",
+   "kind": "grinder",
+   "name": "Fiorenzato F4 E Nano"
+  },
+  {
+   "id": "fiorenzato-f4-nano",
+   "kind": "grinder",
+   "name": "Fiorenzato F4 Nano"
+  },
+  {
+   "id": "fiorenzato-f5",
+   "kind": "grinder",
+   "name": "Fiorenzato F5"
+  },
+  {
+   "id": "fiorenzato-f64-evo",
+   "kind": "grinder",
+   "name": "Fiorenzato F64 Evo"
+  },
+  {
+   "id": "fiorenzato-f64-evo-pro",
+   "kind": "grinder",
+   "name": "Fiorenzato F64 Evo Pro"
+  },
+  {
+   "id": "fiorenzato-f83-e",
+   "kind": "grinder",
+   "name": "Fiorenzato F83 E"
+  },
+  {
+   "id": "fiorenzato-pietro",
+   "kind": "grinder",
+   "name": "Fiorenzato Pietro"
+  },
+  {
+   "id": "flair-58",
+   "kind": "espresso-machine",
+   "name": "Flair 58",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "flair-58-plus",
+   "kind": "espresso-machine",
+   "name": "Flair 58 Plus",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "flair-58x",
+   "kind": "espresso-machine",
+   "name": "Flair 58x",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "flair-classic",
+   "kind": "espresso-machine",
+   "name": "Flair Classic",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "flair-go",
+   "kind": "espresso-machine",
+   "name": "Flair Go",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "flair-neo",
+   "kind": "espresso-machine",
+   "name": "Flair Neo",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "flair-neo-flex",
+   "kind": "espresso-machine",
+   "name": "Flair Neo Flex",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "flair-pro",
+   "kind": "espresso-machine",
+   "name": "Flair Pro",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "flair-pro-2",
+   "kind": "espresso-machine",
+   "name": "Flair Pro 2",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "flair-pro-3",
+   "kind": "espresso-machine",
+   "name": "Flair Pro 3",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "flair-puck-screen",
+   "kind": "puck-screen",
+   "name": "Flair Puck Screen"
+  },
+  {
+   "id": "flair-signature",
+   "kind": "espresso-machine",
+   "name": "Flair Signature",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "frieling-double-walled-french-press",
+   "kind": "french-press",
+   "name": "Frieling Double-Walled French Press"
+  },
+  {
+   "id": "g-a-t-fashion-moka",
+   "kind": "moka-pot",
+   "name": "G.A.T. Fashion Moka"
+  },
+  {
+   "id": "gabi-master-a",
+   "kind": "pourover",
+   "name": "Gabi Master A"
+  },
+  {
+   "id": "gabi-master-b",
+   "kind": "pourover",
+   "name": "Gabi Master B"
+  },
+  {
+   "id": "gaggia-accademia",
+   "kind": "espresso-machine",
+   "name": "Gaggia Accademia",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "gaggia-anima",
+   "kind": "espresso-machine",
+   "name": "Gaggia Anima",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "gaggia-anima-prestige",
+   "kind": "espresso-machine",
+   "name": "Gaggia Anima Prestige",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "gaggia-babila",
+   "kind": "espresso-machine",
+   "name": "Gaggia Babila",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "gaggia-baby",
+   "kind": "espresso-machine",
+   "name": "Gaggia Baby",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "gaggia-brera",
+   "kind": "espresso-machine",
+   "name": "Gaggia Brera",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "gaggia-cadorna-prestige",
+   "kind": "espresso-machine",
+   "name": "Gaggia Cadorna Prestige",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "gaggia-carezza",
+   "kind": "espresso-machine",
+   "name": "Gaggia Carezza",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "gaggia-classic",
+   "kind": "espresso-machine",
+   "name": "Gaggia Classic",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "gaggia-classic-evo-pro",
+   "kind": "espresso-machine",
+   "name": "Gaggia Classic Evo Pro",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "gaggia-classic-gt",
+   "kind": "espresso-machine",
+   "name": "Gaggia Classic GT",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "gaggia-classic-pro",
+   "kind": "espresso-machine",
+   "name": "Gaggia Classic Pro",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "gaggia-espresso-evolution",
+   "kind": "espresso-machine",
+   "name": "Gaggia Espresso Evolution",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "gaggia-magenta-plus",
+   "kind": "espresso-machine",
+   "name": "Gaggia Magenta Plus",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "gaggia-magenta-prestige",
+   "kind": "espresso-machine",
+   "name": "Gaggia Magenta Prestige",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "gaggia-md15",
+   "kind": "grinder",
+   "name": "Gaggia MD15"
+  },
+  {
+   "id": "gaggia-mdf",
+   "kind": "grinder",
+   "name": "Gaggia MDF"
+  },
+  {
+   "id": "gaggia-velasca",
+   "kind": "espresso-machine",
+   "name": "Gaggia Velasca",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "gevi-4-in-1-smart-pour-over",
+   "kind": "drip",
+   "name": "Gevi 4-in-1 Smart Pour-Over"
+  },
+  {
+   "id": "goat-story-arco",
+   "kind": "grinder",
+   "name": "Goat Story Arco"
+  },
+  {
+   "id": "govee-smart-electric-gooseneck-kettle",
+   "kind": "kettle",
+   "name": "Govee Smart Electric Gooseneck Kettle"
+  },
+  {
+   "id": "graycano-dripper",
+   "kind": "pourover",
+   "name": "Graycano Dripper"
+  },
+  {
+   "id": "greater-goods-coffee-scale-with-timer",
+   "kind": "scale",
+   "name": "Greater Goods Coffee Scale with Timer"
+  },
+  {
+   "id": "greater-goods-gooseneck-electric-kettle",
+   "kind": "kettle",
+   "name": "Greater Goods Gooseneck Electric Kettle"
+  },
+  {
+   "id": "grosche-madrid",
+   "kind": "french-press",
+   "name": "Grosche Madrid"
+  },
+  {
+   "id": "grosche-milano",
+   "kind": "moka-pot",
+   "name": "Grosche Milano"
+  },
+  {
+   "id": "growlerwerks-ukeg-nitro",
+   "kind": "coldbrew",
+   "name": "GrowlerWerks uKeg Nitro"
+  },
+  {
+   "id": "hamilton-beach-brewstation",
+   "kind": "drip",
+   "name": "Hamilton Beach BrewStation"
+  },
+  {
+   "id": "hamilton-beach-espresso-machine-40715",
+   "kind": "espresso-machine",
+   "name": "Hamilton Beach Espresso Machine 40715",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "hamilton-beach-flexbrew",
+   "kind": "drip",
+   "name": "Hamilton Beach FlexBrew"
+  },
+  {
+   "id": "hamilton-beach-flexbrew-trio",
+   "kind": "drip",
+   "name": "Hamilton Beach FlexBrew Trio"
+  },
+  {
+   "id": "hamilton-beach-fresh-grind",
+   "kind": "grinder",
+   "name": "Hamilton Beach Fresh Grind"
+  },
+  {
+   "id": "hamilton-beach-the-scoop",
+   "kind": "drip",
+   "name": "Hamilton Beach The Scoop"
+  },
+  {
+   "id": "handground-precision-grinder",
+   "kind": "grinder",
+   "name": "Handground Precision Grinder"
+  },
+  {
+   "id": "hario-air-kettle",
+   "kind": "kettle",
+   "name": "Hario Air Kettle"
+  },
+  {
+   "id": "hario-alpha",
+   "kind": "kettle",
+   "name": "Hario Alpha"
+  },
+  {
+   "id": "hario-cafe-press",
+   "kind": "french-press",
+   "name": "Hario Cafe Press"
+  },
+  {
+   "id": "hario-cold-brew-wine-bottle-750-ml",
+   "kind": "coldbrew",
+   "name": "Hario Cold Brew Wine Bottle 750 ml"
+  },
+  {
+   "id": "hario-evcg",
+   "kind": "grinder",
+   "name": "Hario EVCG"
+  },
+  {
+   "id": "hario-mini-mill-slim",
+   "kind": "grinder",
+   "name": "Hario Mini Mill Slim"
+  },
+  {
+   "id": "hario-mini-mill-slim-plus",
+   "kind": "grinder",
+   "name": "Hario Mini Mill Slim Plus"
+  },
+  {
+   "id": "hario-mizudashi-600-ml",
+   "kind": "coldbrew",
+   "name": "Hario Mizudashi 600 ml"
+  },
+  {
+   "id": "hario-polaris",
+   "kind": "scale",
+   "name": "Hario Polaris"
+  },
+  {
+   "id": "hario-siphon-technica-3-cup",
+   "kind": "pourover",
+   "name": "Hario Siphon Technica 3 Cup"
+  },
+  {
+   "id": "hario-siphon-technica-5-cup",
+   "kind": "pourover",
+   "name": "Hario Siphon Technica 5 Cup"
+  },
+  {
+   "id": "hario-skerton",
+   "kind": "grinder",
+   "name": "Hario Skerton"
+  },
+  {
+   "id": "hario-skerton-plus",
+   "kind": "grinder",
+   "name": "Hario Skerton Plus"
+  },
+  {
+   "id": "hario-skerton-pro",
+   "kind": "grinder",
+   "name": "Hario Skerton Pro"
+  },
+  {
+   "id": "hario-smart-g",
+   "kind": "grinder",
+   "name": "Hario Smart G"
+  },
+  {
+   "id": "hario-v60-01",
+   "kind": "pourover",
+   "name": "Hario V60 01"
+  },
+  {
+   "id": "hario-v60-01-paper-filters",
+   "kind": "filters",
+   "name": "Hario V60 01 Paper Filters"
+  },
+  {
+   "id": "hario-v60-02",
+   "kind": "pourover",
+   "name": "Hario V60 02"
+  },
+  {
+   "id": "hario-v60-02-ceramic",
+   "kind": "pourover",
+   "name": "Hario V60 02 Ceramic"
+  },
+  {
+   "id": "hario-v60-02-glass",
+   "kind": "pourover",
+   "name": "Hario V60 02 Glass"
+  },
+  {
+   "id": "hario-v60-02-mugen",
+   "kind": "pourover",
+   "name": "Hario V60 02 Mugen"
+  },
+  {
+   "id": "hario-v60-02-neo",
+   "kind": "pourover",
+   "name": "Hario V60 02 Neo"
+  },
+  {
+   "id": "hario-v60-02-suiren",
+   "kind": "pourover",
+   "name": "Hario V60 02 Suiren"
+  },
+  {
+   "id": "hario-v60-02-tabbed-paper-filters",
+   "kind": "filters",
+   "name": "Hario V60 02 Tabbed Paper Filters"
+  },
+  {
+   "id": "hario-v60-03",
+   "kind": "pourover",
+   "name": "Hario V60 03"
+  },
+  {
+   "id": "hario-v60-03-paper-filters",
+   "kind": "filters",
+   "name": "Hario V60 03 Paper Filters"
+  },
+  {
+   "id": "hario-v60-auto-pour-over-smart7",
+   "kind": "drip",
+   "name": "Hario V60 Auto Pour Over Smart7"
+  },
+  {
+   "id": "hario-v60-buono",
+   "kind": "kettle",
+   "name": "Hario V60 Buono"
+  },
+  {
+   "id": "hario-v60-buono-electric",
+   "kind": "kettle",
+   "name": "Hario V60 Buono Electric"
+  },
+  {
+   "id": "hario-v60-buono-temperature-control",
+   "kind": "kettle",
+   "name": "Hario V60 Buono Temperature Control"
+  },
+  {
+   "id": "hario-v60-drip-decanter",
+   "kind": "pourover",
+   "name": "Hario V60 Drip Decanter"
+  },
+  {
+   "id": "hario-v60-drip-scale-metal",
+   "kind": "scale",
+   "name": "Hario V60 Drip Scale Metal"
+  },
+  {
+   "id": "hario-v60-scale-timer",
+   "kind": "scale",
+   "name": "Hario V60 Scale Timer"
+  },
+  {
+   "id": "hario-v60-switch-03",
+   "kind": "pourover",
+   "name": "Hario V60 Switch 03"
+  },
+  {
+   "id": "hario-water-dripper-shizuku",
+   "kind": "coldbrew",
+   "name": "Hario Water Dripper Shizuku"
+  },
+  {
+   "id": "hario-woodneck",
+   "kind": "pourover",
+   "name": "Hario Woodneck"
+  },
+  {
+   "id": "hario-zebrang",
+   "kind": "grinder",
+   "name": "Hario Zebrang"
+  },
+  {
+   "id": "heycafe-buddy",
+   "kind": "grinder",
+   "name": "HeyCafe Buddy"
+  },
+  {
+   "id": "heycafe-h1",
+   "kind": "grinder",
+   "name": "HeyCafe H1"
+  },
+  {
+   "id": "heycafe-hc-600",
+   "kind": "grinder",
+   "name": "HeyCafe HC-600"
+  },
+  {
+   "id": "hoop-coffee-brewer",
+   "kind": "pourover",
+   "name": "Hoop Coffee Brewer"
+  },
+  {
+   "id": "ikape-calibrated-tamper",
+   "kind": "tamper",
+   "name": "IKAPE Calibrated Tamper"
+  },
+  {
+   "id": "ikape-puck-screen",
+   "kind": "puck-screen",
+   "name": "IKAPE Puck Screen"
+  },
+  {
+   "id": "ikape-wdt-tool",
+   "kind": "wdt",
+   "name": "IKAPE WDT Tool"
+  },
+  {
+   "id": "ikea-metallisk",
+   "kind": "moka-pot",
+   "name": "IKEA Metallisk"
+  },
+  {
+   "id": "ikea-upphetta",
+   "kind": "french-press",
+   "name": "IKEA Upphetta"
+  },
+  {
+   "id": "illy-milk-frother",
+   "kind": "frother",
+   "name": "illy Milk Frother"
+  },
+  {
+   "id": "illy-x1",
+   "kind": "espresso-machine",
+   "name": "illy X1",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "illy-x7-1",
+   "kind": "espresso-machine",
+   "name": "illy X7.1",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "illy-y3-3",
+   "kind": "espresso-machine",
+   "name": "illy Y3.3",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "ilsa-moka",
+   "kind": "moka-pot",
+   "name": "Ilsa Moka"
+  },
+  {
+   "id": "instant-magicfroth",
+   "kind": "frother",
+   "name": "Instant MagicFroth"
+  },
+  {
+   "id": "instant-milk-frother",
+   "kind": "frother",
+   "name": "Instant Milk Frother"
+  },
+  {
+   "id": "izzo-alex-duetto",
+   "kind": "espresso-machine",
+   "name": "Izzo Alex Duetto",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "izzo-alex-leva",
+   "kind": "espresso-machine",
+   "name": "Izzo Alex Leva",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "izzo-vivi",
+   "kind": "espresso-machine",
+   "name": "Izzo Vivi",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "javapresse-manual-coffee-grinder",
+   "kind": "grinder",
+   "name": "JavaPresse Manual Coffee Grinder"
+  },
+  {
+   "id": "jennings-cj-4000",
+   "kind": "scale",
+   "name": "Jennings CJ-4000"
+  },
+  {
+   "id": "jura-a1",
+   "kind": "espresso-machine",
+   "name": "Jura A1",
+   "grinds": true
+  },
+  {
+   "id": "jura-automatic-milk-frother",
+   "kind": "frother",
+   "name": "Jura Automatic Milk Frother"
+  },
+  {
+   "id": "jura-c8",
+   "kind": "espresso-machine",
+   "name": "Jura C8",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "jura-d6",
+   "kind": "espresso-machine",
+   "name": "Jura D6",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "jura-e4",
+   "kind": "espresso-machine",
+   "name": "Jura E4",
+   "grinds": true
+  },
+  {
+   "id": "jura-e6",
+   "kind": "espresso-machine",
+   "name": "Jura E6",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "jura-e8",
+   "kind": "espresso-machine",
+   "name": "Jura E8",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "jura-ena-4",
+   "kind": "espresso-machine",
+   "name": "Jura ENA 4",
+   "grinds": true
+  },
+  {
+   "id": "jura-ena-8",
+   "kind": "espresso-machine",
+   "name": "Jura ENA 8",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "jura-f8",
+   "kind": "espresso-machine",
+   "name": "Jura F8",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "jura-giga-10",
+   "kind": "espresso-machine",
+   "name": "Jura GIGA 10",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "jura-giga-6",
+   "kind": "espresso-machine",
+   "name": "Jura GIGA 6",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "jura-impressa-z7",
+   "kind": "espresso-machine",
+   "name": "Jura Impressa Z7",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "jura-j8",
+   "kind": "espresso-machine",
+   "name": "Jura J8",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "jura-s8",
+   "kind": "espresso-machine",
+   "name": "Jura S8",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "jura-z10",
+   "kind": "espresso-machine",
+   "name": "Jura Z10",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "jura-z8",
+   "kind": "espresso-machine",
+   "name": "Jura Z8",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "kafatek-monolith-conical",
+   "kind": "grinder",
+   "name": "Kafatek Monolith Conical"
+  },
+  {
+   "id": "kafatek-monolith-flat",
+   "kind": "grinder",
+   "name": "Kafatek Monolith Flat"
+  },
+  {
+   "id": "kafatek-monolith-max",
+   "kind": "grinder",
+   "name": "Kafatek Monolith Max"
+  },
+  {
+   "id": "kalita-102-ceramic",
+   "kind": "pourover",
+   "name": "Kalita 102 Ceramic"
+  },
+  {
+   "id": "kalita-pelican-kettle",
+   "kind": "kettle",
+   "name": "Kalita Pelican Kettle"
+  },
+  {
+   "id": "kalita-tsubame-wave-185",
+   "kind": "pourover",
+   "name": "Kalita Tsubame Wave 185"
+  },
+  {
+   "id": "kalita-wave-155",
+   "kind": "pourover",
+   "name": "Kalita Wave 155"
+  },
+  {
+   "id": "kalita-wave-155-filters",
+   "kind": "filters",
+   "name": "Kalita Wave 155 Filters"
+  },
+  {
+   "id": "kalita-wave-155-glass",
+   "kind": "pourover",
+   "name": "Kalita Wave 155 Glass"
+  },
+  {
+   "id": "kalita-wave-185-ceramic",
+   "kind": "pourover",
+   "name": "Kalita Wave 185 Ceramic"
+  },
+  {
+   "id": "kalita-wave-185-filters",
+   "kind": "filters",
+   "name": "Kalita Wave 185 Filters"
+  },
+  {
+   "id": "kalita-wave-185-stainless-steel",
+   "kind": "pourover",
+   "name": "Kalita Wave 185 Stainless Steel"
+  },
+  {
+   "id": "kalita-wave-pot",
+   "kind": "kettle",
+   "name": "Kalita Wave Pot"
+  },
+  {
+   "id": "keurig-k-cafe",
+   "kind": "drip",
+   "name": "Keurig K-Cafe"
+  },
+  {
+   "id": "keurig-k-cafe-smart",
+   "kind": "drip",
+   "name": "Keurig K-Cafe Smart"
+  },
+  {
+   "id": "keurig-k-classic",
+   "kind": "drip",
+   "name": "Keurig K-Classic"
+  },
+  {
+   "id": "keurig-k-duo",
+   "kind": "drip",
+   "name": "Keurig K-Duo"
+  },
+  {
+   "id": "keurig-k-duo-plus",
+   "kind": "drip",
+   "name": "Keurig K-Duo Plus"
+  },
+  {
+   "id": "keurig-k-elite",
+   "kind": "drip",
+   "name": "Keurig K-Elite"
+  },
+  {
+   "id": "keurig-k-express",
+   "kind": "drip",
+   "name": "Keurig K-Express"
+  },
+  {
+   "id": "keurig-k-iced",
+   "kind": "drip",
+   "name": "Keurig K-Iced"
+  },
+  {
+   "id": "keurig-k-mini",
+   "kind": "drip",
+   "name": "Keurig K-Mini"
+  },
+  {
+   "id": "keurig-k-mini-plus",
+   "kind": "drip",
+   "name": "Keurig K-Mini Plus"
+  },
+  {
+   "id": "keurig-k-select",
+   "kind": "drip",
+   "name": "Keurig K-Select"
+  },
+  {
+   "id": "keurig-k-slim",
+   "kind": "drip",
+   "name": "Keurig K-Slim"
+  },
+  {
+   "id": "keurig-k-supreme",
+   "kind": "drip",
+   "name": "Keurig K-Supreme"
+  },
+  {
+   "id": "keurig-k-supreme-plus",
+   "kind": "drip",
+   "name": "Keurig K-Supreme Plus"
+  },
+  {
+   "id": "keurig-k-supreme-plus-smart",
+   "kind": "drip",
+   "name": "Keurig K-Supreme Plus Smart"
+  },
+  {
+   "id": "keurig-standalone-frother",
+   "kind": "frother",
+   "name": "Keurig Standalone Frother"
+  },
+  {
+   "id": "kingrinder-k0",
+   "kind": "grinder",
+   "name": "Kingrinder K0"
+  },
+  {
+   "id": "kingrinder-k2",
+   "kind": "grinder",
+   "name": "Kingrinder K2"
+  },
+  {
+   "id": "kingrinder-k4",
+   "kind": "grinder",
+   "name": "Kingrinder K4"
+  },
+  {
+   "id": "kingrinder-k5",
+   "kind": "grinder",
+   "name": "Kingrinder K5"
+  },
+  {
+   "id": "kingrinder-k6",
+   "kind": "grinder",
+   "name": "Kingrinder K6"
+  },
+  {
+   "id": "kingrinder-k7",
+   "kind": "grinder",
+   "name": "Kingrinder K7"
+  },
+  {
+   "id": "kingrinder-p0",
+   "kind": "grinder",
+   "name": "Kingrinder P0"
+  },
+  {
+   "id": "kingrinder-p1",
+   "kind": "grinder",
+   "name": "Kingrinder P1"
+  },
+  {
+   "id": "kingrinder-p2",
+   "kind": "grinder",
+   "name": "Kingrinder P2"
+  },
+  {
+   "id": "kinto-oct-brewer",
+   "kind": "pourover",
+   "name": "Kinto OCT Brewer"
+  },
+  {
+   "id": "kinto-pour-over-kettle",
+   "kind": "kettle",
+   "name": "Kinto Pour Over Kettle"
+  },
+  {
+   "id": "kinto-scs-s02-carafe-set",
+   "kind": "pourover",
+   "name": "Kinto SCS-S02 Carafe Set"
+  },
+  {
+   "id": "kinto-slow-coffee-style-brewer",
+   "kind": "pourover",
+   "name": "Kinto Slow Coffee Style Brewer"
+  },
+  {
+   "id": "kinu-m47-classic",
+   "kind": "grinder",
+   "name": "Kinu M47 Classic"
+  },
+  {
+   "id": "kinu-m47-phoenix",
+   "kind": "grinder",
+   "name": "Kinu M47 Phoenix"
+  },
+  {
+   "id": "kinu-m47-simplicity",
+   "kind": "grinder",
+   "name": "Kinu M47 Simplicity"
+  },
+  {
+   "id": "kinu-m47-traveler",
+   "kind": "grinder",
+   "name": "Kinu M47 Traveler"
+  },
+  {
+   "id": "kitchenaid-artisan-espresso-machine",
+   "kind": "espresso-machine",
+   "name": "KitchenAid Artisan Espresso Machine",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "kitchenaid-blade-coffee-grinder",
+   "kind": "grinder",
+   "name": "KitchenAid Blade Coffee Grinder"
+  },
+  {
+   "id": "kitchenaid-burr-coffee-grinder-kcg8433",
+   "kind": "grinder",
+   "name": "KitchenAid Burr Coffee Grinder KCG8433"
+  },
+  {
+   "id": "kitchenaid-espresso-machine-kes6403",
+   "kind": "espresso-machine",
+   "name": "KitchenAid Espresso Machine KES6403",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "kitchenaid-espresso-machine-with-burr-grinder-kes6551",
+   "kind": "espresso-machine",
+   "name": "KitchenAid Espresso Machine with Burr Grinder KES6551",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "kitchenaid-gooseneck-electric-kettle",
+   "kind": "kettle",
+   "name": "KitchenAid Gooseneck Electric Kettle"
+  },
+  {
+   "id": "kitchenaid-kcm0801-pour-over",
+   "kind": "drip",
+   "name": "KitchenAid KCM0801 Pour Over"
+  },
+  {
+   "id": "kitchenaid-kcm0802-pour-over",
+   "kind": "drip",
+   "name": "KitchenAid KCM0802 Pour Over"
+  },
+  {
+   "id": "kitchenaid-kcm1208",
+   "kind": "drip",
+   "name": "KitchenAid KCM1208"
+  },
+  {
+   "id": "kitchenaid-kcm1209",
+   "kind": "drip",
+   "name": "KitchenAid KCM1209"
+  },
+  {
+   "id": "kitchenaid-kcm4212-cold-brew-maker",
+   "kind": "coldbrew",
+   "name": "KitchenAid KCM4212 Cold Brew Maker"
+  },
+  {
+   "id": "kitchenaid-kf6",
+   "kind": "espresso-machine",
+   "name": "KitchenAid KF6",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "kitchenaid-kf7",
+   "kind": "espresso-machine",
+   "name": "KitchenAid KF7",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "kitchenaid-kf8",
+   "kind": "espresso-machine",
+   "name": "KitchenAid KF8",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "kitchenaid-precision-press-kcm0512",
+   "kind": "french-press",
+   "name": "KitchenAid Precision Press KCM0512"
+  },
+  {
+   "id": "kitchenaid-pro-line-burr-grinder",
+   "kind": "grinder",
+   "name": "KitchenAid Pro Line Burr Grinder"
+  },
+  {
+   "id": "kitchenaid-pro-line-kettle",
+   "kind": "kettle",
+   "name": "KitchenAid Pro Line Kettle"
+  },
+  {
+   "id": "knock-aergrind",
+   "kind": "grinder",
+   "name": "Knock Aergrind"
+  },
+  {
+   "id": "knock-feldgrind",
+   "kind": "grinder",
+   "name": "Knock Feldgrind"
+  },
+  {
+   "id": "kono-meimon-dripper",
+   "kind": "pourover",
+   "name": "Kono Meimon Dripper"
+  },
+  {
+   "id": "krups-f203",
+   "kind": "grinder",
+   "name": "Krups F203"
+  },
+  {
+   "id": "krups-gx5000",
+   "kind": "grinder",
+   "name": "Krups GX5000"
+  },
+  {
+   "id": "krups-precision-burr-grinder",
+   "kind": "grinder",
+   "name": "Krups Precision Burr Grinder"
+  },
+  {
+   "id": "krups-savoy",
+   "kind": "drip",
+   "name": "Krups Savoy"
+  },
+  {
+   "id": "krups-simply-brew",
+   "kind": "drip",
+   "name": "Krups Simply Brew"
+  },
+  {
+   "id": "krups-xp3440",
+   "kind": "espresso-machine",
+   "name": "Krups XP3440",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "kyocera-cm-50",
+   "kind": "grinder",
+   "name": "Kyocera CM-50"
+  },
+  {
+   "id": "la-marzocco-gs3-av",
+   "kind": "espresso-machine",
+   "name": "La Marzocco GS3 AV",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "la-marzocco-gs3-mp",
+   "kind": "espresso-machine",
+   "name": "La Marzocco GS3 MP",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "la-marzocco-linea-mini",
+   "kind": "espresso-machine",
+   "name": "La Marzocco Linea Mini",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "la-marzocco-linea-mini-r",
+   "kind": "espresso-machine",
+   "name": "La Marzocco Linea Mini R",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "la-marzocco-lux-d",
+   "kind": "grinder",
+   "name": "La Marzocco Lux D"
+  },
+  {
+   "id": "la-marzocco-pico",
+   "kind": "grinder",
+   "name": "La Marzocco Pico"
+  },
+  {
+   "id": "la-marzocco-swift-mini",
+   "kind": "grinder",
+   "name": "La Marzocco Swift Mini"
+  },
+  {
+   "id": "la-pavoni-botticelli",
+   "kind": "espresso-machine",
+   "name": "La Pavoni Botticelli",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "la-pavoni-cellini",
+   "kind": "espresso-machine",
+   "name": "La Pavoni Cellini",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "la-pavoni-cellini-evoluzione",
+   "kind": "espresso-machine",
+   "name": "La Pavoni Cellini Evoluzione",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "la-pavoni-domus-bar",
+   "kind": "espresso-machine",
+   "name": "La Pavoni Domus Bar",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "la-pavoni-esperto",
+   "kind": "espresso-machine",
+   "name": "La Pavoni Esperto",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "la-pavoni-europiccola",
+   "kind": "espresso-machine",
+   "name": "La Pavoni Europiccola",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "la-pavoni-professional",
+   "kind": "espresso-machine",
+   "name": "La Pavoni Professional",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "la-pavoni-stradivari",
+   "kind": "espresso-machine",
+   "name": "La Pavoni Stradivari",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "lavazza-classy-plus",
+   "kind": "espresso-machine",
+   "name": "Lavazza Classy Plus",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "lavazza-milkeasy",
+   "kind": "frother",
+   "name": "Lavazza MilkEasy"
+  },
+  {
+   "id": "lavazza-milkup",
+   "kind": "frother",
+   "name": "Lavazza MilkUp"
+  },
+  {
+   "id": "le-creuset-french-press",
+   "kind": "french-press",
+   "name": "Le Creuset French Press"
+  },
+  {
+   "id": "lelit-anna",
+   "kind": "espresso-machine",
+   "name": "Lelit Anna",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "lelit-anna-pid",
+   "kind": "espresso-machine",
+   "name": "Lelit Anna PID",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "lelit-bianca-v2",
+   "kind": "espresso-machine",
+   "name": "Lelit Bianca V2",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "lelit-bianca-v3",
+   "kind": "espresso-machine",
+   "name": "Lelit Bianca V3",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "lelit-elizabeth",
+   "kind": "espresso-machine",
+   "name": "Lelit Elizabeth",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "lelit-fred",
+   "kind": "grinder",
+   "name": "Lelit Fred"
+  },
+  {
+   "id": "lelit-glenda",
+   "kind": "espresso-machine",
+   "name": "Lelit Glenda",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "lelit-grace",
+   "kind": "espresso-machine",
+   "name": "Lelit Grace",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "lelit-kate",
+   "kind": "espresso-machine",
+   "name": "Lelit Kate",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "lelit-mara",
+   "kind": "espresso-machine",
+   "name": "Lelit Mara",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "lelit-marax-v2",
+   "kind": "espresso-machine",
+   "name": "Lelit MaraX V2",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "lelit-pl043",
+   "kind": "grinder",
+   "name": "Lelit PL043"
+  },
+  {
+   "id": "lelit-pl53",
+   "kind": "grinder",
+   "name": "Lelit PL53"
+  },
+  {
+   "id": "lelit-pl72",
+   "kind": "grinder",
+   "name": "Lelit PL72"
+  },
+  {
+   "id": "lelit-tamper",
+   "kind": "tamper",
+   "name": "Lelit Tamper"
+  },
+  {
+   "id": "lelit-victoria",
+   "kind": "espresso-machine",
+   "name": "Lelit Victoria",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "lelit-william",
+   "kind": "grinder",
+   "name": "Lelit William"
+  },
+  {
+   "id": "levercraft-ultra",
+   "kind": "grinder",
+   "name": "Levercraft Ultra"
+  },
+  {
+   "id": "leverpresso-pro",
+   "kind": "espresso-machine",
+   "name": "Leverpresso Pro",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "leverpresso-v4",
+   "kind": "espresso-machine",
+   "name": "Leverpresso V4",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "londinium-lr24",
+   "kind": "espresso-machine",
+   "name": "Londinium LR24",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "londinium-r24",
+   "kind": "espresso-machine",
+   "name": "Londinium R24",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "londinium-vectis",
+   "kind": "espresso-machine",
+   "name": "Londinium Vectis",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "loveramics-brewers-dripper",
+   "kind": "pourover",
+   "name": "Loveramics Brewers Dripper"
+  },
+  {
+   "id": "macap-leo-55",
+   "kind": "grinder",
+   "name": "Macap Leo 55"
+  },
+  {
+   "id": "macap-leo-e",
+   "kind": "grinder",
+   "name": "Macap Leo E"
+  },
+  {
+   "id": "macap-m2",
+   "kind": "grinder",
+   "name": "Macap M2"
+  },
+  {
+   "id": "macap-m2d",
+   "kind": "grinder",
+   "name": "Macap M2D"
+  },
+  {
+   "id": "macap-m4",
+   "kind": "grinder",
+   "name": "Macap M4"
+  },
+  {
+   "id": "macap-m4d",
+   "kind": "grinder",
+   "name": "Macap M4D"
+  },
+  {
+   "id": "macap-m7d",
+   "kind": "grinder",
+   "name": "Macap M7D"
+  },
+  {
+   "id": "macap-mxd",
+   "kind": "grinder",
+   "name": "Macap MXD"
+  },
+  {
+   "id": "maestri-house-coffee-scale",
+   "kind": "scale",
+   "name": "Maestri House Coffee Scale"
+  },
+  {
+   "id": "maestri-house-espresso-scale-mini",
+   "kind": "scale",
+   "name": "Maestri House Espresso Scale Mini"
+  },
+  {
+   "id": "mahlkonig-e64-ws",
+   "kind": "grinder",
+   "name": "Mahlkönig E64 WS"
+  },
+  {
+   "id": "mahlkonig-e65s",
+   "kind": "grinder",
+   "name": "Mahlkönig E65S"
+  },
+  {
+   "id": "mahlkonig-e65s-gbw",
+   "kind": "grinder",
+   "name": "Mahlkönig E65S GbW"
+  },
+  {
+   "id": "mahlkonig-e80",
+   "kind": "grinder",
+   "name": "Mahlkönig E80"
+  },
+  {
+   "id": "mahlkonig-ek43",
+   "kind": "grinder",
+   "name": "Mahlkönig EK43"
+  },
+  {
+   "id": "mahlkonig-ek43-s",
+   "kind": "grinder",
+   "name": "Mahlkönig EK43 S"
+  },
+  {
+   "id": "mahlkonig-guatemala",
+   "kind": "grinder",
+   "name": "Mahlkönig Guatemala"
+  },
+  {
+   "id": "mahlkonig-k30-vario",
+   "kind": "grinder",
+   "name": "Mahlkönig K30 Vario"
+  },
+  {
+   "id": "mahlkonig-omnia",
+   "kind": "grinder",
+   "name": "Mahlkönig Omnia"
+  },
+  {
+   "id": "mahlkonig-x54",
+   "kind": "grinder",
+   "name": "Mahlkönig X54"
+  },
+  {
+   "id": "matow-dual-head-leveler-and-tamper",
+   "kind": "tamper",
+   "name": "Matow Dual Head Leveler and Tamper"
+  },
+  {
+   "id": "mazzer-kony",
+   "kind": "grinder",
+   "name": "Mazzer Kony"
+  },
+  {
+   "id": "mazzer-major",
+   "kind": "grinder",
+   "name": "Mazzer Major"
+  },
+  {
+   "id": "mazzer-mini",
+   "kind": "grinder",
+   "name": "Mazzer Mini"
+  },
+  {
+   "id": "mazzer-mini-electronic-a",
+   "kind": "grinder",
+   "name": "Mazzer Mini Electronic A"
+  },
+  {
+   "id": "mazzer-omega",
+   "kind": "grinder",
+   "name": "Mazzer Omega"
+  },
+  {
+   "id": "mazzer-robur",
+   "kind": "grinder",
+   "name": "Mazzer Robur"
+  },
+  {
+   "id": "mazzer-super-jolly",
+   "kind": "grinder",
+   "name": "Mazzer Super Jolly"
+  },
+  {
+   "id": "mazzer-super-jolly-v-pro",
+   "kind": "grinder",
+   "name": "Mazzer Super Jolly V Pro"
+  },
+  {
+   "id": "mazzer-zm",
+   "kind": "grinder",
+   "name": "Mazzer ZM"
+  },
+  {
+   "id": "melitta-aroma-tocco",
+   "kind": "drip",
+   "name": "Melitta Aroma Tocco"
+  },
+  {
+   "id": "melitta-no-2-cone-filters",
+   "kind": "filters",
+   "name": "Melitta No. 2 Cone Filters"
+  },
+  {
+   "id": "melitta-no-4-cone-filters",
+   "kind": "filters",
+   "name": "Melitta No. 4 Cone Filters"
+  },
+  {
+   "id": "melitta-porcelain-pour-over",
+   "kind": "pourover",
+   "name": "Melitta Porcelain Pour-Over"
+  },
+  {
+   "id": "melitta-pour-over-cone",
+   "kind": "pourover",
+   "name": "Melitta Pour-Over Cone"
+  },
+  {
+   "id": "melitta-vision",
+   "kind": "drip",
+   "name": "Melitta Vision"
+  },
+  {
+   "id": "meraki-espresso-machine",
+   "kind": "espresso-machine",
+   "name": "Meraki Espresso Machine",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "mhw-3bomber-5-0-milk-pitcher",
+   "kind": "milk",
+   "name": "MHW-3Bomber 5.0 Milk Pitcher"
+  },
+  {
+   "id": "mhw-3bomber-cube-2-0-mini",
+   "kind": "scale",
+   "name": "MHW-3Bomber Cube 2.0 Mini"
+  },
+  {
+   "id": "mhw-3bomber-cube-coffee-scale",
+   "kind": "scale",
+   "name": "MHW-3Bomber Cube Coffee Scale"
+  },
+  {
+   "id": "mhw-3bomber-formula-smart-scale",
+   "kind": "scale",
+   "name": "MHW-3Bomber Formula Smart Scale"
+  },
+  {
+   "id": "mhw-3bomber-turbo-milk-pitcher",
+   "kind": "milk",
+   "name": "MHW-3Bomber Turbo Milk Pitcher"
+  },
+  {
+   "id": "mhw-3bomber-wdt-needle-distributor",
+   "kind": "wdt",
+   "name": "MHW-3Bomber WDT Needle Distributor"
+  },
+  {
+   "id": "miele-cm5300",
+   "kind": "espresso-machine",
+   "name": "Miele CM5300",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "miele-cm5310-silence",
+   "kind": "espresso-machine",
+   "name": "Miele CM5310 Silence",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "miele-cm5510-silence",
+   "kind": "espresso-machine",
+   "name": "Miele CM5510 Silence",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "miele-cm6150",
+   "kind": "espresso-machine",
+   "name": "Miele CM6150",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "miele-cm6160",
+   "kind": "espresso-machine",
+   "name": "Miele CM6160",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "miele-cm6360",
+   "kind": "espresso-machine",
+   "name": "Miele CM6360",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "miele-cm7750",
+   "kind": "espresso-machine",
+   "name": "Miele CM7750",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "miicoffee-d40-plus",
+   "kind": "grinder",
+   "name": "MiiCoffee D40+"
+  },
+  {
+   "id": "miir-new-standard-french-press",
+   "kind": "french-press",
+   "name": "Miir New Standard French Press"
+  },
+  {
+   "id": "miroco-milk-frother",
+   "kind": "frother",
+   "name": "Miroco Milk Frother"
+  },
+  {
+   "id": "motta-europa",
+   "kind": "milk",
+   "name": "Motta Europa"
+  },
+  {
+   "id": "motta-tamper-58-mm",
+   "kind": "tamper",
+   "name": "Motta Tamper 58 mm"
+  },
+  {
+   "id": "motta-tulip",
+   "kind": "milk",
+   "name": "Motta Tulip"
+  },
+  {
+   "id": "mr-coffee-12-cup-programmable",
+   "kind": "drip",
+   "name": "Mr. Coffee 12-Cup Programmable"
+  },
+  {
+   "id": "mr-coffee-4-in-1-latte",
+   "kind": "drip",
+   "name": "Mr. Coffee 4-in-1 Latte"
+  },
+  {
+   "id": "mr-coffee-5-cup-mini-brew",
+   "kind": "drip",
+   "name": "Mr. Coffee 5-Cup Mini Brew"
+  },
+  {
+   "id": "mr-coffee-blade-grinder",
+   "kind": "grinder",
+   "name": "Mr. Coffee Blade Grinder"
+  },
+  {
+   "id": "mr-coffee-burr-mill-grinder",
+   "kind": "grinder",
+   "name": "Mr. Coffee Burr Mill Grinder"
+  },
+  {
+   "id": "mr-coffee-cafe-barista",
+   "kind": "espresso-machine",
+   "name": "Mr. Coffee Cafe Barista",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "mr-coffee-iced-coffee-maker",
+   "kind": "drip",
+   "name": "Mr. Coffee Iced Coffee Maker"
+  },
+  {
+   "id": "mr-coffee-one-touch-coffeehouse",
+   "kind": "espresso-machine",
+   "name": "Mr. Coffee One-Touch CoffeeHouse",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "mr-coffee-optimal-brew",
+   "kind": "drip",
+   "name": "Mr. Coffee Optimal Brew"
+  },
+  {
+   "id": "mr-coffee-steam-espresso-machine",
+   "kind": "espresso-machine",
+   "name": "Mr. Coffee Steam Espresso Machine",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "mueller-french-press",
+   "kind": "french-press",
+   "name": "Mueller French Press"
+  },
+  {
+   "id": "munieq-tetra-drip",
+   "kind": "pourover",
+   "name": "Munieq Tetra Drip"
+  },
+  {
+   "id": "nespresso-aeroccino-3",
+   "kind": "frother",
+   "name": "Nespresso Aeroccino 3"
+  },
+  {
+   "id": "nespresso-aeroccino-xl",
+   "kind": "frother",
+   "name": "Nespresso Aeroccino XL"
+  },
+  {
+   "id": "nespresso-barista-recipe-maker",
+   "kind": "frother",
+   "name": "Nespresso Barista Recipe Maker"
+  },
+  {
+   "id": "nespresso-citiz",
+   "kind": "espresso-machine",
+   "name": "Nespresso CitiZ",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-citiz-and-milk",
+   "kind": "espresso-machine",
+   "name": "Nespresso CitiZ and Milk",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-creatista",
+   "kind": "espresso-machine",
+   "name": "Nespresso Creatista",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-creatista-plus",
+   "kind": "espresso-machine",
+   "name": "Nespresso Creatista Plus",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-creatista-pro",
+   "kind": "espresso-machine",
+   "name": "Nespresso Creatista Pro",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-essenza-mini",
+   "kind": "espresso-machine",
+   "name": "Nespresso Essenza Mini",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-essenza-plus",
+   "kind": "espresso-machine",
+   "name": "Nespresso Essenza Plus",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-evoluo",
+   "kind": "espresso-machine",
+   "name": "Nespresso Evoluo",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-gran-lattissima",
+   "kind": "espresso-machine",
+   "name": "Nespresso Gran Lattissima",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-inissia",
+   "kind": "espresso-machine",
+   "name": "Nespresso Inissia",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-lattissima-one",
+   "kind": "espresso-machine",
+   "name": "Nespresso Lattissima One",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-lattissima-pro",
+   "kind": "espresso-machine",
+   "name": "Nespresso Lattissima Pro",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-lattissima-touch",
+   "kind": "espresso-machine",
+   "name": "Nespresso Lattissima Touch",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-pixie",
+   "kind": "espresso-machine",
+   "name": "Nespresso Pixie",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-vertuo",
+   "kind": "espresso-machine",
+   "name": "Nespresso Vertuo",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-vertuo-creatista",
+   "kind": "espresso-machine",
+   "name": "Nespresso Vertuo Creatista",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-vertuo-lattissima",
+   "kind": "espresso-machine",
+   "name": "Nespresso Vertuo Lattissima",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-vertuo-next",
+   "kind": "espresso-machine",
+   "name": "Nespresso Vertuo Next",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-vertuo-plus",
+   "kind": "espresso-machine",
+   "name": "Nespresso Vertuo Plus",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-vertuo-pop",
+   "kind": "espresso-machine",
+   "name": "Nespresso Vertuo Pop",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-vertuo-pop-plus",
+   "kind": "espresso-machine",
+   "name": "Nespresso Vertuo Pop+",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "nespresso-vertuo-up",
+   "kind": "espresso-machine",
+   "name": "Nespresso Vertuo Up",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "nextlevel-lvl-10",
+   "kind": "pourover",
+   "name": "NextLevel LVL-10"
+  },
+  {
+   "id": "nextlevel-pulsar",
+   "kind": "pourover",
+   "name": "NextLevel Pulsar"
+  },
+  {
+   "id": "niche-duo",
+   "kind": "grinder",
+   "name": "Niche Duo"
+  },
+  {
+   "id": "niche-zero",
+   "kind": "grinder",
+   "name": "Niche Zero"
+  },
+  {
+   "id": "ninja-ce201",
+   "kind": "drip",
+   "name": "Ninja CE201"
+  },
+  {
+   "id": "ninja-ce251",
+   "kind": "drip",
+   "name": "Ninja CE251"
+  },
+  {
+   "id": "ninja-cfp301-dualbrew-pro",
+   "kind": "drip",
+   "name": "Ninja CFP301 DualBrew Pro"
+  },
+  {
+   "id": "ninja-cm401-specialty",
+   "kind": "drip",
+   "name": "Ninja CM401 Specialty"
+  },
+  {
+   "id": "ninja-coffee-and-spice-grinder",
+   "kind": "grinder",
+   "name": "Ninja Coffee and Spice Grinder"
+  },
+  {
+   "id": "ninja-dualbrew",
+   "kind": "drip",
+   "name": "Ninja DualBrew"
+  },
+  {
+   "id": "ninja-espresso-and-coffee-barista-system",
+   "kind": "espresso-machine",
+   "name": "Ninja Espresso and Coffee Barista System"
+  },
+  {
+   "id": "ninja-hot-and-iced-xl",
+   "kind": "drip",
+   "name": "Ninja Hot and Iced XL"
+  },
+  {
+   "id": "ninja-luxe-cafe-premier",
+   "kind": "espresso-machine",
+   "name": "Ninja Luxe Cafe Premier",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "ninja-luxe-cafe-pro",
+   "kind": "espresso-machine",
+   "name": "Ninja Luxe Cafe Pro",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "normcore-coffee-scale-with-timer",
+   "kind": "scale",
+   "name": "Normcore Coffee Scale with Timer"
+  },
+  {
+   "id": "normcore-milk-pitcher",
+   "kind": "milk",
+   "name": "Normcore Milk Pitcher"
+  },
+  {
+   "id": "normcore-pocket-coffee-scale",
+   "kind": "scale",
+   "name": "Normcore Pocket Coffee Scale"
+  },
+  {
+   "id": "normcore-self-leveling-distributor",
+   "kind": "tamper",
+   "name": "Normcore Self-Leveling Distributor"
+  },
+  {
+   "id": "normcore-spring-loaded-tamper-v3",
+   "kind": "tamper",
+   "name": "Normcore Spring-Loaded Tamper V3"
+  },
+  {
+   "id": "normcore-wdt-distribution-tool-v2",
+   "kind": "wdt",
+   "name": "Normcore WDT Distribution Tool V2"
+  },
+  {
+   "id": "nuova-simonelli-grinta",
+   "kind": "grinder",
+   "name": "Nuova Simonelli Grinta"
+  },
+  {
+   "id": "nuova-simonelli-mdx",
+   "kind": "grinder",
+   "name": "Nuova Simonelli MDX"
+  },
+  {
+   "id": "nuova-simonelli-musica",
+   "kind": "espresso-machine",
+   "name": "Nuova Simonelli Musica",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "nuova-simonelli-mythos",
+   "kind": "grinder",
+   "name": "Nuova Simonelli Mythos"
+  },
+  {
+   "id": "nuova-simonelli-oscar",
+   "kind": "espresso-machine",
+   "name": "Nuova Simonelli Oscar",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "nuova-simonelli-oscar-ii",
+   "kind": "espresso-machine",
+   "name": "Nuova Simonelli Oscar II",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "ocd-distributor-v3",
+   "kind": "tamper",
+   "name": "OCD Distributor V3"
+  },
+  {
+   "id": "odyssey-argos",
+   "kind": "espresso-machine",
+   "name": "Odyssey Argos",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "olympia-express-cremina",
+   "kind": "espresso-machine",
+   "name": "Olympia Express Cremina",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "olympia-express-maximatic",
+   "kind": "espresso-machine",
+   "name": "Olympia Express Maximatic",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "option-o-lagom-01",
+   "kind": "grinder",
+   "name": "Option-O Lagom 01"
+  },
+  {
+   "id": "option-o-lagom-casa",
+   "kind": "grinder",
+   "name": "Option-O Lagom Casa"
+  },
+  {
+   "id": "option-o-lagom-mini",
+   "kind": "grinder",
+   "name": "Option-O Lagom Mini"
+  },
+  {
+   "id": "option-o-lagom-mini-2",
+   "kind": "grinder",
+   "name": "Option-O Lagom Mini 2"
+  },
+  {
+   "id": "option-o-lagom-p100",
+   "kind": "grinder",
+   "name": "Option-O Lagom P100"
+  },
+  {
+   "id": "option-o-lagom-p64",
+   "kind": "grinder",
+   "name": "Option-O Lagom P64"
+  },
+  {
+   "id": "option-o-lagom-p80",
+   "kind": "grinder",
+   "name": "Option-O Lagom P80"
+  },
+  {
+   "id": "option-o-remi",
+   "kind": "grinder",
+   "name": "Option-O Remi"
+  },
+  {
+   "id": "orea-brewer-v2",
+   "kind": "pourover",
+   "name": "Orea Brewer V2"
+  },
+  {
+   "id": "orea-flat-filters",
+   "kind": "filters",
+   "name": "Orea Flat Filters"
+  },
+  {
+   "id": "orea-o1",
+   "kind": "pourover",
+   "name": "Orea O1"
+  },
+  {
+   "id": "orea-v3",
+   "kind": "pourover",
+   "name": "Orea V3"
+  },
+  {
+   "id": "orea-v4-narrow",
+   "kind": "pourover",
+   "name": "Orea V4 Narrow"
+  },
+  {
+   "id": "orea-v4-wide",
+   "kind": "pourover",
+   "name": "Orea V4 Wide"
+  },
+  {
+   "id": "orea-wave-filters",
+   "kind": "filters",
+   "name": "Orea Wave Filters"
+  },
+  {
+   "id": "origami-cone-paper-filters",
+   "kind": "filters",
+   "name": "Origami Cone Paper Filters"
+  },
+  {
+   "id": "origami-dripper-air-medium",
+   "kind": "pourover",
+   "name": "Origami Dripper Air Medium"
+  },
+  {
+   "id": "origami-dripper-air-small",
+   "kind": "pourover",
+   "name": "Origami Dripper Air Small"
+  },
+  {
+   "id": "origami-dripper-small",
+   "kind": "pourover",
+   "name": "Origami Dripper Small"
+  },
+  {
+   "id": "orphan-espresso-apex",
+   "kind": "grinder",
+   "name": "Orphan Espresso Apex"
+  },
+  {
+   "id": "orphan-espresso-fixie",
+   "kind": "grinder",
+   "name": "Orphan Espresso Fixie"
+  },
+  {
+   "id": "orphan-espresso-lido-2",
+   "kind": "grinder",
+   "name": "Orphan Espresso Lido 2"
+  },
+  {
+   "id": "orphan-espresso-lido-3",
+   "kind": "grinder",
+   "name": "Orphan Espresso Lido 3"
+  },
+  {
+   "id": "orphan-espresso-lido-e",
+   "kind": "grinder",
+   "name": "Orphan Espresso Lido E"
+  },
+  {
+   "id": "orphan-espresso-lido-e-t",
+   "kind": "grinder",
+   "name": "Orphan Espresso Lido E-T"
+  },
+  {
+   "id": "orphan-espresso-lido-og",
+   "kind": "grinder",
+   "name": "Orphan Espresso Lido OG"
+  },
+  {
+   "id": "orphan-espresso-pharos",
+   "kind": "grinder",
+   "name": "Orphan Espresso Pharos"
+  },
+  {
+   "id": "outin-nano",
+   "kind": "espresso-machine",
+   "name": "Outin Nano",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "ovalware-rj3-cold-brew-maker",
+   "kind": "coldbrew",
+   "name": "Ovalware RJ3 Cold Brew Maker"
+  },
+  {
+   "id": "oxo-6-lb-precision-coffee-scale",
+   "kind": "scale",
+   "name": "OXO 6 lb Precision Coffee Scale"
+  },
+  {
+   "id": "oxo-8-cup-french-press-with-groundslifter",
+   "kind": "french-press",
+   "name": "OXO 8-Cup French Press with GroundsLifter"
+  },
+  {
+   "id": "oxo-barista-brain-9-cup",
+   "kind": "drip",
+   "name": "OXO Barista Brain 9-Cup"
+  },
+  {
+   "id": "oxo-brew-12-cup-coffee-maker",
+   "kind": "drip",
+   "name": "OXO Brew 12-Cup Coffee Maker"
+  },
+  {
+   "id": "oxo-brew-9-cup-coffee-maker",
+   "kind": "drip",
+   "name": "OXO Brew 9-Cup Coffee Maker"
+  },
+  {
+   "id": "oxo-brew-gooseneck-electric-kettle",
+   "kind": "kettle",
+   "name": "OXO Brew Gooseneck Electric Kettle"
+  },
+  {
+   "id": "oxo-brew-pour-over-kettle",
+   "kind": "kettle",
+   "name": "OXO Brew Pour-Over Kettle"
+  },
+  {
+   "id": "oxo-compact-conical-burr-grinder",
+   "kind": "grinder",
+   "name": "OXO Compact Conical Burr Grinder"
+  },
+  {
+   "id": "oxo-conical-burr-coffee-grinder",
+   "kind": "grinder",
+   "name": "OXO Conical Burr Coffee Grinder"
+  },
+  {
+   "id": "oxo-conical-burr-grinder-with-scale",
+   "kind": "grinder",
+   "name": "OXO Conical Burr Grinder with Scale"
+  },
+  {
+   "id": "oxo-cordless-glass-electric-kettle",
+   "kind": "kettle",
+   "name": "OXO Cordless Glass Electric Kettle"
+  },
+  {
+   "id": "oxo-good-grips-cold-brew-coffee-maker",
+   "kind": "coldbrew",
+   "name": "OXO Good Grips Cold Brew Coffee Maker"
+  },
+  {
+   "id": "oxo-good-grips-food-scale-11-lb",
+   "kind": "scale",
+   "name": "OXO Good Grips Food Scale 11 lb"
+  },
+  {
+   "id": "oxo-pour-over-with-auto-drip-tank",
+   "kind": "pourover",
+   "name": "OXO Pour-Over with Auto-Drip Tank"
+  },
+  {
+   "id": "oxo-rapid-brewer",
+   "kind": "drip",
+   "name": "OXO Rapid Brewer"
+  },
+  {
+   "id": "oxo-single-serve-pour-over-with-tank",
+   "kind": "pourover",
+   "name": "OXO Single Serve Pour-Over with Tank"
+  },
+  {
+   "id": "oxo-venture-french-press",
+   "kind": "french-press",
+   "name": "OXO Venture French Press"
+  },
+  {
+   "id": "pesado-tamper-58-5-mm",
+   "kind": "tamper",
+   "name": "Pesado Tamper 58.5 mm"
+  },
+  {
+   "id": "peugeot-bresil",
+   "kind": "grinder",
+   "name": "Peugeot Bresil"
+  },
+  {
+   "id": "peugeot-nostalgie",
+   "kind": "grinder",
+   "name": "Peugeot Nostalgie"
+  },
+  {
+   "id": "philips-1200-series",
+   "kind": "espresso-machine",
+   "name": "Philips 1200 Series",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "philips-2200-lattego",
+   "kind": "espresso-machine",
+   "name": "Philips 2200 LatteGo",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "philips-2200-series",
+   "kind": "espresso-machine",
+   "name": "Philips 2200 Series",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "philips-3200-lattego",
+   "kind": "espresso-machine",
+   "name": "Philips 3200 LatteGo",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "philips-3200-series",
+   "kind": "espresso-machine",
+   "name": "Philips 3200 Series",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "philips-3300-lattego",
+   "kind": "espresso-machine",
+   "name": "Philips 3300 LatteGo",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "philips-4300-lattego",
+   "kind": "espresso-machine",
+   "name": "Philips 4300 LatteGo",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "philips-5400-lattego",
+   "kind": "espresso-machine",
+   "name": "Philips 5400 LatteGo",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "philips-5500-lattego",
+   "kind": "espresso-machine",
+   "name": "Philips 5500 LatteGo",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "pietro-multipurpose",
+   "kind": "grinder",
+   "name": "Pietro Multipurpose"
+  },
+  {
+   "id": "pietro-pro-brewing",
+   "kind": "grinder",
+   "name": "Pietro Pro Brewing"
+  },
+  {
+   "id": "planetary-design-brutrek",
+   "kind": "french-press",
+   "name": "Planetary Design BruTrek"
+  },
+  {
+   "id": "planetary-design-table-top-french-press",
+   "kind": "french-press",
+   "name": "Planetary Design Table Top French Press"
+  },
+  {
+   "id": "porlex-mini",
+   "kind": "grinder",
+   "name": "Porlex Mini"
+  },
+  {
+   "id": "porlex-mini-ii",
+   "kind": "grinder",
+   "name": "Porlex Mini II"
+  },
+  {
+   "id": "porlex-tall",
+   "kind": "grinder",
+   "name": "Porlex Tall"
+  },
+  {
+   "id": "porlex-tall-ii",
+   "kind": "grinder",
+   "name": "Porlex Tall II"
+  },
+  {
+   "id": "powerlix-handheld-frother",
+   "kind": "frother",
+   "name": "PowerLix Handheld Frother"
+  },
+  {
+   "id": "primula-burke-cold-brew",
+   "kind": "coldbrew",
+   "name": "Primula Burke Cold Brew"
+  },
+  {
+   "id": "primula-pace-cold-brew",
+   "kind": "coldbrew",
+   "name": "Primula Pace Cold Brew"
+  },
+  {
+   "id": "primula-stovetop-espresso-maker",
+   "kind": "moka-pot",
+   "name": "Primula Stovetop Espresso Maker"
+  },
+  {
+   "id": "profitec-drive",
+   "kind": "espresso-machine",
+   "name": "Profitec Drive",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "profitec-jump",
+   "kind": "espresso-machine",
+   "name": "Profitec Jump",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "profitec-move",
+   "kind": "espresso-machine",
+   "name": "Profitec Move",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "profitec-pro-300",
+   "kind": "espresso-machine",
+   "name": "Profitec Pro 300",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "profitec-pro-400",
+   "kind": "espresso-machine",
+   "name": "Profitec Pro 400",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "profitec-pro-500",
+   "kind": "espresso-machine",
+   "name": "Profitec Pro 500",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "profitec-pro-500-pid",
+   "kind": "espresso-machine",
+   "name": "Profitec Pro 500 PID",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "profitec-pro-600",
+   "kind": "espresso-machine",
+   "name": "Profitec Pro 600",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "profitec-pro-700",
+   "kind": "espresso-machine",
+   "name": "Profitec Pro 700",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "profitec-pro-800",
+   "kind": "espresso-machine",
+   "name": "Profitec Pro 800",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "profitec-pro-t64",
+   "kind": "grinder",
+   "name": "Profitec Pro T64"
+  },
+  {
+   "id": "profitec-ride",
+   "kind": "espresso-machine",
+   "name": "Profitec Ride",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "profitec-t54",
+   "kind": "grinder",
+   "name": "Profitec T54"
+  },
+  {
+   "id": "profitec-twist",
+   "kind": "grinder",
+   "name": "Profitec Twist"
+  },
+  {
+   "id": "pullman-barista-tamper",
+   "kind": "tamper",
+   "name": "Pullman Barista Tamper"
+  },
+  {
+   "id": "pullman-bigstep",
+   "kind": "tamper",
+   "name": "Pullman BigStep"
+  },
+  {
+   "id": "puqpress-mini",
+   "kind": "tamper",
+   "name": "Puqpress Mini"
+  },
+  {
+   "id": "puqpress-q1",
+   "kind": "tamper",
+   "name": "Puqpress Q1"
+  },
+  {
+   "id": "puqpress-q2",
+   "kind": "tamper",
+   "name": "Puqpress Q2"
+  },
+  {
+   "id": "quamar-m80",
+   "kind": "grinder",
+   "name": "Quamar M80"
+  },
+  {
+   "id": "quick-mill-alexia",
+   "kind": "espresso-machine",
+   "name": "Quick Mill Alexia",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "quick-mill-alexia-evo",
+   "kind": "espresso-machine",
+   "name": "Quick Mill Alexia Evo",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "quick-mill-andreja-premium",
+   "kind": "espresso-machine",
+   "name": "Quick Mill Andreja Premium",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "quick-mill-andreja-premium-evo",
+   "kind": "espresso-machine",
+   "name": "Quick Mill Andreja Premium Evo",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "quick-mill-anita",
+   "kind": "espresso-machine",
+   "name": "Quick Mill Anita",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "quick-mill-carola",
+   "kind": "espresso-machine",
+   "name": "Quick Mill Carola",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "quick-mill-pop-up",
+   "kind": "espresso-machine",
+   "name": "Quick Mill Pop Up",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "quick-mill-qm67",
+   "kind": "espresso-machine",
+   "name": "Quick Mill QM67",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "quick-mill-rubino",
+   "kind": "espresso-machine",
+   "name": "Quick Mill Rubino",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "quick-mill-silvano",
+   "kind": "espresso-machine",
+   "name": "Quick Mill Silvano",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "quick-mill-silvano-evo",
+   "kind": "espresso-machine",
+   "name": "Quick Mill Silvano Evo",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "quick-mill-vetrano-2b",
+   "kind": "espresso-machine",
+   "name": "Quick Mill Vetrano 2B",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "quick-mill-vetrano-2b-evo",
+   "kind": "espresso-machine",
+   "name": "Quick Mill Vetrano 2B Evo",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rancilio-kryo-65",
+   "kind": "grinder",
+   "name": "Rancilio Kryo 65"
+  },
+  {
+   "id": "rancilio-rocky",
+   "kind": "grinder",
+   "name": "Rancilio Rocky"
+  },
+  {
+   "id": "rancilio-rocky-sd",
+   "kind": "grinder",
+   "name": "Rancilio Rocky SD"
+  },
+  {
+   "id": "rancilio-silvia",
+   "kind": "espresso-machine",
+   "name": "Rancilio Silvia",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rancilio-silvia-e",
+   "kind": "espresso-machine",
+   "name": "Rancilio Silvia E",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rancilio-silvia-m",
+   "kind": "espresso-machine",
+   "name": "Rancilio Silvia M",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rancilio-silvia-pro",
+   "kind": "espresso-machine",
+   "name": "Rancilio Silvia Pro",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rancilio-silvia-pro-x",
+   "kind": "espresso-machine",
+   "name": "Rancilio Silvia Pro X",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rancilio-stile",
+   "kind": "grinder",
+   "name": "Rancilio Stile"
+  },
+  {
+   "id": "ratio-eight",
+   "kind": "drip",
+   "name": "Ratio Eight"
+  },
+  {
+   "id": "ratio-four",
+   "kind": "drip",
+   "name": "Ratio Four"
+  },
+  {
+   "id": "ratio-six",
+   "kind": "drip",
+   "name": "Ratio Six"
+  },
+  {
+   "id": "ratio-six-series-2",
+   "kind": "drip",
+   "name": "Ratio Six Series 2"
+  },
+  {
+   "id": "rattleware-latte-art-pitcher",
+   "kind": "milk",
+   "name": "Rattleware Latte Art Pitcher"
+  },
+  {
+   "id": "rattleware-macchiato-pitcher",
+   "kind": "milk",
+   "name": "Rattleware Macchiato Pitcher"
+  },
+  {
+   "id": "rattleware-tamper-58-mm",
+   "kind": "tamper",
+   "name": "Rattleware Tamper 58 mm"
+  },
+  {
+   "id": "reg-barber-tamper",
+   "kind": "tamper",
+   "name": "Reg Barber Tamper"
+  },
+  {
+   "id": "rhino-bench-scale",
+   "kind": "scale",
+   "name": "Rhino Bench Scale"
+  },
+  {
+   "id": "rhino-compact-hand-grinder",
+   "kind": "grinder",
+   "name": "Rhino Compact Hand Grinder"
+  },
+  {
+   "id": "rhino-dosing-scale",
+   "kind": "scale",
+   "name": "Rhino Dosing Scale"
+  },
+  {
+   "id": "rhino-hand-grinder",
+   "kind": "grinder",
+   "name": "Rhino Hand Grinder"
+  },
+  {
+   "id": "rhino-professional-milk-pitcher",
+   "kind": "milk",
+   "name": "Rhino Professional Milk Pitcher"
+  },
+  {
+   "id": "rhino-stealth-milk-pitcher",
+   "kind": "milk",
+   "name": "Rhino Stealth Milk Pitcher"
+  },
+  {
+   "id": "rocket-appartamento",
+   "kind": "espresso-machine",
+   "name": "Rocket Appartamento",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rocket-appartamento-tca",
+   "kind": "espresso-machine",
+   "name": "Rocket Appartamento TCA",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rocket-bicocca",
+   "kind": "espresso-machine",
+   "name": "Rocket Bicocca",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rocket-faustino",
+   "kind": "grinder",
+   "name": "Rocket Faustino"
+  },
+  {
+   "id": "rocket-fausto",
+   "kind": "grinder",
+   "name": "Rocket Fausto"
+  },
+  {
+   "id": "rocket-giannino",
+   "kind": "grinder",
+   "name": "Rocket Giannino"
+  },
+  {
+   "id": "rocket-giotto-cronometro-r",
+   "kind": "espresso-machine",
+   "name": "Rocket Giotto Cronometro R",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rocket-giotto-cronometro-v",
+   "kind": "espresso-machine",
+   "name": "Rocket Giotto Cronometro V",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rocket-giotto-evoluzione-r",
+   "kind": "espresso-machine",
+   "name": "Rocket Giotto Evoluzione R",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rocket-giotto-fast",
+   "kind": "espresso-machine",
+   "name": "Rocket Giotto Fast",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rocket-mozzafiato-cronometro-r",
+   "kind": "espresso-machine",
+   "name": "Rocket Mozzafiato Cronometro R",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rocket-mozzafiato-cronometro-v",
+   "kind": "espresso-machine",
+   "name": "Rocket Mozzafiato Cronometro V",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rocket-mozzafiato-evoluzione-r",
+   "kind": "espresso-machine",
+   "name": "Rocket Mozzafiato Evoluzione R",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rocket-mozzafiato-evoluzione-v",
+   "kind": "espresso-machine",
+   "name": "Rocket Mozzafiato Evoluzione V",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rocket-mozzafiato-fast",
+   "kind": "espresso-machine",
+   "name": "Rocket Mozzafiato Fast",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rocket-porta-via",
+   "kind": "espresso-machine",
+   "name": "Rocket Porta Via",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rocket-r-nine-one",
+   "kind": "espresso-machine",
+   "name": "Rocket R Nine One",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rocket-r58",
+   "kind": "espresso-machine",
+   "name": "Rocket R58",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rocket-r58-cinquantotto",
+   "kind": "espresso-machine",
+   "name": "Rocket R58 Cinquantotto",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "rocket-super-fausto",
+   "kind": "grinder",
+   "name": "Rocket Super Fausto"
+  },
+  {
+   "id": "rok-espressogc",
+   "kind": "espresso-machine",
+   "name": "ROK EspressoGC",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "rumble-jar",
+   "kind": "coldbrew",
+   "name": "Rumble Jar"
+  },
+  {
+   "id": "saeco-aroma",
+   "kind": "espresso-machine",
+   "name": "Saeco Aroma",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "saeco-granaroma",
+   "kind": "espresso-machine",
+   "name": "Saeco GranAroma",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "saeco-incanto",
+   "kind": "espresso-machine",
+   "name": "Saeco Incanto",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "saeco-picobaristo",
+   "kind": "espresso-machine",
+   "name": "Saeco PicoBaristo",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "saeco-poemia",
+   "kind": "espresso-machine",
+   "name": "Saeco Poemia",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "saeco-via-venezia",
+   "kind": "espresso-machine",
+   "name": "Saeco Via Venezia",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "saeco-xelsis",
+   "kind": "espresso-machine",
+   "name": "Saeco Xelsis",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "sage-bambino",
+   "kind": "espresso-machine",
+   "name": "Sage Bambino",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "sage-bambino-plus",
+   "kind": "espresso-machine",
+   "name": "Sage Bambino Plus",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "sage-barista-express",
+   "kind": "espresso-machine",
+   "name": "Sage Barista Express",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "sage-barista-pro",
+   "kind": "espresso-machine",
+   "name": "Sage Barista Pro",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "sage-dual-boiler",
+   "kind": "espresso-machine",
+   "name": "Sage Dual Boiler",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "saint-anthony-industries-bt-wedge",
+   "kind": "tamper",
+   "name": "Saint Anthony Industries BT Wedge"
+  },
+  {
+   "id": "saint-anthony-industries-c70",
+   "kind": "pourover",
+   "name": "Saint Anthony Industries C70"
+  },
+  {
+   "id": "saint-anthony-industries-phoenix70",
+   "kind": "pourover",
+   "name": "Saint Anthony Industries Phoenix70"
+  },
+  {
+   "id": "saint-anthony-industries-skycraft-pitcher",
+   "kind": "milk",
+   "name": "Saint Anthony Industries Skycraft Pitcher"
+  },
+  {
+   "id": "saint-anthony-industries-the-new-levy-tamp",
+   "kind": "tamper",
+   "name": "Saint Anthony Industries The New Levy Tamp"
+  },
+  {
+   "id": "sanremo-cube",
+   "kind": "espresso-machine",
+   "name": "Sanremo Cube",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "sanremo-you",
+   "kind": "espresso-machine",
+   "name": "Sanremo YOU",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "secura-automatic-milk-frother",
+   "kind": "frother",
+   "name": "Secura Automatic Milk Frother"
+  },
+  {
+   "id": "secura-french-press",
+   "kind": "french-press",
+   "name": "Secura French Press"
+  },
+  {
+   "id": "shardor-64mm-flat-burr-grinder",
+   "kind": "grinder",
+   "name": "Shardor 64mm Flat Burr Grinder"
+  },
+  {
+   "id": "shardor-conical-burr-grinder",
+   "kind": "grinder",
+   "name": "Shardor Conical Burr Grinder"
+  },
+  {
+   "id": "sibarist-b3",
+   "kind": "pourover",
+   "name": "Sibarist B3"
+  },
+  {
+   "id": "sibarist-b3-hybrid-filters",
+   "kind": "filters",
+   "name": "Sibarist B3 Hybrid Filters"
+  },
+  {
+   "id": "sibarist-fast-cone-filters",
+   "kind": "filters",
+   "name": "Sibarist Fast Cone Filters"
+  },
+  {
+   "id": "sibarist-fast-flat-filters",
+   "kind": "filters",
+   "name": "Sibarist Fast Flat Filters"
+  },
+  {
+   "id": "simply-good-coffee-the-brewer",
+   "kind": "drip",
+   "name": "Simply Good Coffee The Brewer"
+  },
+  {
+   "id": "skale-ii",
+   "kind": "scale",
+   "name": "Skale II"
+  },
+  {
+   "id": "slayer-single-group",
+   "kind": "espresso-machine",
+   "name": "Slayer Single Group",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "smeg-bcc02",
+   "kind": "espresso-machine",
+   "name": "Smeg BCC02",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "smeg-bcc13",
+   "kind": "espresso-machine",
+   "name": "Smeg BCC13",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "smeg-cgf01",
+   "kind": "grinder",
+   "name": "Smeg CGF01"
+  },
+  {
+   "id": "smeg-cgf11",
+   "kind": "grinder",
+   "name": "Smeg CGF11"
+  },
+  {
+   "id": "smeg-dcf02",
+   "kind": "drip",
+   "name": "Smeg DCF02"
+  },
+  {
+   "id": "smeg-ecf01",
+   "kind": "espresso-machine",
+   "name": "Smeg ECF01",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "smeg-ecf02",
+   "kind": "espresso-machine",
+   "name": "Smeg ECF02",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "smeg-egf03",
+   "kind": "espresso-machine",
+   "name": "Smeg EGF03",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "smeg-klf03",
+   "kind": "kettle",
+   "name": "Smeg KLF03"
+  },
+  {
+   "id": "smeg-klf04",
+   "kind": "kettle",
+   "name": "Smeg KLF04"
+  },
+  {
+   "id": "smeg-mff01",
+   "kind": "frother",
+   "name": "Smeg MFF01"
+  },
+  {
+   "id": "smeg-mff11",
+   "kind": "frother",
+   "name": "Smeg MFF11"
+  },
+  {
+   "id": "solis-barista-gran-gusto",
+   "kind": "espresso-machine",
+   "name": "Solis Barista Gran Gusto",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "solis-barista-perfetta",
+   "kind": "espresso-machine",
+   "name": "Solis Barista Perfetta",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "solis-barista-perfetta-plus",
+   "kind": "espresso-machine",
+   "name": "Solis Barista Perfetta Plus",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "solis-grind-and-infuse",
+   "kind": "espresso-machine",
+   "name": "Solis Grind and Infuse",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "solis-scala",
+   "kind": "grinder",
+   "name": "Solis Scala"
+  },
+  {
+   "id": "solis-scala-plus",
+   "kind": "grinder",
+   "name": "Solis Scala Plus"
+  },
+  {
+   "id": "stanley-adventure-all-in-one-press",
+   "kind": "french-press",
+   "name": "Stanley Adventure All-in-One Press"
+  },
+  {
+   "id": "stanley-classic-stay-hot-french-press",
+   "kind": "french-press",
+   "name": "Stanley Classic Stay Hot French Press"
+  },
+  {
+   "id": "stelton-emma-kettle",
+   "kind": "kettle",
+   "name": "Stelton Emma Kettle"
+  },
+  {
+   "id": "stone-espresso-lite",
+   "kind": "espresso-machine",
+   "name": "Stone Espresso Lite",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "stone-espresso-mine",
+   "kind": "espresso-machine",
+   "name": "Stone Espresso Mine",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "stone-espresso-plus",
+   "kind": "espresso-machine",
+   "name": "Stone Espresso Plus",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "subminimal-flowtip-milk-jug",
+   "kind": "milk",
+   "name": "Subminimal FlowTip Milk Jug"
+  },
+  {
+   "id": "subminimal-nanofoamer",
+   "kind": "frother",
+   "name": "Subminimal NanoFoamer"
+  },
+  {
+   "id": "subminimal-nanofoamer-pro",
+   "kind": "frother",
+   "name": "Subminimal NanoFoamer Pro"
+  },
+  {
+   "id": "subscale",
+   "kind": "scale",
+   "name": "Subscale"
+  },
+  {
+   "id": "superkop",
+   "kind": "espresso-machine",
+   "name": "Superkop",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "synesso-es-1",
+   "kind": "espresso-machine",
+   "name": "Synesso ES.1",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "takahiro-drip-pot",
+   "kind": "kettle",
+   "name": "Takahiro Drip Pot"
+  },
+  {
+   "id": "takeya-patented-deluxe-cold-brew-2-qt",
+   "kind": "coldbrew",
+   "name": "Takeya Patented Deluxe Cold Brew 2 qt"
+  },
+  {
+   "id": "technivorm-moccamaster-cdt-grand",
+   "kind": "drip",
+   "name": "Technivorm Moccamaster CDT Grand"
+  },
+  {
+   "id": "technivorm-moccamaster-cup-one",
+   "kind": "drip",
+   "name": "Technivorm Moccamaster Cup-One"
+  },
+  {
+   "id": "technivorm-moccamaster-kbg-741",
+   "kind": "drip",
+   "name": "Technivorm Moccamaster KBG 741"
+  },
+  {
+   "id": "technivorm-moccamaster-kbg-select",
+   "kind": "drip",
+   "name": "Technivorm Moccamaster KBG Select"
+  },
+  {
+   "id": "technivorm-moccamaster-kbgt",
+   "kind": "drip",
+   "name": "Technivorm Moccamaster KBGT"
+  },
+  {
+   "id": "technivorm-moccamaster-kbt-741",
+   "kind": "drip",
+   "name": "Technivorm Moccamaster KBT 741"
+  },
+  {
+   "id": "terra-kaffe-tk-01",
+   "kind": "espresso-machine",
+   "name": "Terra Kaffe TK-01",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "terra-kaffe-tk-02",
+   "kind": "espresso-machine",
+   "name": "Terra Kaffe TK-02",
+   "steams": true,
+   "grinds": true
+  },
+  {
+   "id": "timemore-b75",
+   "kind": "pourover",
+   "name": "Timemore B75"
+  },
+  {
+   "id": "timemore-b75-filters",
+   "kind": "filters",
+   "name": "Timemore B75 Filters"
+  },
+  {
+   "id": "timemore-black-mirror-basic",
+   "kind": "scale",
+   "name": "Timemore Black Mirror Basic"
+  },
+  {
+   "id": "timemore-black-mirror-basic-2",
+   "kind": "scale",
+   "name": "Timemore Black Mirror Basic 2"
+  },
+  {
+   "id": "timemore-black-mirror-basic-plus",
+   "kind": "scale",
+   "name": "Timemore Black Mirror Basic Plus"
+  },
+  {
+   "id": "timemore-black-mirror-basic-pro",
+   "kind": "scale",
+   "name": "Timemore Black Mirror Basic Pro"
+  },
+  {
+   "id": "timemore-black-mirror-dual",
+   "kind": "scale",
+   "name": "Timemore Black Mirror Dual"
+  },
+  {
+   "id": "timemore-black-mirror-mini",
+   "kind": "scale",
+   "name": "Timemore Black Mirror Mini"
+  },
+  {
+   "id": "timemore-black-mirror-nano",
+   "kind": "scale",
+   "name": "Timemore Black Mirror Nano"
+  },
+  {
+   "id": "timemore-chestnut-c2",
+   "kind": "grinder",
+   "name": "Timemore Chestnut C2"
+  },
+  {
+   "id": "timemore-chestnut-c2-max",
+   "kind": "grinder",
+   "name": "Timemore Chestnut C2 Max"
+  },
+  {
+   "id": "timemore-chestnut-c3-esp",
+   "kind": "grinder",
+   "name": "Timemore Chestnut C3 ESP"
+  },
+  {
+   "id": "timemore-chestnut-c3-esp-pro",
+   "kind": "grinder",
+   "name": "Timemore Chestnut C3 ESP Pro"
+  },
+  {
+   "id": "timemore-chestnut-c3-max",
+   "kind": "grinder",
+   "name": "Timemore Chestnut C3 Max"
+  },
+  {
+   "id": "timemore-chestnut-c5",
+   "kind": "grinder",
+   "name": "Timemore Chestnut C5"
+  },
+  {
+   "id": "timemore-chestnut-c5-esp-pro",
+   "kind": "grinder",
+   "name": "Timemore Chestnut C5 ESP Pro"
+  },
+  {
+   "id": "timemore-chestnut-nano",
+   "kind": "grinder",
+   "name": "Timemore Chestnut Nano"
+  },
+  {
+   "id": "timemore-chestnut-s3",
+   "kind": "grinder",
+   "name": "Timemore Chestnut S3"
+  },
+  {
+   "id": "timemore-chestnut-slim",
+   "kind": "grinder",
+   "name": "Timemore Chestnut Slim"
+  },
+  {
+   "id": "timemore-chestnut-slim-plus",
+   "kind": "grinder",
+   "name": "Timemore Chestnut Slim Plus"
+  },
+  {
+   "id": "timemore-chestnut-x",
+   "kind": "grinder",
+   "name": "Timemore Chestnut X"
+  },
+  {
+   "id": "timemore-chestnut-x-lite",
+   "kind": "grinder",
+   "name": "Timemore Chestnut X Lite"
+  },
+  {
+   "id": "timemore-crystal-eye",
+   "kind": "pourover",
+   "name": "Timemore Crystal Eye"
+  },
+  {
+   "id": "timemore-crystal-eye-b75",
+   "kind": "pourover",
+   "name": "Timemore Crystal Eye B75"
+  },
+  {
+   "id": "timemore-fish-kettle",
+   "kind": "kettle",
+   "name": "Timemore Fish Kettle"
+  },
+  {
+   "id": "timemore-fish03",
+   "kind": "kettle",
+   "name": "Timemore Fish03"
+  },
+  {
+   "id": "timemore-french-press-u",
+   "kind": "french-press",
+   "name": "Timemore French Press U"
+  },
+  {
+   "id": "timemore-french-press-u-2-0",
+   "kind": "french-press",
+   "name": "Timemore French Press U 2.0"
+  },
+  {
+   "id": "timemore-sculptor-064",
+   "kind": "grinder",
+   "name": "Timemore Sculptor 064"
+  },
+  {
+   "id": "timemore-sculptor-064s",
+   "kind": "grinder",
+   "name": "Timemore Sculptor 064S"
+  },
+  {
+   "id": "timemore-sculptor-078s",
+   "kind": "grinder",
+   "name": "Timemore Sculptor 078S"
+  },
+  {
+   "id": "timemore-whirly-01",
+   "kind": "grinder",
+   "name": "Timemore Whirly 01"
+  },
+  {
+   "id": "titus-nautilus",
+   "kind": "grinder",
+   "name": "Titus Nautilus"
+  },
+  {
+   "id": "toddy-artisan-small-batch",
+   "kind": "coldbrew",
+   "name": "Toddy Artisan Small Batch"
+  },
+  {
+   "id": "toddy-cold-brew-system-pro",
+   "kind": "coldbrew",
+   "name": "Toddy Cold Brew System Pro"
+  },
+  {
+   "id": "torch-donut-dripper",
+   "kind": "pourover",
+   "name": "Torch Donut Dripper"
+  },
+  {
+   "id": "torch-mountain-dripper",
+   "kind": "pourover",
+   "name": "Torch Mountain Dripper"
+  },
+  {
+   "id": "tricolate-brewer",
+   "kind": "pourover",
+   "name": "Tricolate Brewer"
+  },
+  {
+   "id": "turin-sd40",
+   "kind": "grinder",
+   "name": "Turin SD40"
+  },
+  {
+   "id": "turin-sd40s",
+   "kind": "grinder",
+   "name": "Turin SD40S"
+  },
+  {
+   "id": "turin-sf64v",
+   "kind": "grinder",
+   "name": "Turin SF64V"
+  },
+  {
+   "id": "turin-sg1",
+   "kind": "grinder",
+   "name": "Turin SG1"
+  },
+  {
+   "id": "turin-sk40",
+   "kind": "grinder",
+   "name": "Turin SK40"
+  },
+  {
+   "id": "turin-sm97",
+   "kind": "grinder",
+   "name": "Turin SM97"
+  },
+  {
+   "id": "umikot-wdt",
+   "kind": "wdt",
+   "name": "Umikot WDT"
+  },
+  {
+   "id": "uniterra-nomad",
+   "kind": "espresso-machine",
+   "name": "Uniterra Nomad",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "urbanic-070s",
+   "kind": "grinder",
+   "name": "Urbanic 070S"
+  },
+  {
+   "id": "urbanic-080s",
+   "kind": "grinder",
+   "name": "Urbanic 080S"
+  },
+  {
+   "id": "varia-aku",
+   "kind": "scale",
+   "name": "Varia AKU"
+  },
+  {
+   "id": "varia-aku-micro",
+   "kind": "scale",
+   "name": "Varia AKU Micro"
+  },
+  {
+   "id": "varia-aku-mini",
+   "kind": "scale",
+   "name": "Varia AKU Mini"
+  },
+  {
+   "id": "varia-aku-pro",
+   "kind": "scale",
+   "name": "Varia AKU Pro"
+  },
+  {
+   "id": "varia-aura-kettle",
+   "kind": "kettle",
+   "name": "Varia AURA Kettle"
+  },
+  {
+   "id": "varia-evo",
+   "kind": "grinder",
+   "name": "Varia EVO"
+  },
+  {
+   "id": "varia-flo-dripper",
+   "kind": "pourover",
+   "name": "Varia FLO Dripper"
+  },
+  {
+   "id": "varia-hand-grinder",
+   "kind": "grinder",
+   "name": "Varia Hand Grinder"
+  },
+  {
+   "id": "varia-vs3",
+   "kind": "grinder",
+   "name": "Varia VS3"
+  },
+  {
+   "id": "varia-vs3-gen-2",
+   "kind": "grinder",
+   "name": "Varia VS3 Gen 2"
+  },
+  {
+   "id": "varia-vs4",
+   "kind": "grinder",
+   "name": "Varia VS4"
+  },
+  {
+   "id": "varia-vs6",
+   "kind": "grinder",
+   "name": "Varia VS6"
+  },
+  {
+   "id": "vibiemme-domobar",
+   "kind": "espresso-machine",
+   "name": "Vibiemme Domobar",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "vibiemme-domobar-junior",
+   "kind": "espresso-machine",
+   "name": "Vibiemme Domobar Junior",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "vibiemme-domobar-super",
+   "kind": "espresso-machine",
+   "name": "Vibiemme Domobar Super",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "victoria-arduino-e1-prima",
+   "kind": "espresso-machine",
+   "name": "Victoria Arduino E1 Prima",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "victoria-arduino-eagle-one-prima",
+   "kind": "espresso-machine",
+   "name": "Victoria Arduino Eagle One Prima",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "vinci-express-cold-brew",
+   "kind": "coldbrew",
+   "name": "Vinci Express Cold Brew"
+  },
+  {
+   "id": "vssl-java",
+   "kind": "grinder",
+   "name": "VSSL Java"
+  },
+  {
+   "id": "vssl-java-g25",
+   "kind": "grinder",
+   "name": "VSSL Java G25"
+  },
+  {
+   "id": "wacaco-exagram",
+   "kind": "scale",
+   "name": "Wacaco Exagram"
+  },
+  {
+   "id": "wacaco-exagram-pro",
+   "kind": "scale",
+   "name": "Wacaco Exagram Pro"
+  },
+  {
+   "id": "wacaco-exagrind",
+   "kind": "grinder",
+   "name": "Wacaco Exagrind"
+  },
+  {
+   "id": "wacaco-minipresso-gr",
+   "kind": "espresso-machine",
+   "name": "Wacaco Minipresso GR",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "wacaco-minipresso-ns",
+   "kind": "espresso-machine",
+   "name": "Wacaco Minipresso NS",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "wacaco-nanopresso",
+   "kind": "espresso-machine",
+   "name": "Wacaco Nanopresso",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "wacaco-picopresso",
+   "kind": "espresso-machine",
+   "name": "Wacaco Picopresso",
+   "steams": false,
+   "grinds": false
+  },
+  {
+   "id": "weber-workshops-eg-1-v2",
+   "kind": "grinder",
+   "name": "Weber Workshops EG-1 V2"
+  },
+  {
+   "id": "weber-workshops-hg-1",
+   "kind": "grinder",
+   "name": "Weber Workshops HG-1"
+  },
+  {
+   "id": "weber-workshops-hg-2",
+   "kind": "grinder",
+   "name": "Weber Workshops HG-2"
+  },
+  {
+   "id": "weber-workshops-key",
+   "kind": "grinder",
+   "name": "Weber Workshops Key"
+  },
+  {
+   "id": "weber-workshops-key-mk-ii",
+   "kind": "grinder",
+   "name": "Weber Workshops Key Mk II"
+  },
+  {
+   "id": "weber-workshops-moonraker",
+   "kind": "wdt",
+   "name": "Weber Workshops Moonraker"
+  },
+  {
+   "id": "weber-workshops-unifilter",
+   "kind": "puck-screen",
+   "name": "Weber Workshops Unifilter"
+  },
+  {
+   "id": "wega-mininova",
+   "kind": "espresso-machine",
+   "name": "Wega Mininova",
+   "steams": true,
+   "grinds": false
+  },
+  {
+   "id": "weightman-espresso-scale",
+   "kind": "scale",
+   "name": "Weightman Espresso Scale"
+  },
+  {
+   "id": "wilfa-classic-plus",
+   "kind": "drip",
+   "name": "Wilfa Classic+"
+  },
+  {
+   "id": "wilfa-performance",
+   "kind": "drip",
+   "name": "Wilfa Performance"
+  },
+  {
+   "id": "wilfa-svart",
+   "kind": "grinder",
+   "name": "Wilfa Svart"
+  },
+  {
+   "id": "wilfa-svart-precision",
+   "kind": "drip",
+   "name": "Wilfa Svart Precision"
+  },
+  {
+   "id": "wilfa-uniform",
+   "kind": "grinder",
+   "name": "Wilfa Uniform"
+  },
+  {
+   "id": "wilfa-uniform-plus",
+   "kind": "grinder",
+   "name": "Wilfa Uniform+"
+  },
+  {
+   "id": "willow-and-everett-gooseneck-kettle",
+   "kind": "kettle",
+   "name": "Willow and Everett Gooseneck Kettle"
+  },
+  {
+   "id": "wpm-pitcher-round-spout",
+   "kind": "milk",
+   "name": "WPM Pitcher Round Spout"
+  },
+  {
+   "id": "wpm-pitcher-sharp-spout",
+   "kind": "milk",
+   "name": "WPM Pitcher Sharp Spout"
+  },
+  {
+   "id": "xbloom-original",
+   "kind": "espresso-machine",
+   "name": "xBloom Original"
+  },
+  {
+   "id": "xiaomi-drip-coffee-maker",
+   "kind": "drip",
+   "name": "Xiaomi Drip Coffee Maker"
+  },
+  {
+   "id": "xiaomi-mi-smart-kettle",
+   "kind": "kettle",
+   "name": "Xiaomi Mi Smart Kettle"
+  },
+  {
+   "id": "yama-cold-drip-tower",
+   "kind": "coldbrew",
+   "name": "Yama Cold Drip Tower"
+  },
+  {
+   "id": "yama-siphon-5-cup",
+   "kind": "pourover",
+   "name": "Yama Siphon 5 Cup"
+  },
+  {
+   "id": "yama-siphon-8-cup",
+   "kind": "pourover",
+   "name": "Yama Siphon 8 Cup"
+  },
+  {
+   "id": "yeti-rambler-french-press-34-oz",
+   "kind": "french-press",
+   "name": "Yeti Rambler French Press 34 oz"
+  },
+  {
+   "id": "yeti-rambler-french-press-64-oz",
+   "kind": "french-press",
+   "name": "Yeti Rambler French Press 64 oz"
+  },
+  {
+   "id": "zassenhaus-quito",
+   "kind": "grinder",
+   "name": "Zassenhaus Quito"
+  },
+  {
+   "id": "zassenhaus-santiago",
+   "kind": "grinder",
+   "name": "Zassenhaus Santiago"
+  },
+  {
+   "id": "zerno-z1",
+   "kind": "grinder",
+   "name": "Zerno Z1"
+  },
+  {
+   "id": "zojirushi-fresh-brew-dome-ec-dac50",
+   "kind": "drip",
+   "name": "Zojirushi Fresh Brew Dome EC-DAC50"
+  },
+  {
+   "id": "zojirushi-fresh-brew-plus-ec-ytc100",
+   "kind": "drip",
+   "name": "Zojirushi Fresh Brew Plus EC-YTC100"
+  },
+  {
+   "id": "zojirushi-water-boiler-and-warmer",
+   "kind": "kettle",
+   "name": "Zojirushi Water Boiler and Warmer"
+  },
+  {
+   "id": "zulay-executive-series-frother",
+   "kind": "frother",
+   "name": "Zulay Executive Series Frother"
+  },
+  {
+   "id": "zulay-milk-boss",
+   "kind": "frother",
+   "name": "Zulay Milk Boss"
   }
  ]
 }
