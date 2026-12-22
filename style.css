@@ -477,3 +477,5 @@ html[data-acct="off"] .acctlink{display:none}
 .bgood{margin:0;font-size:14px}
 .bgood{margin:6px 0 0}.bgood span:first-child{display:block;font-size:12px;color:var(--mute)}
 .bsrc{color:var(--mute);font-size:13px}
+
+@media(max-width:480px){.homefoot .legal-links>span{flex:0 0 100%}}

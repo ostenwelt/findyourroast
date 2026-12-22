@@ -1,3 +1,4 @@
+// Contains data from Overture Maps Foundation (CDLA Permissive 2.0, Apache 2.0). See findyourroast.com/data-sources/
 // REAL SHOPS from each shop's own website and menu, checked Dec 14, 2026 (data/research/*.json).
 // Ratings are not shown until Google is connected.
 window.FYR = {

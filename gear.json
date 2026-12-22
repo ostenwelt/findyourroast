@@ -1,5 +1,6 @@
 {
  "checked": "2026-12-14",
+ "updated": "2026-12-22",
  "groups": [
   {
    "id": "espresso",
@@ -20,7 +21,15 @@
        "price": 336,
        "url": "https://flairespresso.com/products/grinder-kit-flair-classic",
        "retailer": "Flair Espresso",
-       "sale": true
+       "sale": true,
+       "steams": false,
+       "covers": [
+        "espresso-machine",
+        "grinder",
+        "scale"
+       ],
+       "level": "entry",
+       "why": "A manual press with a hand grinder made for espresso and a scale, so everything but the hot water is in one box."
       }
      ]
     },
@@ -35,7 +44,10 @@
        "price": 250,
        "url": "https://www.seattlecoffeegear.com/products/breville-bambino-espresso-machine",
        "retailer": "Seattle Coffee Gear",
-       "sale": true
+       "sale": true,
+       "steams": true,
+       "level": "entry",
+       "why": "A small electric machine that heats up fast, has a steam wand and comes with a milk jug."
       },
       {
        "id": "baratza-encore-esp",
@@ -45,7 +57,9 @@
        "url": "https://www.seattlecoffeegear.com/products/baratza-encore-esp-coffee-and-espresso-grinder",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "entry",
+       "why": "A first electric grinder that goes fine enough for espresso."
       },
       {
        "id": "timemore-basic-2-0-scale-with-timer",
@@ -54,7 +68,9 @@
        "price": 55,
        "url": "https://www.timemore.com/products/timemore-basic-2-0-electronic-espresso-scale-with-timer",
        "retailer": "Timemore",
-       "sale": true
+       "sale": true,
+       "level": "entry",
+       "why": "Weight and time on one scale, which is what makes a good cup repeatable."
       }
      ]
     },
@@ -71,7 +87,10 @@
        "url": "https://clivecoffee.com/products/profitec-go-espresso-machine",
        "retailer": "Clive Coffee",
        "sale": true,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "steams": true,
+       "level": "middle",
+       "why": "A real 58 mm machine that holds a steady temperature; it is the step most people outgrow the starter setup into."
       },
       {
        "id": "eureka-mignon-notte",
@@ -81,7 +100,9 @@
        "url": "https://www.seattlecoffeegear.com/products/eureka-mignon-notte-espresso-grinder-black",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "middle",
+       "why": "An espresso grinder you can dial in without a fight."
       },
       {
        "id": "timemore-basic-2-0-scale-with-timer",
@@ -91,7 +112,9 @@
        "url": "https://www.timemore.com/products/timemore-basic-2-0-electronic-espresso-scale-with-timer",
        "retailer": "Timemore",
        "sale": true,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "entry",
+       "why": "Weight and time on one scale, which is what makes a good cup repeatable."
       }
      ]
     },
@@ -108,7 +131,10 @@
        "url": "https://www.seattlecoffeegear.com/products/lelit-mara-x-espresso-machine",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "steams": true,
+       "level": "high",
+       "why": "A heat-exchanger machine that holds its temperature shot after shot and steams strongly for drink after drink."
       },
       {
        "id": "eureka-mignon-libra",
@@ -118,7 +144,9 @@
        "url": "https://www.seattlecoffeegear.com/products/eureka-mignon-libra-espresso-grinder",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "high",
+       "why": "A flat-burr grinder that weighs each dose for you."
       },
       {
        "id": "acaia-lunar-espresso-scale",
@@ -128,7 +156,9 @@
        "url": "https://www.seattlecoffeegear.com/products/acaia-lunar-smart-espresso-scale",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "high",
+       "why": "A scale built for espresso."
       }
      ]
     },
@@ -143,7 +173,10 @@
        "price": 4500,
        "url": "https://lamarzoccousa.com/home-products/espresso-machines/linea-micra/",
        "retailer": "La Marzocco USA",
-       "from": true
+       "from": true,
+       "steams": true,
+       "level": "high",
+       "why": "Two boilers and a stable temperature, so you can steam at full power while the shot pulls."
       },
       {
        "id": "weber-workshops-eg-1",
@@ -151,7 +184,9 @@
        "name": "Weber Workshops EG-1 (Core burrs)",
        "price": 4450,
        "url": "https://weberworkshops.com/products/eg-1",
-       "retailer": "Weber Workshops"
+       "retailer": "Weber Workshops",
+       "level": "high",
+       "why": "A single-dose grinder with very large flat burrs, about as far as home grinding goes."
       },
       {
        "id": "acaia-lunar-espresso-scale",
@@ -159,7 +194,9 @@
        "name": "Acaia Lunar espresso scale",
        "price": 255,
        "url": "https://www.seattlecoffeegear.com/products/acaia-lunar-smart-espresso-scale",
-       "retailer": "Seattle Coffee Gear"
+       "retailer": "Seattle Coffee Gear",
+       "level": "high",
+       "why": "A scale built for espresso."
       }
      ],
      "from": true
@@ -194,7 +231,10 @@
        "price": 250,
        "url": "https://www.seattlecoffeegear.com/products/breville-bambino-espresso-machine",
        "retailer": "Seattle Coffee Gear",
-       "sale": true
+       "sale": true,
+       "steams": true,
+       "level": "entry",
+       "why": "A small electric machine that heats up fast, has a steam wand and comes with a milk jug."
       },
       {
        "id": "baratza-encore-esp",
@@ -204,7 +244,9 @@
        "url": "https://www.seattlecoffeegear.com/products/baratza-encore-esp-coffee-and-espresso-grinder",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "entry",
+       "why": "A first electric grinder that goes fine enough for espresso."
       }
      ]
     },
@@ -219,7 +261,14 @@
        "price": 550,
        "url": "https://www.seattlecoffeegear.com/products/breville-bambino-plus-encore-esp-bundle",
        "retailer": "Seattle Coffee Gear",
-       "sale": true
+       "sale": true,
+       "steams": true,
+       "covers": [
+        "espresso-machine",
+        "grinder"
+       ],
+       "level": "entry",
+       "why": "A machine that steams milk on its own to the texture and temperature you set, sold together with an espresso grinder."
       },
       {
        "id": "timemore-basic-2-0-scale-with-timer",
@@ -228,7 +277,9 @@
        "price": 55,
        "url": "https://www.timemore.com/products/timemore-basic-2-0-electronic-espresso-scale-with-timer",
        "retailer": "Timemore",
-       "sale": true
+       "sale": true,
+       "level": "entry",
+       "why": "Weight and time on one scale, which is what makes a good cup repeatable."
       }
      ]
     },
@@ -245,7 +296,10 @@
        "url": "https://www.seattlecoffeegear.com/products/breville-dual-boiler-espresso-machine",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "steams": true,
+       "level": "middle",
+       "why": "Two boilers, so you steam milk while the shot pulls instead of waiting between them."
       },
       {
        "id": "eureka-mignon-notte",
@@ -255,7 +309,9 @@
        "url": "https://www.seattlecoffeegear.com/products/eureka-mignon-notte-espresso-grinder-black",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "middle",
+       "why": "An espresso grinder you can dial in without a fight."
       },
       {
        "id": "fellow-eddy-steaming-pitcher-12-oz",
@@ -265,7 +321,9 @@
        "url": "https://www.seattlecoffeegear.com/products/fellow-eddy-steaming-pitcher",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "middle",
+       "why": "A pitcher that pours clean latte art."
       }
      ]
     },
@@ -282,7 +340,10 @@
        "url": "https://www.seattlecoffeegear.com/products/lelit-mara-x-espresso-machine",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "steams": true,
+       "level": "high",
+       "why": "A heat-exchanger machine that holds its temperature shot after shot and steams strongly for drink after drink."
       },
       {
        "id": "eureka-mignon-libra",
@@ -292,7 +353,9 @@
        "url": "https://www.seattlecoffeegear.com/products/eureka-mignon-libra-espresso-grinder",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "high",
+       "why": "A flat-burr grinder that weighs each dose for you."
       },
       {
        "id": "acaia-lunar-espresso-scale",
@@ -302,7 +365,9 @@
        "url": "https://www.seattlecoffeegear.com/products/acaia-lunar-smart-espresso-scale",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "high",
+       "why": "A scale built for espresso."
       },
       {
        "id": "fellow-eddy-steaming-pitcher-12-oz",
@@ -312,7 +377,9 @@
        "url": "https://www.seattlecoffeegear.com/products/fellow-eddy-steaming-pitcher",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "middle",
+       "why": "A pitcher that pours clean latte art."
       }
      ]
     },
@@ -327,7 +394,10 @@
        "price": 4500,
        "url": "https://lamarzoccousa.com/home-products/espresso-machines/linea-micra/",
        "retailer": "La Marzocco USA",
-       "from": true
+       "from": true,
+       "steams": true,
+       "level": "high",
+       "why": "Two boilers and a stable temperature, so you can steam at full power while the shot pulls."
       },
       {
        "id": "weber-workshops-eg-1",
@@ -335,7 +405,9 @@
        "name": "Weber Workshops EG-1 (Core burrs)",
        "price": 4450,
        "url": "https://weberworkshops.com/products/eg-1",
-       "retailer": "Weber Workshops"
+       "retailer": "Weber Workshops",
+       "level": "high",
+       "why": "A single-dose grinder with very large flat burrs, about as far as home grinding goes."
       },
       {
        "id": "acaia-lunar-espresso-scale",
@@ -343,7 +415,9 @@
        "name": "Acaia Lunar espresso scale",
        "price": 255,
        "url": "https://www.seattlecoffeegear.com/products/acaia-lunar-smart-espresso-scale",
-       "retailer": "Seattle Coffee Gear"
+       "retailer": "Seattle Coffee Gear",
+       "level": "high",
+       "why": "A scale built for espresso."
       },
       {
        "id": "fellow-eddy-steaming-pitcher-12-oz",
@@ -353,7 +427,9 @@
        "url": "https://www.seattlecoffeegear.com/products/fellow-eddy-steaming-pitcher",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "middle",
+       "why": "A pitcher that pours clean latte art."
       }
      ],
      "from": true
@@ -384,7 +460,9 @@
        "name": "Hario V60 02 plastic dripper",
        "price": 13,
        "url": "https://hario-usa.com/products/v60-plastic-coffee-dripper-02",
-       "retailer": "Hario USA"
+       "retailer": "Hario USA",
+       "level": "entry",
+       "why": "The low-cost way into pour-over; you can pour from any kettle to start."
       },
       {
        "id": "hario-v60-02-paper-filters-100-count",
@@ -394,7 +472,9 @@
        "url": "https://hario-usa.com/products/copy-of-paper-filter-for-01-drippers",
        "retailer": "Hario USA",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "entry",
+       "why": "Hario's own papers, made for the V60 02."
       },
       {
        "id": "timemore-chestnut-c3-hand-grinder",
@@ -402,7 +482,9 @@
        "name": "Timemore Chestnut C3 hand grinder",
        "price": 89,
        "url": "https://www.timemore.com/products/timemore-chestnut-c3-stone-white",
-       "retailer": "Timemore"
+       "retailer": "Timemore",
+       "level": "entry",
+       "why": "A good hand grinder for filter coffee that also grinds coarse and even for cold brew."
       },
       {
        "id": "timemore-basic-2-0-scale-with-timer",
@@ -411,7 +493,9 @@
        "price": 55,
        "url": "https://www.timemore.com/products/timemore-basic-2-0-electronic-espresso-scale-with-timer",
        "retailer": "Timemore",
-       "sale": true
+       "sale": true,
+       "level": "entry",
+       "why": "Weight and time on one scale, which is what makes a good cup repeatable."
       }
      ]
     },
@@ -425,7 +509,9 @@
        "name": "Hario V60 02 plastic dripper",
        "price": 13,
        "url": "https://hario-usa.com/products/v60-plastic-coffee-dripper-02",
-       "retailer": "Hario USA"
+       "retailer": "Hario USA",
+       "level": "entry",
+       "why": "The low-cost way into pour-over; you can pour from any kettle to start."
       },
       {
        "id": "hario-v60-02-paper-filters-100-count",
@@ -435,7 +521,9 @@
        "url": "https://hario-usa.com/products/copy-of-paper-filter-for-01-drippers",
        "retailer": "Hario USA",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "entry",
+       "why": "Hario's own papers, made for the V60 02."
       },
       {
        "id": "baratza-encore",
@@ -443,7 +531,9 @@
        "name": "Baratza Encore",
        "price": 150,
        "url": "https://www.seattlecoffeegear.com/products/baratza-encore-coffee-grinder",
-       "retailer": "Seattle Coffee Gear"
+       "retailer": "Seattle Coffee Gear",
+       "level": "entry",
+       "why": "An electric burr grinder that grinds evenly for filter coffee and saves the hand work."
       },
       {
        "id": "fellow-stagg-ekg-pro-electric-gooseneck-kettle",
@@ -453,7 +543,9 @@
        "url": "https://www.seattlecoffeegear.com/products/fellow-stagg-ekg-pro-gooseneck-kettle",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "middle",
+       "why": "A gooseneck kettle that holds the temperature you set."
       },
       {
        "id": "timemore-basic-2-0-scale-with-timer",
@@ -462,7 +554,9 @@
        "price": 55,
        "url": "https://www.timemore.com/products/timemore-basic-2-0-electronic-espresso-scale-with-timer",
        "retailer": "Timemore",
-       "sale": true
+       "sale": true,
+       "level": "entry",
+       "why": "Weight and time on one scale, which is what makes a good cup repeatable."
       }
      ]
     },
@@ -479,7 +573,9 @@
        "url": "https://hario-usa.com/products/v60-metal-coffee-dripper-02",
        "retailer": "Hario USA",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "entry",
+       "why": "The same V60 brewer in metal, for people who would rather not brew in plastic."
       },
       {
        "id": "hario-v60-02-paper-filters-100-count",
@@ -489,7 +585,9 @@
        "url": "https://hario-usa.com/products/copy-of-paper-filter-for-01-drippers",
        "retailer": "Hario USA",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "entry",
+       "why": "Hario's own papers, made for the V60 02."
       },
       {
        "id": "fellow-ode-gen-2",
@@ -499,7 +597,9 @@
        "url": "https://www.seattlecoffeegear.com/products/fellow-ode-coffee-grinder-gen-2",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "middle",
+       "why": "A brew grinder with big flat burrs, for clearer cups."
       },
       {
        "id": "fellow-stagg-ekg-pro-electric-gooseneck-kettle",
@@ -509,7 +609,9 @@
        "url": "https://www.seattlecoffeegear.com/products/fellow-stagg-ekg-pro-gooseneck-kettle",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "middle",
+       "why": "A gooseneck kettle that holds the temperature you set."
       },
       {
        "id": "acaia-pearl-scale",
@@ -519,7 +621,9 @@
        "url": "https://www.seattlecoffeegear.com/products/acaia-pearl-coffee-scale",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "middle",
+       "why": "A fast, precise scale for brewing."
       }
      ]
     },
@@ -536,7 +640,9 @@
        "url": "https://hario-usa.com/products/v60-metal-coffee-dripper-02",
        "retailer": "Hario USA",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "entry",
+       "why": "The same V60 brewer in metal, for people who would rather not brew in plastic."
       },
       {
        "id": "hario-v60-02-paper-filters-100-count",
@@ -546,7 +652,9 @@
        "url": "https://hario-usa.com/products/copy-of-paper-filter-for-01-drippers",
        "retailer": "Hario USA",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "entry",
+       "why": "Hario's own papers, made for the V60 02."
       },
       {
        "id": "mazzer-philos",
@@ -556,7 +664,9 @@
        "url": "https://clivecoffee.com/products/mazzer-philos-single-dose-grinder",
        "retailer": "Clive Coffee",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "high",
+       "why": "A single-dose flat-burr grinder good enough for any filter coffee."
       },
       {
        "id": "fellow-stagg-ekg-pro-studio-electric-gooseneck-kettle",
@@ -566,7 +676,9 @@
        "url": "https://www.seattlecoffeegear.com/products/fellow-stagg-ekg-pro-studio-pour-over-kettle",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "middle",
+       "why": "The Studio version of the Stagg EKG Pro, a gooseneck kettle that holds the temperature you set."
       },
       {
        "id": "acaia-pearl-scale",
@@ -576,7 +688,9 @@
        "url": "https://www.seattlecoffeegear.com/products/acaia-pearl-coffee-scale",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "middle",
+       "why": "A fast, precise scale for brewing."
       }
      ]
     },
@@ -592,7 +706,9 @@
        "url": "https://hario-usa.com/products/v60-metal-coffee-dripper-02",
        "retailer": "Hario USA",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "entry",
+       "why": "The same V60 brewer in metal, for people who would rather not brew in plastic."
       },
       {
        "id": "hario-v60-02-paper-filters-100-count",
@@ -602,7 +718,9 @@
        "url": "https://hario-usa.com/products/copy-of-paper-filter-for-01-drippers",
        "retailer": "Hario USA",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "entry",
+       "why": "Hario's own papers, made for the V60 02."
       },
       {
        "id": "weber-workshops-eg-1",
@@ -610,7 +728,9 @@
        "name": "Weber Workshops EG-1 (Ultra burrs)",
        "price": 4550,
        "url": "https://weberworkshops.com/products/eg-1",
-       "retailer": "Weber Workshops"
+       "retailer": "Weber Workshops",
+       "level": "high",
+       "why": "A single-dose grinder with very large flat burrs, about as far as home grinding goes."
       },
       {
        "id": "fellow-stagg-ekg-pro-studio-electric-gooseneck-kettle",
@@ -620,7 +740,9 @@
        "url": "https://www.seattlecoffeegear.com/products/fellow-stagg-ekg-pro-studio-pour-over-kettle",
        "retailer": "Seattle Coffee Gear",
        "sale": false,
-       "checked": "2026-12-21"
+       "checked": "2026-12-21",
+       "level": "middle",
+       "why": "The Studio version of the Stagg EKG Pro, a gooseneck kettle that holds the temperature you set."
       },
       {
        "id": "acaia-pearl-scale",
@@ -628,7 +750,9 @@
        "name": "Acaia Pearl scale",
        "price": 155,
        "url": "https://www.seattlecoffeegear.com/products/acaia-pearl-coffee-scale",
-       "retailer": "Seattle Coffee Gear"
+       "retailer": "Seattle Coffee Gear",
+       "level": "middle",
+       "why": "A fast, precise scale for brewing."
       }
      ]
     }
@@ -658,7 +782,9 @@
        "name": "Hario Mizudashi cold brew coffee pot, 1000 ml",
        "price": 26,
        "url": "https://hario-usa.com/products/mizudashi-cold-brew-coffee-pot",
-       "retailer": "Hario USA"
+       "retailer": "Hario USA",
+       "level": "entry",
+       "why": "A simple steeping pitcher for a first cold brew."
       },
       {
        "id": "timemore-chestnut-c3-hand-grinder",
@@ -666,7 +792,9 @@
        "name": "Timemore Chestnut C3 hand grinder",
        "price": 89,
        "url": "https://www.timemore.com/products/timemore-chestnut-c3-stone-white",
-       "retailer": "Timemore"
+       "retailer": "Timemore",
+       "level": "entry",
+       "why": "A good hand grinder for filter coffee that also grinds coarse and even for cold brew."
       }
      ]
     },
@@ -680,7 +808,9 @@
        "name": "Toddy Cold Brew System",
        "price": 45,
        "url": "https://www.seattlecoffeegear.com/products/toddy-cold-brew-system",
-       "retailer": "Seattle Coffee Gear"
+       "retailer": "Seattle Coffee Gear",
+       "level": "entry",
+       "why": "Makes a large batch of concentrate with an easy filter."
       },
       {
        "id": "baratza-encore",
@@ -688,7 +818,9 @@
        "name": "Baratza Encore",
        "price": 150,
        "url": "https://www.seattlecoffeegear.com/products/baratza-encore-coffee-grinder",
-       "retailer": "Seattle Coffee Gear"
+       "retailer": "Seattle Coffee Gear",
+       "level": "entry",
+       "why": "An electric burr grinder that grinds evenly for filter coffee and saves the hand work."
       },
       {
        "id": "timemore-basic-2-0-scale-with-timer",
@@ -697,7 +829,9 @@
        "price": 55,
        "url": "https://www.timemore.com/products/timemore-basic-2-0-electronic-espresso-scale-with-timer",
        "retailer": "Timemore",
-       "sale": true
+       "sale": true,
+       "level": "entry",
+       "why": "Weight and time on one scale, which is what makes a good cup repeatable."
       }
      ]
     },
@@ -711,7 +845,9 @@
        "name": "Hario Clear slow drip coffee brewer",
        "price": 250,
        "url": "https://hario-usa.com/products/slow-drip-coffee-water-dripper-clear-1",
-       "retailer": "Hario USA"
+       "retailer": "Hario USA",
+       "level": "high",
+       "why": "A slow drip tower that makes Kyoto style cold brew one drop at a time."
       },
       {
        "id": "fellow-ode-gen-2-with-ssp-brew-burrs",
@@ -720,7 +856,9 @@
        "price": 480,
        "url": "https://fellowproducts.com/products/ode-brew-grinder-gen-2",
        "retailer": "Fellow",
-       "sale": true
+       "sale": true,
+       "level": "high",
+       "why": "The Ode with upgraded burrs, for people who want more clarity in filter coffee."
       },
       {
        "id": "acaia-pearl-scale",
@@ -728,7 +866,9 @@
        "name": "Acaia Pearl scale",
        "price": 155,
        "url": "https://www.seattlecoffeegear.com/products/acaia-pearl-coffee-scale",
-       "retailer": "Seattle Coffee Gear"
+       "retailer": "Seattle Coffee Gear",
+       "level": "middle",
+       "why": "A fast, precise scale for brewing."
       }
      ]
     }
@@ -756,7 +896,9 @@
        "name": "Bonavita Connoisseur 8-cup coffee brewer",
        "price": 190,
        "url": "https://www.wholelattelove.com/products/bonavita-8-cup-connoisseur-coffee-brewer",
-       "retailer": "Whole Latte Love"
+       "retailer": "Whole Latte Love",
+       "level": "entry",
+       "why": "Heats the water and brews with one button."
       },
       {
        "id": "baratza-encore",
@@ -764,7 +906,9 @@
        "name": "Baratza Encore",
        "price": 150,
        "url": "https://www.seattlecoffeegear.com/products/baratza-encore-coffee-grinder",
-       "retailer": "Seattle Coffee Gear"
+       "retailer": "Seattle Coffee Gear",
+       "level": "entry",
+       "why": "An electric burr grinder that grinds evenly for filter coffee and saves the hand work."
       }
      ]
     },
@@ -778,7 +922,9 @@
        "name": "Technivorm Moccamaster KBGV Select",
        "price": 369,
        "url": "https://www.seattlecoffeegear.com/products/moccamaster-kbgv-select-coffee-maker",
-       "retailer": "Seattle Coffee Gear"
+       "retailer": "Seattle Coffee Gear",
+       "level": "middle",
+       "why": "Built to last and easy to repair."
       },
       {
        "id": "baratza-encore",
@@ -786,7 +932,9 @@
        "name": "Baratza Encore",
        "price": 150,
        "url": "https://www.seattlecoffeegear.com/products/baratza-encore-coffee-grinder",
-       "retailer": "Seattle Coffee Gear"
+       "retailer": "Seattle Coffee Gear",
+       "level": "entry",
+       "why": "An electric burr grinder that grinds evenly for filter coffee and saves the hand work."
       }
      ]
     },
@@ -801,7 +949,9 @@
        "price": 599,
        "url": "https://ratiocoffee.com/products/ratio-eight-series-2-coffee-maker",
        "retailer": "Ratio",
-       "sale": true
+       "sale": true,
+       "level": "high",
+       "why": "Brews in a pour-over style, with a bloom and steady pours."
       },
       {
        "id": "fellow-ode-gen-2-with-ssp-brew-burrs",
@@ -810,7 +960,9 @@
        "price": 480,
        "url": "https://fellowproducts.com/products/ode-brew-grinder-gen-2",
        "retailer": "Fellow",
-       "sale": true
+       "sale": true,
+       "level": "high",
+       "why": "The Ode with upgraded burrs, for people who want more clarity in filter coffee."
       }
      ]
     }
@@ -822,5 +974,1583 @@
    ]
   }
  ],
- "note": "Sale prices marked; recheck in January 2027. Micra price is La Marzocco USA \"From $4,500\". Step-up and serious tiers added Dec 21, 2026 (espresso, milk, pour-over), each price read that day on the retailer page linked."
+ "note": "Sale prices marked; recheck in January 2027. Micra price is La Marzocco USA \"From $4,500\". Step-up and serious tiers added Dec 21, 2026 (espresso, milk, pour-over), each price read that day on the retailer page linked.",
+ "more": [
+  {
+   "id": "technivorm-moccamaster-kbt",
+   "kind": "drip",
+   "name": "Technivorm Moccamaster KBT (thermal carafe)",
+   "for": [
+    "drip"
+   ],
+   "level": "high",
+   "price": 349,
+   "url": "https://www.seattlecoffeegear.com/products/technivorm-moccamaster-kbt741-coffee-maker",
+   "retailer": "Seattle Coffee Gear",
+   "why": "For people who want a simple, repairable brewer that keeps a pot hot without a warming plate; it held brewing temperature longest in lab testing.",
+   "watch": "No timer or programming, and small batches can drain too fast.",
+   "covers": [
+    "drip"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "America's Test Kitchen",
+     "url": "https://www.americastestkitchen.com/equipment_reviews/2108-coffee-makers-less-than-100-dollars",
+     "year": 2025
+    },
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/moccamaster-review/",
+     "year": 2023
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "oxo-brew-8-cup-coffee-maker",
+   "kind": "drip",
+   "name": "OXO Brew 8-Cup Coffee Maker",
+   "for": [
+    "drip"
+   ],
+   "level": "middle",
+   "price": 220,
+   "url": "https://intelligentsia.com/products/oxo-8-cup-coffee-maker",
+   "retailer": "Intelligentsia",
+   "why": "For homes that switch between one mug and a full pot; testers found it compact and easy to run.",
+   "watch": "The water tank does not come off, and lab tests saw water in the ideal temperature range for only about half the cycle.",
+   "covers": [
+    "drip"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "America's Test Kitchen",
+     "url": "https://www.americastestkitchen.com/equipment_reviews/2108-coffee-makers-less-than-100-dollars",
+     "year": 2025
+    },
+    {
+     "outlet": "Homes & Gardens",
+     "url": "https://www.homesandgardens.com/buying-guides/best-drip-coffee-makers",
+     "year": 2026
+    },
+    {
+     "outlet": "Pull & Pour Coffee",
+     "url": "https://pullandpourcoffee.com/oxo-8-cup-coffee-maker-review/",
+     "year": 2020
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "zojirushi-zutto-5-cup-coffee-maker",
+   "kind": "drip",
+   "name": "Zojirushi Zutto 5 Cup Coffee Maker",
+   "for": [
+    "drip"
+   ],
+   "level": "entry",
+   "price": 89.95,
+   "url": "https://kitchenkapers.com/products/zojirushi-zutto-coffee-maker",
+   "retailer": "Kitchen Kapers",
+   "why": "For one or two drinkers on a budget; it is small, easy to clean and made balanced, full-bodied coffee in testing.",
+   "watch": "A full pot is only about 20 ounces, and the carafe is glass.",
+   "covers": [
+    "drip"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "America's Test Kitchen",
+     "url": "https://www.americastestkitchen.com/equipment_reviews/2108-coffee-makers-less-than-100-dollars",
+     "year": 2025
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "fellow-aiden",
+   "kind": "drip",
+   "name": "Fellow Aiden Precision Coffee Maker",
+   "for": [
+    "drip",
+    "coldbrew"
+   ],
+   "level": "high",
+   "price": 399.95,
+   "url": "https://fellowproducts.com/products/aiden-precision-coffee-maker",
+   "retailer": "Fellow",
+   "why": "For people who want pour-over style cups without standing at a kettle; it beat other drip brewers in one reviewer's blind tastings.",
+   "watch": "Mostly plastic body, a fussy app, and full carafes need a stir.",
+   "covers": [
+    "drip",
+    "coldbrew"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/fellow-aiden-review/",
+     "year": 2025
+    },
+    {
+     "outlet": "America's Test Kitchen",
+     "url": "https://www.americastestkitchen.com/equipment_reviews/2108-coffee-makers-less-than-100-dollars",
+     "year": 2025
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "breville-luxe-brewer-thermal",
+   "kind": "drip",
+   "name": "Breville Luxe Brewer Thermal",
+   "for": [
+    "drip",
+    "coldbrew"
+   ],
+   "level": "high",
+   "price": 349.95,
+   "url": "https://www.seattlecoffeegear.com/products/breville-luxe-brewer-thermal-coffee-maker",
+   "retailer": "Seattle Coffee Gear",
+   "why": "For households that want large pots, single cups and cold brew from one machine; the removable tank and insulated carafe won over testers.",
+   "watch": "It gets loud near the end of a brew when the tank runs low.",
+   "covers": [
+    "drip",
+    "coldbrew"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "TechRadar",
+     "url": "https://www.techradar.com/home/coffee-machines/best-drip-coffee-maker-year",
+     "year": 2026
+    },
+    {
+     "outlet": "Coffee Kev",
+     "url": "https://coffeekev.com/breville-luxe-brewer-review/",
+     "year": 2025
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "xbloom-studio",
+   "kind": "drip",
+   "name": "xBloom Studio (grinder, scale and brewer in one)",
+   "for": [
+    "drip",
+    "pourover"
+   ],
+   "level": "high",
+   "price": 599,
+   "url": "https://xbloom.com/products/xbloom-studio",
+   "retailer": "xBloom",
+   "why": "For someone who wants single pour-over style cups, ground and poured automatically; reviewers rated the cup close to careful hand brewing.",
+   "watch": "Small water tank, tall body, and it does not grind fine enough for espresso.",
+   "covers": [
+    "drip",
+    "grinder",
+    "scale"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "CoffeeGeek",
+     "url": "https://coffeegeek.com/blog/new-products/xbloom-studio-competition-level-pour-over-on-autopilot/",
+     "year": 2026
+    },
+    {
+     "outlet": "The Coffee Folk",
+     "url": "https://thecoffeefolk.com/xbloom-studio/",
+     "year": 2025
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "chemex-classic-6-cup",
+   "kind": "pourover",
+   "name": "Chemex Classic 6 Cup",
+   "for": [
+    "pourover"
+   ],
+   "level": "middle",
+   "price": 47.03,
+   "url": "https://www.seattlecoffeegear.com/products/chemex-classic-series-coffeemaker",
+   "retailer": "Seattle Coffee Gear",
+   "why": "For people who like a very clean cup and brew for two or more; dripper and carafe are one piece.",
+   "watch": "Needs its own thick filters, and the glass is awkward to clean.",
+   "covers": [
+    "pourover"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "Tom's Guide",
+     "url": "https://www.tomsguide.com/home/coffee-makers/chemex-classic-coffeemaker-review",
+     "year": 2024
+    },
+    {
+     "outlet": "Reviewed",
+     "url": "https://www.reviewed.com/cooking/best-right-now/the-best-pour-over-coffee-makers-and-drippers",
+     "year": 2024
+    },
+    {
+     "outlet": "America's Test Kitchen",
+     "url": "https://www.americastestkitchen.com/equipment_reviews/2543-the-best-pour-over-coffee-makers",
+     "year": 2025
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "kalita-wave-185-glass",
+   "kind": "pourover",
+   "name": "Kalita Wave 185 Glass Dripper",
+   "for": [
+    "pourover"
+   ],
+   "level": "entry",
+   "price": 36,
+   "url": "https://www.sweetmarias.com/products/kalita-wave-glass-coffee-dripper",
+   "retailer": "Sweet Maria's",
+   "why": "For people who want a steady flat-bottom brewer for one or two mugs; the glass version drained faster and more evenly than the steel one in testing.",
+   "watch": "Made for Kalita's own wavy filters.",
+   "covers": [
+    "pourover"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/kalita-wave-dripper-experiment-review/",
+     "year": 2025
+    },
+    {
+     "outlet": "Reviewed",
+     "url": "https://www.reviewed.com/cooking/best-right-now/the-best-pour-over-coffee-makers-and-drippers",
+     "year": 2024
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "origami-dripper-medium",
+   "kind": "pourover",
+   "name": "Origami Dripper Medium (with base)",
+   "for": [
+    "pourover"
+   ],
+   "level": "high",
+   "price": 55,
+   "url": "https://intelligentsia.com/products/matte-grey-origami-dripper-with-base",
+   "retailer": "Intelligentsia",
+   "why": "For practiced brewers who want fast flow and the choice of cone or wave filters; tasters praised its sweet, lively cups.",
+   "watch": "No handle and a quick drain, so it asks more of a beginner.",
+   "covers": [
+    "pourover"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "America's Test Kitchen",
+     "url": "https://www.americastestkitchen.com/equipment_reviews/2543-the-best-pour-over-coffee-makers",
+     "year": 2025
+    },
+    {
+     "outlet": "Home Grounds",
+     "url": "https://www.homegrounds.co/origami-dripper-review/",
+     "year": 2023
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "clever-dripper",
+   "kind": "pourover",
+   "name": "Clever Coffee Dripper",
+   "for": [
+    "pourover"
+   ],
+   "level": "entry",
+   "price": 34.95,
+   "url": "https://www.sweetmarias.com/products/clever-coffee-dripper-with-filters",
+   "retailer": "Sweet Maria's",
+   "why": "For beginners who want filter coffee without pouring skills; it steeps, then drains when set on a mug.",
+   "watch": "Plastic, hand-wash only, and tops out at about 500 ml.",
+   "covers": [
+    "pourover"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "Home Grounds",
+     "url": "https://www.homegrounds.co/clever-dripper-review/",
+     "year": 2026
+    },
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/gear/manual-brewing/review-of-the-clever-coffee-dripper/",
+     "year": 2021
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "hario-switch-02",
+   "kind": "pourover",
+   "name": "Hario V60 Switch 02 Glass Dripper",
+   "for": [
+    "pourover"
+   ],
+   "level": "middle",
+   "price": 45,
+   "url": "https://hario-usa.com/products/switch-immersion-dripper",
+   "retailer": "Hario USA",
+   "why": "For V60 owners and newcomers who want to steep, pour or combine both; it is more forgiving than a plain V60.",
+   "watch": "The glass cone can break, and the 02 size is small for full steeping.",
+   "covers": [
+    "pourover"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/gear/manual-brewing/best-pour-over-coffee-maker/",
+     "year": 2026
+    },
+    {
+     "outlet": "Home Grounds",
+     "url": "https://www.homegrounds.co/hario-switch-review/",
+     "year": 2022
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "oxo-cold-brew-coffee-maker",
+   "kind": "coldbrew",
+   "name": "OXO Cold Brew Coffee Maker (32 oz)",
+   "for": [
+    "coldbrew"
+   ],
+   "level": "middle",
+   "price": 59.99,
+   "url": "https://www.seattlecoffeegear.com/products/oxo-cold-brew-coffee-maker",
+   "retailer": "Seattle Coffee Gear",
+   "why": "For people who drink cold brew all week; it wets the grounds evenly and drains concentrate with a switch.",
+   "watch": "Tall when assembled, and it uses a lot of coffee per batch.",
+   "covers": [
+    "coldbrew"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "America's Test Kitchen",
+     "url": "https://www.americastestkitchen.com/equipment_reviews/2644-the-best-cold-brew-coffee-makers",
+     "year": 2025
+    },
+    {
+     "outlet": "Home Grounds",
+     "url": "https://www.homegrounds.co/cold-brew-coffee-maker-reviews/",
+     "year": 2026
+    },
+    {
+     "outlet": "Homes & Gardens",
+     "url": "https://www.homesandgardens.com/reviews/oxo-good-grips-cold-brew-coffee-maker",
+     "year": 2023
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "oxo-compact-cold-brew-maker",
+   "kind": "coldbrew",
+   "name": "OXO Compact Cold Brew Coffee Maker",
+   "for": [
+    "coldbrew"
+   ],
+   "level": "entry",
+   "price": 40,
+   "url": "https://www.stumptowncoffee.com/products/oxo-compact-cold-brewer-24oz",
+   "retailer": "Stumptown Coffee Roasters",
+   "why": "For small kitchens and solo drinkers; the reviewer found the coffee as good as from the larger OXO.",
+   "watch": "Small batches, and the price is high for its size.",
+   "covers": [
+    "coldbrew"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "Homes & Gardens",
+     "url": "https://www.homesandgardens.com/reviews/OXO-brew-compact-cold-brew-coffee-maker",
+     "year": 2023
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "takeya-cold-brew-maker-1-qt",
+   "kind": "coldbrew",
+   "name": "Takeya Cold Brew Coffee Maker (1 qt)",
+   "for": [
+    "coldbrew"
+   ],
+   "level": "entry",
+   "price": 24.99,
+   "url": "https://takeyausa.com/products/takeya-cold-brew-coffee-maker",
+   "retailer": "Takeya",
+   "why": "For first-time cold brewers who want one sturdy pitcher that fits the fridge door; it brews ready-to-drink coffee, not concentrate.",
+   "watch": "Opinions split on strength: America's Test Kitchen found its coffee thin and watery.",
+   "covers": [
+    "coldbrew"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "Reviewed",
+     "url": "https://reviewed.com/cooking/best-right-now/best-cold-brew-coffee-makers",
+     "year": 2023
+    },
+    {
+     "outlet": "Home Grounds",
+     "url": "https://www.homegrounds.co/takeya-cold-brew-coffee-maker-review/",
+     "year": 2022
+    },
+    {
+     "outlet": "America's Test Kitchen",
+     "url": "https://www.americastestkitchen.com/equipment_reviews/2644-the-best-cold-brew-coffee-makers",
+     "year": 2025
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": false
+  },
+  {
+   "id": "hario-cold-brew-bottle-650-ml",
+   "kind": "coldbrew",
+   "name": "Hario Cold Brew Coffee Wine Bottle (650 ml)",
+   "for": [
+    "coldbrew"
+   ],
+   "level": "entry",
+   "price": 34.5,
+   "url": "https://hario-usa.com/products/cold-brew-coffee-wine-bottle-650ml",
+   "retailer": "Hario USA",
+   "why": "For someone who wants a couple of smooth glasses at a time from a slim bottle that fits the fridge door.",
+   "watch": "Makes about two servings and cannot make concentrate.",
+   "covers": [
+    "coldbrew"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "Home Grounds",
+     "url": "https://www.homegrounds.co/hario-cold-brew-bottle-review/",
+     "year": 2022
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "aeropress-original",
+   "kind": "aeropress",
+   "name": "AeroPress Original",
+   "for": [
+    "aeropress"
+   ],
+   "level": "entry",
+   "price": 39.95,
+   "url": "https://kitchenkapers.com/products/aeropress-original",
+   "retailer": "Kitchen Kapers",
+   "why": "For travelers and single-cup drinkers; it is light, quick to clean and makes smooth, strong coffee.",
+   "watch": "One cup at a time, about 10 ounces.",
+   "covers": [
+    "aeropress"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "America's Test Kitchen",
+     "url": "https://www.americastestkitchen.com/equipment_reviews/2696-the-best-manual-espresso-and-coffee-makers",
+     "year": 2025
+    },
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/gear/manual-brewing/aeropress-review/",
+     "year": 2022
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "bodum-chambord-8-cup",
+   "kind": "french-press",
+   "name": "Bodum Chambord French Press (8 cup, 34 oz)",
+   "for": [
+    "press"
+   ],
+   "level": "entry",
+   "price": 50,
+   "url": "https://www.vervecoffee.com/products/bodum-chambord-8-cup-french-press",
+   "retailer": "Verve Coffee Roasters",
+   "why": "For people who like a full, heavy cup with no paper filters; it is simple and spare glass is sold.",
+   "watch": "Lets some fine grit into the cup, and the glass can break.",
+   "covers": [
+    "french-press"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "America's Test Kitchen",
+     "url": "https://www.americastestkitchen.com/equipment_reviews/1441-french-press-coffee-makers",
+     "year": 2025
+    },
+    {
+     "outlet": "Home Grounds",
+     "url": "https://www.homegrounds.co/bodum-chambord-french-press/",
+     "year": 2023
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "bialetti-moka-express-3-cup",
+   "kind": "moka-pot",
+   "name": "Bialetti Moka Express (3 cup)",
+   "for": [
+    "moka"
+   ],
+   "level": "entry",
+   "price": 49.99,
+   "url": "https://www.seattlecoffeegear.com/products/bialetti-moka-express-stovetop-espresso-maker",
+   "retailer": "Seattle Coffee Gear",
+   "why": "For fans of strong stovetop coffee; it is durable and needs no electricity or paper filters.",
+   "watch": "It is not true espresso, and one reviewer finds the AeroPress easier and more flexible.",
+   "covers": [
+    "moka-pot"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "Home Coffee Expert",
+     "url": "https://homecoffeeexpert.com/bialetti-moka-express-review/",
+     "year": 2026
+    },
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/bialetti-moka-express-review/",
+     "year": 2024
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "normcore-v4-spring-loaded-tamper",
+   "kind": "tamper",
+   "name": "Normcore V4 Spring-Loaded Tamper",
+   "for": [
+    "espresso"
+   ],
+   "level": "entry",
+   "price": 46.99,
+   "url": "https://www.normcorewares.com/products/normcore-spring-loaded-tamper-v4",
+   "retailer": "Normcore",
+   "why": "For home baristas who want a level, repeatable tamp; it has three springs and sizes for most machines.",
+   "watch": "You must match the size to your basket.",
+   "covers": [
+    "tamper"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/best-tampers/",
+     "year": 2025
+    },
+    {
+     "outlet": "Home Grounds",
+     "url": "https://www.homegrounds.co/normcore-tamper-review/",
+     "year": 2023
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "mhw-3bomber-flash-tamper-30-lb",
+   "kind": "tamper",
+   "name": "MHW-3Bomber Flash Tamper 2.0 (30 lb)",
+   "for": [
+    "espresso"
+   ],
+   "level": "middle",
+   "price": 63.95,
+   "url": "https://mhw3bomber.com/products/mhw-3bomber-30lbs-espresso-coffee-tamper",
+   "retailer": "MHW-3Bomber",
+   "why": "For people who like a click that tells them the tamp is done; it levels itself and feels solid in the hand.",
+   "watch": "Slightly less consistent than the Normcore in the reviewer's tests.",
+   "covers": [
+    "tamper"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/best-tampers/",
+     "year": 2025
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": false
+  },
+  {
+   "id": "the-force-tamper",
+   "kind": "tamper",
+   "name": "The Force Tamper",
+   "for": [
+    "espresso"
+   ],
+   "level": "high",
+   "price": 220.99,
+   "url": "https://eightouncecoffee.com/products/the-force-tamper",
+   "retailer": "Eight Ounce Coffee",
+   "why": "For heavy espresso drinkers or sore wrists; a spring strikes the coffee with the same force each time.",
+   "watch": "The reviewer calls it more than most homes need at this price.",
+   "covers": [
+    "tamper"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/best-tampers/",
+     "year": 2025
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "introvert-classic-wdt-tool",
+   "kind": "wdt",
+   "name": "Introvert Classic WDT Tool (with holder)",
+   "for": [
+    "espresso"
+   ],
+   "level": "entry",
+   "price": 18,
+   "url": "https://introvertmakes.com/en-us/products/wdt-tool-and-stand-espresso-distribution-tool-with-configurable-needle-layout",
+   "retailer": "Introvert",
+   "why": "For anyone whose shots spray or run unevenly; it is a low-cost needle tool whose layout you can change.",
+   "watch": "Plain plastic build, and you still need a dosing collar to avoid spills.",
+   "covers": [
+    "wdt"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "CoffeeGeek",
+     "url": "https://coffeegeek.com/reviews/snapshot/introverts-classic-wdt-tool-review/",
+     "year": 2023
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "mhw-3bomber-yu-cyclone-wdt",
+   "kind": "wdt",
+   "name": "MHW-3Bomber Yu Cyclone WDT Tool (58 mm)",
+   "for": [
+    "espresso"
+   ],
+   "level": "high",
+   "price": 114.95,
+   "url": "https://mhw3bomber.com/products/mhw-3bomber-yu-series-cyclone-needle-wdt-distributor-tool-58mm",
+   "retailer": "MHW-3Bomber",
+   "why": "For 58 mm machine owners who want fast, repeatable stirring; a few presses spread the grounds in about five seconds.",
+   "watch": "Fits 58 mm baskets only, needles are hard to replace, and a cheap hand tool can do the same job.",
+   "covers": [
+    "wdt"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "CoffeeGeek",
+     "url": "https://coffeegeek.com/blog/new-products/mhw-3bomber-yu-cyclone-wdt-tool/",
+     "year": 2024
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": false
+  },
+  {
+   "id": "timemore-pucks-set",
+   "kind": "wdt",
+   "name": "Timemore PUCKS Set (WDT tool, distributor and tamper, 58.4 mm)",
+   "for": [
+    "espresso"
+   ],
+   "level": "high",
+   "price": 199,
+   "url": "https://www.timemore.com/products/timemore-pucks-espresso-accessories-set",
+   "retailer": "Timemore",
+   "why": "For someone starting with no puck tools who wants a matching set; the reviewer got steadier shots with it.",
+   "watch": "Costs more than buying similar tools one by one.",
+   "covers": [
+    "wdt",
+    "tamper"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "Pull & Pour Coffee",
+     "url": "https://pullandpourcoffee.com/timemore-pucks-espresso-accessories-set-review/",
+     "year": 2025
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "normcore-puck-screen",
+   "kind": "puck-screen",
+   "name": "Normcore Puck Screen (316 stainless steel)",
+   "for": [
+    "espresso"
+   ],
+   "level": "entry",
+   "price": 13.99,
+   "url": "https://www.normcorewares.com/products/normcore-espresso-puck-screen-316-stainless-steel",
+   "retailer": "Normcore",
+   "why": "For keeping the machine cleaner between shots; it comes in five sizes and did the job as well as a thicker rival.",
+   "watch": "The reviewer saw little change in taste, and the mesh needs its own cleaning.",
+   "covers": [
+    "puck-screen"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "Craft Coffee Spot",
+     "url": "https://craftcoffeespot.com/espresso/espresso-puck-screen/",
+     "year": 2023
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "flair-58-puck-screen",
+   "kind": "puck-screen",
+   "name": "Flair 58 Puck Screen",
+   "for": [
+    "espresso"
+   ],
+   "level": "entry",
+   "price": 13,
+   "url": "https://flairespresso.com/products/flair-58-puck-screen",
+   "retailer": "Flair Espresso",
+   "why": "For Flair 58 owners who need a spare; the reviewer saw almost no channeling with it in place.",
+   "watch": "Coffee gets trapped in the mesh, so rinse it at once and deep clean it often.",
+   "covers": [
+    "puck-screen"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "CoffeeGeek",
+     "url": "https://coffeegeek.com/reviews/fullreview/flair-58-lever-espresso-machine/",
+     "year": 2023
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": false
+  },
+  {
+   "id": "mhw-3bomber-puck-screen",
+   "kind": "puck-screen",
+   "name": "MHW-3Bomber Puck Screen (0.8 mm)",
+   "for": [
+    "espresso"
+   ],
+   "level": "entry",
+   "price": 15.95,
+   "url": "https://mhw3bomber.com/products/espresso-puck-screen",
+   "retailer": "MHW-3Bomber",
+   "why": "For people who want a thin screen that rinses clean more easily than thick mesh; it was among one reviewer's two favorites.",
+   "watch": "The reviewer noticed little difference in the shot next to a plain steel disc.",
+   "covers": [
+    "puck-screen"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/puck-screen-explained/",
+     "year": 2023
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": false
+  },
+  {
+   "id": "subminimal-nanofoamer-lithium",
+   "kind": "frother",
+   "name": "Subminimal NanoFoamer Lithium",
+   "for": [
+    "milk"
+   ],
+   "level": "entry",
+   "price": 49.95,
+   "url": "https://subminimal.com/products/nanofoamer",
+   "retailer": "Subminimal",
+   "why": "For espresso makers with no steam wand; it is a handheld frother that makes foam fine enough for latte art.",
+   "watch": "You heat the milk separately, and it takes practice.",
+   "covers": [
+    "frother"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/subminimal-nanofoamer-review/",
+     "year": 2023
+    },
+    {
+     "outlet": "The Coffee Folk",
+     "url": "https://thecoffeefolk.com/nanofoamer/",
+     "year": 2021
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "breville-milk-cafe",
+   "kind": "frother",
+   "name": "Breville Milk Cafe",
+   "for": [
+    "milk"
+   ],
+   "level": "high",
+   "price": 199.95,
+   "url": "https://www.breville.com/en-us/product/bmf600",
+   "retailer": "Breville",
+   "why": "For homes that make several milk drinks or hot chocolates; it lets you set the temperature and the jug goes in the dishwasher.",
+   "watch": "Large and expensive for a frother.",
+   "covers": [
+    "frother"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "America's Test Kitchen",
+     "url": "https://www.americastestkitchen.com/equipment_reviews/2258-milk-frothers",
+     "year": 2025
+    },
+    {
+     "outlet": "Home Grounds",
+     "url": "https://www.homegrounds.co/breville-milk-cafe-frother-review/",
+     "year": 2022
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "nespresso-aeroccino-4",
+   "kind": "frother",
+   "name": "Nespresso Aeroccino 4",
+   "for": [
+    "milk"
+   ],
+   "level": "middle",
+   "price": 129,
+   "url": "https://kitchenkapers.com/products/nespresso-aeroccino-4-refresh-2022",
+   "retailer": "Kitchen Kapers",
+   "why": "For people who want hot or cold foam at the press of a button; it is quick, quiet and compact.",
+   "watch": "No temperature control, and the foam is too dense for latte art.",
+   "covers": [
+    "frother"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "Home Grounds",
+     "url": "https://www.homegrounds.co/nespresso-aeroccino-3-vs-4-milk-frother-reviews/",
+     "year": 2022
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "breville-temp-control-pitcher",
+   "kind": "milk",
+   "name": "Breville Temp Control Frothing Pitcher",
+   "for": [
+    "milk"
+   ],
+   "level": "entry",
+   "price": 24.95,
+   "url": "https://www.seattlecoffeegear.com/products/breville-temp-control-frothing-pitcher",
+   "retailer": "Seattle Coffee Gear",
+   "why": "For people with a steam wand who guess at milk temperature; the readout on the jug replaces a clip-on thermometer, and CoffeeGeek has used one for years.",
+   "watch": "The display faces right-handed users.",
+   "covers": [
+    "milk"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "CoffeeGeek",
+     "url": "https://coffeegeek.com/blog/deals/best-espresso-holiday-gifts-under-50-for-2026/",
+     "year": 2026
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": false
+  },
+  {
+   "id": "hario-v60-drip-scale",
+   "kind": "scale",
+   "name": "Hario V60 Drip Scale",
+   "for": [
+    "pourover",
+    "drip"
+   ],
+   "level": "entry",
+   "price": 52,
+   "url": "https://www.seattlecoffeegear.com/products/hario-v60-drip-scale",
+   "retailer": "Seattle Coffee Gear",
+   "why": "For pour-over beginners who want weight and time on one plain display; it reacted quickly in testing.",
+   "watch": "Starts reading at 2 grams and has no extra brewing modes.",
+   "covers": [
+    "scale"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "Home Grounds",
+     "url": "https://www.homegrounds.co/hario-v60-drip-scale-review/",
+     "year": 2026
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "timemore-black-mirror-basic-3",
+   "kind": "scale",
+   "name": "Timemore Black Mirror Basic 3",
+   "for": [
+    "espresso",
+    "pourover"
+   ],
+   "level": "entry",
+   "price": 59,
+   "url": "https://www.stumptowncoffee.com/products/timemore-black-mirror-basic-3-scale",
+   "retailer": "Stumptown Coffee Roasters",
+   "why": "For people who make both pour-over and espresso; it has a mode for each and steady readings.",
+   "watch": "Touch buttons can misread wet fingers, and it is a small step up from earlier models.",
+   "covers": [
+    "scale"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "Pull & Pour Coffee",
+     "url": "https://pullandpourcoffee.com/timemore-black-mirror-basic-3-scale-review/",
+     "year": 2026
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "bookoo-themis-mini",
+   "kind": "scale",
+   "name": "Bookoo Themis Mini",
+   "for": [
+    "espresso"
+   ],
+   "level": "middle",
+   "price": 103.2,
+   "url": "https://bookoocoffee.com/products/bookoo-themis-mini-coffee-scale",
+   "retailer": "Bookoo",
+   "why": "For espresso drinkers with a crowded drip tray; it is tiny and works with several brewing apps.",
+   "watch": "The dot-style display is harder to read than rivals, and it is small for carafes.",
+   "covers": [
+    "scale"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/best-digital-scales-for-coffee/",
+     "year": 2026
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "oxo-gooseneck-kettle",
+   "kind": "kettle",
+   "name": "OXO Adjustable Temperature Gooseneck Kettle",
+   "for": [
+    "pourover"
+   ],
+   "level": "middle",
+   "price": 119.95,
+   "url": "https://www.seattlecoffeegear.com/products/oxo-on-adjustable-temperature-gooseneck-kettle",
+   "retailer": "Seattle Coffee Gear",
+   "why": "For daily pour-over brewers; it boiled fastest in lab testing and pours with good control.",
+   "watch": "One reviewer saw it briefly overshoot the set temperature.",
+   "covers": [
+    "kettle"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "America's Test Kitchen",
+     "url": "https://www.americastestkitchen.com/equipment_reviews/2277-electric-gooseneck-kettles",
+     "year": 2022
+    },
+    {
+     "outlet": "CoffeeGeek",
+     "url": "https://coffeegeek.com/reviews/fullreview/oxo-brew-pour-over-kettle/",
+     "year": 2020
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "timemore-fish-smart-kettle",
+   "kind": "kettle",
+   "name": "Timemore Fish Smart Electric Kettle (600 ml)",
+   "for": [
+    "pourover"
+   ],
+   "level": "middle",
+   "price": 129,
+   "url": "https://www.timemore.com/products/timemore-fish-smart-electric-coffee-kettle-600ml",
+   "retailer": "Timemore",
+   "why": "For one or two cups at a time; reviewers liked its fine, steady pour for daily brewing.",
+   "watch": "The touch strip can be slow to respond, and it holds only 600 ml.",
+   "covers": [
+    "kettle"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/gear/manual-brewing/best-gooseneck-pour-coffee-kettle/",
+     "year": 2024
+    },
+    {
+     "outlet": "Home Grounds",
+     "url": "https://www.homegrounds.co/best-gooseneck-kettles/",
+     "year": 2026
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "delonghi-dedica-duo",
+   "kind": "espresso-machine",
+   "name": "De'Longhi Dedica Duo",
+   "for": [
+    "espresso",
+    "milk"
+   ],
+   "level": "entry",
+   "price": 199.95,
+   "url": "https://www.seattlecoffeegear.com/products/delonghi-dedica-duo-espresso-machine",
+   "retailer": "Seattle Coffee Gear",
+   "why": "For small counters and first machines; it is very narrow, heats fast and also makes cold drinks.",
+   "watch": "Weak steam, and the settings menu is confusing.",
+   "covers": [
+    "espresso-machine"
+   ],
+   "steams": true,
+   "reviews": [
+    {
+     "outlet": "Tom's Coffee Corner",
+     "url": "https://tomscoffeecorner.com/delonghi-dedica-duo-ec890-review/",
+     "year": 2025
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "breville-bambino-plus",
+   "kind": "espresso-machine",
+   "name": "Breville Bambino Plus",
+   "for": [
+    "espresso",
+    "milk"
+   ],
+   "level": "entry",
+   "price": 499.95,
+   "url": "https://www.seattlecoffeegear.com/products/breville-the-bambino-plus-espresso-machine",
+   "retailer": "Seattle Coffee Gear",
+   "why": "For people who want lattes with little practice; it heats in seconds and froths milk by itself, and one reviewer has used one for years.",
+   "watch": "No temperature control, and the US box lacks a single-wall basket.",
+   "covers": [
+    "espresso-machine"
+   ],
+   "steams": true,
+   "reviews": [
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/breville-bambino-plus-review/",
+     "year": 2026
+    },
+    {
+     "outlet": "CoffeeGeek",
+     "url": "https://coffeegeek.com/reviews/firstlooks/breville-bambino-plus-first-look/",
+     "year": 2024
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "breville-barista-express",
+   "kind": "espresso-machine",
+   "name": "Breville Barista Express (built-in grinder)",
+   "for": [
+    "espresso",
+    "milk"
+   ],
+   "level": "entry",
+   "price": 499.95,
+   "url": "https://www.seattlecoffeegear.com/products/breville-barista-express-espresso-machine",
+   "retailer": "Seattle Coffee Gear",
+   "why": "For beginners who want grinder and machine in one box with everything included.",
+   "watch": "The built-in grinder moves in steps, so fine tuning is limited next to a separate grinder.",
+   "covers": [
+    "espresso-machine",
+    "grinder"
+   ],
+   "steams": true,
+   "reviews": [
+    {
+     "outlet": "Tom's Coffee Corner",
+     "url": "https://tomscoffeecorner.com/breville-sage-barista-express-review/",
+     "year": 2023
+    },
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/breville-barista-express-review/",
+     "year": 2024
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "gaggia-classic-pro-e24",
+   "kind": "espresso-machine",
+   "name": "Gaggia Classic Pro E24",
+   "for": [
+    "espresso",
+    "milk"
+   ],
+   "level": "middle",
+   "price": 549,
+   "url": "https://www.gaggia-na.com/products/gaggia-classic-pro",
+   "retailer": "Gaggia North America",
+   "why": "For hobbyists who enjoy learning and tinkering; it is solidly built and takes standard 58 mm tools.",
+   "watch": "Temperature swings mean you time each shot by feel, and both reviews tested the version before the E24 boiler.",
+   "covers": [
+    "espresso-machine"
+   ],
+   "steams": true,
+   "reviews": [
+    {
+     "outlet": "CoffeeGeek",
+     "url": "https://coffeegeek.com/reviews/firstlooks/gaggia-classic-evo-pro-espresso-machine-first-look/",
+     "year": 2023
+    },
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/gaggia-classic-pro-review/",
+     "year": 2024
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": false
+  },
+  {
+   "id": "flair-58-plus-2",
+   "kind": "espresso-machine",
+   "name": "Flair 58 Plus 2 (manual lever)",
+   "for": [
+    "espresso"
+   ],
+   "level": "middle",
+   "price": 685,
+   "url": "https://www.seattlecoffeegear.com/products/flair-58-plus-2-manual-espresso-machine",
+   "retailer": "Seattle Coffee Gear",
+   "why": "For people who drink espresso straight and want full control of pressure by hand; one reviewer has used the line for over four years.",
+   "watch": "No steam, needs about 25 inches of clearance, and the frame flexes under pressure.",
+   "covers": [
+    "espresso-machine"
+   ],
+   "steams": false,
+   "reviews": [
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/flair-58-long-term-review/",
+     "year": 2026
+    },
+    {
+     "outlet": "CoffeeGeek",
+     "url": "https://coffeegeek.com/reviews/fullreview/flair-58-lever-espresso-machine/",
+     "year": 2023
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "breville-oracle-jet",
+   "kind": "espresso-machine",
+   "name": "Breville Oracle Jet (built-in grinder and tamper)",
+   "for": [
+    "espresso",
+    "milk"
+   ],
+   "level": "high",
+   "price": 1799.95,
+   "url": "https://www.seattlecoffeegear.com/products/breville-oracle-jet-espresso-machine",
+   "retailer": "Seattle Coffee Gear",
+   "why": "For people who want grinding and tamping done for them but still want real espresso; it heats fast and steams well by hand.",
+   "watch": "Automatic milk mode did not make fine foam for one reviewer, and the price is high.",
+   "covers": [
+    "espresso-machine",
+    "grinder",
+    "tamper"
+   ],
+   "steams": true,
+   "reviews": [
+    {
+     "outlet": "Tom's Coffee Corner",
+     "url": "https://tomscoffeecorner.com/breville-oracle-jet-review/",
+     "year": 2024
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "breville-smart-grinder-pro",
+   "kind": "grinder",
+   "name": "Breville Smart Grinder Pro",
+   "for": [
+    "espresso",
+    "drip",
+    "pourover",
+    "press"
+   ],
+   "level": "entry",
+   "price": 199.95,
+   "url": "https://www.seattlecoffeegear.com/products/breville-smart-grinder-pro-coffee-grinder",
+   "retailer": "Seattle Coffee Gear",
+   "why": "For homes that switch between drip and espresso; it has many settings and is easy to run.",
+   "watch": "Holds on to a lot of old grounds, and the motor strains at times.",
+   "covers": [
+    "grinder"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "CoffeeGeek",
+     "url": "https://coffeegeek.com/reviews/fullreview/breville-smart-grinder-pro-full-review/",
+     "year": 2023
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "fellow-opus-2",
+   "kind": "grinder",
+   "name": "Fellow Opus 2",
+   "for": [
+    "espresso"
+   ],
+   "level": "entry",
+   "price": 199.95,
+   "url": "https://fellowproducts.com/products/opus-2-conical-burr-grinder",
+   "retailer": "Fellow",
+   "why": "For people who weigh each dose and mostly make espresso; it is fast, tidy and leaves very little behind.",
+   "watch": "Only passable for filter coffee, and a bit loud.",
+   "covers": [
+    "grinder"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/fellow-opus-2-review/",
+     "year": 2026
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "df54",
+   "kind": "grinder",
+   "name": "DF54 (54 mm flat burrs)",
+   "for": [
+    "espresso",
+    "drip",
+    "pourover"
+   ],
+   "level": "entry",
+   "price": 230,
+   "url": "https://df64coffee.com/products/df54",
+   "retailer": "DF64 Coffee",
+   "why": "For budget-minded espresso drinkers who weigh each dose; it brings flat burrs and a mostly metal body at a low price.",
+   "watch": "Slow for espresso, and the bellows fit loosely.",
+   "covers": [
+    "grinder"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/df54-review/",
+     "year": 2024
+    },
+    {
+     "outlet": "Tom's Coffee Corner",
+     "url": "https://tomscoffeecorner.com/df54-review/",
+     "year": 2024
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "baratza-encore-esp-pro",
+   "kind": "grinder",
+   "name": "Baratza Encore ESP Pro",
+   "for": [
+    "espresso",
+    "drip",
+    "pourover",
+    "press"
+   ],
+   "level": "middle",
+   "price": 299.95,
+   "url": "https://www.seattlecoffeegear.com/products/baratza-encore-esp-pro-coffee-and-espresso-grinder",
+   "retailer": "Seattle Coffee Gear",
+   "why": "For Encore owners ready to step up; it adjusts finely for espresso, still covers coarse brewing and leaves little behind.",
+   "watch": "Grounds fall to one side, and cleaning is a little awkward.",
+   "covers": [
+    "grinder"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "CoffeeGeek",
+     "url": "https://coffeegeek.com/reviews/firstlooks/baratza-encore-esp-pro-grinder-first-look-review/",
+     "year": 2025
+    },
+    {
+     "outlet": "Coffee Blog (Coffee Kev)",
+     "url": "https://coffeeblog.co.uk/baratza-encore-esp-pro-review/",
+     "year": 2026
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "1zpresso-k-ultra",
+   "kind": "grinder",
+   "name": "1Zpresso K-Ultra (hand grinder)",
+   "for": [
+    "pourover",
+    "press",
+    "aeropress"
+   ],
+   "level": "middle",
+   "price": 259,
+   "url": "https://1zpresso.coffee/product/kultra/",
+   "retailer": "1Zpresso",
+   "why": "For filter drinkers who want one hand grinder for every method; switching settings is quick and the grind is even.",
+   "watch": "The faux leather grip wears, and it is not precise enough for serious espresso.",
+   "covers": [
+    "grinder"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/1zpresso-k-ultra-review/",
+     "year": 2026
+    },
+    {
+     "outlet": "Tom's Guide",
+     "url": "https://tomsguide.com/home/1zpresso-k-ultra-coffee-grinder-review",
+     "year": 2025
+    },
+    {
+     "outlet": "Home Coffee Expert",
+     "url": "https://homecoffeeexpert.com/1zpresso-k-ultra-review/",
+     "year": 2024
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "eureka-mignon-specialita",
+   "kind": "grinder",
+   "name": "Eureka Mignon Specialita (55 mm flat burrs)",
+   "for": [
+    "espresso"
+   ],
+   "level": "middle",
+   "price": 499,
+   "url": "https://www.seattlecoffeegear.com/products/eureka-mignon-specialita-espresso-grinder",
+   "retailer": "Seattle Coffee Gear",
+   "why": "For daily espresso drinkers who keep one bean loaded; it is compact, sturdy and doses by timer.",
+   "watch": "Small adjustment dial with few numbers makes it hard to return to a setting.",
+   "covers": [
+    "grinder"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/eureka-mignon-specialita-review/",
+     "year": 2021
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "timemore-sculptor-078",
+   "kind": "grinder",
+   "name": "Timemore Sculptor 078 (filter coffee only)",
+   "for": [
+    "pourover",
+    "drip"
+   ],
+   "level": "high",
+   "price": 799,
+   "url": "https://www.timemore.com/products/timemore-electric-coffee-grinder-sculptor-series",
+   "retailer": "Timemore",
+   "why": "For filter drinkers who love fruity, naturally processed coffees; its even grind stood out over more than a year of use.",
+   "watch": "Not for espresso, large on the counter, and less suited to medium roasts.",
+   "covers": [
+    "grinder"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "The Coffee Chronicler",
+     "url": "https://coffeechronicler.com/timemore-sculptor-078-review/",
+     "year": 2024
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "chemex-square-filters-100",
+   "kind": "filters",
+   "name": "Chemex Pre-Folded Square Filters (100 count)",
+   "for": [
+    "pourover"
+   ],
+   "level": "entry",
+   "price": 10.45,
+   "url": "https://www.seattlecoffeegear.com/products/chemex-pre-folded-square-filter",
+   "retailer": "Seattle Coffee Gear",
+   "why": "For Chemex owners; the thick paper holds back oils and gives a very clean cup.",
+   "watch": "Has a papery smell until you rinse it with hot water.",
+   "covers": [
+    "filters"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "Chowhound",
+     "url": "https://www.chowhound.com/1959395/best-paper-coffee-filters/",
+     "year": 2025
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": true
+  },
+  {
+   "id": "cafec-abaca-v60-filters-100",
+   "kind": "filters",
+   "name": "Cafec Abaca V60 Filters (100 count)",
+   "for": [
+    "pourover"
+   ],
+   "level": "entry",
+   "price": 11,
+   "url": "https://perccoffee.com/products/cafec-abaca-v60-filters",
+   "retailer": "PERC Coffee",
+   "why": "For V60 owners who want an alternative paper; one long-time user prefers its flow and clean cup.",
+   "watch": "Rinse well first; one roaster's blind tasting still preferred Hario's own paper.",
+   "covers": [
+    "filters"
+   ],
+   "steams": null,
+   "reviews": [
+    {
+     "outlet": "Chowhound",
+     "url": "https://www.chowhound.com/1959395/best-paper-coffee-filters/",
+     "year": 2025
+    },
+    {
+     "outlet": "Pull & Pour Coffee",
+     "url": "https://pullandpourcoffee.com/cafec-abaca-plus-filters/",
+     "year": 2022
+    },
+    {
+     "outlet": "Vibrant Coffee Roasters",
+     "url": "https://vibrantcoffeeroasters.squarespace.com/blog/v60-filters",
+     "year": 2023
+    }
+   ],
+   "checked": "2026-12-22",
+   "suggest": false
+  }
+ ]
 }
