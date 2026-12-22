@@ -7361,6 +7361,86 @@ window.FYR = {
   "rating": null,
   "reviews": null,
   "roastsOwn": false
+ },
+ {
+  "id": "l840",
+  "metro": "la",
+  "name": "B'Lets Roastery",
+  "neighborhood": null,
+  "city": "South El Monte",
+  "website": "https://www.bletscoffee.com",
+  "menu_url": "https://blets-roastery.curated.menu/urlcode/6866e09f299d8f1fc25173ec/69211ba04ff6e3937ca55720",
+  "drinks": [
+   "cold-brew"
+  ],
+  "visited": {},
+  "brew_methods": [],
+  "roast": null,
+  "roaster": null,
+  "checkedLabel": "Dec 22, 2026",
+  "lat": 34.0625,
+  "lng": -118.06568,
+  "place": null,
+  "rating": null,
+  "reviews": null,
+  "roastsOwn": false
+ },
+ {
+  "id": "l841",
+  "metro": "la",
+  "name": "Caffe Luxxe",
+  "neighborhood": "Culver City",
+  "city": "Culver City",
+  "website": "https://www.caffeluxxe.com",
+  "menu_url": "https://www.caffeluxxe.com/pages/drink-gallery",
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew"
+  ],
+  "visited": {},
+  "brew_methods": [],
+  "roast": null,
+  "roaster": null,
+  "checkedLabel": "Dec 22, 2026",
+  "lat": 34.02223,
+  "lng": -118.39615,
+  "place": null,
+  "rating": null,
+  "reviews": null,
+  "roastsOwn": true
+ },
+ {
+  "id": "l842",
+  "metro": "la",
+  "name": "Mobar Coffee Co.",
+  "neighborhood": null,
+  "city": "Montebello",
+  "website": "https://mobarcoffee.com",
+  "menu_url": "https://mobarcoffee.square.site/",
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "flat-white",
+   "cold-brew",
+   "drip",
+   "pour-over"
+  ],
+  "visited": {},
+  "brew_methods": [],
+  "roast": null,
+  "roaster": null,
+  "checkedLabel": "Dec 22, 2026",
+  "lat": 34.03533,
+  "lng": -118.08484,
+  "place": null,
+  "rating": null,
+  "reviews": null,
+  "roastsOwn": true
  }
 ]
 };
