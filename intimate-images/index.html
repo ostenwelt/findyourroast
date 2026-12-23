@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Remove an intimate image · Find Your Roast</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=202612221230">
+<style>
+.legal h1{font-size:clamp(34px,4.6vw,54px);line-height:1.02;margin:0 0 8px}
+.legal h2{font-size:22px;margin:36px 0 10px}
+.legal h3{font-size:17px;margin:24px 0 8px}
+.legal p,.legal li{font-size:16px;line-height:1.6;color:var(--ink)}
+.legal ul{padding-left:20px;margin:8px 0 16px}
+.legal li{margin:4px 0}
+.legal a{color:var(--red);text-underline-offset:3px;overflow-wrap:anywhere}
+.legal mark.todo{background:#F3E3A6;color:var(--ink);padding:0 3px;border-radius:2px}
+.draftbar{background:#F3E3A6;color:var(--ink);font:500 14px "Schibsted Grotesk",sans-serif;padding:10px var(--g);text-align:center}
+.legal .notice{overflow-wrap:anywhere;margin:16px 0 24px;padding-left:20px;border-left:1px solid var(--ink)}
+.imf label{display:block;margin:0 0 18px;font:500 15px "Schibsted Grotesk",sans-serif}
+.imf small{display:block;font-weight:400;font-size:14px;color:#6B6860;margin:2px 0 6px}
+.imf input:not([type=checkbox]):not([type=radio]),.imf textarea{display:block;width:100%;box-sizing:border-box;margin-top:6px;font:400 16px "Schibsted Grotesk",sans-serif;padding:12px;border:1px solid var(--line);background:var(--card);border-radius:10px;color:var(--ink)}
+.imf fieldset{border:0;padding:0;margin:0 0 18px;font:500 15px "Schibsted Grotesk",sans-serif}.imf legend{padding:0;margin:0 0 6px}
+.imf .ck{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:0 0 10px}.imf .ck input{margin:3px 0 0;flex:none;width:18px;height:18px;accent-color:var(--red)}
+.imf{margin-top:28px}.imf .formmsg{min-height:24px}
+</style>
+</head>
+<body>
+
+<header class="top"><a class="logo" href="../" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a></header>
+<main class="wrap page narrow legal">
+<h1>Remove an intimate image</h1>
+<p>If a nude or sexual image of you is on Find Your Roast without your consent, we will remove it. This includes images made or changed with AI. You don't need an account.</p>
+<p>Fill in this form. Someone you authorize can fill it in for you. They should sign with their own name and say they are acting for you.</p>
+<p>We remove the image as soon as we can, and no later than 48 hours after we get a valid request. We also make reasonable efforts to find and remove identical copies. We'll write back to tell you what we did.</p>
+<form class="imf" id="imf" novalidate>
+<label id="fw">Where is it?<small>A link to the post, or the shop, username and date. Don't send us the image.</small><textarea name="where" rows="2" maxlength="500"></textarea></label>
+<fieldset><legend>Who is in it?</legend><label class="ck"><input type="radio" name="who" value="me" checked>Me</label><label class="ck"><input type="radio" name="who" value="other">Someone I'm authorized to act for</label></fieldset>
+<label>Anything that helps us confirm it was posted without consent (optional)<textarea name="details" rows="3" maxlength="2000"></textarea></label>
+<label>How can we reach you?<small>Email or phone. We use it only for this request.</small><input name="contact" maxlength="200" autocomplete="email"></label>
+<label>Your full name, as your signature<input name="name" maxlength="120" autocomplete="name"></label>
+<label class="ck"><input type="checkbox" name="agree">I believe in good faith that this image was posted without the consent of the person in it.</label>
+<button class="btn" type="submit">Send request</button>
+<p class="formmsg" role="status" id="imm"></p>
+</form>
+</main>
+<script>
+(function () {
+  var f = document.getElementById("imf"), m = document.getElementById("imm"), post = Number(new URLSearchParams(location.search).get("post")) || null;
+  if (post) document.getElementById("fw").innerHTML = "This request is about post " + post + ".";
+  f.onsubmit = function (e) {
+    e.preventDefault(); var b = f.querySelector("button"), v = function (n) { return f.elements[n] ? f.elements[n].value : ""; };
+    b.disabled = true; m.textContent = "Sending…";
+    fetch("https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-intel", { method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ mode: "intimate", post: post, where: v("where"), other: v("who") === "other", details: v("details"), contact: v("contact"), name: v("name"), agree: f.elements.agree.checked }) })
+      .then(function (r) { return r.json(); }).then(function (r) {
+        if (r.error || !r.ok) { b.disabled = false; m.textContent = r.error || "That didn't go through. Try again."; return; }
+        f.innerHTML = "<p role=\"status\"><b>We got your request.</b> " + (r.hidden ? "The post is already hidden." : post ? "A person will look at it and write back." : "We'll find the image and write back.") + "</p>";
+      }).catch(function () { b.disabled = false; m.textContent = "That didn't go through. Check your connection and try again."; });
+  };
+})();
+</script>
+<footer class="wrap foot"><span>Built in public by OWDiscovery</span><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../data-sources/">Data sources</a><a href="../intimate-images/">Remove an intimate image</a></footer>
+</body>
+</html>

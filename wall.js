@@ -8,7 +8,7 @@
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const cap = (s) => s ? s.charAt(0).toUpperCase() + s.slice(1) : s;
   const when = (t) => new Date(t).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
-  const REASONS = [["spam", "Spam"], ["offensive", "Offensive"], ["not_this_shop", "Not this shop"], ["private_info", "Private information"], ["other", "Something else"]];
+  const REASONS = [["spam", "Spam"], ["offensive", "Offensive"], ["not_this_shop", "Not this shop"], ["private_info", "Private information"], ["in_photo", "I'm in this photo"], ["nudity", "Nude or sexual image"], ["other", "Something else"]];
   function media(p) {
     if (!p.media || !p.media.length) return "";
     const n = p.media.length;
@@ -37,10 +37,10 @@
   root.addEventListener("click", (e) => {
     const a = e.target.closest(".wl-rep"); if (!a) return; e.preventDefault();
     if (a.nextElementSibling && a.nextElementSibling.classList.contains("wl-why")) return;
-    a.insertAdjacentHTML("afterend", ` <span class="wl-why">${REASONS.map(([k, t]) => `<a href="#" data-r="${k}">${t}</a>`).join(" · ")}</span>`);
+    a.insertAdjacentHTML("afterend", ` <span class="wl-why">${REASONS.map(([k, t]) => `<a href="#" data-r="${k}">${t}</a>`).join(" · ")} · <a class="wl-int" href="/intimate-images/?post=${Number(a.dataset.id)}">Remove an intimate image</a></span>`);
   });
   root.addEventListener("click", (e) => {
-    const r = e.target.closest(".wl-why a"); if (!r) return; e.preventDefault();
+    const r = e.target.closest(".wl-why a[data-r]"); if (!r) return; e.preventDefault();
     const span = r.parentElement, id = Number(span.previousElementSibling.dataset.id);
     call({ mode: "report", id, reason: r.dataset.r }).then(() => { span.previousElementSibling.remove(); span.textContent = "Thanks, a person will look at it."; });
   });
