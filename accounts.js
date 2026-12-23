@@ -102,7 +102,20 @@
         <div class="soon"><span>Recipes</span><span>Coming soon</span></div>
         <button type="button" class="tlink out" data-out>Sign out</button>
         <p class="delacct"><button type="button" class="tlink danger" data-delme>Delete my account</button><span class="meta" id="delMsg" role="status"></span></p>`;
+      notices(m);
     }));
+  }
+  // What happened to my own posts and photos after a request about an intimate image. The words come from the server (Valerie's).
+  function notices(m){
+    const call = b => fetch("https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-intel", {method: "POST", headers: {"content-type": "application/json", "x-fyr-session": A.session()}, body: JSON.stringify(b)}).then(r => r.json());
+    call({mode: "intimate_notices"}).then(r => {
+      if (!r.notices || !r.notices.length || !m.querySelector(".prof")) return;
+      const box = document.createElement("section"); box.className = "blk"; box.setAttribute("aria-label", "About your posts");
+      box.innerHTML = r.notices.map(n => `<div class="plain" style="margin:0 0 14px"><p style="margin:0 0 6px">${esc(n.text)}</p>${n.post ? `<p class="meta" style="margin:0 0 6px">Post ${Number(n.post)}</p>` : ""}${n.canAsk ? `<button type="button" class="tlink" data-ask="${Number(n.id)}">Ask a person to check</button>` : n.asked ? `<p class="meta" style="margin:0">A person will check it.</p>` : ""}</div>`).join("");
+      m.querySelector(".prof").after(box);
+      box.addEventListener("click", e => { const b = e.target.closest("[data-ask]"); if (!b) return; e.stopPropagation(); b.disabled = true;
+        call({mode: "intimate_ask", id: Number(b.dataset.ask)}).then(x => { if (x.ok) { const p = document.createElement("p"); p.className = "meta"; p.setAttribute("role", "status"); p.textContent = "A person will check it."; b.replaceWith(p); } else b.disabled = false; }, () => { b.disabled = false; }); });
+    }).catch(() => {});
   }
   function editProfile(){
     const u = A.user();
