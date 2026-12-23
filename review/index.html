@@ -30,8 +30,8 @@
   var root = document.getElementById("rv");
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function msg(h, p) { root.innerHTML = "<h1>" + esc(h) + "</h1>" + (p ? '<p class="rv-msg">' + esc(p) + "</p>" : ""); }
-  function call(mode) {
-    return fetch(API, { method: "POST", headers: { "content-type": "application/json", "x-fyr-client": "review-page" }, body: JSON.stringify({ mode: mode, t: t }) })
+  function call(mode, minor) {
+    return fetch(API, { method: "POST", headers: { "content-type": "application/json", "x-fyr-client": "review-page" }, body: JSON.stringify({ mode: mode, t: t, minor: minor }) })
       .then(function (r) { return r.json(); });
   }
   if (!/^[a-f0-9]{64}$/.test(t)) return msg("This link isn't valid.", "Open the link from the review email again.");
@@ -45,7 +45,13 @@
       '<p class="rv-cap">' + (p.caption ? esc(p.caption) : "<i>No caption</i>") + "</p>" +
       '<p class="rv-meta">' + esc(p.who || "") + (p.shopName ? " at " + esc(p.shopName) : "") + (p.drink ? ", " + esc(p.drink) : "") + "</p>" +
       '<p><button class="btn" id="go">' + (keep ? "Keep it" : "Remove it") + "</button></p>" +
-      '<p class="rv-meta">' + (keep ? "It goes back up everywhere and its reports are cleared." : "It comes down for good, with its photos.") + " This link works once.</p>";
+      '<p class="rv-meta">' + (keep ? "It goes back up everywhere and its reports are cleared." : "It comes down for good, with its photos.") + " This link works once.</p>" + (imgs ? '<p class="rv-meta">If anyone in the photo may be under 18, don\'t download, copy or forward it. <button type="button" class="tlink danger" id="u18">It may be under 18</button></p>' : "");
+    var u = document.getElementById("u18");
+    if (u) u.onclick = function () {
+      if (!u.dataset.sure) { u.dataset.sure = 1; u.textContent = "Press again: it comes down now and a locked copy is kept"; return; }
+      u.disabled = true;
+      call("review_act", true).then(function (r) { if (r.error) return msg("That didn't go through.", r.error); location.href = "request/?r=" + r.r; }, function () { msg("That didn't go through.", "Check your connection and open the link again."); });
+    };
     document.getElementById("go").onclick = function () {
       this.disabled = true;
       call("review_act").then(function (r) {

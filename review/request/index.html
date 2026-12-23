@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Review a request · Find Your Roast</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css?v=202612221230">
+<style>
+.rv h1{margin:.2em 0 .4em}.rv-why{color:var(--mute);margin:0 0 18px}
+.rv-imgs{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 0 14px}
+.rv-imgs img{flex:0 0 min(86%,340px);width:min(86%,340px);height:auto;border-radius:6px;scroll-snap-align:start;background:var(--soft)}
+.rv-cap{margin:0 0 6px}.rv-meta{color:var(--mute);font-size:15px;margin:0 0 24px}
+.wl-kick{font:500 13px "Schibsted Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:8px 0 6px}
+.rv-msg{border-top:1px solid var(--line);padding-top:18px}
+.rq{border-top:1px solid var(--line);padding:18px 0}.rq h2{font-size:20px;margin:0 0 4px}.rq .row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.rq p{margin:0 0 8px}
+.rq input,.rq select{font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);max-width:100%;box-sizing:border-box}
+.rv .lite{background:none;color:var(--ink);border:1px solid var(--ink)}.rv dl{margin:0 0 18px}.rv dt{color:var(--mute);font-size:14px}.rv dd{margin:0 0 10px}
+</style>
+</head>
+<body>
+<header class="top"><a class="logo" href="../../" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a></header>
+<main class="wrap page narrow rv" id="rv"><p class="rv-msg">Loading…</p></main>
+<script>
+(function () {
+  var API = "https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-intel", key = new URLSearchParams(location.search).get("r") || "";
+  history.replaceState(null, "", location.pathname); // keep the link out of history and screenshots
+  var root = document.getElementById("rv"), NAME = { note: "Post", gear: "Gear photo", avatar: "Profile photo", shop: "Shop photo" };
+  var ST = { up: "Still up", hidden: "Hidden", locked: "Taken down, files locked for 14 days", minor: "On hold: may be under 18", removed: "Removed", kept: "Kept" };
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function msg(h, p) { root.innerHTML = "<h1>" + esc(h) + "</h1><p class=\"rv-msg\">" + esc(p) + "</p>"; }
+  function call(d) { d.mode = "intimate_case"; d.r = key; return fetch(API, { method: "POST", headers: { "content-type": "application/json", "x-fyr-client": "review-page" }, body: JSON.stringify(d) }).then(function (r) { return r.json(); }); }
+  function when(s) { return new Date(s).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }); }
+  function draw(d, note) {
+    var live = d.hits.filter(function (h) { return ["up", "hidden", "locked"].indexOf(h.status) >= 0; }), open = !d.result && !d.minor, find = open && (!d.hits.length || d.hits.every(function (h) { return h.guess; }));
+    root.innerHTML = "<h1>Request " + d.number + "</h1>" + (note ? '<p class="rv-msg" role="status">' + esc(note) + "</p>" : "") +
+      (d.minor ? '<p><b>This may show someone under 18.</b> Look once, only as much as you need. Don\'t download, screenshot, copy or forward it.</p><p>If it looks like a child, or you can\'t rule it out, report it today at <a href="https://report.cybertip.org" rel="noopener">report.cybertip.org</a> or 1-800-843-5678, save the report number below, then call the attorney. Don\'t wait for the attorney before reporting.</p>' : "") +
+      "<dl><dt>Received</dt><dd>" + when(d.received) + (d.result || d.reported ? "" : ". Settle it by " + when(d.due) + ".") + "</dd>" +
+      (d.place ? "<dt>Where they said it is</dt><dd>" + esc(d.place) + "</dd>" : "") + (d.details ? "<dt>Details</dt><dd>" + esc(d.details) + "</dd>" : "") +
+      (d.name ? "<dt>Signed by</dt><dd>" + esc(d.name) + (d.other ? ", for someone else" : "") + "</dd>" : "") + (d.under18 ? "<dt>Under 18?</dt><dd>" + { yes: "Yes", no: "No", unsure: "Not sure" }[d.under18] + "</dd>" : "") +
+      (d.result ? "<dt>Result</dt><dd>" + { removed: "Removed", kept: "Kept", not_found: "Not found" }[d.result] + "</dd>" : "") + (d.reported ? "<dt>Report number</dt><dd>" + esc(d.reported) + "</dd>" : "") + "</dl>" +
+      d.hits.map(function (h) {
+        var can = ["up", "hidden", "locked"].indexOf(h.status) >= 0;
+        return '<section class="rq" data-hit="' + h.id + '"><h2>' + NAME[h.kind] + (h.ref ? " " + esc(h.ref) : "") + "</h2><p>" + (h.who ? "@" + esc(h.who) : "") + (h.shop ? " at " + esc(h.shop) : "") + (h.at ? ", " + when(h.at) : "") + "</p>" + (h.caption ? "<p>" + esc(h.caption) + "</p>" : "") +
+          '<p class="rv-meta">' + ST[h.status] + (h.copy ? ". Identical copy" : "") + (h.guess ? ". Fits the description, not confirmed" : "") + (h.asked ? ". <b>The person who posted it says it's a mistake.</b>" : "") + "</p>" +
+          (can || h.status === "minor" ? '<div class="row"><button class="btn lite" data-do="look">Show the image</button></div><div class="rv-imgs" hidden></div>' : "") +
+          (can ? '<div class="row"><button class="btn" data-do="remove">Remove it</button></div><div class="row"><select aria-label="Why it stays"><option value="">Why does it stay up?</option>' + Object.keys(d.reasons).map(function (k) { return '<option value="' + k + '">' + esc(d.reasons[k]) + "</option>"; }).join("") + '</select><button class="btn lite" data-do="keep">Keep it</button></div>' : "") + "</section>";
+      }).join("") +
+      (d.minor && !d.reported ? '<section class="rq"><h2>What did you see?</h2><div class="row"><input id="num" placeholder="CyberTipline report number" aria-label="Report number"><button class="btn" data-do="reported">I reported it</button></div><div class="row"><button class="btn lite" data-do="not_minor">Clearly not under 18</button></div></section>' : "") +
+      (find ? '<section class="rq"><h2>Find the image</h2><div class="row"><input id="link" placeholder="Link to the post" aria-label="Link to the post"><button class="btn" data-do="attach">This is the one</button></div><div class="row"><button class="btn lite" data-do="not_found">I can\'t find it</button></div></section>' : "") +
+      (live.length ? '<section class="rq"><h2>May be under 18?</h2><p>If you can\'t rule it out, press this. It comes down now and a locked copy is kept.</p><div class="row"><button class="btn lite" data-do="minor">It may be under 18</button></div></section>' : "");
+  }
+  root.onclick = function (e) {
+    var b = e.target.closest("[data-do]"); if (!b) return;
+    var act = b.dataset.do, box = b.closest("[data-hit]"), d = { do: act }; if (box) d.hit = Number(box.dataset.hit);
+    if (act === "keep") { d.reason = box.querySelector("select").value; if (!d.reason) { box.querySelector("select").focus(); return; } }
+    if (act === "reported") d.number = document.getElementById("num").value; if (act === "attach") d.where = document.getElementById("link").value;
+    if (b.dataset.sure !== "1" && ["remove", "not_minor", "minor", "not_found"].indexOf(act) >= 0) { b.dataset.sure = "1"; b.textContent = "Press again to confirm"; return; }
+    b.disabled = true;
+    call(d).then(function (r) {
+      b.disabled = false; if (r.error) { alertLine(b, r.error); return; }
+      if (act === "look") { var i = box.querySelector(".rv-imgs"); i.hidden = false; i.innerHTML = r.images.map(function (x) { return '<img src="' + x + '" alt="">'; }).join("") || "<p>No image to show.</p>"; b.remove(); return; }
+      draw(r, "Done."); scrollTo(0, 0);
+    }, function () { b.disabled = false; alertLine(b, "That didn't go through. Check your connection and try again."); });
+  };
+  function alertLine(b, t) { var p = b.parentNode.querySelector(".formmsg") || b.parentNode.appendChild(document.createElement("p")); p.className = "formmsg"; p.setAttribute("role", "status"); p.textContent = t; }
+  if (!/^[a-f0-9]{64}$/.test(key)) return msg("This link isn't valid.", "Open the link from the email again.");
+  call({}).then(function (d) { if (d.error) return msg("Nothing to do here.", d.error); draw(d); }, function () { msg("That didn't load.", "Check your connection and open the link again."); });
+})();
+</script>
+</body>
+</html>

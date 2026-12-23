@@ -33,31 +33,41 @@
 <main class="wrap page narrow legal">
 <h1>Remove an intimate image</h1>
 <p>If a nude or sexual image of you is on Find Your Roast without your consent, we will remove it. This includes images made or changed with AI. You don't need an account.</p>
-<p>Fill in this form. Someone you authorize can fill it in for you. They should sign with their own name and say they are acting for you.</p>
-<p>We remove the image as soon as we can, and no later than 48 hours after we get a valid request. We also make reasonable efforts to find and remove identical copies. We'll write back to tell you what we did.</p>
+<p>Fill in this form. Someone you authorize can fill it in for you. They should sign with their own name.</p>
+<p>We remove the image as soon as we can, and no later than 48 hours after we get a valid request. We also make reasonable efforts to find and remove identical copies, so you don't have to report each one. We'll email you to tell you what we did.</p>
+<p>A valid request tells us where the image is, says it was posted without consent, gives us a way to reach you and is signed with your name. If something is missing, we'll ask you for it.</p>
+<p>If the person in the image is under 18, or was when it was made, you can also get free help from the National Center for Missing &amp; Exploited Children at <a href="https://takeitdown.ncmec.org" rel="noopener">takeitdown.ncmec.org</a>. If you were 18 or older, <a href="https://stopncii.org" rel="noopener">stopncii.org</a> can help keep it off other sites.</p>
 <form class="imf" id="imf" novalidate>
 <label id="fw">Where is it?<small>A link to the post, or the shop, username and date. Don't send us the image.</small><textarea name="where" rows="2" maxlength="500"></textarea></label>
-<fieldset><legend>Who is in it?</legend><label class="ck"><input type="radio" name="who" value="me" checked>Me</label><label class="ck"><input type="radio" name="who" value="other">Someone I'm authorized to act for</label></fieldset>
-<label>Anything that helps us confirm it was posted without consent (optional)<textarea name="details" rows="3" maxlength="2000"></textarea></label>
-<label>How can we reach you?<small>Email or phone. We use it only for this request.</small><input name="contact" maxlength="200" autocomplete="email"></label>
-<label>Your full name, as your signature<input name="name" maxlength="120" autocomplete="name"></label>
-<label class="ck"><input type="checkbox" name="agree">I believe in good faith that this image was posted without the consent of the person in it.</label>
+<fieldset><legend>Who is in it?</legend><label class="ck"><input type="radio" name="who" value="me">Me</label><label class="ck"><input type="radio" name="who" value="other">Someone I'm authorized to act for</label></fieldset>
+<fieldset><legend>Is the person in it under 18, or were they when it was made? (optional)</legend><label class="ck"><input type="radio" name="u18" value="yes">Yes</label><label class="ck"><input type="radio" name="u18" value="no">No</label><label class="ck"><input type="radio" name="u18" value="unsure">I'm not sure</label></fieldset>
+<label>Details (optional)<small>Anything that helps us confirm it was posted without consent</small><textarea name="details" rows="3" maxlength="2000"></textarea></label>
+<label>Your email<small>We use it only for this request.</small><input type="email" name="email" maxlength="200" autocomplete="email"></label>
+<label>Your full name<small>Typing your name here is your signature.</small><input name="name" maxlength="120" autocomplete="name"></label>
+<label class="ck"><input type="checkbox" name="agree"><span id="say"></span></label>
 <button class="btn" type="submit">Send request</button>
 <p class="formmsg" role="status" id="imm"></p>
 </form>
 </main>
 <script>
 (function () {
-  var f = document.getElementById("imf"), m = document.getElementById("imm"), post = Number(new URLSearchParams(location.search).get("post")) || null;
-  if (post) document.getElementById("fw").innerHTML = "This request is about post " + post + ".";
+  var f = document.getElementById("imf"), m = document.getElementById("imm"), q = new URLSearchParams(location.search);
+  var post = Number(q.get("post")) || null, gear = q.get("gear"), user = q.get("user"), SAY = { me: "I believe in good faith that this image of me was posted without my consent.",
+    other: "I am authorized to act for the person in this image. They believe in good faith that it was posted without their consent." };
+  if (post || gear || user) document.getElementById("fw").textContent = post ? "This request is about post " + post + "." : gear ? "This request is about the gear photo you chose." : "This request is about the profile photo of @" + user + ".";
+  function v(n) { return f.elements[n] ? f.elements[n].value : ""; }
+  function say() { document.getElementById("say").textContent = SAY[v("who") === "other" ? "other" : "me"]; }
+  say(); f.onchange = function (e) { if (e.target.name === "who") { f.elements.agree.checked = false; say(); } };
   f.onsubmit = function (e) {
-    e.preventDefault(); var b = f.querySelector("button"), v = function (n) { return f.elements[n] ? f.elements[n].value : ""; };
+    e.preventDefault(); var b = f.querySelector("button");
+    if (!v("who")) { m.textContent = "Tell us who is in it."; return; }
     b.disabled = true; m.textContent = "Sending…";
-    fetch("https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-intel", { method: "POST", headers: { "content-type": "application/json" },
-      body: JSON.stringify({ mode: "intimate", post: post, where: v("where"), other: v("who") === "other", details: v("details"), contact: v("contact"), name: v("name"), agree: f.elements.agree.checked }) })
+    var d = { mode: "intimate", where: v("where"), other: v("who") === "other", details: v("details"), email: v("email"), name: v("name"), agree: f.elements.agree.checked };
+    if (v("u18")) d.under18 = v("u18"); if (post) d.post = post; else if (gear) d.gear = gear; else if (user) d.user = user;
+    fetch("https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-intel", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(d) })
       .then(function (r) { return r.json(); }).then(function (r) {
-        if (r.error || !r.ok) { b.disabled = false; m.textContent = r.error || "That didn't go through. Try again."; return; }
-        f.innerHTML = "<p role=\"status\"><b>We got your request.</b> " + (r.hidden ? "The post is already hidden." : post ? "A person will look at it and write back." : "We'll find the image and write back.") + "</p>";
+        if (!r.ok) { b.disabled = false; m.textContent = r.error || "That didn't go through. Try again."; return; }
+        var p = document.createElement("p"); p.setAttribute("role", "status"); p.textContent = r.message; f.replaceChildren(p); p.scrollIntoView({ block: "center" });
       }).catch(function () { b.disabled = false; m.textContent = "That didn't go through. Check your connection and try again."; });
   };
 })();
