@@ -101,11 +101,11 @@
     const r = await fetch(FN, {method: "POST", headers: Object.assign({"content-type": "application/json"}, token ? {"x-fyr-session": token} : {}), body: JSON.stringify(Object.assign({mode}, body || {}))});
     let j = {}; try { j = await r.json(); } catch (e) {}
     if (r.status === 401 && token) { setToken(""); st.user = null; fire(); }
-    if (!r.ok || j.error) throw new Error(j.error || "Something went wrong. Try again.");
+    if (!r.ok || j.error) throw Object.assign(new Error(j.error || "Something went wrong. Try again."), {field: j.field});
     return j;
   }
   const setToken = t => { token = t; try { t ? localStorage.setItem(TK, t) : (localStorage.removeItem(TK), localStorage.removeItem(MK)); } catch (e) {} };
-  const userOut = u => u && {id: u.id, email: u.email, name: u.display_name || "", username: u.username, avatar: u.avatar, drinks: u.drinks || [], saved: st.saved.slice(), lists: st.lists.map(l => ({...l, shops: l.shops.slice()}))};
+  const userOut = u => u && {id: u.id, email: u.email, name: u.display_name || "", username: u.username, avatar: u.avatar, drinks: u.drinks || [], bio: u.bio || "", link: u.link || null, saved: st.saved.slice(), lists: st.lists.map(l => ({...l, shops: l.shops.slice()}))};
   async function refresh(){
     if (!token) { st.user = null; fire(); return null; }
     try {
@@ -162,6 +162,8 @@
       if (p.username !== undefined) b.username = p.username;
       if (p.name !== undefined) b.display_name = p.name;
       if (p.drinks !== undefined) b.drinks = p.drinks;
+      if (p.bio !== undefined) b.bio = p.bio;
+      if (p.link !== undefined) b.link = p.link;
       if (p.avatar !== undefined) b.avatar = p.avatar;
       const j = await call("profile", b); st.user = j.user; fire(); return api.user();
     },

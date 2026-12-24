@@ -335,6 +335,8 @@ body[data-v="results"] .mappill{display:inline-flex}
 .formmsg:empty{display:none}
 .prof{display:flex;gap:16px;align-items:center;margin-bottom:8px}
 .prof .edit{margin-left:auto}
+.bio{overflow-wrap:anywhere;max-width:60ch}
+.lbl + .meta{margin:0}
 .ava{display:inline-grid;place-items:center;border-radius:50%;background:var(--red);color:var(--card);font-family:"Young Serif",Georgia,serif;object-fit:cover;flex:0 0 auto}
 .blk{margin-top:26px}
 .bh{display:flex;justify-content:space-between;align-items:baseline}

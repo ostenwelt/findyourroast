@@ -14,7 +14,7 @@
 .rv h1{margin:.2em 0 .4em}.rv-why{color:var(--mute);margin:0 0 18px}
 .rv-imgs{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 0 14px}
 .rv-imgs img{flex:0 0 min(86%,340px);width:min(86%,340px);height:auto;border-radius:6px;scroll-snap-align:start;background:var(--soft)}
-.rv-cap{margin:0 0 6px}.rv-meta{color:var(--mute);font-size:15px;margin:0 0 24px}
+.rv-cap{margin:0 0 6px;overflow-wrap:anywhere}.rv-part{display:block;margin:10px 0 0}.rv-meta{color:var(--mute);font-size:15px;margin:0 0 24px}
 .wl-kick{font:500 13px "Schibsted Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:8px 0 6px}
 .rv-msg{border-top:1px solid var(--line);padding-top:18px}
 </style>
@@ -30,8 +30,8 @@
   var root = document.getElementById("rv");
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function msg(h, p) { root.innerHTML = "<h1>" + esc(h) + "</h1>" + (p ? '<p class="rv-msg">' + esc(p) + "</p>" : ""); }
-  function call(mode, minor) {
-    return fetch(API, { method: "POST", headers: { "content-type": "application/json", "x-fyr-client": "review-page" }, body: JSON.stringify({ mode: mode, t: t, minor: minor }) })
+  function call(mode, minor, part) {
+    return fetch(API, { method: "POST", headers: { "content-type": "application/json", "x-fyr-client": "review-page" }, body: JSON.stringify({ mode: mode, t: t, minor: minor, part: part }) })
       .then(function (r) { return r.json(); });
   }
   if (!/^[a-f0-9]{64}$/.test(t)) return msg("This link isn't valid.", "Open the link from the review email again.");
@@ -39,13 +39,27 @@
     if (d.error) return msg("Nothing to do here.", d.error);
     var keep = d.action === "keep", p = d.post || {};
     var imgs = (p.media || []).map(function (m) { return '<img src="' + esc(m.url) + '" alt="" width="' + esc(m.w) + '" height="' + esc(m.h) + '">'; }).join("");
-    root.innerHTML = '<p class="wl-kick">Review</p><h1>' + (keep ? "Keep this post?" : "Remove this post?") + "</h1>" +
+    var prof = p.kind === "profile", thing = prof ? "profile" : "post", m = prof && /^Name: ([^|]*)/.exec(p.caption || "");
+    // Shown as plain text: nobody needs to open the link to decide.
+    var about = prof ? '<p class="rv-cap"><b>Name:</b> ' + esc(m ? m[1].trim() : "none") + '</p><p class="rv-cap"><b>Bio:</b> ' + esc(p.bio || "none") + '</p><p class="rv-cap"><b>Link:</b> ' + esc(p.link || "none") + "</p>" : "";
+    root.innerHTML = '<p class="wl-kick">Review</p><h1>' + (keep ? "Keep this " : "Remove this ") + thing + "?" + "</h1>" +
       '<p class="rv-why">' + esc(d.detail || "") + (d.hidden ? ". Hidden now." : ". Still up.") + "</p>" +
       (imgs ? '<div class="rv-imgs">' + imgs + "</div>" : "") +
-      '<p class="rv-cap">' + (p.caption ? esc(p.caption) : "<i>No caption</i>") + "</p>" +
-      '<p class="rv-meta">' + esc(p.who || "") + (p.shopName ? " at " + esc(p.shopName) : "") + (p.drink ? ", " + esc(p.drink) : "") + "</p>" +
+      (prof ? about : '<p class="rv-cap">' + (p.caption ? esc(p.caption) : "<i>No caption</i>") + "</p>") +
+      '<p class="rv-meta">' + esc(p.who || "") + (p.shopName && !prof ? " at " + esc(p.shopName) : "") + (p.drink ? ", " + esc(p.drink) : "") + "</p>" +
       '<p><button class="btn" id="go">' + (keep ? "Keep it" : "Remove it") + "</button></p>" +
-      '<p class="rv-meta">' + (keep ? "It goes back up everywhere and its reports are cleared." : "It comes down for good, with its photos.") + " This link works once.</p>" + (imgs ? '<p class="rv-meta">If anyone in the photo may be under 18, don\'t download, copy or forward it. <button type="button" class="tlink danger" id="u18">It may be under 18</button></p>' : "");
+      '<p class="rv-meta">' + (keep ? "It goes back up everywhere and its reports are cleared." : prof ? "This takes off the name, photo, bio and link. The @username stays." : "It comes down for good, with its photos.") + " This link works once.</p>" + (imgs ? '<p class="rv-meta">If anyone in the photo may be under 18, don\'t download, copy or forward it. <button type="button" class="tlink danger" id="u18">It may be under 18</button></p>' : "");
+    if (prof && (p.bio || p.link)) {
+      var box = document.createElement("p"); box.className = "rv-meta";
+      box.innerHTML = "Or take off one thing. The rest shows again: " + (p.bio ? '<button type="button" class="tlink danger rv-part" data-part="bio">Remove only the bio</button> ' : "") + (p.link ? '<button type="button" class="tlink danger rv-part" data-part="link">Remove only the link</button>' : "");
+      document.getElementById("go").parentNode.after(box);
+      box.onclick = function (e) {
+        var part = e.target.dataset.part; if (!part) return;
+        root.querySelectorAll("button").forEach(function (x) { x.disabled = true; });
+        call("review_act", undefined, part).then(function (r) { if (r.error) return msg("That didn't go through.", r.error); msg("Removed.", "The " + part + " is gone. The rest of the profile shows again."); },
+          function () { msg("That didn't go through.", "Check your connection and open the link again."); });
+      };
+    }
     var u = document.getElementById("u18");
     if (u) u.onclick = function () {
       if (!u.dataset.sure) { u.dataset.sure = 1; u.textContent = "Press again: it comes down now and a locked copy is kept"; return; }
@@ -56,7 +70,7 @@
       this.disabled = true;
       call("review_act").then(function (r) {
         if (r.error) return msg("That didn't go through.", r.error);
-        msg(keep ? "Kept." : "Removed.", keep ? "The post is up again." : "The post and its photos are gone.");
+        msg(keep ? "Kept." : "Removed.", keep ? "The " + thing + " is up again." : prof ? "The name, photo, bio and link are gone." : "The post and its photos are gone.");
       }, function () { msg("That didn't go through.", "Check your connection and open the link again."); });
     };
   }, function () { msg("That didn't load.", "Check your connection and open the link again."); });
