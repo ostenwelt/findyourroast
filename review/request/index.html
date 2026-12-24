@@ -36,9 +36,10 @@
   function call(d) { d.mode = "intimate_case"; d.r = key; return fetch(API, { method: "POST", headers: { "content-type": "application/json", "x-fyr-client": "review-page" }, body: JSON.stringify(d) }).then(function (r) { return r.json(); }); }
   function when(s) { return new Date(s).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }); }
   function draw(d, note) {
-    var live = d.hits.filter(function (h) { return ["up", "hidden", "locked"].indexOf(h.status) >= 0; }), open = !d.result && !d.minor, find = open && (!d.hits.length || d.hits.every(function (h) { return h.guess; }));
+    var live = d.hits.filter(function (h) { return ["up", "hidden", "locked"].indexOf(h.status) >= 0; }), open = !d.result && !d.minor, find = open && (d.find !== undefined ? d.find : !d.hits.length || d.hits.every(function (h) { return h.guess; })), no = !!d.unreadable;
     root.innerHTML = "<h1>Request " + d.number + "</h1>" + (note ? '<p class="rv-msg" role="status">' + esc(note) + "</p>" : "") +
       (d.minor ? '<p><b>This may show someone under 18.</b> Look once, only as much as you need. Don\'t download, screenshot, copy or forward it.</p><p>If it looks like a child, or you can\'t rule it out, report it today at <a href="https://report.cybertip.org" rel="noopener">report.cybertip.org</a> or 1-800-843-5678, save the report number below, then call the attorney. Don\'t wait for the attorney before reporting.</p>' : "") +
+      (no ? '<section class="rq" role="alert"><h2>What the person wrote can\'t be read</h2><p>The encryption key has a problem and must be put back now. Until then you can remove an image, mark it as possibly under 18, or add a link to the post. You can\'t keep an image, say it wasn\'t found, or rule out someone under 18.</p></section>' : "") +
       "<dl><dt>Received</dt><dd>" + when(d.received) + (d.result || d.reported ? "" : ". Settle it by " + when(d.due) + ".") + "</dd>" +
       (d.place ? "<dt>Where they said it is</dt><dd>" + esc(d.place) + "</dd>" : "") + (d.details ? "<dt>Details</dt><dd>" + esc(d.details) + "</dd>" : "") +
       (d.name ? "<dt>Signed by</dt><dd>" + esc(d.name) + (d.other ? ", for someone else" : "") + "</dd>" : "") + (d.under18 ? "<dt>Under 18?</dt><dd>" + { yes: "Yes", no: "No", unsure: "Not sure" }[d.under18] + "</dd>" : "") +
@@ -48,23 +49,35 @@
         return '<section class="rq" data-hit="' + h.id + '"><h2>' + NAME[h.kind] + (h.ref ? " " + esc(h.ref) : "") + "</h2><p>" + (h.who ? "@" + esc(h.who) : "") + (h.shop ? " at " + esc(h.shop) : "") + (h.at ? ", " + when(h.at) : "") + "</p>" + (h.caption ? "<p>" + esc(h.caption) + "</p>" : "") +
           '<p class="rv-meta">' + ST[h.status] + (h.copy ? ". Identical copy" : "") + (h.guess ? ". Fits the description, not confirmed" : "") + (h.asked ? ". <b>The person who posted it says it's a mistake.</b>" : "") + "</p>" +
           (can || h.status === "minor" ? '<div class="row"><button class="btn lite" data-do="look">Show the image</button></div><div class="rv-imgs" hidden></div>' : "") +
-          (can ? '<div class="row"><button class="btn" data-do="remove">Remove it</button></div><div class="row"><select aria-label="Why it stays"><option value="">Why does it stay up?</option>' + Object.keys(d.reasons).map(function (k) { return '<option value="' + k + '">' + esc(d.reasons[k]) + "</option>"; }).join("") + '</select><button class="btn lite" data-do="keep">Keep it</button></div>' : "") + "</section>";
+          (can ? '<div class="row"><button class="btn" data-do="remove">Remove it</button></div>' + (no ? "" : '<div class="row"><select aria-label="Why it stays"><option value="">Why does it stay up?</option>' + Object.keys(d.reasons).map(function (k) { return '<option value="' + k + '">' + esc(d.reasons[k]) + "</option>"; }).join("") + '</select><button class="btn lite" data-do="keep">Keep it</button></div>') : "") + "</section>";
       }).join("") +
-      (d.minor && !d.reported ? '<section class="rq"><h2>What did you see?</h2><div class="row"><input id="num" placeholder="CyberTipline report number" aria-label="Report number"><button class="btn" data-do="reported">I reported it</button></div><div class="row"><button class="btn lite" data-do="not_minor">Clearly not under 18</button></div></section>' : "") +
-      (find ? '<section class="rq"><h2>Find the image</h2><div class="row"><input id="link" placeholder="Link to the post" aria-label="Link to the post"><button class="btn" data-do="attach">This is the one</button></div><div class="row"><button class="btn lite" data-do="not_found">I can\'t find it</button></div></section>' : "") +
+      (d.minor && !d.reported ? '<section class="rq"><h2>What did you see?</h2><div class="row"><input id="num" placeholder="CyberTipline report number" aria-label="Report number"><button class="btn" data-do="reported">I reported it</button></div>' + (no ? "" : '<div class="row"><button class="btn lite" data-do="not_minor">Clearly not under 18</button></div>') + "</section>" : "") +
+      (find ? '<section class="rq"><h2>Find the image</h2><div class="row"><input id="link" placeholder="Link to the post" aria-label="Link to the post"><button class="btn" data-do="attach">This is the one</button></div>' + (no ? "" : '<div class="row"><button class="btn lite" data-do="not_found">I can\'t find it</button></div>') + "</section>" : "") +
+      (d.done ? '<section class="rq"><h2>Is it done?</h2><p>Nothing here is still up. If the image they meant is one of these, finish the request and we\'ll write to them.</p><div class="row"><button class="btn" data-do="done">The image is down</button></div></section>' : "") +
+      (d.browse ? '<section class="rq" id="up"><h2>Look through the images</h2><p>These were up when the request arrived. Hide any that could be intimate. If you\'re not sure, hide it. If you can\'t rule out someone under 18, press "May be under 18". That one comes down now and a locked copy is kept.</p><div id="uplist"></div><div class="row"><button class="btn" data-do="browse">Show the images</button></div></section>' : "") +
       (live.length ? '<section class="rq"><h2>May be under 18?</h2><p>If you can\'t rule it out, press this. It comes down now and a locked copy is kept.</p><div class="row"><button class="btn lite" data-do="minor">It may be under 18</button></div></section>' : "");
+  }
+  function shown(r, b) {
+    document.getElementById("uplist").insertAdjacentHTML("beforeend", r.items.map(function (x) {
+      return '<section class="rq" data-kind="' + x.kind + '" data-ref="' + esc(x.ref) + '"><h2>' + NAME[x.kind] + (x.kind === "note" ? " " + esc(x.ref) : "") + "</h2><p>" + (x.shop ? esc(x.shop) : "") + (x.at ? (x.shop ? ", " : "") + when(x.at) : "") + "</p>" + (x.caption ? "<p>" + esc(x.caption) + "</p>" : "") +
+        '<div class="rv-imgs">' + x.images.map(function (i) { return i.indexOf("data:video/") === 0 ? '<video controls playsinline src="' + i + '"></video>' : '<img src="' + i + '" alt="">'; }).join("") + "</div>" + (x.missing ? "<p><b>" + x.missing + " didn't load.</b> Hide it if you can't check it.</p>" : "") + '<div class="row"><button class="btn lite" data-do="hide">Hide it</button><button class="btn lite" data-do="hide" data-minor="1">May be under 18</button></div></section>';
+    }).join(""));
+    if (r.next) { b.dataset.after = r.next; b.textContent = "Show more"; } else b.outerHTML = '<p role="status">That\'s all of them.</p><button class="btn" data-do="again">Back to the request</button>';
   }
   root.onclick = function (e) {
     var b = e.target.closest("[data-do]"); if (!b) return;
     var act = b.dataset.do, box = b.closest("[data-hit]"), d = { do: act }; if (box) d.hit = Number(box.dataset.hit);
+    if (act === "again") delete d.do;
+    if (act === "browse") d.after = b.dataset.after || ""; if (act === "hide") { var it = b.closest("[data-kind]"); d.kind = it.dataset.kind; d.ref = it.dataset.ref; if (b.dataset.minor) d.minor = true; }
     if (act === "keep") { d.reason = box.querySelector("select").value; if (!d.reason) { box.querySelector("select").focus(); return; } }
     if (act === "reported") d.number = document.getElementById("num").value; if (act === "attach") d.where = document.getElementById("link").value;
-    if (b.dataset.sure !== "1" && ["remove", "not_minor", "minor", "not_found"].indexOf(act) >= 0) { b.dataset.sure = "1"; b.textContent = "Press again to confirm"; return; }
+    if (b.dataset.sure !== "1" && ["remove", "not_minor", "minor", "not_found", "done"].indexOf(act) >= 0) { b.dataset.sure = "1"; b.textContent = "Press again to confirm"; return; }
     b.disabled = true;
     call(d).then(function (r) {
       b.disabled = false; if (r.error) { alertLine(b, r.error); return; }
       if (act === "look") { var i = box.querySelector(".rv-imgs"); i.hidden = false; i.innerHTML = r.images.map(function (x) { return '<img src="' + x + '" alt="">'; }).join("") || "<p>No image to show.</p>"; b.remove(); return; }
-      draw(r, "Done."); scrollTo(0, 0);
+      if (act === "browse") return shown(r, b); if (act === "hide") { b.parentNode.innerHTML = '<p role="status"><b>' + (d.minor ? "Taken down and locked." : "Hidden.") + "</b></p>"; return; }
+      draw(r, act === "again" ? "" : "Done."); scrollTo(0, 0);
     }, function () { b.disabled = false; alertLine(b, "That didn't go through. Check your connection and try again."); });
   };
   function alertLine(b, t) { var p = b.parentNode.querySelector(".formmsg") || b.parentNode.appendChild(document.createElement("p")); p.className = "formmsg"; p.setAttribute("role", "status"); p.textContent = t; }
