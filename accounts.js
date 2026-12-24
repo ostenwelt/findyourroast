@@ -103,7 +103,7 @@
         <div class="soon"><span>Recipes</span><span>Coming soon</span></div>
         <button type="button" class="tlink out" data-out>Sign out</button>
         <p class="delacct"><button type="button" class="tlink danger" data-delme>Delete my account</button><span class="meta" id="delMsg" role="status"></span></p>`;
-      notices(m); findMe(m);
+      notices(m); findMe(m); passport(m);
     }));
   }
   // What happened to my own posts and photos after a request about an intimate image. The words come from the server (Valerie's).
@@ -133,6 +133,32 @@
         call({mode: "search_setting", show: on}).then(r => { if (r.show !== on) bad(); else msg(box.querySelector("#fmMsg"), ""); }, bad).then(() => { f.disabled = false; }); });
       if (ok) ok.addEventListener("click", e => { e.stopPropagation(); ok.disabled = true; call({mode: "follow_notice_seen"}).then(r => { if (r.ok) box.querySelector("#fnote").remove(); else ok.disabled = false; }, () => { ok.disabled = false; }); });
     }).catch(() => {});
+  }
+  // The Passport question (words: Valerie, Dec 24, 2026). Asked once, here or in the app, after someone's first logged shop. Leaving without an answer keeps the Passport hidden.
+  function passport(m){
+    if (!A.passportAsk) return;
+    Promise.all([A.passportAsk(), fetch("https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-intel", {method: "POST", headers: {"content-type": "application/json", "x-fyr-session": A.session()}, body: JSON.stringify({mode: "config"})}).then(r => r.json())]).then(([ask, k]) => {
+      if (!k.profilesPublic || !m.querySelector(".prof") || m.querySelector("#passAsk")) return;
+      if (ask !== true) { if (ask === "answered") passSwitch(m); return; }
+      const box = document.createElement("section"); box.className = "blk"; box.id = "passAsk"; box.setAttribute("aria-labelledby", "passT");
+      box.innerHTML = `<div class="bh"><h3 id="passT">Your Passport shows on your profile</h3></div><p class="plain">Others can see the shops you log and your badges. Never your dates, ratings, notes or anything else you add.</p>
+        <div class="two"><button type="button" class="btn" data-pass="1">Keep it on</button><button type="button" class="btn" data-pass="0">Turn it off</button></div>
+        <p class="meta">You can change this in Settings at any time.</p><p class="formmsg" role="status"></p>`;
+      m.querySelector(".prof").after(box);
+      box.addEventListener("click", e => { const b = e.target.closest("[data-pass]"); if (!b) return; e.stopPropagation(); const all = box.querySelectorAll("button"), bad = () => { all.forEach(x => { x.disabled = false; }); msg(box.querySelector(".formmsg"), "Could not save. Try again."); };
+        all.forEach(x => { x.disabled = true; }); A.passportSet(b.dataset.pass === "1").then(ok => { if (ok) { box.remove(); passport(m); } else bad(); }, bad); });
+    }).catch(() => {});
+  }
+  // The same switch as in the app's Settings, for people who have logged a shop and answered the question.
+  function passSwitch(m){
+    if (m.querySelector("#passSw") || !m.querySelector(".prof")) return;
+    const box = document.createElement("section"); box.className = "blk";
+    box.innerHTML = `<div class="bh"><h3>Passport</h3></div><label class="tog" style="margin-top:10px"><span>Show my Passport on my profile</span><input type="checkbox" id="passSw" ${A.passportOn() ? "checked" : ""}><span class="sw" aria-hidden="true"></span></label>
+      <p class="meta">Others see the shops you've logged and your badges. Never your dates, ratings, notes or anything else you add.</p><p class="formmsg" role="status"></p>`;
+    m.querySelector(".soon").before(box);
+    const f = box.querySelector("#passSw");
+    f.addEventListener("change", () => { f.disabled = true; const on = f.checked, bad = () => { f.checked = !on; msg(box.querySelector(".formmsg"), "Could not save. Try again."); };
+      A.passportSet(on).then(ok => { if (!ok) bad(); else msg(box.querySelector(".formmsg"), ""); }, bad).then(() => { f.disabled = false; }); });
   }
   function editProfile(){
     const u = A.user();

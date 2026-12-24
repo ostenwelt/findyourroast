@@ -165,6 +165,10 @@
       if (p.avatar !== undefined) b.avatar = p.avatar;
       const j = await call("profile", b); st.user = j.user; fire(); return api.user();
     },
+    // Passport on the profile: the one-time question after a first logged shop. Nothing shows until it's answered; either answer counts as seen, in the app too.
+    passportOn: () => !!(st.user && st.user.passportPublic),
+    passportAsk: async () => { if (!st.user || !(await call("visits")).count) return false; return st.user.passportPublic && !st.user.passportNoticeSeen ? true : "answered"; },
+    passportSet: async on => { need(); const j = await call("profile", {passportPublic: !!on}); st.user = j.user; return !!j.user.passportPublic === !!on; },
     isSaved: id => st.saved.includes(id),
     saveShop: async id => { need(); await call("save", {shop: key(id), on: true}); if (!st.saved.includes(id)) st.saved.unshift(id); fire(); return true; },
     unsaveShop: async id => { need(); await call("save", {shop: key(id), on: false}); st.saved = st.saved.filter(x => x !== id); fire(); return true; },

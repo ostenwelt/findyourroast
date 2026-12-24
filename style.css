@@ -479,3 +479,5 @@ html[data-acct="off"] .acctlink{display:none}
 .bsrc{color:var(--mute);font-size:13px}
 
 @media(max-width:480px){.homefoot .legal-links>span{flex:0 0 100%}}
+/* Two answers of the same weight, side by side (Passport question, Dec 24) */
+.two{display:flex;gap:12px;margin:14px 0 10px}.two .btn{flex:1 1 0;min-width:0;padding-left:10px;padding-right:10px}

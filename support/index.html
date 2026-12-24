@@ -32,7 +32,7 @@
 <header class="top"><a class="logo" href="../" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a></header>
 <main class="wrap page narrow legal">
 <h1>Get help</h1>
-<p>Tell us what's wrong and we'll look into it. Tick "Write back to me" if you want an answer.</p>
+<p>Tell us what happened and we'll look into it. Tick "Write back to me" if you want an answer.</p>
 <form class="imf" id="pf" novalidate>
 <fieldset><legend>Report a problem</legend>
 <label class="ck"><input type="radio" name="topic" value="broken">Something isn't working</label>
@@ -42,16 +42,15 @@
 <label class="ck"><input type="radio" name="topic" value="intimate">An intimate image</label>
 <label class="ck"><input type="radio" name="topic" value="other">Something else</label></fieldset>
 <div id="rest">
-<label class="ck" id="pt"><input type="checkbox" name="forPerson">This is about safety, someone under 18, a legal matter or a data leak. A person reads it, not AI.</label>
-<label>Your message<small>Tell us what happened. Please leave out passwords, codes and card numbers.</small><textarea name="message" rows="5" maxlength="3000"></textarea></label>
+<label>Your message<small>Please leave out passwords, codes and card numbers.</small><textarea name="message" rows="5" maxlength="3000"></textarea></label>
 <label class="ck"><input type="checkbox" name="reply">Write back to me</label>
 <label id="em" hidden>Your email. We use it only for this report.<input type="email" name="email" maxlength="200" autocomplete="email"></label>
-<p><span id="ai">AI tools (Claude, by Anthropic) may read your report and write the answer.</span> <a href="../privacy/">How we use it</a></p>
-<button class="btn" type="submit">Agree and send</button>
+<p><a href="../privacy/">How we use it</a></p>
+<button class="btn" type="submit">Send</button>
 </div>
 <p class="formmsg" role="status" id="pm"></p>
 </form>
-<p>Form not working? Write to <a href="mailto:roast@owdiscovery.com">roast@owdiscovery.com</a>. AI tools help us read and answer emails too.</p>
+<p>Form not working? Write to <a href="mailto:roast@owdiscovery.com">roast@owdiscovery.com</a>.</p>
 <p>To remove an intimate image, use <a href="../intimate-images/">this form</a>.</p>
 </main>
 <script>
@@ -62,19 +61,13 @@
     if (e.target.name === "topic" && v("topic") === "intimate") { location.href = "../intimate-images/"; return; }
     show();
   };
-  // Some topics always go to a person; for the others the person can ask for it. The line and the button say which.
-  function show() {
-    var always = v("topic") === "person" || v("topic") === "account", person = always || f.elements.forPerson.checked;
-    document.getElementById("pt").hidden = always; em.hidden = !f.elements.reply.checked;
-    document.getElementById("ai").textContent = person ? "A person reads your report, not AI." : "AI tools (Claude, by Anthropic) may read your report and write the answer.";
-    if (b.textContent !== "Try again") b.textContent = person ? "Send" : "Agree and send";
-  }
+  function show() { em.hidden = !f.elements.reply.checked; if (b.textContent !== "Try again") b.textContent = "Send"; }
   addEventListener("pageshow", function () { if (v("topic") === "intimate") f.querySelector("[value=intimate]").checked = false; show(); });
   f.onsubmit = function (e) {
     e.preventDefault(); if (busy) return;
     if (!v("topic")) { m.textContent = "Pick what it's about."; return; }
     busy = b.disabled = true; m.textContent = "Sending…";
-    var d = { mode: "problem_report", topic: v("topic"), message: v("message"), reply: f.elements.reply.checked, forPerson: f.elements.forPerson.checked }; if (d.reply) d.email = v("email");
+    var d = { mode: "problem_report", topic: v("topic"), message: v("message"), reply: f.elements.reply.checked }; if (d.reply) d.email = v("email");
     function again(t) { busy = b.disabled = false; b.textContent = ""; show(); m.textContent = t; }
     function lost() { again("That didn't go through. Your message is still here."); b.textContent = "Try again"; }
     fetch("https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-intel", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(d) })
@@ -86,6 +79,6 @@
   };
 })();
 </script>
-<footer class="wrap foot"><span>Built in public by OWDiscovery</span><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../data-sources/">Data sources</a><a href="../intimate-images/">Remove an intimate image</a></footer>
+<footer class="wrap foot"><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a></footer>
 </body>
 </html>
