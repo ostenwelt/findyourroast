@@ -336,7 +336,7 @@
 
   // ---------- Results ----------
   // Stock photos, spread so neighbors rarely repeat (shop photos from Google show on the full card, with their credit).
-  const POOL = ["cafe-counter","barista-smile","espresso-machine","mug-sunlight","pourover-bar","espresso-pour","cafe-bright","portafilters","pour-mug","v60","roaster-scoop"];
+  const POOL = ["cafe-counter","espresso-machine","mug-sunlight","pourover-bar","espresso-pour","cafe-bright","portafilters","pour-mug","v60","roaster-scoop"];
   const hsh = v => [...String(v)].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
   function photo(shop, drink, i){
     const pref = D.photoFor[drink] || [];
@@ -412,13 +412,14 @@
         <div class="src">${srcLine(s, sel)}</div>
       </div></article>`;
   }
+  const STOCK = "Stock photos, not the shops' own. "; // next to the number of shops, above every list with pictures (Valerie, Dec 24, 2026)
   const noteHTML = t => (state.notice ? `<b>${esc(state.notice)}</b> ` : "") + esc(t) + (state.own && !state.focus ? ` <a href="#" id="ownOff">Show all shops</a>` : "");
   const mapList = (list, o, label) => { window.FYRlist = {list, origin: o || null, label, drink: state.drink}; if (window.FYRmap) window.FYRmap.update(); };
 
   function renderFocus(){
     const F = state.focus, all = F.groups.flatMap(g => g.list);
     $("#rtitle").textContent = F.title; $("#rrow").classList.add("focus");
-    $("#rcount").textContent = ""; $("#rnote").innerHTML = noteHTML(F.note || "");
+    $("#rcount").textContent = ""; $("#rnote").innerHTML = noteHTML(STOCK + (F.note || ""));
     want(all); ROWS = [];
     let n = 0;
     $("#grid").innerHTML = F.groups.filter(g => g.list.length || g.empty).map(g =>
@@ -442,7 +443,7 @@
     $("#sortBtn").hidden = !o; $("#sortLbl").textContent = state.sort === "near" ? "Closest first" : "Best rated first";
     $("#ownChk").checked = state.own;
     $("#rcount").textContent = `${list.length} ${list.length === 1 ? "shop" : "shops"}`;
-    $("#rnote").innerHTML = noteHTML(list.length ? (any ? "" : "Source named on each shop. ") + (o ? "" : (gFail ? "Listed A to Z." : "Best rated first, weighted by number of Google reviews.")) : "");
+    $("#rnote").innerHTML = noteHTML(list.length ? STOCK + (any ? "" : "Source named on each shop. ") + (o ? "" : (gFail ? "Listed A to Z." : "Best rated first, weighted by number of Google reviews.")) : "");
     // Few shops list a flat white by name; show lattes nearby as a separate, labeled section (never counted as flat whites).
     const lattes = state.drink === "flat-white" ? D.shops.filter(s => s.drinks.includes("latte") && !s.drinks.includes("flat-white") && (!state.own || s.roastsOwn) && inR(s)).sort(o ? byNear : (a, b) => a.name.localeCompare(b.name)).slice(0, 12) : [];
     const mi = s => miles(s) !== null ? " · " + miles(s).toFixed(1) + " mi" : "";

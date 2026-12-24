@@ -34,7 +34,7 @@
   function call(d) { d.mode = "case_open"; d.r = key; return fetch("https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-intel", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(d) }).then(function (r) { return r.json(); }); }
   function draw(d) {
     var dl = document.createElement("dl"), title = d.name.charAt(0).toUpperCase() + d.name.slice(1) + " " + d.number;
-    d.rows.concat([["Sent", new Date(d.at).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })]]).forEach(function (r) { var v = el("dd", r[1]); v.style.overflowWrap = "anywhere"; v.style.whiteSpace = "pre-wrap"; dl.append(el("dt", r[0]), v); });
+    d.rows.concat([["Sent", new Date(d.at).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })]]).forEach(function (r) { var v = el("dd", r[1]), ig = /^https:\/\/www\.instagram\.com\/[A-Za-z0-9._]{1,30}\/$/.test(r[1]) && r[0] === "Instagram"; if (ig) { var a = el("a", r[1]); a.href = r[1]; a.target = "_blank"; a.rel = "noopener noreferrer"; v.replaceChildren(a); } v.style.overflowWrap = "anywhere"; v.style.whiteSpace = "pre-wrap"; dl.append(el("dt", r[0]), v); });
     root.replaceChildren(el("h1", title), dl);
     if (d.closed) { root.append(el("p", "Closed.")); return; }
     var row = el("div", ""), m = el("p", d.note || ""); row.className = "rv-act"; m.className = "formmsg"; m.setAttribute("role", "status");

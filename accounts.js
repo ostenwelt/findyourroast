@@ -99,6 +99,7 @@
             ${l.shops.length ? `<ul class="slist">${l.shops.map(shop).filter(Boolean).map(s => shopRow(s, `<button type="button" class="tlink" data-rm="${esc(l.id)}|${esc(s.id)}">Remove</button>`)).join("")}</ul>` : `<p class="meta plain">Empty. Save a shop to this list from its card.</p>`}
             <button type="button" class="tlink danger" data-dellist="${esc(l.id)}">Delete list</button></details></li>`).join("")}</ul>` : `<p class="plain meta">Make a list for a road trip, a work day, or shops to try.</p>`}</section>
         ${claims.length ? `<section class="blk"><div class="bh"><h3>Your shops</h3></div><ul class="slist">${claims.map(c => shop(c.shop)).filter(Boolean).map(s => shopRow(s, `<a class="tlink" href="#owner" data-own="${esc(s.id)}">Edit listing</a>`)).join("")}</ul></section>` : ""}
+        ${saved.length || claims.length || lists.some(l => l.shops.length) ? `<p class="meta plain">Stock photos, not the shops' own.</p>` : ""}
         <div class="soon"><span>Recipes</span><span>Coming soon</span></div>
         <button type="button" class="tlink out" data-out>Sign out</button>
         <p class="delacct"><button type="button" class="tlink danger" data-delme>Delete my account</button><span class="meta" id="delMsg" role="status"></span></p>`;
@@ -215,7 +216,7 @@
   function pending(m, s, c){
     const name = esc(s ? s.name : "Your shop");
     if (c && c.status === "expired") {
-      m.innerHTML = `<h2 class="acth">${name}</h2><p class="lede">Your code expired after 48 hours. Claim the shop again for a new one.</p>
+      m.innerHTML = `<h2 class="acth">${name}</h2><p class="lede">Your code expired after 7 days. Claim the shop again for a new one.</p>
         <button class="btn wide" type="button" id="reClaim">Get a new code</button><p class="formmsg" id="igMsg" role="status"></p>`;
       $("#reClaim").addEventListener("click", () => A.claimShop(s.id).then(() => owner()).catch(err => msg($("#igMsg"), err.message)));
       return;
@@ -226,10 +227,10 @@
         <p class="meta">Once you're verified, this page turns into your listing editor.</p>`;
       return;
     }
-    const h = esc(c.handle), until = c.expires ? new Date(c.expires).toLocaleString([], {weekday: "short", hour: "numeric", minute: "2-digit"}) : "";
+    const h = esc(c.handle), until = c.expires ? new Date(c.expires).toLocaleString([], {weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit"}) : "";
     const status = c.result === "not_found" && c.checked && (!c.requested || c.checked >= c.requested)
-      ? `We couldn't see it yet. Check the bio is public and try again in a minute.`
-      : c.requested ? `Thanks. We check bios every hour, so this page turns into your listing editor within the hour. Keep the code in the bio until then.` : "";
+      ? `We couldn't see the code. Check that it's in the bio, and that the account is public. Then tap "I added it" again.`
+      : c.requested ? `Thanks. A person on our team looks for the code in that public bio. Leave it there until we answer. If you don't hear from us within 7 days, write to us.` : "";
     m.innerHTML = `<h2 class="acth">${name}</h2>
       <p class="lede">Add this code anywhere in <a href="https://www.instagram.com/${h}/" target="_blank" rel="noopener">@${h}</a>'s Instagram bio, then tap "I added it". You can remove it once you're verified.</p>
       <p class="claimcode">${esc(c.code)}</p>
