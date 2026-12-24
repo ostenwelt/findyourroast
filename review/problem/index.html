@@ -34,7 +34,7 @@
   function call(d) { d.mode = "problem_open"; d.r = key; return fetch("https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-intel", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(d) }).then(function (r) { return r.json(); }); }
   function draw(d) {
     var dl = document.createElement("dl"); function row(k, x) { if (x) dl.append(el("dt", k), el("dd", x)); }
-    row("Topic", d.topic + (d.urgent ? " (urgent)" : "")); row("Sent", new Date(d.at).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }));
+    row("Topic", d.topic); row("Urgent", d.urgent ? "Yes" : ""); row("Repeats", d.repeats); row("Sent", new Date(d.at).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }));
     row("Wants an answer", d.email ? "Yes, at " + d.email : d.wantsReply ? "Yes, but the account was deleted, so we have no address" : "No"); row("App version", d.app); row("Phone", d.phone); 
     var p = el("p", d.message); p.style.whiteSpace = "pre-wrap"; p.style.overflowWrap = "anywhere"; p.className = "rv-msg";
     root.replaceChildren(el("h1", "Problem report " + d.number), p, dl);
