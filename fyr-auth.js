@@ -105,7 +105,7 @@
     return j;
   }
   const setToken = t => { token = t; try { t ? localStorage.setItem(TK, t) : (localStorage.removeItem(TK), localStorage.removeItem(MK)); } catch (e) {} };
-  const userOut = u => u && {id: u.id, email: u.email, name: u.display_name || "", username: u.username, avatar: u.avatar, drinks: u.drinks || [], bio: u.bio || "", link: u.link || null, saved: st.saved.slice(), lists: st.lists.map(l => ({...l, shops: l.shops.slice()}))};
+  const userOut = u => u && {id: u.id, email: u.email, name: u.display_name || "", username: u.username, avatar: u.avatar, drinks: u.drinks || [], bio: u.bio || "", link: u.link || null, bioRemoved: !!u.bioRemoved, linkRemoved: !!u.linkRemoved, saved: st.saved.slice(), lists: st.lists.map(l => ({...l, shops: l.shops.slice()}))};
   async function refresh(){
     if (!token) { st.user = null; fire(); return null; }
     try {

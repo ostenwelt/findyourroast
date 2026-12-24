@@ -160,8 +160,8 @@
     f.addEventListener("change", () => { f.disabled = true; const on = f.checked, bad = () => { f.checked = !on; msg(box.querySelector(".formmsg"), "Could not save. Try again."); };
       A.passportSet(on).then(ok => { if (!ok) bad(); else msg(box.querySelector(".formmsg"), ""); }, bad).then(() => { f.disabled = false; }); });
   }
-  // Bio and one link. The fields show once the server says so. The link's text comes from the server: the domain and a short path.
-  const aboutOf = u => (u.bio ? `<p class="plain bio">${esc(u.bio)}</p>` : "") + (u.link ? `<p class="plain bio"><a href="${esc(u.link.url)}" target="_blank" rel="nofollow ugc noopener noreferrer">${esc(u.link.text)}</a></p>` : "");
+  // Bio and one link. The fields show once the server says so. The link's text comes from the server: the domain only.
+  const aboutOf = u => (u.bio ? `<p class="plain bio">${esc(u.bio)}</p>` : "") + (u.link ? `<p class="plain bio"><a href="${esc(u.link.url)}" target="_blank" rel="nofollow ugc noopener noreferrer" aria-label="Link added by @${esc(u.username || "you")}, opens ${esc(u.link.text)}">${esc(u.link.text)}</a></p>` : "");
   const bioOpen = () => fetch("https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-intel", {method: "POST", headers: {"content-type": "application/json", "x-fyr-session": A.session()}, body: JSON.stringify({mode: "config"})}).then(r => r.json()).then(k => !!k.profileBio, () => false);
   function editProfile(){
     const u = A.user();
@@ -176,8 +176,8 @@
       </form>`);
     let photo;
     bioOpen().then(on => { const box = $("#pfAbout"); if (!box || !(on || u.bio || u.link)) return;
-      box.innerHTML = `<label class="lbl">Bio<textarea class="input" id="pfBio" rows="3" aria-describedby="pfBioN pfBioMsg">${esc(u.bio)}</textarea></label><p class="meta" id="pfBioN"></p><p class="formmsg" id="pfBioMsg" role="status"></p>
-        <label class="lbl">Link<input class="input" id="pfLink" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="yoursite.com" value="${esc(u.link ? u.link.url : "")}" aria-describedby="pfLinkMsg"></label><p class="formmsg" id="pfLinkMsg" role="status"></p>`;
+      box.innerHTML = `<label class="lbl">Bio<textarea class="input" id="pfBio" rows="3" aria-describedby="pfBioH pfBioMsg">${esc(u.bio)}</textarea></label><p class="meta" id="pfBioH">Public. Don't share your phone number, address, school or workplace. <span id="pfBioN"></span></p>${u.bioRemoved ? `<p class="plain">We removed your bio because it breaks our rules. You can write a new one.</p>` : ""}<p class="formmsg" id="pfBioMsg" role="status"></p>
+        <label class="lbl">Link<input class="input" id="pfLink" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="https://" value="${esc(u.link ? u.link.url : "")}" aria-describedby="pfLinkH pfLinkMsg"></label><p class="meta" id="pfLinkH">Public. One link that starts with https://</p>${u.linkRemoved ? `<p class="plain">We removed your link because it breaks our rules. You can add a different one.</p>` : ""}<p class="formmsg" id="pfLinkMsg" role="status"></p>`;
       const n = () => { $("#pfBioN").textContent = `${[...$("#pfBio").value.replace(/\s+/g, " ").trim()].length} of 150`; }; $("#pfBio").addEventListener("input", n); n(); box.hidden = false; });
     $("#pfPhoto").addEventListener("change", e => { const f = e.target.files[0]; e.target.value = ""; if (!f) return;
       // Crop step: a circle, like the avatar shows; only the cropped 512 x 512 square is uploaded.
