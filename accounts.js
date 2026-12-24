@@ -102,7 +102,7 @@
         <div class="soon"><span>Recipes</span><span>Coming soon</span></div>
         <button type="button" class="tlink out" data-out>Sign out</button>
         <p class="delacct"><button type="button" class="tlink danger" data-delme>Delete my account</button><span class="meta" id="delMsg" role="status"></span></p>`;
-      notices(m);
+      notices(m); findMe(m);
     }));
   }
   // What happened to my own posts and photos after a request about an intimate image. The words come from the server (Valerie's).
@@ -115,6 +115,22 @@
       m.querySelector(".prof").after(box);
       box.addEventListener("click", e => { const b = e.target.closest("[data-ask]"); if (!b) return; e.stopPropagation(); b.disabled = true;
         call({mode: "intimate_ask", id: Number(b.dataset.ask)}).then(x => { if (x.ok) { const p = document.createElement("p"); p.className = "meta"; p.setAttribute("role", "status"); p.textContent = "A person will check it."; b.replaceWith(p); } else b.disabled = false; }, () => { b.disabled = false; }); });
+    }).catch(() => {});
+  }
+  // "Let people find me in search", and the one-time notice about follows and search. Shows once the server says so (words: Valerie, Dec 24, 2026).
+  function findMe(m){
+    const call = b => fetch("https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-intel", {method: "POST", headers: {"content-type": "application/json", "x-fyr-session": A.session()}, body: JSON.stringify(b)}).then(r => r.json());
+    call({mode: "config"}).then(k => {
+      if ((!k.search && !k.followNotice) || typeof k.searchShow !== "boolean" || !m.querySelector(".prof") || m.querySelector("#findMe")) return;
+      const box = document.createElement("section"); box.className = "blk";
+      box.innerHTML = `<div class="bh"><h3>Settings</h3></div>${k.followNotice ? `<div id="fnote" style="margin:6px 0 18px"><p class="plain" style="margin:0 0 8px">New: people can follow you, and find you by your username or display name. You can turn off being found in Settings.</p><button type="button" class="tlink" id="fnOk">OK</button></div>` : ""}
+        <label class="tog" style="margin-top:10px"><span>Let people find me in search</span><input type="checkbox" id="findMe" ${k.searchShow ? "checked" : ""}><span class="sw" aria-hidden="true"></span></label>
+        <p class="meta">When this is off, you don't show up when people search names. Anyone who knows your @username can still open your profile.</p><p class="formmsg" id="fmMsg" role="status"></p>`;
+      if (k.followNotice) m.querySelector(".prof").after(box); else m.querySelector(".soon").before(box);
+      const f = box.querySelector("#findMe"), ok = box.querySelector("#fnOk");
+      f.addEventListener("change", () => { f.disabled = true; const on = f.checked; const bad = () => { f.checked = !on; msg(box.querySelector("#fmMsg"), "Could not save. Try again."); };
+        call({mode: "search_setting", show: on}).then(r => { if (r.show !== on) bad(); else msg(box.querySelector("#fmMsg"), ""); }, bad).then(() => { f.disabled = false; }); });
+      if (ok) ok.addEventListener("click", e => { e.stopPropagation(); ok.disabled = true; call({mode: "follow_notice_seen"}).then(r => { if (r.ok) box.querySelector("#fnote").remove(); else ok.disabled = false; }, () => { ok.disabled = false; }); });
     }).catch(() => {});
   }
   function editProfile(){
