@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Get help · Find Your Roast</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=202612231250">
+<style>
+.legal h1{font-size:clamp(34px,4.6vw,54px);line-height:1.02;margin:0 0 8px}
+.legal h2{font-size:22px;margin:36px 0 10px}
+.legal h3{font-size:17px;margin:24px 0 8px}
+.legal p,.legal li{font-size:16px;line-height:1.6;color:var(--ink)}
+.legal ul{padding-left:20px;margin:8px 0 16px}
+.legal li{margin:4px 0}
+.legal a{color:var(--red);text-underline-offset:3px;overflow-wrap:anywhere}
+.legal mark.todo{background:#F3E3A6;color:var(--ink);padding:0 3px;border-radius:2px}
+.draftbar{background:#F3E3A6;color:var(--ink);font:500 14px "Schibsted Grotesk",sans-serif;padding:10px var(--g);text-align:center}
+.legal .notice{overflow-wrap:anywhere;margin:16px 0 24px;padding-left:20px;border-left:1px solid var(--ink)}
+.imf label{display:block;margin:0 0 18px;font:500 15px "Schibsted Grotesk",sans-serif}
+.imf small{display:block;font-weight:400;font-size:14px;color:#6B6860;margin:2px 0 6px}
+.imf input:not([type=checkbox]):not([type=radio]),.imf textarea{display:block;width:100%;box-sizing:border-box;margin-top:6px;font:400 16px "Schibsted Grotesk",sans-serif;padding:12px;border:1px solid var(--line);background:var(--card);border-radius:10px;color:var(--ink)}
+.imf fieldset{border:0;padding:0;margin:0 0 18px;font:500 15px "Schibsted Grotesk",sans-serif}.imf legend{padding:0;margin:0 0 6px}
+.imf .ck{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:0 0 10px}.imf .ck input{margin:3px 0 0;flex:none;width:18px;height:18px;accent-color:var(--red)}
+.imf{margin-top:28px}.imf [hidden]{display:none}.imf #pt{margin-bottom:18px}.imf .formmsg{min-height:24px}
+</style>
+</head>
+<body>
+
+<header class="top"><a class="logo" href="../" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a></header>
+<main class="wrap page narrow legal">
+<h1>Get help</h1>
+<p>Tell us what's wrong and we'll look into it. Tick "Write back to me" if you want an answer.</p>
+<form class="imf" id="pf" novalidate>
+<fieldset><legend>Report a problem</legend>
+<label class="ck"><input type="radio" name="topic" value="broken">Something isn't working</label>
+<label class="ck"><input type="radio" name="topic" value="shop">A shop's details are wrong</label>
+<label class="ck"><input type="radio" name="topic" value="person">A person or a post</label>
+<label class="ck"><input type="radio" name="topic" value="account">My account or privacy</label>
+<label class="ck"><input type="radio" name="topic" value="intimate">An intimate image</label>
+<label class="ck"><input type="radio" name="topic" value="other">Something else</label></fieldset>
+<div id="rest">
+<label class="ck" id="pt"><input type="checkbox" name="forPerson">This is about safety, someone under 18, a legal matter or a data leak. A person reads it, not AI.</label>
+<label>Your message<small>Tell us what happened. Please leave out passwords, codes and card numbers.</small><textarea name="message" rows="5" maxlength="3000"></textarea></label>
+<label class="ck"><input type="checkbox" name="reply">Write back to me</label>
+<label id="em" hidden>Your email. We use it only for this report.<input type="email" name="email" maxlength="200" autocomplete="email"></label>
+<p><span id="ai">AI tools (Claude, by Anthropic) may read your report and write the answer.</span> <a href="../privacy/">How we use it</a></p>
+<button class="btn" type="submit">Agree and send</button>
+</div>
+<p class="formmsg" role="status" id="pm"></p>
+</form>
+<p>Form not working? Write to <a href="mailto:roast@owdiscovery.com">roast@owdiscovery.com</a>. AI tools help us read and answer emails too.</p>
+<p>To remove an intimate image, use <a href="../intimate-images/">this form</a>.</p>
+</main>
+<script>
+(function () {
+  var f = document.getElementById("pf"), m = document.getElementById("pm"), em = document.getElementById("em"), b = f.querySelector("button"), busy = false;
+  function v(n) { return f.elements[n].value; }
+  f.onchange = function (e) {
+    if (e.target.name === "topic" && v("topic") === "intimate") { location.href = "../intimate-images/"; return; }
+    show();
+  };
+  // Some topics always go to a person; for the others the person can ask for it. The line and the button say which.
+  function show() {
+    var always = v("topic") === "person" || v("topic") === "account", person = always || f.elements.forPerson.checked;
+    document.getElementById("pt").hidden = always; em.hidden = !f.elements.reply.checked;
+    document.getElementById("ai").textContent = person ? "A person reads your report, not AI." : "AI tools (Claude, by Anthropic) may read your report and write the answer.";
+    if (b.textContent !== "Try again") b.textContent = person ? "Send" : "Agree and send";
+  }
+  addEventListener("pageshow", function () { if (v("topic") === "intimate") f.querySelector("[value=intimate]").checked = false; show(); });
+  f.onsubmit = function (e) {
+    e.preventDefault(); if (busy) return;
+    if (!v("topic")) { m.textContent = "Pick what it's about."; return; }
+    busy = b.disabled = true; m.textContent = "Sending…";
+    var d = { mode: "problem_report", topic: v("topic"), message: v("message"), reply: f.elements.reply.checked, forPerson: f.elements.forPerson.checked }; if (d.reply) d.email = v("email");
+    function again(t) { busy = b.disabled = false; b.textContent = ""; show(); m.textContent = t; }
+    function lost() { again("That didn't go through. Your message is still here."); b.textContent = "Try again"; }
+    fetch("https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-intel", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(d) })
+      .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); }).then(function (r) {
+        if (!r.j.ok) { if (r.s === 400 || r.s === 429) again(r.j.error); else lost(); return; }
+        var p = document.createElement("p"); p.setAttribute("role", "status"); p.textContent = r.j.replyTo ? "We got it. Thank you. We'll write back to " + r.j.replyTo + "." : "We got it. Thank you. You didn't ask for an answer, so we won't write back.";
+        f.replaceChildren(p); p.scrollIntoView({ block: "center" });
+      }).catch(lost);
+  };
+})();
+</script>
+<footer class="wrap foot"><span>Built in public by OWDiscovery</span><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../data-sources/">Data sources</a><a href="../intimate-images/">Remove an intimate image</a></footer>
+</body>
+</html>

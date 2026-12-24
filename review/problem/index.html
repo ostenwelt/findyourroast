@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Problem report · Find Your Roast</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css?v=202612231250">
+<style>
+.rv h1{margin:.2em 0 .4em}.rv-why{color:var(--mute);margin:0 0 18px}
+.rv-imgs{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 0 14px}
+.rv-imgs img{flex:0 0 min(86%,340px);width:min(86%,340px);height:auto;border-radius:6px;scroll-snap-align:start;background:var(--soft)}
+.rv-cap{margin:0 0 6px}.rv-meta{color:var(--mute);font-size:15px;margin:0 0 24px}
+.wl-kick{font:500 13px "Schibsted Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:8px 0 6px}
+.rv-msg{border-top:1px solid var(--line);padding-top:18px}
+.rq{border-top:1px solid var(--line);padding:18px 0}.rq h2{font-size:20px;margin:0 0 4px}.rq .row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.rq p{margin:0 0 8px}
+.rq input,.rq select{font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);max-width:100%;box-sizing:border-box}
+.rv .lite{background:none;color:var(--ink);border:1px solid var(--ink)}.rv dl{margin:0 0 18px}.rv dt{color:var(--mute);font-size:14px}.rv dd{margin:0 0 10px}
+</style>
+</head>
+<body>
+<header class="top"><a class="logo" href="../../" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a></header>
+<main class="wrap page narrow rv" id="rv"><p class="rv-msg">Loading…</p></main>
+<script>
+(function () {
+  var key = new URLSearchParams(location.search).get("r") || "", root = document.getElementById("rv");
+  history.replaceState(null, "", location.pathname); // keep the link out of history and screenshots
+  function el(t, x) { var n = document.createElement(t); n.textContent = x; return n; }
+  function msg(h, p) { root.replaceChildren(el("h1", h), el("p", p)); }
+  function call(d) { d.mode = "problem_open"; d.r = key; return fetch("https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-intel", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(d) }).then(function (r) { return r.json(); }); }
+  function draw(d) {
+    var dl = document.createElement("dl"); function row(k, x) { if (x) dl.append(el("dt", k), el("dd", x)); }
+    row("Topic", d.topic); row("Sent", new Date(d.at).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }));
+    row("Wants an answer", d.email ? "Yes, at " + d.email : d.wantsReply ? "Yes, but the account was deleted, so we have no address" : "No"); row("App version", d.app); row("Phone", d.phone); row("Who may read it", d.person ? "A person only" : "A person or an AI tool");
+    var p = el("p", d.message); p.style.whiteSpace = "pre-wrap"; p.style.overflowWrap = "anywhere"; p.className = "rv-msg";
+    root.replaceChildren(el("h1", "Problem report " + d.number), p, dl);
+    if (d.closed) { root.append(el("p", "Closed.")); return; }
+    var b = el("button", "Done, close it"), m = el("p", ""); b.className = "btn"; m.className = "formmsg"; m.setAttribute("role", "status"); root.append(b, m);
+    b.onclick = function () { b.disabled = true; call({ do: "done" }).then(function (r) { if (r.error) throw 0; draw(r); }).catch(function () { b.disabled = false; m.textContent = "That didn't go through. Try again."; }); };
+  }
+  if (!/^[a-f0-9]{64}$/.test(key)) return msg("This link isn't valid.", "Open the link from the email again.");
+  call({}).then(function (d) { if (d.error) return msg("Nothing to do here.", d.error); draw(d); }, function () { msg("That didn't load.", "Check your connection and open the link again."); });
+})();
+</script>
+</body>
+</html>
