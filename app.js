@@ -74,7 +74,7 @@
   { const best = {}; D.shops.forEach(s => { if (s.neighborhood && s.metro && HOODM[s.metro] && HOODM[s.metro][s.neighborhood] && !D.cities.includes(s.neighborhood)) { const k = s.neighborhood + "|" + s.metro; best[k] = (best[k] || 0) + 1; } });
     const top = {}; Object.entries(best).forEach(([k, n]) => { const [h, m] = k.split("|"); if (!top[h] || n > top[h].n) top[h] = {m, n}; });
     const nm = h => Object.keys(HOODM).filter(m => HOODM[m][h]).length; // "Downtown", in most metros, stays a word, not a place
-    Object.entries(top).forEach(([h, t]) => { if (!HOOD[h] && nm(h) <= 2) HOOD[h] = HOODM[t.m][h]; }); }
+    Object.entries(top).forEach(([h, t]) => { if (!HOOD[h] && nm(h) <= 3) HOOD[h] = HOODM[t.m][h]; }); }
   const PLACES = [...D.cities.map(c => ({ph: toks(c), city: c})), ...Object.keys(HOOD).map(n => ({ph: toks(n), hood: n}))];
   [["atl","Atlanta"],["hotlanta","Atlanta"],["l5p","Little Five Points"],["o4w","Old Fourth Ward"],["vahi","Virginia-Highland"],["va hi","Virginia-Highland"],["virginia highlands","Virginia-Highland"],["eav","East Atlanta Village"],["poncey highlands","Poncey-Highland"]]
     .forEach(([a, n]) => { if (D.cities.includes(n)) PLACES.push({ph: toks(a), city: n}); else if (HOOD[n]) PLACES.push({ph: toks(a), hood: n}); });
@@ -82,9 +82,9 @@
   PLACES.sort((a, b) => b.ph.length - a.ph.length);
   // Shop names: the distinctive words count; "coffee", "cafe", town and drink words don't.
   const GEN = new Set("the and co company coffee coffees cafe caffe roasters roaster roasting roastery roast roasts bar house shop espresso llc inc of at by on a n bakery".split(" "));
-  const COMMON = new Set("blue read because therapy impact patience harbor stereo ash portrait provision circa fellows snobs bean beans brew brews grind grounds java joe mug cup".split(" "));
+  const COMMON = new Set("blue read because therapy impact patience harbor stereo ash portrait provision circa fellows snobs bean beans brew brews grind grounds java joe mug cup yard".split(" "));
   const WEAKW = new Set([...PLACES.flatMap(p => p.ph), ...DRINKW.flatMap(d => d.ph), ...UNL.flatMap(u => u.ph)]);
-  const weak = w => GEN.has(w) || FILL.has(w) || WEAKW.has(w) || w.length < 3;
+  const weak = w => GEN.has(w) || FILL.has(w) || WEAKW.has(w) || WEAKW.has(sing(w)) || w.length < 3;
   const PLW = [...new Set(PLACES.flatMap(p => p.ph))];
   const weakQ = q => weak(q) || PLW.some(w => same(q, w)); // a town typo is a town, not a shop
   const sameShop = (q, w) => same(q, w) || (Math.min(q.length, w.length) >= 7 && q[0] === w[0] && lev(q, w) <= 2);
@@ -104,7 +104,7 @@
         for (const w of e.strong) { const j = qt.findIndex((q, j) => !used[j] && !got.includes(j) && (q === w || sing(q) === sing(w) || (!weakQ(q) && (sameShop(q, w) || (q.length >= 4 && j === qt.length - 1 && w.startsWith(q)))))); if (j >= 0) got.push(j); }
         // more of the shop's full name typed = better ("inman perk" over "Marietta Perks", "summit roswell" over other Summits)
         const extra = qt.filter((q, j) => !used[j] && !got.includes(j) && e.all.some(w => q === w || sing(q) === sing(w))).length;
-        if (got.length === e.strong.length) sc = 5 + got.length + extra * 0.1;
+        if (got.length === e.strong.length) sc = e.t.length === 1 && qt[got[0]] === e.t[0] && e.t[0].length >= 6 ? 11 + extra * 0.1 : 5 + got.length + extra * 0.1; // "Bittersweet" typed exactly ties with "Bitter + Sweet"
         else if (partial && got.some(j => qt[j].length >= 5)) sc = got.length / e.strong.length;
         pos = got;
       }
@@ -115,13 +115,15 @@
     return hits.map(h => h.e.s);
   }
   // Roasters, only as confirmed on each shop's own site or menu (poured.json).
+  // A town's own name is the town, unless more of the roaster's name is typed ("San Francisco" is not Atlanta's "San Francisco Coffee Roasting Co.").
+  const CITYW = new Set(D.cities.map(norm));
   function findRoaster(qt, used){
     const by = {};
     Object.entries(window.FYRpoured || {}).forEach(([id, r]) => { const name = r.replace(/ and others$/, "").replace(/\s*\(.*?\)/, "");
       const strong = toks(name).filter(w => !GEN.has(w) && !FILL.has(w) && !["others","own","lab","roasting"].includes(w)); if (!strong.length) return;
       const k = strong.join(" "); (by[k] = by[k] || {name, strong, ids: []}).ids.push(id); });
     let best = null;
-    for (const r of Object.values(by)) { const pos = r.strong.map(w => qt.findIndex((q, j) => !used[j] && same(q, w))); if (pos.every(j => j >= 0) && (!best || r.strong.length > best.strong.length)) best = {...r, pos}; }
+    for (const r of Object.values(by)) { const pos = r.strong.map(w => qt.findIndex((q, j) => !used[j] && same(q, w))); if (pos.every(j => j >= 0) && !(CITYW.has(r.strong.join(" ")) && !qt.some(q => !FILL.has(q) && !r.strong.includes(q) && toks(r.name).includes(q))) && (!best || r.strong.length > best.strong.length)) best = {...r, pos}; }
     return best;
   }
   function understand(raw){
