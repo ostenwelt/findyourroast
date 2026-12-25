@@ -3591,15 +3591,25 @@ window.FYRmetros = [
     -122.26835,
     4
    ],
+   "Downtown Los Altos": [
+    37.37957,
+    -122.11472,
+    1
+   ],
    "Downtown Los Gatos": [
     37.2213,
     -121.97726,
     1
    ],
+   "Downtown Mountain View": [
+    37.39238,
+    -122.07908,
+    1
+   ],
    "Downtown Oakland": [
-    37.80403,
-    -122.27156,
-    3
+    37.80374,
+    -122.27188,
+    9
    ],
    "Downtown Palo Alto": [
     37.44467,
@@ -3607,18 +3617,33 @@ window.FYRmetros = [
     2
    ],
    "Downtown Pleasanton": [
-    37.66088,
-    -121.87537,
-    1
+    37.6619,
+    -121.87495,
+    2
    ],
    "Downtown Redwood City": [
     37.48785,
     -122.22627,
     1
    ],
+   "Downtown San Jose": [
+    37.33628,
+    -121.88957,
+    3
+   ],
    "Downtown San Mateo": [
     37.56524,
     -122.32266,
+    1
+   ],
+   "Downtown San Rafael": [
+    37.97334,
+    -122.52832,
+    1
+   ],
+   "Downtown Saratoga": [
+    37.25571,
+    -122.0361,
     1
    ],
    "East Cut": [
@@ -3706,15 +3731,10 @@ window.FYRmetros = [
     -122.46535,
     4
    ],
-   "Jack London": [
-    37.79315,
-    -122.26741,
-    1
-   ],
    "Jack London Square": [
-    37.79601,
-    -122.27357,
-    2
+    37.79506,
+    -122.27152,
+    3
    ],
    "Japantown": [
     37.34896,
@@ -3746,7 +3766,7 @@ window.FYRmetros = [
     -122.4351,
     3
    ],
-   "Midtown": [
+   "Midtown Palo Alto": [
     37.43397,
     -122.12959,
     1
@@ -3837,9 +3857,9 @@ window.FYRmetros = [
     1
    ],
    "Richmond District": [
-    37.78357,
-    -122.47489,
-    2
+    37.78304,
+    -122.47527,
+    4
    ],
    "Rockridge": [
     37.84471,
@@ -3886,7 +3906,7 @@ window.FYRmetros = [
     -122.40702,
     3
    ],
-   "Uptown": [
+   "Uptown Oakland": [
     37.81115,
     -122.26584,
     5
