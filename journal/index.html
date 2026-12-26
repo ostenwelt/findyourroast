@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Journal | Find Your Roast</title>
+<meta name="description" content="Coffee, explained without the snobbery.">
+<meta name="theme-color" content="#ECEAE3">
+<link rel="preload" href="/fonts/SchibstedGrotesk.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="/fonts/YoungSerif-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:"Young Serif";src:url(/fonts/YoungSerif-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url(/fonts/SchibstedGrotesk.ttf) format("truetype");font-weight:400 900;font-display:swap}
+html,body{height:100%;margin:0}
+body{overflow:hidden;background:#ECEAE3;color:#1E1D1A;-webkit-font-smoothing:antialiased}
+#root{display:flex;height:100%;height:100dvh;flex:1}
+input,textarea{outline:none}
+:focus-visible{outline:2px solid #C4462B;outline-offset:2px}
+[data-fyr-card]:focus-visible{outline:none}
+.fyr-tiles{filter:sepia(.35) saturate(.7) brightness(1.04)}
+.leaflet-container{font-family:"Schibsted Grotesk",sans-serif;background:#efe8dc}
+/* On a phone the bar floats over the page: every page that scrolls ends above it. The two classes are react-native-web's own for a page that scrolls down. */
+[data-fyr-float] .r-1rnoaur.r-11yh6sk::after{content:"";display:block;flex:none;height:88px}
+noscript{padding:24px;font:17px/1.5 "Schibsted Grotesk",sans-serif}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<script>
+/* Links to the site as it was before: findyourroast.com/#journal/some-story opens that page here. */
+(function(){
+  var h=location.hash.slice(1),to={equipment:"/equipment",setup:"/equipment",roast:"/equipment?part=beans",notes:"/notes",journal:"/journal","for-shops":"/for-shops",signin:"/sign-in",me:"/you",owner:"/owner"};
+  if(location.pathname!=="/"&&location.pathname!=="/index.html")return;
+  if(h.indexOf("journal/")===0&&/^[a-z0-9-]+$/.test(h.slice(8)))history.replaceState(null,"","/journal/"+h.slice(8));
+  else if(Object.prototype.hasOwnProperty.call(to,h))history.replaceState(null,"",to[h]);
+})();
+</script>
+<link rel="preload" href="/_expo/static/css/native-tabs.module-78b0f59737571f455720970791a36bdd.css" as="style">
+<link rel="stylesheet" href="/_expo/static/css/native-tabs.module-78b0f59737571f455720970791a36bdd.css"><link rel="canonical" href="https://findyourroast.com/journal/"><meta property="og:title" content="Journal"><meta property="og:description" content="Coffee, explained without the snobbery."><meta property="og:url" content="https://findyourroast.com/journal/"><meta property="og:site_name" content="Find Your Roast"></head>
+<body>
+<noscript>Find Your Roast needs JavaScript to look up shops. <a href="/privacy/">Privacy</a>, <a href="/terms/">Terms</a>, <a href="/support/">Support</a>.</noscript>
+<div id="root"></div>
+<script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-432601a9e8f9df5e3bc636cccef8f8bc.js" defer></script><script src="/_expo/static/js/web/entry-960ac35bb08eea79aa42f3ccd8a299b9.js" defer></script>
+</body>
+</html>

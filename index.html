@@ -5,183 +5,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Find Your Roast: start with the cup</title>
 <meta name="description" content="Name the drink you want. See which independent specialty coffee shops near you make it.">
-<meta name="claude:search" content="Find Your Roast demo with real metro Atlanta coffee shops: say the drink and the place, like a cortado near Woodstock, and see the independent shops that make it, closest first, with the source named for every drink.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-<script>/* Account state before first paint (Dec 20): read the saved session, so the nav never shows "Sign in" to a signed-in visitor. */
-(function(){var d=document.documentElement,s="out";try{if(/[?&]accounts=0\b/.test(location.search))s="off";else if(localStorage.getItem("fyr.session.v1"))s="in";}catch(e){}d.setAttribute("data-acct",s);})();</script>
-<link rel="stylesheet" href="style.css?v=202612241730">
-</head>
-<body data-v="home">
-<header class="top" id="top">
-  <a class="logo" href="#" id="homeLink" aria-label="find your roast home">f<span class="i">ı<b></b></span>nd your roast</a>
-  <form class="hsearch" id="search2" role="search" autocomplete="off">
-    <svg class="mag" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M12.2 12.2 16 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-    <input id="q2" type="search" enterkeyhint="search" aria-label="Search a drink, a place, a shop or a ZIP" placeholder="A drink, a place, a shop, a ZIP">
-    <button type="submit" class="vh">Search</button>
-  </form>
-  <nav class="mainnav" aria-label="Main"><a href="#roast">Beans</a><a href="#equipment">Equipment</a><a href="#notes">Field notes</a><a href="#journal">Journal</a><a href="#signin" class="acctlink" data-acctlink><span class="acin">Profile</span><span class="acout">Sign in</span></a></nav>
-  <button type="button" class="ibtn" id="sBtn" aria-label="Search" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 18 18" aria-hidden="true"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M12.2 12.2 16 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
-  <button type="button" class="ibtn" id="mBtn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 7h16M3 15h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
-  <nav class="menu" id="menu" aria-label="Menu" hidden>
-    <a href="#roast">Beans</a><a href="#equipment">Equipment</a><a href="#notes">Field notes</a><a href="#journal">Journal</a><a href="#for-shops">For coffee shops</a><a href="#signin" class="acctlink" data-acctlink><span class="acin">Profile</span><span class="acout">Sign in</span></a>
-  </nav>
-</header>
-<script>if(document.documentElement.getAttribute("data-acct")==="in")document.querySelectorAll("[data-acctlink]").forEach(function(a){a.setAttribute("href","#me")});</script>
-
-<div class="home" id="home" data-view="home">
-  <main class="homein">
-    <h1 class="order" id="order">I'd like <span id="hArt">a</span> <button type="button" class="tw" id="hDrink" data-pick="drink" aria-haspopup="dialog">coffee</button> <span id="hPrep">near</span> <button type="button" class="tw" id="hPlace" data-pick="place" aria-haspopup="dialog">me</button>.</h1>
-    <p class="hint">Tap the red words to choose your drink and place.</p>
-    <button type="button" class="btn wide" id="findIt">Find it</button>
-    <p class="locmsg" id="locmsg" role="status"></p>
-    <div class="or"><span>Know the shop?</span></div>
-    <form class="field" id="search" role="search" autocomplete="off">
-      <svg class="mag" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M12.2 12.2 16 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-      <input id="q" type="search" enterkeyhint="search" aria-label="Search a shop or a roaster" placeholder="Search a shop or a roaster">
-      <button type="submit" class="vh">Search</button>
-    </form>
-    <h2 class="favh">Or start with a favorite</h2>
-    <div class="favs" id="favs"></div>
-  </main>
-  <footer class="homefoot"><a href="#for-shops">For coffee shops</a><span class="legal-links"><span>Built in public by OWDiscovery</span><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="data-sources/">Data sources</a><a href="intimate-images/">Remove an intimate image</a></span></footer>
-</div>
-
-<div class="rview" id="rview" data-view="results" hidden>
-  <main class="res" id="results">
-    <section class="rlist">
-      <h2 class="rtitle" id="rtitle"></h2>
-      <div class="rrow" id="rrow">
-        <button type="button" class="tctl" id="distBtn" aria-haspopup="dialog"><span id="distLbl">Within 10 mi</span><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></button>
-        <label class="tchk"><input type="checkbox" id="ownChk"><span class="box" aria-hidden="true"></span>Roasts its own</label>
-        <button type="button" class="tctl dsk" id="sortBtn" aria-haspopup="dialog"><span id="sortLbl">Closest first</span><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></button>
-        <span class="rcount" id="rcount"></span>
-      </div>
-      <p class="rnote" id="rnote"></p>
-      <div class="grid" id="grid"></div>
-      <footer class="foot">
-        <span>Independent specialty coffee shops, no chains. Drinks from each shop's own menu or its Google Maps menu, with the source named. Photos are stock unless marked Google.</span>
-        <span>Built in public by OWDiscovery</span>
-        <span class="legal-links"><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="data-sources/">Data sources</a><a href="intimate-images/">Remove an intimate image</a></span>
-      </footer>
-    </section>
-    <aside class="mapbox" id="mapbox" aria-label="Map"><div id="map"></div></aside>
-  </main>
-  <button type="button" class="mappill" id="vMap" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3.5 5.5 2l5 1.5 4-1.5v10.5l-4 1.5-5-1.5-4 1.5z M5.5 2v10.5 M10.5 3.5V14" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linejoin="round"/></svg><span id="vMapLbl">Map</span></button>
-</div>
-
-<div class="xview" id="shopsview" data-view="shops" hidden>
-  <main class="wrap page narrow">
-    <h2>Own a coffee shop?</h2>
-    <p class="lede">Claim your listing for free and keep your drinks, photos and coffee up to date. Your changes show on your listing as "From the owner".</p>
-    <a class="btn" href="#owner" id="claimBtn" data-acct hidden>Claim your shop</a>
-    <p class="small" id="claimSoon">Claiming opens soon. Until then, write to us from your shop's own email and we'll fix your listing.</p>
-  </main>
-</div>
-
-<div class="xview" id="roastview" data-view="roast" hidden>
-  <main class="wrap page">
-    <h2>Find your roast</h2>
-    <p class="lede">Pick how you brew, then tell us what you like in a coffee. We'll match beans you can buy, using each roaster's own tasting notes.</p>
-    <p class="brewpick" id="beanBrew" role="group" aria-label="How you brew"></p>
-    <form class="search big roastq" id="beanForm" autocomplete="off">
-      <input id="beanQ" type="text" aria-label="What you like in a coffee" placeholder="Blueberry, bright, a light roast">
-      <button type="submit">Find beans</button>
-    </form>
-    <div class="chips dark" id="beanChips" aria-label="Flavor ideas"></div>
-    <p class="rnote" id="beanNote"></p>
-    <div class="beans" id="beanOut"></div>
-  </main>
-  <footer class="wrap foot"><span>Built in public by OWDiscovery</span><span class="legal-links"><a href="#">Find a cup</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="data-sources/">Data sources</a><a href="intimate-images/">Remove an intimate image</a></span></footer>
-</div>
-<div class="xview" id="setupview" data-view="setup" hidden>
-  <main class="wrap page">
-    <h2>Equipment for home</h2>
-    <p class="lede">Pick the drink you want to make at home and your budget. We'll show the least you need to start, the best value, and the top of the line.</p>
-    <form class="setupform" id="setupForm">
-      <div class="chips dark" id="setupDrinks" aria-label="Drink"></div>
-      <label class="budget">Budget <span>$</span><input id="budget" type="number" inputmode="numeric" min="0" step="10" placeholder="500"></label>
-      <button class="btn" type="submit">Show my equipment</button>
-    </form>
-    <div id="setupOut"></div>
-  </main>
-  <footer class="wrap foot"><span>Built in public by OWDiscovery</span><span class="legal-links"><a href="#">Find a cup</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="data-sources/">Data sources</a><a href="intimate-images/">Remove an intimate image</a></span></footer>
-</div>
-<div class="xview" id="notesview" data-view="notes" hidden>
-  <main class="wrap page">
-    <h2>Field notes</h2>
-    <p class="lede">What did you order, and was it good? Leave a note for the next person looking for that cup.</p>
-    <form class="noteform" id="noteForm">
-      <label>Shop <select id="nShop" required></select></label>
-      <label>Drink <select id="nDrink"></select></label>
-      <label class="wide">Your note <textarea id="nBody" maxlength="5000" rows="3" data-max="5000" placeholder="Natural Ethiopian on V60, bright and clean. Ask for it, it's not on the board." required></textarea><span class="ncount" aria-live="polite"></span></label>
-      <div class="nphotos wide"><div class="nthumbs" id="nThumbs"></div><label class="addph" id="nAddPh"><input type="file" id="nPh" accept="image/*" multiple class="vh">Add photos from your visit</label><span class="small">Up to 3. Your own photos only, no close-ups of staff or other guests without their OK. We remove location data before storing them.</span></div>
-      <div class="who wide" id="nWho"></div>
-      <button class="btn" type="submit">Post note</button>
-      <p class="small">Notes and replies are public and come from visitors, not checked by us. Flagged ones are hidden and reviewed.</p>
-      <p class="formmsg" id="nMsg" role="status"></p>
-    </form>
-    <div id="noteList" class="notes"></div>
-    <section class="rules" id="noteRules">
-      <h3 class="serif">Notes rules</h3>
-      <ul>
-        <li>Write about the coffee and your visit: what you ordered, how it tasted, what to ask for.</li>
-        <li>No staff names, no health or safety accusations, no links or contact details.</li>
-        <li>Photos must be your own. No close-ups of staff or other guests without their OK.</li>
-        <li>Don't post notes about a shop you own or work for. A verified owner can reply to notes about their shop, marked Owner.</li>
-        <li>We don't write, edit, pay for or vote on notes. We may remove any note.</li>
-      </ul>
-      <h3 class="serif">What we keep</h3>
-      <p>Your note or reply, any photos (we remove location data before storing them), your @username or "Anonymous" as you choose, and a scrambled code made from your network address. The code is used only to limit posting and to count one flag per person per note, and it is deleted after 30 days. If you're signed in we keep a private link to your account, so you can delete what you posted and it goes when your account does. Notes stay up until they are removed.</p>
-      <h3 class="serif">Ask us to remove a note</h3>
-      <form class="noteform removal" id="removeForm">
-        <label class="wide">Which note, and why <textarea id="rWhat" maxlength="600" rows="2" required placeholder="The note about ... at ... It names a staff member."></textarea></label>
-        <label>How to reach you (optional) <input id="rReply" maxlength="120" placeholder="Only if you want a reply"></label>
-        <button class="btn" type="submit">Send request</button>
-        <p class="formmsg" id="rMsg" role="status"></p>
-      </form>
-      <p class="small">A person reads every request. For a nude or sexual image posted without consent, use <a href="intimate-images/">Remove an intimate image</a>.</p>
-    </section>
-  </main>
-  <footer class="wrap foot"><span>Built in public by OWDiscovery</span><span class="legal-links"><a href="#">Find a cup</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="data-sources/">Data sources</a><a href="intimate-images/">Remove an intimate image</a></span></footer>
-</div>
-<div class="xview" id="journalview" data-view="journal" hidden>
-  <main class="wrap page" id="journalMain"></main>
-  <footer class="wrap foot"><span>Built in public by OWDiscovery</span><span class="legal-links"><a href="#">Find a cup</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="data-sources/">Data sources</a><a href="intimate-images/">Remove an intimate image</a></span></footer>
-</div>
-
-<!-- Accounts: open to everyone since Dec 20, 2026 (Marcio's go). ?accounts=0 hides them again. -->
-<div class="xview acct" id="signinview" data-view="signin" hidden>
-  <main class="wrap page narrow" id="signinMain"></main>
-</div>
-<div class="xview acct" id="meview" data-view="me" hidden>
-  <main class="wrap page narrow" id="meMain"></main>
-</div>
-<div class="xview acct" id="ownerview" data-view="owner" hidden>
-  <main class="wrap page narrow" id="ownerMain"></main>
-</div>
-
-<div class="sheet" id="sheet" hidden>
-  <div class="scrim" data-close></div>
-  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" tabindex="-1">
-    <div class="grab" aria-hidden="true"></div>
-    <button type="button" class="xbtn" data-close aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2 2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
-    <div id="sheetBody"></div>
-  </div>
-</div>
-
-<script src="metros.js?v=202612241730"></script>
-<script src="data.js?v=202612241730"></script>
-<script src="sponsors.js?v=202612241730"></script>
-<script src="menus.js?v=202612241730"></script>
-<script src="socials.js?v=202612241730"></script>
-<script src="fyr-auth.js?v=202612241730"></script>
-<script src="app.js?v=202612241730"></script>
-<script src="extras.js?v=202612241730"></script>
-<script src="beans.js?v=202612241730"></script>
-<script src="map.js?v=202612241730"></script>
-<script src="crop.js?v=202612241730"></script>
-<script src="accounts.js?v=202612241730"></script>
+<meta name="theme-color" content="#ECEAE3">
+<link rel="preload" href="/fonts/SchibstedGrotesk.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="/fonts/YoungSerif-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:"Young Serif";src:url(/fonts/YoungSerif-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url(/fonts/SchibstedGrotesk.ttf) format("truetype");font-weight:400 900;font-display:swap}
+html,body{height:100%;margin:0}
+body{overflow:hidden;background:#ECEAE3;color:#1E1D1A;-webkit-font-smoothing:antialiased}
+#root{display:flex;height:100%;height:100dvh;flex:1}
+input,textarea{outline:none}
+:focus-visible{outline:2px solid #C4462B;outline-offset:2px}
+[data-fyr-card]:focus-visible{outline:none}
+.fyr-tiles{filter:sepia(.35) saturate(.7) brightness(1.04)}
+.leaflet-container{font-family:"Schibsted Grotesk",sans-serif;background:#efe8dc}
+/* On a phone the bar floats over the page: every page that scrolls ends above it. The two classes are react-native-web's own for a page that scrolls down. */
+[data-fyr-float] .r-1rnoaur.r-11yh6sk::after{content:"";display:block;flex:none;height:88px}
+noscript{padding:24px;font:17px/1.5 "Schibsted Grotesk",sans-serif}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<script>
+/* Links to the site as it was before: findyourroast.com/#journal/some-story opens that page here. */
+(function(){
+  var h=location.hash.slice(1),to={equipment:"/equipment",setup:"/equipment",roast:"/equipment?part=beans",notes:"/notes",journal:"/journal","for-shops":"/for-shops",signin:"/sign-in",me:"/you",owner:"/owner"};
+  if(location.pathname!=="/"&&location.pathname!=="/index.html")return;
+  if(h.indexOf("journal/")===0&&/^[a-z0-9-]+$/.test(h.slice(8)))history.replaceState(null,"","/journal/"+h.slice(8));
+  else if(Object.prototype.hasOwnProperty.call(to,h))history.replaceState(null,"",to[h]);
+})();
+</script>
+<link rel="preload" href="/_expo/static/css/native-tabs.module-78b0f59737571f455720970791a36bdd.css" as="style">
+<link rel="stylesheet" href="/_expo/static/css/native-tabs.module-78b0f59737571f455720970791a36bdd.css"><link rel="canonical" href="https://findyourroast.com/"><meta property="og:title" content="Find Your Roast: start with the cup"><meta property="og:description" content="Name the drink you want. See which independent specialty coffee shops near you make it."><meta property="og:url" content="https://findyourroast.com/"><meta property="og:site_name" content="Find Your Roast"></head>
+<body>
+<noscript>Find Your Roast needs JavaScript to look up shops. <a href="/privacy/">Privacy</a>, <a href="/terms/">Terms</a>, <a href="/support/">Support</a>.</noscript>
+<div id="root"></div>
+<script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-432601a9e8f9df5e3bc636cccef8f8bc.js" defer></script><script src="/_expo/static/js/web/entry-960ac35bb08eea79aa42f3ccd8a299b9.js" defer></script>
 </body>
 </html>
