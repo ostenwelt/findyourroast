@@ -3389,6 +3389,35 @@ window.FYR = {
   "rating": null,
   "reviews": null,
   "roastsOwn": false
+ },
+ {
+  "id": "m160",
+  "metro": "mia",
+  "name": "Café Grumpy Coral Gables",
+  "neighborhood": null,
+  "city": "Coral Gables",
+  "website": "https://cafegrumpy.com/coral-gables/",
+  "menu_url": "https://cafe-grumpy.square.site/?location=2AH1YCS8MDV1Q",
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "flat-white",
+   "cold-brew",
+   "drip"
+  ],
+  "visited": {},
+  "brew_methods": [],
+  "roast": null,
+  "roaster": null,
+  "checkedLabel": "Dec 27, 2026",
+  "lat": 25.74849,
+  "lng": -80.25866,
+  "place": "places/ChIJ31lrP5e32YgRCaQJ1mQKtd4",
+  "rating": null,
+  "reviews": null,
+  "roastsOwn": true
  }
 ]
 };
