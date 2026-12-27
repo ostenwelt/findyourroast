@@ -54,6 +54,7 @@ window.FYR = {
   "lat": 37.40461,
   "lng": -121.98302,
   "place": null,
+  "mapId": "places/ChIJE07db9LJj4AR5cDo8MgwYqo",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -83,6 +84,7 @@ window.FYR = {
   "lat": 37.353,
   "lng": -121.93925,
   "place": null,
+  "mapId": "places/ChIJ2w3Rm9TLj4ARah6Rc7gGT8E",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -112,6 +114,7 @@ window.FYR = {
   "lat": 37.38784,
   "lng": -122.08285,
   "place": null,
+  "mapId": "places/ChIJxwQEyDK3j4AR59pi_8IhYN8",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -384,6 +387,7 @@ window.FYR = {
   "lat": 37.45526,
   "lng": -122.18585,
   "place": null,
+  "mapId": "places/ChIJr43hcB2lj4ARETcKOtL4SP0",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -406,6 +410,7 @@ window.FYR = {
   "lat": 37.78965,
   "lng": -122.39544,
   "place": null,
+  "mapId": "places/ChIJZTx2MVOBhYARcUzH3cTQN7I",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -428,6 +433,7 @@ window.FYR = {
   "lat": 37.74213,
   "lng": -122.49856,
   "place": null,
+  "mapId": "places/ChIJUaf97nt9j4AR5zDiKQn-4ks",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -450,6 +456,7 @@ window.FYR = {
   "lat": 37.74169,
   "lng": -122.50522,
   "place": null,
+  "mapId": "places/ChIJyQd9b2N9j4ARU0bf2M8oyAk",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -472,6 +479,7 @@ window.FYR = {
   "lat": 37.75674,
   "lng": -122.50231,
   "place": null,
+  "mapId": "places/ChIJee4DupqHhYARXadb2DlBtr8",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -494,6 +502,7 @@ window.FYR = {
   "lat": 37.78845,
   "lng": -122.40332,
   "place": null,
+  "mapId": "places/ChIJJ9p1pEeBhYARhJozzK_Zqhc",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -516,6 +525,7 @@ window.FYR = {
   "lat": 37.7983,
   "lng": -122.40001,
   "place": null,
+  "mapId": "places/ChIJi7zRBSKBhYARDBE08ZVsLq0",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -538,6 +548,7 @@ window.FYR = {
   "lat": 37.77286,
   "lng": -122.51078,
   "place": null,
+  "mapId": "places/ChIJIWto0vGHhYAR1koqXLM7-Io",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -1043,6 +1054,7 @@ window.FYR = {
   "lat": 37.868,
   "lng": -122.26626,
   "place": null,
+  "mapId": "places/ChIJA5uBzst_hYARVF2wGt7w4Xc",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -1065,6 +1077,7 @@ window.FYR = {
   "lat": 37.8679,
   "lng": -122.25771,
   "place": null,
+  "mapId": "places/ChIJgagtB_N9hYAR4ZNQYTaG8f0",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -1175,6 +1188,7 @@ window.FYR = {
   "lat": 37.24344,
   "lng": -121.96053,
   "place": null,
+  "mapId": "places/ChIJIxW2TLg1joAReMhiTZbv198",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -1203,6 +1217,7 @@ window.FYR = {
   "lat": 37.23019,
   "lng": -121.88455,
   "place": null,
+  "mapId": "places/ChIJXQNV_kMxjoARkqU87x0hPFQ",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -1297,6 +1312,7 @@ window.FYR = {
   "lat": 37.82834,
   "lng": -122.26051,
   "place": null,
+  "mapId": "places/ChIJQ8kInJB9hYARc0xnrLM63g4",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -1381,6 +1397,7 @@ window.FYR = {
   "lat": 37.76241,
   "lng": -122.43471,
   "place": null,
+  "mapId": "places/ChIJPWoYgzd_j4AR7PrwT99dxNc",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -1405,6 +1422,7 @@ window.FYR = {
   "lat": 37.80656,
   "lng": -122.42023,
   "place": null,
+  "mapId": "places/ChIJUQjvVuGAhYARhIDdnGlSvac",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -1502,6 +1520,7 @@ window.FYR = {
   "lat": 37.795,
   "lng": -122.42144,
   "place": null,
+  "mapId": "places/ChIJX9FnLOqAhYARMWD0m8kYud4",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -1524,6 +1543,7 @@ window.FYR = {
   "lat": 37.86874,
   "lng": -122.29927,
   "place": null,
+  "mapId": "places/ChIJU4dMfyZ_hYAR03zYTFRoQw4",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -1697,6 +1717,7 @@ window.FYR = {
   "lat": 37.78584,
   "lng": -122.4071,
   "place": null,
+  "mapId": "places/ChIJO4z2So-AhYARIJ9Y5RRTcQ0",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -1719,6 +1740,7 @@ window.FYR = {
   "lat": 37.32613,
   "lng": -121.94411,
   "place": null,
+  "mapId": "places/ChIJ4xXU8B7Lj4ARiNz3aBA_JR8",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -2105,6 +2127,7 @@ window.FYR = {
   "lat": 37.37,
   "lng": -121.99789,
   "place": null,
+  "mapId": "places/ChIJV-Z8vxG3j4ARmItnvY25KAo",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -2127,6 +2150,7 @@ window.FYR = {
   "lat": 37.45206,
   "lng": -122.18555,
   "place": null,
+  "mapId": "places/ChIJ2aR2-6-kj4ARCRsRgFybxcc",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -2149,6 +2173,7 @@ window.FYR = {
   "lat": 37.48674,
   "lng": -122.22668,
   "place": null,
+  "mapId": "places/ChIJgycuT0qjj4ARSXGzPXlqVdo",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -2231,6 +2256,7 @@ window.FYR = {
   "lat": 37.78741,
   "lng": -122.43346,
   "place": null,
+  "mapId": "places/ChIJ844xLVCBhYARnhgW3uG5GqU",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -2261,6 +2287,7 @@ window.FYR = {
   "lat": 37.79984,
   "lng": -122.40978,
   "place": null,
+  "mapId": "places/ChIJZbiTsj6BhYARIq_J1zorxxA",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -2336,6 +2363,7 @@ window.FYR = {
   "lat": 37.44462,
   "lng": -122.16538,
   "place": null,
+  "mapId": "places/ChIJCx18PDe7j4ARWiGmoE-TsMg",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -2365,6 +2393,7 @@ window.FYR = {
   "lat": 37.40892,
   "lng": -122.14822,
   "place": null,
+  "mapId": "places/ChIJl4_VYA-7j4ARsw5dATsflas",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -2395,6 +2424,7 @@ window.FYR = {
   "lat": 37.39985,
   "lng": -122.1116,
   "place": null,
+  "mapId": "places/ChIJRYr-zZKxj4ARAjY61a9M-7M",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -2424,6 +2454,7 @@ window.FYR = {
   "lat": 37.44472,
   "lng": -122.16149,
   "place": null,
+  "mapId": "places/ChIJY5UIijm7j4ARPkLgY0DXJuI",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -2453,6 +2484,7 @@ window.FYR = {
   "lat": 37.48785,
   "lng": -122.22627,
   "place": null,
+  "mapId": "places/ChIJAXoUoF-jj4ARvAJZexfL5mY",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -2503,6 +2535,7 @@ window.FYR = {
   "lat": 37.77553,
   "lng": -122.41591,
   "place": null,
+  "mapId": "places/ChIJwWFeq52AhYARTvqup77A3MQ",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -2525,6 +2558,7 @@ window.FYR = {
   "lat": 37.7882,
   "lng": -122.44069,
   "place": null,
+  "mapId": "places/ChIJdUcFAJaBhYARZYwJninw6_M",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -2713,6 +2747,7 @@ window.FYR = {
   "lat": 37.57726,
   "lng": -121.9807,
   "place": null,
+  "mapId": "places/ChIJBUN0jW3Aj4ARiUk9mQkTgQ8",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -2919,6 +2954,7 @@ window.FYR = {
   "lat": 37.85904,
   "lng": -122.48523,
   "place": null,
+  "mapId": "places/ChIJix1ZlBWFhYARYGvaX0v1wHY",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -2943,6 +2979,7 @@ window.FYR = {
   "lat": 37.81225,
   "lng": -122.26106,
   "place": null,
+  "mapId": "places/ChIJWQZf8E2Hj4ARneCLWFotC-U",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -2967,6 +3004,7 @@ window.FYR = {
   "lat": 37.80534,
   "lng": -122.43185,
   "place": null,
+  "mapId": "places/ChIJA_rvjdiAhYARb0vVE-Pyauk",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -2991,6 +3029,7 @@ window.FYR = {
   "lat": 37.906,
   "lng": -122.54837,
   "place": null,
+  "mapId": "places/ChIJ3Qt5gHKQhYAR1lasgUpcLIY",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -3015,6 +3054,7 @@ window.FYR = {
   "lat": 37.78662,
   "lng": -122.39834,
   "place": null,
+  "mapId": "places/ChIJgXCr_HyAhYARwuh0KYbwaMc",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -3039,6 +3079,7 @@ window.FYR = {
   "lat": 37.93284,
   "lng": -122.53581,
   "place": null,
+  "mapId": "places/ChIJKebd7HiahYARwmuokgSAmF0",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -3063,6 +3104,7 @@ window.FYR = {
   "lat": 37.88168,
   "lng": -122.52455,
   "place": null,
+  "mapId": "places/ChIJ_xysbEWFhYARaOgxXbOaEzg",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -3087,6 +3129,7 @@ window.FYR = {
   "lat": 37.58985,
   "lng": -122.33611,
   "place": null,
+  "mapId": "places/ChIJTwNzZj-dj4AR9PC4yJb4IIM",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -3552,6 +3595,7 @@ window.FYR = {
   "lat": 37.75447,
   "lng": -122.41859,
   "place": null,
+  "mapId": "places/ChIJC0tDSj9-j4AROcvQfiqe1y8",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -3574,6 +3618,7 @@ window.FYR = {
   "lat": 37.7563,
   "lng": -122.41935,
   "place": null,
+  "mapId": "places/ChIJ2UJv_XV_j4ARs96Zq1r57kA",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -3825,6 +3870,7 @@ window.FYR = {
   "lat": 37.80281,
   "lng": -122.27268,
   "place": null,
+  "mapId": "places/ChIJBUIEOsCBj4ARTchv2E3j4Ds",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -3849,6 +3895,7 @@ window.FYR = {
   "lat": 37.76148,
   "lng": -122.2448,
   "place": null,
+  "mapId": "places/ChIJwf3zBeqHj4ARhvAlyTJSTrY",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -3873,6 +3920,7 @@ window.FYR = {
   "lat": 37.89052,
   "lng": -122.29131,
   "place": null,
+  "mapId": "places/ChIJcTuHUTR5hYARkHtlWTIsujE",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -3898,6 +3946,7 @@ window.FYR = {
   "lat": 37.90646,
   "lng": -122.06723,
   "place": null,
+  "mapId": "places/ChIJYalEwMBhhYARczpWf_tAdOs",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -3923,6 +3972,7 @@ window.FYR = {
   "lat": 37.81303,
   "lng": -122.26266,
   "place": null,
+  "mapId": "places/ChIJG_N_OQCHj4ARinwRVnnhvsQ",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -3947,6 +3997,7 @@ window.FYR = {
   "lat": 37.84374,
   "lng": -122.2517,
   "place": null,
+  "mapId": "places/ChIJ8xdRjcJ9hYARM0sJ4KjvIe4",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -4006,6 +4057,7 @@ window.FYR = {
   "lat": 37.7544,
   "lng": -122.47697,
   "place": null,
+  "mapId": "places/ChIJrdB62Il9j4ARsRPxJPHaaqQ",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -4037,6 +4089,7 @@ window.FYR = {
   "lat": 37.3745,
   "lng": -122.0327,
   "place": null,
+  "mapId": "places/ChIJjxwjX4-3j4ARuEbvyEr8wXA",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -4068,6 +4121,7 @@ window.FYR = {
   "lat": 37.78227,
   "lng": -122.48099,
   "place": null,
+  "mapId": "places/ChIJr0cIUgWHhYAR52foWFmMYLw",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -4099,6 +4153,7 @@ window.FYR = {
   "lat": 37.79126,
   "lng": -122.4058,
   "place": null,
+  "mapId": "places/ChIJkXXugh2BhYAR2nQNOhnYDmA",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -4326,6 +4381,7 @@ window.FYR = {
   "lat": 37.73565,
   "lng": -122.50294,
   "place": null,
+  "mapId": "places/ChIJTWKrGHB9j4ARxSQFqCUSFq8",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -4353,6 +4409,7 @@ window.FYR = {
   "lat": 37.76044,
   "lng": -122.50908,
   "place": null,
+  "mapId": "places/ChIJgSqBnZaHhYARhZdyjXrqU-E",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -4541,6 +4598,7 @@ window.FYR = {
   "lat": 37.54501,
   "lng": -122.30602,
   "place": null,
+  "mapId": "places/ChIJgb-xRfmej4ARck6mLp3MPCg",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -4570,6 +4628,7 @@ window.FYR = {
   "lat": 37.55701,
   "lng": -122.27037,
   "place": null,
+  "mapId": "places/ChIJiw7MD46fj4ARLGxWNws8w3s",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -4976,6 +5035,7 @@ window.FYR = {
   "lat": 37.76172,
   "lng": -122.41999,
   "place": null,
+  "mapId": "places/ChIJFUuuvzx-j4ARAYJkkQoM5so",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -5005,6 +5065,7 @@ window.FYR = {
   "lat": 37.76145,
   "lng": -122.42569,
   "place": null,
+  "mapId": "places/ChIJWTFRxr5_j4ARCwmHyIy7RgI",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -5034,6 +5095,7 @@ window.FYR = {
   "lat": 37.76388,
   "lng": -122.39525,
   "place": null,
+  "mapId": "places/ChIJ_e_mC2B_j4ARHJS5QQaIqnk",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -5165,6 +5227,7 @@ window.FYR = {
   "lat": 37.48349,
   "lng": -122.22436,
   "place": null,
+  "mapId": "places/ChIJZzujHgCjj4ARJ84UpAT5gYs",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -5298,6 +5361,7 @@ window.FYR = {
   "lat": 37.74606,
   "lng": -122.42679,
   "place": null,
+  "mapId": "places/ChIJu0OEKmp-j4AR18iMt8X_GtE",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -5320,6 +5384,7 @@ window.FYR = {
   "lat": 37.73898,
   "lng": -122.4148,
   "place": null,
+  "mapId": "places/ChIJG4BfvVl-j4ARigns2HVOXOM",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -5489,6 +5554,7 @@ window.FYR = {
   "lat": 37.80463,
   "lng": -122.27359,
   "place": null,
+  "mapId": "places/ChIJnXQrAbGAj4ARNBH6Vrmx70E",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -5517,6 +5583,7 @@ window.FYR = {
   "lat": 37.80697,
   "lng": -122.26747,
   "place": null,
+  "mapId": "places/ChIJSze3-7KAj4ARAVVfQvHPz6Q",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -5763,6 +5830,7 @@ window.FYR = {
   "lat": 37.33558,
   "lng": -121.88545,
   "place": null,
+  "mapId": "places/ChIJufSDDADNj4AR_VRbDR3EqZ8",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -5791,6 +5859,7 @@ window.FYR = {
   "lat": 37.32535,
   "lng": -122.01285,
   "place": null,
+  "mapId": "places/ChIJIfcz0eO1j4ARSA9xoH6XYPg",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -5819,6 +5888,7 @@ window.FYR = {
   "lat": 37.77818,
   "lng": -122.39392,
   "place": null,
+  "mapId": "places/ChIJoyIt12h_j4ARbL8Vvm8F0YQ",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -5847,6 +5917,7 @@ window.FYR = {
   "lat": 37.33117,
   "lng": -121.88702,
   "place": null,
+  "mapId": "places/ChIJz1LOsPnNj4ARsOE14qXH6v0",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -6231,6 +6302,7 @@ window.FYR = {
   "lat": 37.8684,
   "lng": -122.26755,
   "place": null,
+  "mapId": "places/ChIJJ_5qFQB_hYARa8a9vdJkBZg",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -6260,6 +6332,7 @@ window.FYR = {
   "lat": 37.56453,
   "lng": -122.27021,
   "place": null,
+  "mapId": "places/ChIJrR5MCMyej4AR7p9_0Zsv4RQ",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -6289,6 +6362,7 @@ window.FYR = {
   "lat": 37.79148,
   "lng": -122.39322,
   "place": null,
+  "mapId": "places/ChIJq7Ci1KWBhYARqSh4Y-NX06Q",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -6343,6 +6417,7 @@ window.FYR = {
   "lat": 37.28665,
   "lng": -121.93126,
   "place": null,
+  "mapId": "places/ChIJFR89S6s1joARAbZagc9Lw6U",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -6368,6 +6443,7 @@ window.FYR = {
   "lat": 37.57511,
   "lng": -122.03884,
   "place": null,
+  "mapId": "places/ChIJ_3Z7AAa_j4AR6AYir5QPV0A",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -6393,6 +6469,7 @@ window.FYR = {
   "lat": 37.31033,
   "lng": -122.0124,
   "place": null,
+  "mapId": "places/ChIJO2RhQhm1j4ARByMaZZX_0ns",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -6447,6 +6524,7 @@ window.FYR = {
   "lat": 37.97334,
   "lng": -122.52832,
   "place": null,
+  "mapId": "places/ChIJI-z9hD-XhYARySOrnOAuG8c",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -6477,6 +6555,7 @@ window.FYR = {
   "lat": 37.97362,
   "lng": -122.53955,
   "place": null,
+  "mapId": "places/ChIJldh7UpeXhYAR6Yyl8wVSt0o",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -6664,6 +6743,7 @@ window.FYR = {
   "lat": 37.55,
   "lng": -121.98077,
   "place": null,
+  "mapId": "places/ChIJERkt7CLBj4ARHw7WXROm3Oc",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -6690,6 +6770,7 @@ window.FYR = {
   "lat": 37.37974,
   "lng": -122.07449,
   "place": null,
+  "mapId": "places/ChIJ9V0ZDwC3j4AR81nNt5hDM58",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -6716,6 +6797,7 @@ window.FYR = {
   "lat": 37.24823,
   "lng": -121.80215,
   "place": null,
+  "mapId": "places/ChIJc8xDNjcvjoARkqiqiJftU3I",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -6765,6 +6847,7 @@ window.FYR = {
   "lat": 37.81524,
   "lng": -122.28917,
   "place": null,
+  "mapId": "places/ChIJR_LoSw5_hYAR_kG9O1BfSQg",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -6787,6 +6870,7 @@ window.FYR = {
   "lat": 37.81122,
   "lng": -122.26708,
   "place": null,
+  "mapId": "places/ChIJeR_VbgCBj4ARuLvdfzyiGPM",
   "rating": null,
   "reviews": null,
   "roastsOwn": true
@@ -6867,6 +6951,7 @@ window.FYR = {
   "lat": 37.88166,
   "lng": -122.28146,
   "place": null,
+  "mapId": "places/ChIJ20OwurB-hYARVmZPpz0fYFk",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -7205,13 +7290,22 @@ window.FYR = {
   "city": "San Francisco",
   "addr": "1026 Valencia Street, San Francisco",
   "website": "https://ritualcoffee.com/",
-  "menu_url": "https://ritualcoffee.square.site/",
-  "drinks": [],
+  "menu_url": "https://ritualcoffee.square.site/s/order",
+  "drinks": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "flat-white",
+   "drip",
+   "decaf"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 24, 2026",
+  "checkedLabel": "Dec 27, 2026",
   "lat": 37.75643,
   "lng": -122.4213,
   "place": null,
@@ -7227,13 +7321,22 @@ window.FYR = {
   "city": "San Francisco",
   "addr": "259 California Street, San Francisco, CA 94111",
   "website": "https://ritualcoffee.com/location/fidi/",
-  "menu_url": "https://ritualcoffee.com/location/fidi/",
-  "drinks": [],
+  "menu_url": "https://ritualcoffee.square.site/s/order",
+  "drinks": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "flat-white",
+   "drip",
+   "decaf"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 24, 2026",
+  "checkedLabel": "Dec 27, 2026",
   "lat": 37.79302,
   "lng": -122.39979,
   "place": null,
@@ -7249,13 +7352,22 @@ window.FYR = {
   "city": "San Francisco",
   "addr": "432b Octavia Street, San Francisco",
   "website": "https://ritualcoffee.com/",
-  "menu_url": "https://ritualcoffee.square.site/",
-  "drinks": [],
+  "menu_url": "https://ritualcoffee.square.site/s/order",
+  "drinks": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "flat-white",
+   "drip",
+   "decaf"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 24, 2026",
+  "checkedLabel": "Dec 27, 2026",
   "lat": 37.77642,
   "lng": -122.42425,
   "place": null,
