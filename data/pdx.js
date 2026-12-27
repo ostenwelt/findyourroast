@@ -4942,6 +4942,7 @@ window.FYR = {
   "lat": 45.52267,
   "lng": -122.98579,
   "place": null,
+  "mapId": "places/ChIJsV2UyqQalVQRZeFjZMwR4mQ",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -4971,6 +4972,7 @@ window.FYR = {
   "lat": 45.53562,
   "lng": -122.8834,
   "place": null,
+  "mapId": "places/ChIJrY8EPjPNqkER1RY5ZWdn9Lg",
   "rating": null,
   "reviews": null,
   "roastsOwn": false

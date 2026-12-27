@@ -1297,6 +1297,35 @@ window.FYR = {
   "roastsOwn": false
  },
  {
+  "id": "l182",
+  "metro": "la",
+  "name": "Café Bolívar",
+  "neighborhood": "Ocean Park",
+  "city": "Santa Monica",
+  "addr": "1741 Ocean Park Blvd, Santa Monica, CA 90405",
+  "website": "https://www.cafebolivar.com/",
+  "menu_url": "https://www.cafebolivar.com/menu/drink-menu/drink-menu-coffee/",
+  "drinks": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew"
+  ],
+  "visited": {},
+  "brew_methods": [],
+  "roast": null,
+  "roaster": null,
+  "checkedLabel": "Dec 27, 2026",
+  "lat": 34.01326,
+  "lng": -118.4658,
+  "place": null,
+  "rating": null,
+  "reviews": null,
+  "roastsOwn": false
+ },
+ {
   "id": "l184",
   "metro": "la",
   "name": "Café de Leche",
@@ -5456,6 +5485,35 @@ window.FYR = {
   "roastsOwn": true
  },
  {
+  "id": "l594",
+  "metro": "la",
+  "name": "Miss Melbourne Coffee",
+  "neighborhood": null,
+  "city": "West Hollywood",
+  "addr": "7326 Santa Monica Blvd, West Hollywood, CA 90046",
+  "website": "https://missmelbournecoffee.com/",
+  "menu_url": "https://missmelbournecoffee.com/menu",
+  "drinks": [
+   "espresso",
+   "cappuccino",
+   "latte",
+   "flat-white",
+   "cold-brew",
+   "drip"
+  ],
+  "visited": {},
+  "brew_methods": [],
+  "roast": null,
+  "roaster": null,
+  "checkedLabel": "Dec 27, 2026",
+  "lat": 34.09065,
+  "lng": -118.34956,
+  "place": null,
+  "rating": null,
+  "reviews": null,
+  "roastsOwn": false
+ },
+ {
   "id": "l595",
   "metro": "la",
   "name": "Miss Melbourne Coffee - Havenhurst",
@@ -7849,6 +7907,33 @@ window.FYR = {
   "rating": null,
   "reviews": null,
   "roastsOwn": true
+ },
+ {
+  "id": "l845",
+  "metro": "la",
+  "name": "Bar Nine",
+  "neighborhood": null,
+  "city": "El Segundo",
+  "addr": "777 S Aviation Blvd Ste 107, El Segundo, CA 90245",
+  "website": "https://barninela.com/",
+  "menu_url": "https://bar-nine-el-segundo.square.site/",
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte"
+  ],
+  "visited": {},
+  "brew_methods": [],
+  "roast": null,
+  "roaster": null,
+  "checkedLabel": "Dec 27, 2026",
+  "lat": 33.90679,
+  "lng": -118.37877,
+  "place": null,
+  "rating": null,
+  "reviews": null,
+  "roastsOwn": false
  }
 ]
 };

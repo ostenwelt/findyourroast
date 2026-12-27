@@ -5664,6 +5664,7 @@ window.FYR = {
   "lat": 47.47353,
   "lng": -122.34726,
   "place": null,
+  "mapId": "places/ChIJiwCtB9hFkFQRiravFAWUxi0",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -5690,6 +5691,7 @@ window.FYR = {
   "lat": 47.44108,
   "lng": -122.22348,
   "place": null,
+  "mapId": "places/ChIJHScjzRxdkFQRk17Ly7XrnBA",
   "rating": null,
   "reviews": null,
   "roastsOwn": false
@@ -5716,6 +5718,7 @@ window.FYR = {
   "lat": 47.49215,
   "lng": -122.20213,
   "place": null,
+  "mapId": "places/ChIJyRscGBtokFQR3W_iZKf_d-Q",
   "rating": null,
   "reviews": null,
   "roastsOwn": false

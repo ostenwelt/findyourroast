@@ -375,6 +375,31 @@ window.FYR = {
   "roastsOwn": false
  },
  {
+  "id": "p27",
+  "metro": "pgh",
+  "name": "Centred Coffee & Wellness",
+  "neighborhood": "Shadyside",
+  "city": "Pittsburgh",
+  "addr": "5408 Centre Ave, Pittsburgh, PA 15232",
+  "website": "https://www.centredcoffee.com/",
+  "menu_url": "https://www.centredcoffee.com/",
+  "drinks": [
+   "latte",
+   "drip"
+  ],
+  "visited": {},
+  "brew_methods": [],
+  "roast": null,
+  "roaster": null,
+  "checkedLabel": "Dec 27, 2026",
+  "lat": 40.45592,
+  "lng": -79.93819,
+  "place": null,
+  "rating": null,
+  "reviews": null,
+  "roastsOwn": false
+ },
+ {
   "id": "p28",
   "metro": "pgh",
   "name": "Coffee, Etc.",
