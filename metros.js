@@ -1426,9 +1426,9 @@ window.FYRmetros = [
     7
    ],
    "Hell's Kitchen": [
-    40.76334,
-    -73.99038,
-    15
+    40.76354,
+    -73.99015,
+    16
    ],
    "Hoboken": [
     40.74517,
@@ -1476,9 +1476,9 @@ window.FYRmetros = [
     2
    ],
    "Long Island City": [
-    40.74756,
-    -73.94153,
-    1
+    40.74429,
+    -73.94548,
+    2
    ],
    "Lower East Side": [
     40.71862,
@@ -3553,7 +3553,7 @@ window.FYRmetros = [
    ],
    "Bernal Heights": [
     37.73928,
-    -122.41691,
+    -122.4169,
     2
    ],
    "Brooklyn Basin": [
@@ -3588,7 +3588,7 @@ window.FYRmetros = [
    ],
    "Downtown Berkeley": [
     37.86944,
-    -122.26835,
+    -122.26836,
     4
    ],
    "Downtown Los Altos": [
@@ -3617,7 +3617,7 @@ window.FYRmetros = [
     2
    ],
    "Downtown Pleasanton": [
-    37.6619,
+    37.66191,
     -121.87495,
     2
    ],
@@ -3628,7 +3628,7 @@ window.FYRmetros = [
    ],
    "Downtown San Jose": [
     37.33628,
-    -121.88957,
+    -121.88956,
     3
    ],
    "Downtown San Mateo": [
@@ -3657,7 +3657,7 @@ window.FYRmetros = [
     2
    ],
    "Embarcadero": [
-    37.79534,
+    37.79535,
     -122.39306,
     1
    ],
@@ -3732,7 +3732,7 @@ window.FYRmetros = [
     4
    ],
    "Jack London Square": [
-    37.79506,
+    37.79505,
     -122.27152,
     3
    ],
@@ -3747,7 +3747,7 @@ window.FYRmetros = [
     1
    ],
    "Lower Haight": [
-    37.7714,
+    37.77141,
     -122.43074,
     4
    ],
@@ -3768,7 +3768,7 @@ window.FYRmetros = [
    ],
    "Midtown Palo Alto": [
     37.43397,
-    -122.12959,
+    -122.1296,
     1
    ],
    "Mission": [
@@ -3777,7 +3777,7 @@ window.FYRmetros = [
     15
    ],
    "Mission Bay": [
-    37.77181,
+    37.77182,
     -122.39321,
     3
    ],
@@ -3802,7 +3802,7 @@ window.FYRmetros = [
     4
    ],
    "Noe Valley": [
-    37.74728,
+    37.74729,
     -122.42804,
     2
    ],
@@ -3818,7 +3818,7 @@ window.FYRmetros = [
    ],
    "Outer Sunset": [
     37.74745,
-    -122.50418,
+    -122.50419,
     5
    ],
    "Pacific Heights": [
@@ -3832,7 +3832,7 @@ window.FYRmetros = [
     1
    ],
    "Point Richmond": [
-    37.92615,
+    37.92616,
     -122.3841,
     2
    ],
@@ -3858,7 +3858,7 @@ window.FYRmetros = [
    ],
    "Richmond District": [
     37.78304,
-    -122.47527,
+    -122.47528,
     4
    ],
    "Rockridge": [
@@ -3927,7 +3927,7 @@ window.FYRmetros = [
     1
    ],
    "West Oakland": [
-    37.81962,
+    37.81963,
     -122.287,
     2
    ],
