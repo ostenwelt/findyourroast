@@ -12,14 +12,14 @@
 <meta property="og:image" content="https://findyourroast.com/app/share.png">
 <meta name="theme-color" content="#ECEAE3">
 <script>
-/* One link for every phone. PLAY stays empty until the app is live on Google Play. */
+/* One link for every phone. PLAY stays empty until the app is live on Google Play; until then Android opens the website. */
 var STORE='https://apps.apple.com/app/find-your-roast/id6851740931',PLAY='';
 /* findyourroast.com/app#tiktok: the word after # is the campaign name in App Store Connect > Analytics > Campaigns. */
 var from=location.hash.slice(1).toLowerCase();
 if(/^[a-z0-9-]{1,30}$/.test(from))STORE+='?pt=130053786&ct='+from+'&mt=8';
 var ua=navigator.userAgent,android=/Android/i.test(ua),ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
-if(ios)location.replace(STORE);else if(android&&PLAY)location.replace(PLAY);
-document.documentElement.className=android&&!PLAY?'android':ios||android?'phone':'computer';
+if(ios)location.replace(STORE);else if(android)location.replace(PLAY||'/');
+document.documentElement.className=ios||android?'phone':'computer';
 </script>
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" type="image/png" href="/favicon.png">
@@ -34,10 +34,8 @@ p{margin:0 0 24px;text-wrap:balance}
 img{display:block;margin:0 auto}
 .icon{border-radius:20px}
 .qr{border-radius:16px;margin-bottom:12px}
-.computer-only,.android-only{display:none}
-.computer .computer-only,.android .android-only{display:block}
-.android .store{display:none}
-a.go{display:inline-block;padding:14px 26px;border-radius:999px;background:#1E1D1A;color:#F7F6F2;font-weight:600;text-decoration:none}
+.computer-only{display:none}
+.computer .computer-only{display:block}
 a.plain{color:#1E1D1A}
 :focus-visible{outline:2px solid #C4462B;outline-offset:3px}
 </style>
@@ -51,10 +49,6 @@ a.plain{color:#1E1D1A}
 <div class="computer-only"><img class="qr" src="/app/qr.svg" width="180" height="180" alt="QR code for findyourroast.com/app"><p>Scan it with your iPhone to get the free app.</p></div>
 <a href="https://apps.apple.com/app/find-your-roast/id6851740931" style="display:inline-block"><img src="/app-store.svg" width="156" height="52" alt="Download on the App Store"></a>
 <p class="computer-only" style="margin:20px 0 0"><a class="plain" href="/">Or use it in your browser</a></p>
-</div>
-<div class="android-only">
-<p>The Android app isn't out yet. Until then, you can use Find Your Roast in your browser.</p>
-<a class="go" href="/">Open Find Your Roast</a>
 </div>
 </main>
 <script>document.querySelector('.store a[href*="apps.apple.com"]').href=STORE;</script>
