@@ -35,6 +35,7 @@ window.FYR = {
   "name": "...And Destroy Coffee",
   "neighborhood": "Glassell Park",
   "city": "Los Angeles",
+  "addr": "3420 N Eagle Rock Blvd. Suite C, Glassell Park, CA 90065",
   "website": "https://www.anddestroy.coffee/",
   "menu_url": "https://www.anddestroy.coffee/",
   "drinks": [],
@@ -56,6 +57,7 @@ window.FYR = {
   "name": "10 Speed Coffee",
   "neighborhood": "Mid-City",
   "city": "Santa Monica",
+  "addr": "1919 Santa Monica Blvd, Suite 102, Santa Monica, CA 90404",
   "website": "http://www.10speedcoffee.com",
   "menu_url": "http://www.10speedcoffee.com/menu",
   "drinks": [
@@ -84,6 +86,7 @@ window.FYR = {
   "name": "10 Speed Coffee",
   "neighborhood": "Sawtelle",
   "city": "Los Angeles",
+  "addr": "1947 Sawtelle Blvd. Suite B, Los Angeles, CA 90025",
   "website": "https://www.10speedcoffee.com/",
   "menu_url": "https://www.10speedcoffee.com/menu",
   "drinks": [
@@ -112,6 +115,7 @@ window.FYR = {
   "name": "10 Speed Coffee Frogtown",
   "neighborhood": "Frogtown",
   "city": "Los Angeles",
+  "addr": "3014 Worthen Ave, Building C Los Angeles, CA 90039",
   "website": "https://www.10speedcoffee.com/frogtown",
   "menu_url": "https://www.10speedcoffee.com/menu",
   "drinks": [
@@ -140,6 +144,7 @@ window.FYR = {
   "name": "1802 Roasters",
   "neighborhood": "Cypress Park",
   "city": "Los Angeles",
+  "addr": "1206 Cypress Ave. LA, CA 90065",
   "website": "https://www.1802roasters.com/",
   "menu_url": "https://www.1802roasters.com/",
   "drinks": [],
@@ -161,6 +166,7 @@ window.FYR = {
   "name": "310 Coffee Company",
   "neighborhood": "Mar Vista",
   "city": "Los Angeles",
+  "addr": "11625 Washington Pl, Los Angeles, CA 90066",
   "website": "https://www.310coffeecompany.com/",
   "menu_url": "https://www.310coffeecompany.com/",
   "drinks": [
@@ -185,6 +191,7 @@ window.FYR = {
   "name": "7even Seas Coffee Co.",
   "neighborhood": "Mid-City",
   "city": "Santa Monica",
+  "addr": "1715 14th Street, Santa Monica, CA 90404",
   "website": "https://7evenseascoffeeco.com/",
   "menu_url": "https://7evenseascoffeeco.com/menus/",
   "drinks": [
@@ -213,6 +220,7 @@ window.FYR = {
   "name": "Aharon Coffee & Roasting",
   "neighborhood": null,
   "city": "Beverly Hills",
+  "addr": "9467 Charleville Boulevard, Beverly Hills, CA 90212",
   "website": "https://www.aharoncoffee.com",
   "menu_url": "https://ordering.chownow.com/order/14619/locations",
   "drinks": [],
@@ -234,6 +242,7 @@ window.FYR = {
   "name": "Alana's Mar Vista",
   "neighborhood": "Mar Vista",
   "city": "Los Angeles",
+  "addr": "12511 Venice Blvd, Los Angeles, CA 90066",
   "website": "https://shop.alanascoffeeroasters.com/",
   "menu_url": "https://shop.alanascoffeeroasters.com/",
   "drinks": [],
@@ -255,6 +264,7 @@ window.FYR = {
   "name": "Alana's West Hollywood",
   "neighborhood": null,
   "city": "West Hollywood",
+  "addr": "634 N Robertson Blvd, West Hollywood, CA 90069",
   "website": "https://shop.alanascoffeeroasters.com/",
   "menu_url": "https://shop.alanascoffeeroasters.com/",
   "drinks": [],
@@ -276,6 +286,7 @@ window.FYR = {
   "name": "Alchemist Coffee Project",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
+  "addr": "698 S Vermont Ave, Los Angeles, CA",
   "website": "https://alchemistcp.com",
   "menu_url": "https://alchemistcp.com/pages/menu",
   "drinks": [
@@ -303,6 +314,7 @@ window.FYR = {
   "name": "Alchemist Coffee Project (The Cumulus)",
   "neighborhood": "West Adams",
   "city": "Los Angeles",
+  "addr": "3311 S La Cienega Blvd Unit T, Los Angeles, CA 90016",
   "website": "https://alchemistcp.com",
   "menu_url": "https://cdn.shopify.com/s/files/1/0583/1373/6237/files/Cumulus_Menu_bb2062d9-feda-4062-9113-f7f7c08ef8fa.png",
   "drinks": [
@@ -330,6 +342,7 @@ window.FYR = {
   "name": "Alchemist Coffee Project (The Pearl)",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
+  "addr": "687 S. Hobart Blvd. Unit C, Los Angeles, CA 90005",
   "website": "https://alchemistcp.com",
   "menu_url": "https://alchemistcp.com/pages/menu",
   "drinks": [
@@ -357,6 +370,7 @@ window.FYR = {
   "name": "Alibi Coffee Co.",
   "neighborhood": "West Adams",
   "city": "Los Angeles",
+  "addr": "1798 W Washington Blvd, Los Angeles, CA 90007",
   "website": "https://alibicoffeecompany.com/",
   "menu_url": "https://alibicoffeecompany.com/",
   "drinks": [
@@ -382,6 +396,7 @@ window.FYR = {
   "name": "Awaken Cafe",
   "neighborhood": "Mar Vista",
   "city": "Los Angeles",
+  "addr": "3838 South Centinela Ave Los Angeles, CA 90066",
   "website": "https://awakencafe.la/",
   "menu_url": "https://awakencafe.la/",
   "drinks": [],
@@ -403,6 +418,7 @@ window.FYR = {
   "name": "Awakening",
   "neighborhood": null,
   "city": "Inglewood",
+  "addr": "231 S La Brea, Inglewood, CA 90301",
   "website": "https://awakening.bar/",
   "menu_url": "https://awakening.bar/menu",
   "drinks": [
@@ -430,6 +446,7 @@ window.FYR = {
   "name": "Baja Beans Coffeehouse",
   "neighborhood": null,
   "city": "Burbank",
+  "addr": "2221 W Olive Avenue, Burbank CA",
   "website": "https://bajabeanscoffeehouse.com",
   "menu_url": "https://bajabeanscoffeehouse.com/menu",
   "drinks": [
@@ -460,6 +477,7 @@ window.FYR = {
   "name": "Be Bright Coffee",
   "neighborhood": "Fairfax District",
   "city": "Los Angeles",
+  "addr": "7311 Melrose Avenue, Los Angeles, CA 90046",
   "website": "https://www.bebrightcoffee.com",
   "menu_url": "https://www.bebrightcoffee.com/pages/menu",
   "drinks": [
@@ -489,6 +507,7 @@ window.FYR = {
   "name": "Bevel Coffee",
   "neighborhood": null,
   "city": "Pasadena",
+  "addr": "1866 N. Allen Ave, Pasadena, CA 91104",
   "website": "https://bevelcoffee.com",
   "menu_url": "https://www.orderbevel.com/",
   "drinks": [
@@ -519,6 +538,7 @@ window.FYR = {
   "name": "Black Cherry Cafe",
   "neighborhood": null,
   "city": "Los Angeles",
+  "addr": "3231 W Temple St, Los Angeles, CA 90026",
   "website": null,
   "menu_url": "https://order.spoton.com/so-black-cherry-cafe-23146/los-angeles-ca/67e448fcbf2e7589d6c6c7d1",
   "drinks": [
@@ -546,6 +566,7 @@ window.FYR = {
   "name": "Black Elephant Coffee",
   "neighborhood": "Atwater Village",
   "city": "Los Angeles",
+  "addr": "3195 Glendale Blvd Los Angeles, CA 90039",
   "website": "https://www.blackelephantcoffee.com/",
   "menu_url": "https://www.blackelephantcoffee.com/menu",
   "drinks": [
@@ -575,6 +596,7 @@ window.FYR = {
   "name": "Black Elephant Coffee",
   "neighborhood": "Magnolia Park",
   "city": "Burbank",
+  "addr": "940 Lima St, Burbank, CA 91505",
   "website": "https://blackelephantcoffee.com/",
   "menu_url": "https://blackelephantcoffee.com/menu",
   "drinks": [
@@ -604,6 +626,7 @@ window.FYR = {
   "name": "Black Rabbit Cafe",
   "neighborhood": "Valley Village",
   "city": "Los Angeles",
+  "addr": "5406 Whitsett Ave, Valley Village, CA 91607",
   "website": "https://theblackrabbitcafe.com/",
   "menu_url": "https://theblackrabbitcafe.com/menu/",
   "drinks": [
@@ -629,6 +652,7 @@ window.FYR = {
   "name": "BLACKL!NE Coffee",
   "neighborhood": "Harvard Heights",
   "city": "Los Angeles",
+  "addr": "2268 Venice Blvd. Los Angeles, CA 90006",
   "website": "https://blackline.cafe",
   "menu_url": "https://order.toasttab.com/online/black-line-2268-venice-boulevard",
   "drinks": [
@@ -654,6 +678,7 @@ window.FYR = {
   "name": "Blackwood Coffee Bar",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
+  "addr": "7509 Sunset Blvd. Los Angeles, CA 90046",
   "website": "https://www.blackwoodcoffeebar.com/",
   "menu_url": "https://www.blackwoodcoffeebar.com/specialties",
   "drinks": [
@@ -678,6 +703,7 @@ window.FYR = {
   "name": "Blue Elephant Café",
   "neighborhood": "Harvard Heights",
   "city": "Los Angeles",
+  "addr": "2024 W. Washington Blvd. Los Angeles, CA 90018",
   "website": "https://www.blueelephantcafe.com/",
   "menu_url": "https://www.blueelephantcafe.com/menu",
   "drinks": [
@@ -704,6 +730,7 @@ window.FYR = {
   "name": "Board House Coffee",
   "neighborhood": "Sawtelle",
   "city": "Los Angeles",
+  "addr": "11901 Santa Monica Blvd, Los Angeles",
   "website": "http://boardhousecoffee.com/",
   "menu_url": "https://order.snackpass.co/Board-House-Coffee-62bdd9f9499c3b00e86710c0",
   "drinks": [
@@ -733,6 +760,7 @@ window.FYR = {
   "name": "Bonsai Coffee Bar",
   "neighborhood": "Sawtelle",
   "city": "Los Angeles",
+  "addr": "11573 Santa Monica Blvd, Los Angeles, CA 90025",
   "website": "https://www.bonsaicoffeebar.com/",
   "menu_url": "https://www.bonsaicoffeebar.com/pages/menu",
   "drinks": [
@@ -758,6 +786,7 @@ window.FYR = {
   "name": "Boulevard",
   "neighborhood": "Venice",
   "city": "Los Angeles",
+  "addr": "2321 Abbot Kinney Blvd Venice, CA 90291",
   "website": "https://www.boulevardcoffeevenice.com",
   "menu_url": "https://www.boulevardcoffeevenice.com/menu",
   "drinks": [
@@ -787,6 +816,7 @@ window.FYR = {
   "name": "Boxx Coffee Roasters",
   "neighborhood": "Arts District",
   "city": "Los Angeles",
+  "addr": "950 E 3rd St, Ste 102, Los Angeles, CA 90013",
   "website": "https://boxxcoffee.la/",
   "menu_url": "https://boxxcoffee.la/pages/about-us",
   "drinks": [
@@ -817,6 +847,7 @@ window.FYR = {
   "name": "Breakroom Coffee And Food",
   "neighborhood": "Century City",
   "city": "Los Angeles",
+  "addr": "10100 Santa Monica Blvd Ste 50, Los Angeles, CA 90067",
   "website": "https://www.letsbreakroom.com/",
   "menu_url": "https://www.letsbreakroom.com/",
   "drinks": [
@@ -845,6 +876,7 @@ window.FYR = {
   "name": "Brū Coffeebar",
   "neighborhood": "Los Feliz",
   "city": "Los Angeles",
+  "addr": "1866 N Vermont Ave. Los Angeles, CA 90027",
   "website": "https://www.brucoffeebar.com/",
   "menu_url": "https://www.brucoffeebar.com/pages/coffee-menu",
   "drinks": [],
@@ -866,6 +898,7 @@ window.FYR = {
   "name": "Cafe Calle",
   "neighborhood": "Historic South-Central",
   "city": "Los Angeles",
+  "addr": "3310 S Central Ave, Los Angeles",
   "website": "https://www.cafecalle.com/",
   "menu_url": "https://www.cafecalle.com/",
   "drinks": [
@@ -893,6 +926,7 @@ window.FYR = {
   "name": "Cafe Grano",
   "neighborhood": "Downtown Burbank",
   "city": "Burbank",
+  "addr": "100 N San Fernando Blvd, Burbank, CA 91502",
   "website": "https://www.cafegrano.us",
   "menu_url": "https://www.cafegrano.us/menu",
   "drinks": [
@@ -921,6 +955,7 @@ window.FYR = {
   "name": "Cafe Milan",
   "neighborhood": "Playa del Rey",
   "city": "Los Angeles",
+  "addr": "205 Culver Boulevard, Playa del Rey, CA 90293",
   "website": "https://cafemilanpdr.com",
   "menu_url": "https://cafemilanpdr.com/coffee-1",
   "drinks": [
@@ -946,6 +981,7 @@ window.FYR = {
   "name": "Cafe Nido",
   "neighborhood": "East Hollywood",
   "city": "Los Angeles",
+  "addr": "4854 Fountain Ave, LA 90029",
   "website": "https://www.cafenido.com/",
   "menu_url": "https://www.cafenido.com/menu",
   "drinks": [
@@ -975,6 +1011,7 @@ window.FYR = {
   "name": "Cafe Ruisseau",
   "neighborhood": "Playa Vista",
   "city": "Los Angeles",
+  "addr": "12150 Millennium Dr, Los Angeles, CA 90094",
   "website": "https://caferuisseau.com",
   "menu_url": "https://caferuisseau.com/santa-monica-cafe-ruisseau-glendale-food-menu",
   "drinks": [
@@ -1003,6 +1040,7 @@ window.FYR = {
   "name": "Cafe Ruisseau",
   "neighborhood": "Mid-City",
   "city": "Santa Monica",
+  "addr": "2834 Colorado Ave, Santa Monica, CA 90404",
   "website": "https://caferuisseau.com",
   "menu_url": "https://caferuisseau.com/santa-monica-cafe-ruisseau-glendale-food-menu",
   "drinks": [
@@ -1030,6 +1068,7 @@ window.FYR = {
   "name": "Cafe Ruisseau",
   "neighborhood": null,
   "city": "Beverly Hills",
+  "addr": "345 N Maple Dr, Beverly Hills, CA 90210",
   "website": "https://caferuisseau.com",
   "menu_url": "https://caferuisseau.com/santa-monica-cafe-ruisseau-glendale-food-menu",
   "drinks": [
@@ -1058,6 +1097,7 @@ window.FYR = {
   "name": "CAFE/5",
   "neighborhood": "Jefferson Park",
   "city": "Los Angeles",
+  "addr": "2025 West Jefferson Boulevard Los Angeles, CA 90018",
   "website": "https://www.cafe5.us",
   "menu_url": "https://www.cafe5.us",
   "drinks": [
@@ -1086,6 +1126,7 @@ window.FYR = {
   "name": "Cafecito Organico Silver Lake",
   "neighborhood": "Silver Lake",
   "city": "Los Angeles",
+  "addr": "534 North Hoover St, Los Angeles",
   "website": "https://www.cafecitosilverlake.com/",
   "menu_url": "https://www.cafecitosilverlake.com/s/order",
   "drinks": [
@@ -1115,6 +1156,7 @@ window.FYR = {
   "name": "Caffe Kiosk",
   "neighborhood": "South Los Angeles",
   "city": "Los Angeles",
+  "addr": "8209 S San Pedro St, Los Angeles, CA",
   "website": "https://www.caffekiosk.com/",
   "menu_url": "https://caffekiosk.cloveronline.com",
   "drinks": [
@@ -1139,6 +1181,7 @@ window.FYR = {
   "name": "Caffe Luxxe",
   "neighborhood": "Brentwood",
   "city": "Los Angeles",
+  "addr": "11640 San Vicente Boulevard, Los Angeles, CA 90049",
   "website": "https://www.caffeluxxe.com/",
   "menu_url": "https://www.caffeluxxe.com/pages/drink-gallery",
   "drinks": [
@@ -1165,6 +1208,7 @@ window.FYR = {
   "name": "Caffe Luxxe",
   "neighborhood": "Brentwood",
   "city": "Santa Monica",
+  "addr": "Brentwood Country Mart, 225 26th Street, Santa Monica, CA 90402",
   "website": "https://www.caffeluxxe.com",
   "menu_url": "https://www.caffeluxxe.com/pages/drink-gallery",
   "drinks": [
@@ -1191,6 +1235,7 @@ window.FYR = {
   "name": "Caffe Luxxe",
   "neighborhood": "Montana Avenue",
   "city": "Santa Monica",
+  "addr": "925 Montana Avenue, Santa Monica, CA 90403",
   "website": "https://caffeluxxe.com",
   "menu_url": "https://caffeluxxe.com/pages/drink-gallery",
   "drinks": [
@@ -1220,6 +1265,7 @@ window.FYR = {
   "name": "Caffeineicide",
   "neighborhood": "Highland Park",
   "city": "Los Angeles",
+  "addr": "6201 York Blvd Los Angeles, CA 90042",
   "website": "https://caffeineicide.com/",
   "menu_url": "https://caffeineicide.com/pop-up",
   "drinks": [],
@@ -1241,6 +1287,7 @@ window.FYR = {
   "name": "Café de Leche",
   "neighborhood": "Highland Park",
   "city": "Los Angeles",
+  "addr": "5000 York Blvd, Los Angeles 90042",
   "website": "https://www.cafedeleche.net/",
   "menu_url": "https://www.cafedeleche.net/highland-park-2",
   "drinks": [],
@@ -1262,6 +1309,7 @@ window.FYR = {
   "name": "Café Telegrama",
   "neighborhood": "East Hollywood",
   "city": "Los Angeles",
+  "addr": "737 N Western Ave, Los Angeles, CA 90029",
   "website": "http://www.cafetelegrama.com",
   "menu_url": "https://cafetelegrama.square.site/",
   "drinks": [
@@ -1290,6 +1338,7 @@ window.FYR = {
   "name": "Canyon Echo Park",
   "neighborhood": "Echo Park",
   "city": "Los Angeles",
+  "addr": "1559 Echo Park Ave, Los Angeles, CA 90026",
   "website": "https://canyoncoffee.co/echo-park",
   "menu_url": "https://canyoncoffee.co/echo-park",
   "drinks": [
@@ -1318,6 +1367,7 @@ window.FYR = {
   "name": "Carrera Cafe",
   "neighborhood": "Melrose",
   "city": "Los Angeles",
+  "addr": "8251 Melrose Ave. Los Angeles, CA 90046",
   "website": "https://www.carreracafe.com/",
   "menu_url": "https://www.carreracafe.com/menus",
   "drinks": [
@@ -1343,6 +1393,7 @@ window.FYR = {
   "name": "Caspian Coast Coffee",
   "neighborhood": "Venice",
   "city": "Los Angeles",
+  "addr": "1501 Main St, Unit 103, Venice, CA 90291",
   "website": "https://caspiancoast.com",
   "menu_url": "https://caspiancoast.com/menu/",
   "drinks": [
@@ -1368,6 +1419,7 @@ window.FYR = {
   "name": "Castanea Sicilian Cafe Beverly Hills",
   "neighborhood": null,
   "city": "Beverly Hills",
+  "addr": "252 S Beverly Dr, Ste B, Beverly Hills, CA 90212",
   "website": "https://www.castaneacafe.com/",
   "menu_url": "https://order.toasttab.com/online/castanea-beverly-hills",
   "drinks": [
@@ -1391,6 +1443,7 @@ window.FYR = {
   "name": "Chimney Coffee House",
   "neighborhood": "Chinatown",
   "city": "Los Angeles",
+  "addr": "1100 N Main St Ste B, Los Angeles, CA 90012",
   "website": "https://chimneycoffee.com",
   "menu_url": "https://chimneycoffee.com/pages/menu",
   "drinks": [
@@ -1420,6 +1473,7 @@ window.FYR = {
   "name": "Chitchat Coffee & Matcha",
   "neighborhood": "Sawtelle",
   "city": "Los Angeles",
+  "addr": "1854 Sawtelle Blvd, Los Angeles, CA 90025",
   "website": "https://www.chitchatla.com/",
   "menu_url": "https://www.chitchatla.com/",
   "drinks": [],
@@ -1441,6 +1495,7 @@ window.FYR = {
   "name": "City Bean Roasters (The Shop at City Bean)",
   "neighborhood": "West Adams",
   "city": "Los Angeles",
+  "addr": "5051 W Jefferson Blvd. Los Angeles, CA 90016",
   "website": "https://www.citybeanroasters.com",
   "menu_url": "https://www.citybeanroasters.com/the-shop-at-city-bean",
   "drinks": [
@@ -1464,6 +1519,7 @@ window.FYR = {
   "name": "Civil Coffee",
   "neighborhood": null,
   "city": "Los Angeles",
+  "addr": "120 E 8th St, Los Angeles, CA 90014",
   "website": "https://civilcoffee.com",
   "menu_url": "https://civil-coffeeorder.square.site/",
   "drinks": [
@@ -1493,6 +1549,7 @@ window.FYR = {
   "name": "Civil Coffee",
   "neighborhood": "Highland Park",
   "city": "Los Angeles",
+  "addr": "5629 N Figueroa Street, Los Angeles, CA 90042",
   "website": "https://civilcoffee.com/",
   "menu_url": "https://civilcoffee.com/",
   "drinks": [],
@@ -1514,6 +1571,7 @@ window.FYR = {
   "name": "Civil Coffee (Studio City)",
   "neighborhood": "Studio City",
   "city": "Los Angeles",
+  "addr": "12833 Ventura Blvd, Studio City, CA 91604",
   "website": "https://www.civilcoffee.com",
   "menu_url": "https://civil-coffeeorder.square.site/",
   "drinks": [],
@@ -1535,6 +1593,7 @@ window.FYR = {
   "name": "Civilization Coffee Plus Kitchen",
   "neighborhood": "Downtown",
   "city": "Los Angeles",
+  "addr": "306 W 2nd St, Los Angeles, CA 90012",
   "website": "https://coffeeshoplosangeles.com/",
   "menu_url": "https://coffeeshoplosangeles.com/",
   "drinks": [
@@ -1560,6 +1619,7 @@ window.FYR = {
   "name": "Cofax",
   "neighborhood": null,
   "city": "Culver City",
+  "addr": "10868 Washington Blvd, Culver City, CA 90232",
   "website": "https://www.cofaxcoffee.com/",
   "menu_url": "https://www.cofaxcoffee.com/s/COFAX-MENU-2024-2a8b.pdf",
   "drinks": [
@@ -1587,6 +1647,7 @@ window.FYR = {
   "name": "Cofax",
   "neighborhood": "Fairfax District",
   "city": "Los Angeles",
+  "addr": "440 N Fairfax Ave. Los Angeles, CA 90036",
   "website": "https://www.cofaxcoffee.com/",
   "menu_url": "https://www.cofaxcoffee.com/s/COFAX-MENU-2024-2a8b.pdf",
   "drinks": [
@@ -1614,6 +1675,7 @@ window.FYR = {
   "name": "Coffee and Plants",
   "neighborhood": "Studio City",
   "city": "Los Angeles",
+  "addr": "12334 Ventura Blvd, Studio City, Los Angeles",
   "website": "https://www.coffeeandplantsla.com/",
   "menu_url": "https://www.coffeeandplantsla.com/menu",
   "drinks": [
@@ -1640,6 +1702,7 @@ window.FYR = {
   "name": "Coffee Commissary",
   "neighborhood": "Del Rey",
   "city": "Los Angeles",
+  "addr": "11612 Culver Blvd Los Angeles, CA 90066",
   "website": "https://coffeecommissary.com/",
   "menu_url": "https://coffee-commissary.square.site/",
   "drinks": [
@@ -1669,6 +1732,7 @@ window.FYR = {
   "name": "Coffee Commissary",
   "neighborhood": "Mid-City",
   "city": "Santa Monica",
+  "addr": "1402 Santa Monica Blvd, Santa Monica, CA 90404",
   "website": "https://coffeecommissary.com/",
   "menu_url": "https://coffee-commissary-santa-monica.square.site/",
   "drinks": [],
@@ -1690,6 +1754,7 @@ window.FYR = {
   "name": "Coffee Commissary",
   "neighborhood": null,
   "city": "Burbank",
+  "addr": "3121 W Olive Ave Burbank, CA 91505",
   "website": "https://coffeecommissary.com",
   "menu_url": "https://coffee-commissary-burbank.square.site/",
   "drinks": [
@@ -1719,6 +1784,7 @@ window.FYR = {
   "name": "Coffee Commissary Beverly Center",
   "neighborhood": "Beverly Grove",
   "city": "Los Angeles",
+  "addr": "8500 Beverly Blvd Los Angeles CA 90048 Suite 103 Street Level",
   "website": "https://coffeecommissary.com/",
   "menu_url": "https://coffeecommissary.com/pages/locations",
   "drinks": [],
@@ -1740,6 +1806,7 @@ window.FYR = {
   "name": "Coffee Commissary Fairfax",
   "neighborhood": "Fairfax",
   "city": "Los Angeles",
+  "addr": "801 N Fairfax Ave Los Angeles, CA 90046",
   "website": "https://coffeecommissary.com/",
   "menu_url": "https://coffee-commissary-fairfax.square.site/",
   "drinks": [],
@@ -1761,6 +1828,7 @@ window.FYR = {
   "name": "Coffee Commissary Glendale",
   "neighborhood": "Kenneth Village",
   "city": "Glendale",
+  "addr": "1419 W Kenneth Rd, Glendale, CA 91201",
   "website": "https://coffeecommissary.com/",
   "menu_url": "https://coffee-commissary-glendale.square.site/",
   "drinks": [
@@ -1790,6 +1858,7 @@ window.FYR = {
   "name": "Coffee Commissary Motor",
   "neighborhood": "Palms",
   "city": "Los Angeles",
+  "addr": "3425 Motor Ave, Los Angeles, CA 90034",
   "website": "https://coffeecommissary.com",
   "menu_url": "https://coffee-commissary-motor.square.site/",
   "drinks": [],
@@ -1811,6 +1880,7 @@ window.FYR = {
   "name": "Coffee Confessionals",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
+  "addr": "5718 Hollywood Boulevard, Los Angeles",
   "website": "https://coffeeconfessionals.com/",
   "menu_url": "https://cdn.shopify.com/s/files/1/0516/6252/0512/files/Fall_2026.pdf",
   "drinks": [
@@ -1839,6 +1909,7 @@ window.FYR = {
   "name": "Coffee for Sasquatch",
   "neighborhood": "Melrose",
   "city": "Los Angeles",
+  "addr": "7020 Melrose Avenue, Los Angeles, CA 90038",
   "website": "http://www.coffeeforsasquatch.com/",
   "menu_url": "https://coffee-for-sasquatch.square.site/",
   "drinks": [
@@ -1867,6 +1938,7 @@ window.FYR = {
   "name": "Coffee MCO",
   "neighborhood": "Pico-Union",
   "city": "Los Angeles",
+  "addr": "2580 W. Olympic Blvd. Unit #2, Los Angeles, CA 90006",
   "website": "https://www.coffeemco.com/",
   "menu_url": "https://www.coffeemco.com/",
   "drinks": [],
@@ -1888,6 +1960,7 @@ window.FYR = {
   "name": "Cognoscenti Coffee",
   "neighborhood": "Culver City Arts District",
   "city": "Culver City",
+  "addr": "6114 Washington Blvd, Culver City, Ca 90232",
   "website": "https://cogcoffee.com",
   "menu_url": "https://cogcoffee.com",
   "drinks": [],
@@ -1909,6 +1982,7 @@ window.FYR = {
   "name": "Cognoscenti Coffee Roasters",
   "neighborhood": "Fashion District",
   "city": "Los Angeles",
+  "addr": "1118 San Julian Street, Los Angeles, Ca 90015 (City Market South)",
   "website": "https://cogcoffee.com",
   "menu_url": "https://cogcoffee.com",
   "drinks": [],
@@ -1930,6 +2004,7 @@ window.FYR = {
   "name": "Collage Coffee",
   "neighborhood": "Highland Park",
   "city": "Los Angeles",
+  "addr": "5016 York Boulevard Los Angeles, 90042",
   "website": "https://www.collagecoffee.com/",
   "menu_url": "https://www.collagecoffee.com/",
   "drinks": [
@@ -1957,6 +2032,7 @@ window.FYR = {
   "name": "Community Goods",
   "neighborhood": null,
   "city": "West Hollywood",
+  "addr": "Pacific Design Center, 8687 Melrose Ave, West Hollywood, CA 90069",
   "website": "https://communitygoodsla.com/",
   "menu_url": "https://communitygoodsla.com/menu",
   "drinks": [
@@ -1984,6 +2060,7 @@ window.FYR = {
   "name": "Comoncy",
   "neighborhood": "Westwood",
   "city": "Los Angeles",
+  "addr": "10900 Wilshire Blvd., #170A, Los Angeles, CA 90024",
   "website": "https://www.comoncy.com/",
   "menu_url": "https://www.comoncy.com/westwood-menu",
   "drinks": [],
@@ -2005,6 +2082,7 @@ window.FYR = {
   "name": "Comoncy",
   "neighborhood": null,
   "city": "Beverly Hills",
+  "addr": "413 N Bedford Dr, Beverly Hills, CA 90210",
   "website": "https://www.comoncy.com",
   "menu_url": "https://direct.chownow.com/order/1293/locations",
   "drinks": [],
@@ -2026,6 +2104,7 @@ window.FYR = {
   "name": "Compelling Coffee Lincoln Heights",
   "neighborhood": "Lincoln Heights",
   "city": "Los Angeles",
+  "addr": "2020 Barranca St Ste 105, Los Angeles, CA 90031",
   "website": "https://www.drinkcompelling.com/",
   "menu_url": "https://www.drinkcompelling.com/s/order",
   "drinks": [
@@ -2051,6 +2130,7 @@ window.FYR = {
   "name": "Compelling Coffee Roasters",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
+  "addr": "1737 n. Las Palmas Ave. Ste. 100 Los Angeles, CA 90028",
   "website": "https://www.drinkcompelling.com/",
   "menu_url": "https://www.drinkcompelling.com/s/order",
   "drinks": [
@@ -2075,6 +2155,7 @@ window.FYR = {
   "name": "Compelling Coffee Roasters Valley Village",
   "neighborhood": "Valley Village",
   "city": "Los Angeles",
+  "addr": "12501 Burbank Blvd Ste 5, Valley Village, CA 91607",
   "website": "https://www.drinkcompelling.com/",
   "menu_url": "https://www.drinkcompelling.com/s/order",
   "drinks": [
@@ -2100,6 +2181,7 @@ window.FYR = {
   "name": "Concierge Coffee",
   "neighborhood": "Arts District",
   "city": "Los Angeles",
+  "addr": "821 Traction Ave, Los Angeles, CA 90013",
   "website": "https://conciergecoffee.com/",
   "menu_url": "https://conciergecoffee.com/",
   "drinks": [
@@ -2125,6 +2207,7 @@ window.FYR = {
   "name": "Constellation Coffee",
   "neighborhood": "Silver Lake",
   "city": "Los Angeles",
+  "addr": "2472 Glendale Blvd, Los Angeles",
   "website": "https://www.constellationcoffeela.com",
   "menu_url": "https://www.constellationcoffeela.com",
   "drinks": [
@@ -2154,6 +2237,7 @@ window.FYR = {
   "name": "Constellation Coffee",
   "neighborhood": null,
   "city": "La Cañada Flintridge",
+  "addr": "468 Foothill Blvd, La Cañada Flintridge",
   "website": "https://www.constellationcoffeela.com",
   "menu_url": "https://www.constellationcoffeela.com",
   "drinks": [
@@ -2183,6 +2267,7 @@ window.FYR = {
   "name": "Copa Vida",
   "neighborhood": "Old Pasadena",
   "city": "Pasadena",
+  "addr": "70 S Raymond Ave, Pasadena, CA 91105",
   "website": "https://copa-vida.com/",
   "menu_url": "https://cvpasadena.square.site/",
   "drinks": [
@@ -2210,6 +2295,7 @@ window.FYR = {
   "name": "Cordova Cafe & Bottleshop",
   "neighborhood": null,
   "city": "Pasadena",
+  "addr": "199 S. Los Robles Ave #150 Pasadena, CA 91101",
   "website": "https://cordovacafe.com/",
   "menu_url": "https://cordovacafe.com/",
   "drinks": [
@@ -2237,6 +2323,7 @@ window.FYR = {
   "name": "Couplet Coffee",
   "neighborhood": "Echo Park",
   "city": "Los Angeles",
+  "addr": "1638 W Temple St Los Angeles, CA 90026",
   "website": "https://coupletcoffee.com/",
   "menu_url": "https://coupletcoffee.com/",
   "drinks": [],
@@ -2258,6 +2345,7 @@ window.FYR = {
   "name": "Couplet Coffee",
   "neighborhood": "Downtown Santa Monica",
   "city": "Santa Monica",
+  "addr": "525 Santa Monica Blvd, Santa Monica, CA 90401",
   "website": "https://coupletcoffee.com/",
   "menu_url": "https://coupletcoffee.com/",
   "drinks": [
@@ -2281,6 +2369,7 @@ window.FYR = {
   "name": "Couplet Coffee",
   "neighborhood": null,
   "city": "West Hollywood",
+  "addr": "7901 Santa Monica Blvd Unit 107, West Hollywood, CA 90046",
   "website": "https://coupletcoffee.com/",
   "menu_url": "https://coupletcoffee.com/",
   "drinks": [
@@ -2304,6 +2393,7 @@ window.FYR = {
   "name": "Creature's Plants & Coffee",
   "neighborhood": "Eagle Rock",
   "city": "Los Angeles",
+  "addr": "4958 Eagle Rock Blvd, Los Angeles, CA 90041",
   "website": "https://creatures-coffee-menu.square.site/",
   "menu_url": "https://creatures-coffee-menu.square.site/",
   "drinks": [
@@ -2333,6 +2423,7 @@ window.FYR = {
   "name": "Daily Drip Coffee",
   "neighborhood": null,
   "city": "Lynwood",
+  "addr": "3618 Martin Luther King Jr Blvd, Lynwood, CA 90262",
   "website": "https://www.thedailydripcafe.com",
   "menu_url": "https://order.toasttab.com/online/daily-drip-coffee-3618-martin-luther-king-junior-boulevard",
   "drinks": [
@@ -2360,6 +2451,7 @@ window.FYR = {
   "name": "Dalian's Café",
   "neighborhood": "Financial District",
   "city": "Los Angeles",
+  "addr": "530 S Grand Ave., Downtown Los Angeles, CA 90071",
   "website": "https://www.dalianscafe.com",
   "menu_url": "https://www.dalianscafe.com/menu",
   "drinks": [
@@ -2388,6 +2480,7 @@ window.FYR = {
   "name": "Dash Coffee Bar",
   "neighborhood": null,
   "city": "Pasadena",
+  "addr": "912 E Union St, Pasadena, California 91106",
   "website": "https://dash-coffee-bar.square.site",
   "menu_url": "https://dash-coffee-bar.square.site/s/order",
   "drinks": [
@@ -2417,6 +2510,7 @@ window.FYR = {
   "name": "Demitasse",
   "neighborhood": "Downtown Santa Monica",
   "city": "Santa Monica",
+  "addr": "1149 Third Street, Santa Monica, CA 90403",
   "website": "https://cafedemitasse.com/",
   "menu_url": "https://cafedemitasse.com/",
   "drinks": [],
@@ -2438,6 +2532,7 @@ window.FYR = {
   "name": "Dogtown Coffee",
   "neighborhood": "Ocean Park",
   "city": "Santa Monica",
+  "addr": "2003 Main St. Santa Monica, California 90405",
   "website": "https://www.dogtowncoffee.com/",
   "menu_url": "https://www.dogtowncoffee.com/menu/",
   "drinks": [
@@ -2466,6 +2561,7 @@ window.FYR = {
   "name": "Doubting Thomas",
   "neighborhood": "Echo Park",
   "city": "Los Angeles",
+  "addr": "2510 West Temple Street Los Angeles, CA 90026",
   "website": "https://doubtingthomas.la/",
   "menu_url": "https://doubtingthomas.la/menu",
   "drinks": [
@@ -2495,6 +2591,7 @@ window.FYR = {
   "name": "Dragon Alley Coffee Shop",
   "neighborhood": "Downtown Santa Monica",
   "city": "Santa Monica",
+  "addr": "312 Santa Monica Blvd, Santa Monica, CA 90401",
   "website": "https://dragonalleycoffeeshop.com/",
   "menu_url": "https://dragonalleycoffeeshop.com/menu/",
   "drinks": [
@@ -2521,6 +2618,7 @@ window.FYR = {
   "name": "Earth Bean Coffee",
   "neighborhood": "Fashion District",
   "city": "Los Angeles",
+  "addr": "1040 S. Los Angeles St, Los Angeles, CA",
   "website": "https://www.earthbeancoffee.com",
   "menu_url": "https://cdn.shopify.com/s/files/1/1643/4601/files/Shop_Menu.pdf",
   "drinks": [
@@ -2550,6 +2648,7 @@ window.FYR = {
   "name": "Eightfold Coffee",
   "neighborhood": "Echo Park",
   "city": "Los Angeles",
+  "addr": "1294 W Sunset Blvd, Los Angeles, CA 90026",
   "website": "https://www.eightfoldcoffee.com",
   "menu_url": "https://www.eightfoldcoffee.com",
   "drinks": [
@@ -2578,6 +2677,7 @@ window.FYR = {
   "name": "Eightfold Coffee",
   "neighborhood": "Arts District",
   "city": "Los Angeles",
+  "addr": "555 Mateo St. Suite 313, Los Angeles, CA 90013",
   "website": "https://www.eightfoldcoffee.com",
   "menu_url": "https://www.eightfoldcoffee.com",
   "drinks": [
@@ -2606,6 +2706,7 @@ window.FYR = {
   "name": "Elabrew Coffee",
   "neighborhood": "Mid-City",
   "city": "Santa Monica",
+  "addr": "2425 Colorado Ave, Ste B118, Santa Monica, CA 90404",
   "website": "https://www.elabrewcoffee.com",
   "menu_url": "https://www.elabrewcoffee.com/menu-basil",
   "drinks": [
@@ -2636,6 +2737,7 @@ window.FYR = {
   "name": "Endorffeine Coffee",
   "neighborhood": "Chinatown",
   "city": "Los Angeles",
+  "addr": "727 N. Broadway #127, Los Angeles, CA 90012",
   "website": "http://endorffeine.coffee/",
   "menu_url": "http://endorffeine.coffee/",
   "drinks": [
@@ -2659,6 +2761,7 @@ window.FYR = {
   "name": "Enigma Coffee Sunset",
   "neighborhood": null,
   "city": "Los Angeles",
+  "addr": "7801 W Sunset blvd, Los Angeles, CA 90046",
   "website": "https://www.enigmacoffee.com/",
   "menu_url": "https://www.enigmacoffee.com/",
   "drinks": [
@@ -2682,6 +2785,7 @@ window.FYR = {
   "name": "Espresso Cielo",
   "neighborhood": "Downtown Santa Monica",
   "city": "Santa Monica",
+  "addr": "1431 2nd St, Santa Monica, CA 90401",
   "website": "https://espressocielo.com/",
   "menu_url": "https://img1.wsimg.com/blobby/go/256556ec-a387-40aa-b81b-2cde68b3332d/drink%20menu.pdf",
   "drinks": [
@@ -2711,6 +2815,7 @@ window.FYR = {
   "name": "Established Today",
   "neighborhood": "Fairfax District",
   "city": "Los Angeles",
+  "addr": "7707 Melrose Ave, Los Angeles, CA 90046",
   "website": "https://est.today",
   "menu_url": "https://est.today",
   "drinks": [],
@@ -2732,6 +2837,7 @@ window.FYR = {
   "name": "Etiquette Coffee",
   "neighborhood": "Arts District",
   "city": "Los Angeles",
+  "addr": "2406 E. 8th Street, Los Angeles CA 90021",
   "website": "https://etiquettecoffee.la",
   "menu_url": "https://etiquettecoffee.la/menu",
   "drinks": [
@@ -2760,6 +2866,7 @@ window.FYR = {
   "name": "Familysh Coffee & Organics",
   "neighborhood": null,
   "city": "Glendale",
+  "addr": "801 N Brand Blvd, Glendale",
   "website": "https://familysh.la",
   "menu_url": "https://familysh.la",
   "drinks": [
@@ -2785,6 +2892,7 @@ window.FYR = {
   "name": "FAN GIRL CAFE",
   "neighborhood": null,
   "city": "West Hollywood",
+  "addr": "8157 Santa Monica Blvd Ste A, West Hollywood",
   "website": "https://fangirlcafe.com/",
   "menu_url": "https://fangirlcafe.com/menu",
   "drinks": [
@@ -2808,6 +2916,7 @@ window.FYR = {
   "name": "Farm Cup Coffee",
   "neighborhood": null,
   "city": "West Hollywood",
+  "addr": "7748 Santa Monica Blvd, West Hollywood, CA 90046",
   "website": "https://farmcupcoffee.com/",
   "menu_url": "https://farmcupcoffee.com/",
   "drinks": [],
@@ -2829,6 +2938,7 @@ window.FYR = {
   "name": "Fast Times",
   "neighborhood": "Venice",
   "city": "Los Angeles",
+  "addr": "1629 Abbot Kinney Blvd, Venice, CA 90291",
   "website": "https://www.fasttimescoffee.com",
   "menu_url": "https://www.fasttimescoffee.com",
   "drinks": [],
@@ -2850,6 +2960,7 @@ window.FYR = {
   "name": "Ferrarini Cafe",
   "neighborhood": null,
   "city": "Beverly Hills",
+  "addr": "9622 Brighton Way, Beverly Hills, CA 90210",
   "website": "https://www.ferrarinicafebh.com",
   "menu_url": "https://www.ferrarinicafebh.com",
   "drinks": [
@@ -2877,6 +2988,7 @@ window.FYR = {
   "name": "Fika Fika Coffee",
   "neighborhood": null,
   "city": "Arcadia",
+  "addr": "1127 W Huntington Dr., Arcadia, CA 91007",
   "website": "https://www.fikafikacoffee.com/",
   "menu_url": "https://fikafikacoffee.square.site/",
   "drinks": [
@@ -2904,6 +3016,7 @@ window.FYR = {
   "name": "Fika Fika Coffee",
   "neighborhood": null,
   "city": "Pasadena",
+  "addr": "1731 E Colorado Blvd, Pasadena, CA 91106",
   "website": "https://www.fikafikacoffee.com",
   "menu_url": "https://fikafikacoffee.square.site/",
   "drinks": [
@@ -2931,6 +3044,7 @@ window.FYR = {
   "name": "Fika Fika Coffee",
   "neighborhood": "South Park",
   "city": "Los Angeles",
+  "addr": "418 W Pico Blvd, Los Angeles, CA 90015",
   "website": "https://fikafikacoffee.square.site",
   "menu_url": "https://fikafikacoffee.square.site/?location=LF4E418DW5FJ9",
   "drinks": [
@@ -2957,6 +3071,7 @@ window.FYR = {
   "name": "File Systems of Coffee",
   "neighborhood": "Melrose",
   "city": "Los Angeles",
+  "addr": "6051 Melrose Ave, Los Angeles, CA 90038",
   "website": "http://filesystemsofcoffee.com/",
   "menu_url": "https://order.filesystemsofcoffee.com",
   "drinks": [],
@@ -2978,6 +3093,7 @@ window.FYR = {
   "name": "Flō Coffee Bar",
   "neighborhood": "Venice",
   "city": "Los Angeles",
+  "addr": "805 Hampton Dr, Venice, CA 90291",
   "website": "https://www.flocoffeebar.com",
   "menu_url": "https://www.flocoffeebar.com",
   "drinks": [
@@ -3001,6 +3117,7 @@ window.FYR = {
   "name": "Foleo Coffee",
   "neighborhood": "NoHo",
   "city": "Los Angeles",
+  "addr": "5668 Cahuenga Blvd, North Hollywood, CA 91602",
   "website": "https://www.foleocoffee.com/",
   "menu_url": "https://www.foleocoffee.com/menu",
   "drinks": [
@@ -3029,6 +3146,7 @@ window.FYR = {
   "name": "Found Coffee",
   "neighborhood": "Eagle Rock",
   "city": "Los Angeles",
+  "addr": "1355 Colorado Blvd. Los Angeles, CA 90041",
   "website": "https://www.foundcoffeela.com/",
   "menu_url": "https://www.foundcoffeela.com/",
   "drinks": [
@@ -3059,6 +3177,7 @@ window.FYR = {
   "name": "Frank Coffee",
   "neighborhood": "Historic Core",
   "city": "Los Angeles",
+  "addr": "512 W 6th St Los Angeles, CA 90014",
   "website": "https://frankcoffee.com",
   "menu_url": "https://frank-coffee.square.site/",
   "drinks": [
@@ -3088,6 +3207,7 @@ window.FYR = {
   "name": "Fresh Tribe LA",
   "neighborhood": "Windsor Hills",
   "city": "Los Angeles",
+  "addr": "3819 W Slauson Ave, Unit H, Windsor Hills, CA 90043",
   "website": "https://www.freshtribela.com",
   "menu_url": "https://www.freshtribela.com",
   "drinks": [],
@@ -3109,6 +3229,7 @@ window.FYR = {
   "name": "Full Service Coffee Co.",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
+  "addr": "4450 Beverly Blvd, Los Angeles, CA 90004",
   "website": "http://fullservicecoffeeco.com",
   "menu_url": "https://fullservicecoffeeco.square.site/",
   "drinks": [
@@ -3137,6 +3258,7 @@ window.FYR = {
   "name": "Galvin Coffee & Bakery",
   "neighborhood": "Montana Avenue",
   "city": "Santa Monica",
+  "addr": "625 Montana Ave Ste D, Santa Monica",
   "website": "https://www.galvincoffee.com",
   "menu_url": "https://www.galvincoffee.com",
   "drinks": [],
@@ -3158,6 +3280,7 @@ window.FYR = {
   "name": "Gnarwhal Coffee Co.",
   "neighborhood": "Ocean Park",
   "city": "Santa Monica",
+  "addr": "3101 Main Street, Santa Monica, CA 90405",
   "website": "https://www.gnarwhalcoffee.com",
   "menu_url": "https://www.gnarwhalcoffee.com",
   "drinks": [],
@@ -3179,6 +3302,7 @@ window.FYR = {
   "name": "Go Get Em Tiger",
   "neighborhood": "Downtown Culver City",
   "city": "Culver City",
+  "addr": "10000 Washington Blvd Suite 103, Culver City, CA 90232",
   "website": "https://gget.com/",
   "menu_url": "https://cdn.shopify.com/s/files/1/0901/1734/1498/files/GGET_-_Paper_Menu_Master_File_012125.pdf?v=1738710045",
   "drinks": [
@@ -3207,6 +3331,7 @@ window.FYR = {
   "name": "Go Get Em Tiger",
   "neighborhood": "Larchmont Village",
   "city": "Los Angeles",
+  "addr": "230 N Larchmont Boulevard, Los Angeles, CA 90004",
   "website": "https://gget.com/",
   "menu_url": "https://cdn.shopify.com/s/files/1/0901/1734/1498/files/GGET_-_Paper_Menu_Master_File_012125.pdf?v=1738710045",
   "drinks": [
@@ -3235,6 +3360,7 @@ window.FYR = {
   "name": "Go Get Em Tiger",
   "neighborhood": "Historic Core",
   "city": "Los Angeles",
+  "addr": "317 S Broadway, Los Angeles, CA 90013",
   "website": "https://gget.com/",
   "menu_url": "https://assets.ctfassets.net/5pa209w7lyab/5usEdZZTybUtqjZEG9oLyP/5ad6abbfa8325ff60ab5a6cab2bcca8c/GGET_-_GCM_-_Paper_Menu.pdf",
   "drinks": [
@@ -3263,6 +3389,7 @@ window.FYR = {
   "name": "Go Get Em Tiger",
   "neighborhood": "Los Feliz",
   "city": "Los Angeles",
+  "addr": "4630 Hollywood Blvd, Los Angeles, CA 90027",
   "website": "https://gget.com/",
   "menu_url": "https://cdn.shopify.com/s/files/1/0901/1734/1498/files/GGET_-_Paper_Menu_Master_File_012125.pdf?v=1738710045",
   "drinks": [
@@ -3291,6 +3418,7 @@ window.FYR = {
   "name": "Go Get Em Tiger",
   "neighborhood": "Highland Park",
   "city": "Los Angeles",
+  "addr": "5916 N Figueroa Street, Los Angeles, CA 90042",
   "website": "https://gget.com/",
   "menu_url": "https://cdn.shopify.com/s/files/1/0901/1734/1498/files/GGET_-_Paper_Menu_Master_File_012125.pdf?v=1738710045",
   "drinks": [
@@ -3319,6 +3447,7 @@ window.FYR = {
   "name": "Go Get Em Tiger",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
+  "addr": "6344 Fountain Ave, Los Angeles, CA 90028",
   "website": "https://gget.com/",
   "menu_url": "https://gget.com/",
   "drinks": [],
@@ -3340,6 +3469,7 @@ window.FYR = {
   "name": "Go Get Em Tiger",
   "neighborhood": "Arts District",
   "city": "Los Angeles",
+  "addr": "777 S Alameda Street B2 Suite 184, Los Angeles, CA 90021",
   "website": "https://gget.com/",
   "menu_url": "https://cdn.shopify.com/s/files/1/0901/1734/1498/files/GGET_-_Paper_Menu_Master_File_012125.pdf?v=1738710045",
   "drinks": [
@@ -3368,6 +3498,7 @@ window.FYR = {
   "name": "Good Friend Coffee",
   "neighborhood": "East Hollywood",
   "city": "Los Angeles",
+  "addr": "874 N Virgil Ave, Los Angeles, CA 90029",
   "website": "https://www.goodfriendcoffee.com/",
   "menu_url": "https://www.goodfriendcoffee.com/menu",
   "drinks": [
@@ -3395,6 +3526,7 @@ window.FYR = {
   "name": "Good Intentions Coffee",
   "neighborhood": "Miracle Mile",
   "city": "Los Angeles",
+  "addr": "6363 Wilshire Blvd. STE. 101, Los Angeles, CA",
   "website": "https://www.goodintentionscoffee.com/",
   "menu_url": "https://shop.goodintentions.coffee/s/order",
   "drinks": [
@@ -3425,6 +3557,7 @@ window.FYR = {
   "name": "goodboybob",
   "neighborhood": "Venice",
   "city": "Los Angeles",
+  "addr": "1001 Venice Blvd. Venice, CA 90291",
   "website": "https://goodboybob.com",
   "menu_url": "https://goodboybob.com/pages/locations",
   "drinks": [
@@ -3448,6 +3581,7 @@ window.FYR = {
   "name": "goodboybob coffee roasters",
   "neighborhood": "Mid-City",
   "city": "Santa Monica",
+  "addr": "2058 Broadway, Santa Monica, CA 90404",
   "website": "https://www.goodboybob.com",
   "menu_url": "https://www.ordergoodboybob.com/s/order",
   "drinks": [
@@ -3477,6 +3611,7 @@ window.FYR = {
   "name": "GoodPeople Coffee Co",
   "neighborhood": "West LA",
   "city": "Los Angeles",
+  "addr": "11609 Santa Monica Blvd, West LA, CA 90025",
   "website": "https://www.goodpeoplecoffeeco.com",
   "menu_url": "https://www.goodpeoplecoffeeco.com",
   "drinks": [],
@@ -3498,6 +3633,7 @@ window.FYR = {
   "name": "Groundwork Coffee",
   "neighborhood": "North Hollywood",
   "city": "Los Angeles",
+  "addr": "11275 Chandler Blvd., North Hollywood, CA 91601",
   "website": "https://www.groundworkcoffee.com/",
   "menu_url": "https://www.groundworkcoffee.com/",
   "drinks": [],
@@ -3519,6 +3655,7 @@ window.FYR = {
   "name": "Groundwork Coffee",
   "neighborhood": "Larchmont Village",
   "city": "Los Angeles",
+  "addr": "150 N Larchmont Blvd., Los Angeles, CA 90004",
   "website": "https://www.groundworkcoffee.com/",
   "menu_url": "https://www.groundworkcoffee.com/",
   "drinks": [],
@@ -3540,6 +3677,7 @@ window.FYR = {
   "name": "Groundwork Coffee",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
+  "addr": "1501 North Cahuenga Blvd., Hollywood, CA 90028",
   "website": "https://www.groundworkcoffee.com/",
   "menu_url": "https://www.groundworkcoffee.com/",
   "drinks": [],
@@ -3561,6 +3699,7 @@ window.FYR = {
   "name": "Groundwork Coffee",
   "neighborhood": "Ocean Park",
   "city": "Santa Monica",
+  "addr": "2908 Main St., Santa Monica, CA 90405",
   "website": "https://www.groundworkcoffee.com/",
   "menu_url": "https://www.groundworkcoffee.com/",
   "drinks": [],
@@ -3582,6 +3721,7 @@ window.FYR = {
   "name": "Groundwork Coffee",
   "neighborhood": "Venice Beach",
   "city": "Los Angeles",
+  "addr": "3 Westminster Ave., Venice, CA 90291",
   "website": "https://www.groundworkcoffee.com/",
   "menu_url": "https://www.groundworkcoffee.com/",
   "drinks": [],
@@ -3603,6 +3743,7 @@ window.FYR = {
   "name": "Groundwork Coffee",
   "neighborhood": "Venice",
   "city": "Los Angeles",
+  "addr": "671 Rose Ave., Venice, CA 90291",
   "website": "https://www.groundworkcoffee.com/",
   "menu_url": "https://cdn.shopify.com/s/files/1/0106/0902/files/Updated_Menu_3.23.26.pdf?v=1774298751",
   "drinks": [
@@ -3632,6 +3773,7 @@ window.FYR = {
   "name": "Groundwork Coffee",
   "neighborhood": "Arts District",
   "city": "Los Angeles",
+  "addr": "811 Traction Ave., Los Angeles, CA 90013",
   "website": "https://www.groundworkcoffee.com/",
   "menu_url": "https://www.groundworkcoffee.com/",
   "drinks": [],
@@ -3653,6 +3795,7 @@ window.FYR = {
   "name": "Habitat Coffee Shop",
   "neighborhood": "Glassell Park",
   "city": "Los Angeles",
+  "addr": "3708 Eagle Rock Blvd Los Angeles, CA 90065",
   "website": "https://www.habitatcoffeela.com/",
   "menu_url": "https://www.habitatcoffeela.com/",
   "drinks": [
@@ -3681,6 +3824,7 @@ window.FYR = {
   "name": "Heavy Water Coffee Shop",
   "neighborhood": "Chinatown",
   "city": "Los Angeles",
+  "addr": "1021 Alpine St. Los Angeles, CA",
   "website": "https://www.heavywatercoffee.com/",
   "menu_url": "https://www.heavywatercoffee.com/",
   "drinks": [],
@@ -3702,6 +3846,7 @@ window.FYR = {
   "name": "Helios Coffee Roasters",
   "neighborhood": "Melrose",
   "city": "Los Angeles",
+  "addr": "8209 Melrose Ave, Los Angeles, CA 90046",
   "website": "https://helioscoffee.com",
   "menu_url": "https://helioscoffee.com/menu",
   "drinks": [
@@ -3731,6 +3876,7 @@ window.FYR = {
   "name": "Hilltop Coffee + Kitchen",
   "neighborhood": null,
   "city": "Inglewood",
+  "addr": "170 North La Brea Avenue, Inglewood, CA 90301",
   "website": "https://www.findyourhilltop.com/inglewood",
   "menu_url": "https://order.toasttab.com/online/hilltop-coffee-kitchen-inglewood",
   "drinks": [
@@ -3760,6 +3906,7 @@ window.FYR = {
   "name": "Hollywood Coffee House",
   "neighborhood": "East Hollywood",
   "city": "Los Angeles",
+  "addr": "4972 Hollywood Blvd, Los Angeles",
   "website": "https://hollywoodcoffeehouse.com/",
   "menu_url": "https://hollywoodcoffeehouse.com/menu/",
   "drinks": [
@@ -3785,6 +3932,7 @@ window.FYR = {
   "name": "Home Brewed Bar",
   "neighborhood": "Playhouse Village",
   "city": "Pasadena",
+  "addr": "101 S Madison Ave, Pasadena, California 91101",
   "website": "https://homebrewedbar.square.site/",
   "menu_url": "https://homebrewedbar.square.site/s/order",
   "drinks": [
@@ -3814,6 +3962,7 @@ window.FYR = {
   "name": "Horror Vibes Coffee",
   "neighborhood": "NoHo Arts District",
   "city": "Los Angeles",
+  "addr": "5251 Lankershim Blvd, North Hollywood, CA",
   "website": "https://www.horrorvibescoffee.com",
   "menu_url": "https://horror-vibes-coffee-los-angeles.cloveronline.com/menu/all",
   "drinks": [
@@ -3841,6 +3990,7 @@ window.FYR = {
   "name": "House Coffee",
   "neighborhood": "Beachwood Canyon",
   "city": "Los Angeles",
+  "addr": "2516 Glen Green St, Los Angeles, CA 90068",
   "website": "https://www.housecoffee.org/",
   "menu_url": "https://www.housecoffee.org/#menu",
   "drinks": [
@@ -3867,6 +4017,7 @@ window.FYR = {
   "name": "House Coffee Co",
   "neighborhood": "West Adams",
   "city": "Los Angeles",
+  "addr": "5162 W Jefferson Blvd, Los Angeles, CA 90016",
   "website": "https://house-coffee-co.square.site",
   "menu_url": "https://house-coffee-co.square.site/s/order",
   "drinks": [
@@ -3897,6 +4048,7 @@ window.FYR = {
   "name": "ilcaffe",
   "neighborhood": null,
   "city": "Los Angeles",
+  "addr": "855 S Broadway, Los Angeles, CA 90014",
   "website": "https://ilcaffe.la",
   "menu_url": "https://ilcaffedtla.square.site/",
   "drinks": [
@@ -3924,6 +4076,7 @@ window.FYR = {
   "name": "Jameson Brown Coffee Roasters",
   "neighborhood": null,
   "city": "Pasadena",
+  "addr": "260 N. Allen Ave., Pasadena, CA 91106",
   "website": "https://www.jamesonbrown.com",
   "menu_url": "https://www.jamesonbrown.com",
   "drinks": [],
@@ -3945,6 +4098,7 @@ window.FYR = {
   "name": "Javista Coffee - West Hollywood",
   "neighborhood": null,
   "city": "West Hollywood",
+  "addr": "7494 Santa Monica Boulevard, West Hollywood, CA 90046",
   "website": "https://javistacoffee.com/",
   "menu_url": "https://javistacoffee.com/menus/",
   "drinks": [
@@ -3969,6 +4123,7 @@ window.FYR = {
   "name": "Jones Coffee Roasters (Raymond)",
   "neighborhood": null,
   "city": "Pasadena",
+  "addr": "693 S. Raymond Ave, Pasadena, CA",
   "website": "https://www.jonescoffeeroasters.com/",
   "menu_url": "https://www.jonescoffeeroasters.com/",
   "drinks": [],
@@ -3990,6 +4145,7 @@ window.FYR = {
   "name": "Jones Coffee Roasters (South Pas)",
   "neighborhood": "South Pasadena",
   "city": "South Pasadena",
+  "addr": "1006 Mission St, South Pasadena, CA",
   "website": "https://www.jonescoffeeroasters.com/",
   "menu_url": "https://www.jonescoffeeroasters.com/",
   "drinks": [],
@@ -4011,6 +4167,7 @@ window.FYR = {
   "name": "Jones Coffee Roasters The Hut Drive-Thru",
   "neighborhood": null,
   "city": "Pasadena",
+  "addr": "680 S. Arroyo Parkway, Pasadena, CA",
   "website": "https://www.jonescoffeeroasters.com/",
   "menu_url": "https://www.jonescoffeeroasters.com/",
   "drinks": [],
@@ -4032,6 +4189,7 @@ window.FYR = {
   "name": "Jurassic Magic",
   "neighborhood": "Mid-City",
   "city": "Los Angeles",
+  "addr": "1865 S Mansfield Ave, Los Angeles",
   "website": "https://www.jurassicmagic.xyz",
   "menu_url": "https://www.jurassicmagic.xyz/menu",
   "drinks": [
@@ -4061,6 +4219,7 @@ window.FYR = {
   "name": "Kaffee Bohnen",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
+  "addr": "2800 W Olympic Blvd Suite A, Los Angeles",
   "website": "https://www.kaffeebohnenla.com/",
   "menu_url": "https://www.kaffeebohnenla.com/",
   "drinks": [
@@ -4090,6 +4249,7 @@ window.FYR = {
   "name": "Kafn Coffee Bar",
   "neighborhood": null,
   "city": "Glendale",
+  "addr": "1019 E Palmer Ave Glendale, CA 91205",
   "website": "https://www.kafn.coffee/",
   "menu_url": "https://www.kafn.coffee/featured-lattes",
   "drinks": [
@@ -4113,6 +4273,7 @@ window.FYR = {
   "name": "Kind Grounds",
   "neighborhood": "Mar Vista",
   "city": "Los Angeles",
+  "addr": "3759 Sawtelle Blvd Los Angeles, CA 90066",
   "website": "https://www.kindgrounds.com/",
   "menu_url": "https://www.kindgrounds.com/menu",
   "drinks": [
@@ -4142,6 +4303,7 @@ window.FYR = {
   "name": "KISSA",
   "neighborhood": null,
   "city": "Glendale",
+  "addr": "625 E Colorado St, Ste A, Glendale, CA 91205",
   "website": "https://kissacorp.com/",
   "menu_url": "https://stores.usebacon.co/kissa/menu/classic-coffee-blend",
   "drinks": [
@@ -4168,14 +4330,22 @@ window.FYR = {
   "name": "Kumquat Coffee",
   "neighborhood": "Highland Park",
   "city": "Los Angeles",
+  "addr": "4936 York Blvd Los Angeles, CA 90042",
   "website": "https://www.kumquatcoffee.com/",
   "menu_url": "https://www.kumquatcoffee.com/menu",
-  "drinks": [],
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "flat-white",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 21, 2026",
+  "checkedLabel": "Dec 27, 2026",
   "lat": 34.12151,
   "lng": -118.20779,
   "place": null,
@@ -4189,20 +4359,22 @@ window.FYR = {
   "name": "Kumquat Coffee",
   "neighborhood": "Financial District",
   "city": "Los Angeles",
+  "addr": "545 S Figueroa St, Los Angeles, CA 90071",
   "website": "https://www.kumquatcoffee.com",
   "menu_url": "https://www.kumquatcoffee.com/menu",
   "drinks": [
    "espresso",
    "cortado",
    "cappuccino",
+   "latte",
    "flat-white",
-   "latte"
+   "drip"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Loquat",
-  "checkedLabel": "Dec 21, 2026",
+  "checkedLabel": "Dec 27, 2026",
   "lat": 34.05133,
   "lng": -118.25832,
   "place": null,
@@ -4216,6 +4388,7 @@ window.FYR = {
   "name": "La Goccia Espresso Bar",
   "neighborhood": null,
   "city": "Glendale",
+  "addr": "101 N Brand Blvd Unit 130, Glendale",
   "website": "https://www.lagocciaespresso.com/",
   "menu_url": "https://www.lagocciaespresso.com/s/order",
   "drinks": [
@@ -4241,6 +4414,7 @@ window.FYR = {
   "name": "LaB Coffee & Roasters",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
+  "addr": "429 N. Western Ave. #5, Los Angeles, CA 90004",
   "website": "http://www.labcoffee.com/",
   "menu_url": "http://www.labcoffee.com/",
   "drinks": [],
@@ -4262,6 +4436,7 @@ window.FYR = {
   "name": "Laidrey Coffee Roasters",
   "neighborhood": "Encino",
   "city": "Los Angeles",
+  "addr": "17034 Ventura Blvd., Encino, CA",
   "website": "https://www.laidrey.com",
   "menu_url": "https://cdn.shopify.com/s/files/1/0517/5394/3224/files/Laidrey_Menu_Encino.pdf?v=1790635554",
   "drinks": [
@@ -4291,6 +4466,7 @@ window.FYR = {
   "name": "LAMILL Coffee - Silver Lake",
   "neighborhood": "Silver Lake",
   "city": "Los Angeles",
+  "addr": "1636 Silver Lake Blvd., Los Angeles, CA 90026",
   "website": "https://www.lamillcoffee.com/",
   "menu_url": "https://www.lamillcoffee.com/",
   "drinks": [],
@@ -4312,6 +4488,7 @@ window.FYR = {
   "name": "Leilo Coffee",
   "neighborhood": null,
   "city": "Culver City",
+  "addr": "10606 Culver Blvd Culver City, CA",
   "website": "https://www.leilocoffee.com/",
   "menu_url": "https://www.leilocoffee.com/",
   "drinks": [
@@ -4338,6 +4515,7 @@ window.FYR = {
   "name": "Level Up Coffee Shop",
   "neighborhood": null,
   "city": "Glendale",
+  "addr": "450 North Brand Boulevard, suite 130, Glendale California 91203",
   "website": "https://www.levelupcoffeeshop.com/",
   "menu_url": "https://www.levelupcoffeeshop.com/collections/coffee",
   "drinks": [
@@ -4364,6 +4542,7 @@ window.FYR = {
   "name": "Liberation Coffee House",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
+  "addr": "6725 Santa Monica Boulevard, Los Angeles, CA 90038",
   "website": "https://liberationcoffee.org/",
   "menu_url": "https://liberationcoffee.org/menu",
   "drinks": [
@@ -4393,6 +4572,7 @@ window.FYR = {
   "name": "little lunch",
   "neighborhood": null,
   "city": "Santa Monica",
+  "addr": "3008 Santa Monica Blvd, Santa Monica, CA 90404",
   "website": "https://littlelunchcoffee.com",
   "menu_url": "https://little-lunch.square.site/",
   "drinks": [
@@ -4422,6 +4602,7 @@ window.FYR = {
   "name": "little lunch",
   "neighborhood": "Venice",
   "city": "Los Angeles",
+  "addr": "50 Brooks Ave, Venice, CA 90291",
   "website": "https://www.littlelunchcoffee.com",
   "menu_url": "https://little-lunch.square.site/s/order",
   "drinks": [
@@ -4451,6 +4632,7 @@ window.FYR = {
   "name": "Little Miss Cafe",
   "neighborhood": "Mid-City",
   "city": "Los Angeles",
+  "addr": "5671 W Pico Blvd, Los Angeles",
   "website": "https://littlemisscafe.squarespace.com/",
   "menu_url": "https://order.toasttab.com/online/littlemiss-menu",
   "drinks": [
@@ -4480,6 +4662,7 @@ window.FYR = {
   "name": "Loop Espresso Club",
   "neighborhood": "Eagle Rock",
   "city": "Los Angeles",
+  "addr": "1712 Colorado Blvd. Los Angeles, CA 90041",
   "website": "https://www.loopespressoclub.com/",
   "menu_url": "https://www.loopespressoclub.com/",
   "drinks": [],
@@ -4501,6 +4684,7 @@ window.FYR = {
   "name": "Love Coffee Bar",
   "neighborhood": "Ocean Park",
   "city": "Santa Monica",
+  "addr": "1732 Ocean Park Boulevard, Santa Monica, CA 90405",
   "website": "http://www.lovecoffeebar.com/",
   "menu_url": "http://www.lovecoffeebar.com/",
   "drinks": [],
@@ -4522,6 +4706,7 @@ window.FYR = {
   "name": "Love Coffee Bar",
   "neighborhood": "Mar Vista",
   "city": "Los Angeles",
+  "addr": "3519 South Centinela Avenue, Los Angeles, CA 90066",
   "website": "http://www.lovecoffeebar.com/",
   "menu_url": "http://www.lovecoffeebar.com/",
   "drinks": [],
@@ -4543,6 +4728,7 @@ window.FYR = {
   "name": "Love You Latte",
   "neighborhood": null,
   "city": "Glendale",
+  "addr": "275 W Lexington Dr Glendale, CA 91203",
   "website": "https://www.loveyoulatte.cafe/",
   "menu_url": "https://www.loveyoulatte.cafe/",
   "drinks": [
@@ -4570,6 +4756,7 @@ window.FYR = {
   "name": "Lumen Coffee",
   "neighborhood": "Highland Park",
   "city": "Los Angeles",
+  "addr": "5025 N Figueroa St. Café Suite, Los Angeles, CA 90042",
   "website": "https://lumencoffeela.com",
   "menu_url": "https://lumencoffeela.com",
   "drinks": [],
@@ -4591,6 +4778,7 @@ window.FYR = {
   "name": "Lumen x Karmir",
   "neighborhood": "Frogtown",
   "city": "Los Angeles",
+  "addr": "1809 Blake Ave, Los Angeles, CA 90039",
   "website": "https://lumencoffeela.com",
   "menu_url": "https://lumencoffeela.com",
   "drinks": [],
@@ -4612,6 +4800,7 @@ window.FYR = {
   "name": "Lunas.LA",
   "neighborhood": "Miracle Mile",
   "city": "Los Angeles",
+  "addr": "6420 Wilshire Blvd, Los Angeles, CA 90048",
   "website": "https://www.lunas.la/",
   "menu_url": "https://www.lunas.la/menus",
   "drinks": [
@@ -4640,6 +4829,7 @@ window.FYR = {
   "name": "LUTIE CAFE",
   "neighborhood": "Sunset Strip",
   "city": "West Hollywood",
+  "addr": "8961 W Sunset Blvd, Suite D West Hollywood, CA 90069",
   "website": "https://lutie.la/",
   "menu_url": "https://order.toasttab.com/online/lutie-cafe-8961-sunset-boulevard-ste-d",
   "drinks": [
@@ -4670,6 +4860,7 @@ window.FYR = {
   "name": "Luua Caffe",
   "neighborhood": null,
   "city": "Inglewood",
+  "addr": "597 1/2 S. La Brea Ave, Inglewood",
   "website": "https://luuacaffe.com/",
   "menu_url": "https://luuacaffe.com/drinks",
   "drinks": [
@@ -4698,6 +4889,7 @@ window.FYR = {
   "name": "Lynx Coffee",
   "neighborhood": "Sherman Oaks",
   "city": "Los Angeles",
+  "addr": "13460 Ventura Blvd #101, Sherman Oaks, CA 91423",
   "website": "http://lynxcoffee.com/",
   "menu_url": "http://lynxcoffee.com/",
   "drinks": [
@@ -4727,6 +4919,7 @@ window.FYR = {
   "name": "M Street Coffee",
   "neighborhood": "Sherman Oaks",
   "city": "Los Angeles",
+  "addr": "13251 Moorpark Street, Sherman Oaks, CA 91423",
   "website": "http://www.mstreetcoffee.com",
   "menu_url": "http://www.mstreetcoffee.com/menu",
   "drinks": [],
@@ -4748,6 +4941,7 @@ window.FYR = {
   "name": "Mad Lab Coffee",
   "neighborhood": "Del Rey",
   "city": "Los Angeles",
+  "addr": "11955 Culver Blvd, Los Angeles, CA 90066",
   "website": "https://madlab.co/",
   "menu_url": "https://order.online/business/Mad%20Lab%20Coffee-518848",
   "drinks": [],
@@ -4769,6 +4963,7 @@ window.FYR = {
   "name": "Mad Lab Coffee",
   "neighborhood": "Mid-City",
   "city": "Los Angeles",
+  "addr": "5508 W Pico Blvd, Los Angeles, CA 90019",
   "website": "https://madlab.co/",
   "menu_url": "https://order.online/store/mad-lab-coffee-los-angeles-24872063/",
   "drinks": [
@@ -4795,6 +4990,7 @@ window.FYR = {
   "name": "Mad Lab Coffee",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
+  "addr": "6515 Sunset Blvd, Los Angeles, CA 90028",
   "website": "https://madlab.co/",
   "menu_url": "https://madlab.co/pages/mlc-locations",
   "drinks": [],
@@ -4816,6 +5012,7 @@ window.FYR = {
   "name": "Maison Amour Café",
   "neighborhood": "Fairfax",
   "city": "Los Angeles",
+  "addr": "101 S Fairfax Ave, Los Angeles, CA 90036",
   "website": "https://maisonamourcafe.com/",
   "menu_url": "https://maison-amour-cafe-los-angeles.cloveronline.com/menu/all",
   "drinks": [
@@ -4842,6 +5039,7 @@ window.FYR = {
   "name": "Makisupa Coffee Bar",
   "neighborhood": "Silver Lake",
   "city": "Los Angeles",
+  "addr": "2894 Rowena Avenue, Los Angeles, California 90039",
   "website": "https://makisupala.com/",
   "menu_url": "https://makisupala.com/",
   "drinks": [],
@@ -4863,6 +5061,7 @@ window.FYR = {
   "name": "Malou Coffee",
   "neighborhood": "Brentwood",
   "city": "Los Angeles",
+  "addr": "912 S Barrington Ave, Los Angeles, CA 90049",
   "website": "https://www.maloucoffee.com",
   "menu_url": "https://order.toasttab.com/online/malou-coffee-912-south-barrington-avenue-unit-a",
   "drinks": [
@@ -4893,6 +5092,7 @@ window.FYR = {
   "name": "Marlowe Coffee & Eatery",
   "neighborhood": "Miracle Mile",
   "city": "Los Angeles",
+  "addr": "5600 Wilshire Blvd, Los Angeles",
   "website": "https://www.marlowecoffeela.com/",
   "menu_url": "https://www.marlowecoffeela.com/s/order",
   "drinks": [
@@ -4922,6 +5122,7 @@ window.FYR = {
   "name": "Maru Coffee",
   "neighborhood": "Los Feliz",
   "city": "Los Angeles",
+  "addr": "1936 Hillhurst Ave, Los Angeles, CA 90027",
   "website": "https://www.marucoffee.com/",
   "menu_url": "https://www.marucoffee.com/",
   "drinks": [],
@@ -4943,6 +5144,7 @@ window.FYR = {
   "name": "Maru Coffee (Arts District)",
   "neighborhood": "Arts District",
   "city": "Los Angeles",
+  "addr": "1019 S. Santa Fe Ave, Los Angeles, CA 90021",
   "website": "https://www.marucoffee.com",
   "menu_url": "https://www.marucoffee.com",
   "drinks": [],
@@ -4964,6 +5166,7 @@ window.FYR = {
   "name": "Maru Coffee (Beverly Hills)",
   "neighborhood": null,
   "city": "Beverly Hills",
+  "addr": "201 N Canon Dr, Beverly Hills, CA 90210",
   "website": "https://www.marucoffee.com",
   "menu_url": "https://www.marucoffee.com",
   "drinks": [],
@@ -4985,6 +5188,7 @@ window.FYR = {
   "name": "Menotti's Coffee Stop",
   "neighborhood": "West LA",
   "city": "Los Angeles",
+  "addr": "12121 W Olympic Blvd Unit 9, Los Angeles, CA 90064",
   "website": "https://menottis.com",
   "menu_url": "https://menottis.com/pages/coffee-shop-west-la",
   "drinks": [
@@ -5009,6 +5213,7 @@ window.FYR = {
   "name": "Menotti's Coffee Stop",
   "neighborhood": "Venice",
   "city": "Los Angeles",
+  "addr": "56 Windward Ave, Venice Beach, Los Angeles, CA 90291",
   "website": "https://menottis.com",
   "menu_url": "https://menottis.com/pages/speciality-menu",
   "drinks": [
@@ -5035,6 +5240,7 @@ window.FYR = {
   "name": "Miffies Coffee",
   "neighborhood": "South Park",
   "city": "Los Angeles",
+  "addr": "Foyer of the USC Tower at the South Park Centre, 1149 S Hill Street, 90015",
   "website": "https://miffiescoffee.com/",
   "menu_url": "https://miffiescoffee.com/pages/menu",
   "drinks": [
@@ -5064,6 +5270,7 @@ window.FYR = {
   "name": "Milk Brew",
   "neighborhood": null,
   "city": "Pasadena",
+  "addr": "263 E Colorado Blvd, Pasadena, CA 91101",
   "website": "http://www.themilkbrew.com/",
   "menu_url": "http://www.themilkbrew.com/",
   "drinks": [],
@@ -5085,6 +5292,7 @@ window.FYR = {
   "name": "MillCross Coffee Bar & Kitchen",
   "neighborhood": null,
   "city": "Culver City",
+  "addr": "11050 Washington Blvd, Culver City CA 90232",
   "website": "https://www.millcrosscoffee.com/",
   "menu_url": "https://order.chownow.com/order/43448/locations/65414",
   "drinks": [
@@ -5115,6 +5323,7 @@ window.FYR = {
   "name": "Ministry of Coffee - DTLA",
   "neighborhood": "South Park",
   "city": "Los Angeles",
+  "addr": "865 South Figueroa Street, Los Angeles, CA",
   "website": "https://mocaustralia.com",
   "menu_url": "https://ministry-of-coffee-dtla.local.site/s/order",
   "drinks": [
@@ -5144,6 +5353,7 @@ window.FYR = {
   "name": "Ministry of Coffee Westwood",
   "neighborhood": "Westwood Village",
   "city": "Los Angeles",
+  "addr": "1010 Glendon Ave, Westwood, Los Angeles, CA",
   "website": "https://mocaustralia.com/",
   "menu_url": "https://order.mocaustralia.com/westwood",
   "drinks": [
@@ -5173,6 +5383,7 @@ window.FYR = {
   "name": "Miss Melbourne Coffee - Havenhurst",
   "neighborhood": null,
   "city": "West Hollywood",
+  "addr": "1051 Havenhurst Dr, West Hollywood, CA 90046",
   "website": "https://missmelbournecoffee.com/",
   "menu_url": "https://missmelbournecoffee.com/menu",
   "drinks": [
@@ -5201,6 +5412,7 @@ window.FYR = {
   "name": "Moby's Coffee & Tea",
   "neighborhood": "NoHo",
   "city": "Los Angeles",
+  "addr": "10513 Burbank Blvd., North Hollywood CA 91601",
   "website": "https://drinkmobys.com/",
   "menu_url": "https://drinkmobys.com/",
   "drinks": [],
@@ -5222,6 +5434,7 @@ window.FYR = {
   "name": "Modu Cafe",
   "neighborhood": "Highland Park",
   "city": "Los Angeles",
+  "addr": "5805 York Blvd Unit A Los Angeles, CA 90042",
   "website": "https://www.moducafe.com/",
   "menu_url": "https://www.moducafe.com/menu",
   "drinks": [],
@@ -5243,6 +5456,7 @@ window.FYR = {
   "name": "Moxie Coffee Bar",
   "neighborhood": "NoHo Arts District",
   "city": "Los Angeles",
+  "addr": "5300 Lankershim Blvd #115, North Hollywood, CA 91601",
   "website": "https://moxiecoffeebar.co/",
   "menu_url": "https://moxiecoffeebar.co/menu/",
   "drinks": [
@@ -5271,6 +5485,7 @@ window.FYR = {
   "name": "mu.sō",
   "neighborhood": "West Adams",
   "city": "Los Angeles",
+  "addr": "5788 W Adams Blvd Los Angeles, CA 90016",
   "website": "https://musocoffee.com",
   "menu_url": "https://musocoffee.com/menu",
   "drinks": [
@@ -5300,6 +5515,7 @@ window.FYR = {
   "name": "Mud Coffee",
   "neighborhood": "Los Feliz",
   "city": "Los Angeles",
+  "addr": "2611 hyperion ave, Los Angeles",
   "website": "https://www.mudmobilecoffee.com/",
   "menu_url": "https://www.mudmobilecoffee.com/",
   "drinks": [],
@@ -5321,6 +5537,7 @@ window.FYR = {
   "name": "Nature's Brew by Bacari",
   "neighborhood": "University Park",
   "city": "Los Angeles",
+  "addr": "2316 S. Union Avenue, Los Angeles, CA 90007",
   "website": "https://naturesbrewcafe.com",
   "menu_url": "https://naturesbrewcafe.com/drinks/coffee",
   "drinks": [
@@ -5350,6 +5567,7 @@ window.FYR = {
   "name": "Neighborhood",
   "neighborhood": "Mid-Wilshire",
   "city": "Los Angeles",
+  "addr": "133 S. La Brea Ave. Los Angeles, CA 90036",
   "website": "https://www.neighborhoodcoffeeshop.com/",
   "menu_url": "https://www.neighborhoodcoffeeshop.com/#menu",
   "drinks": [
@@ -5382,6 +5600,7 @@ window.FYR = {
   "name": "Neighborhood",
   "neighborhood": "Beverly Grove",
   "city": "Los Angeles",
+  "addr": "8151 W. 3rd St. Los Angeles, CA 90048",
   "website": "https://www.neighborhoodcoffeeshop.com/",
   "menu_url": "https://www.neighborhoodcoffeeshop.com/#menu",
   "drinks": [
@@ -5414,6 +5633,7 @@ window.FYR = {
   "name": "Nice Coffee DTLA",
   "neighborhood": "Financial District",
   "city": "Los Angeles",
+  "addr": "555 S Flower St Los Angeles, CA 90071",
   "website": "https://nicecoffeeroasters.com",
   "menu_url": "https://order.toasttab.com/online/nicecoffee",
   "drinks": [
@@ -5443,6 +5663,7 @@ window.FYR = {
   "name": "Nostalgic Cafe",
   "neighborhood": "Old Pasadena",
   "city": "Pasadena",
+  "addr": "27 E Holly St Pasadena, CA 91103",
   "website": "https://www.nostalgic-cafe.com",
   "menu_url": "https://www.nostalgic-cafe.com/menu",
   "drinks": [
@@ -5470,6 +5691,7 @@ window.FYR = {
   "name": "Noun Coffee & Wine",
   "neighborhood": null,
   "city": "Marina del Rey",
+  "addr": "4065 Glencoe Avenue, Marina del Rey, CA 90292",
   "website": "https://noun.coffee/",
   "menu_url": "https://noun.coffee/",
   "drinks": [
@@ -5494,22 +5716,23 @@ window.FYR = {
   "name": "Obet & Del's Coffee",
   "neighborhood": "East Hollywood",
   "city": "Los Angeles",
+  "addr": "5233 Hollywood Blvd, Los Angeles",
   "website": "https://obetanddels.com/",
   "menu_url": "https://obet-dels-coffee.square.site/",
   "drinks": [
-   "latte",
-   "drip",
+   "espresso",
    "cortado",
    "cappuccino",
-   "cold-brew",
+   "latte",
    "flat-white",
-   "espresso"
+   "cold-brew",
+   "drip"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 21, 2026",
+  "checkedLabel": "Dec 27, 2026",
   "lat": 34.10189,
   "lng": -118.30455,
   "place": null,
@@ -5523,14 +5746,23 @@ window.FYR = {
   "name": "Obet & Dels Coffee",
   "neighborhood": "Cypress Park",
   "city": "Los Angeles",
+  "addr": "4503 N Figueroa St, Los Angeles",
   "website": "https://obetanddels.com",
-  "menu_url": "https://obetanddels.com",
-  "drinks": [],
+  "menu_url": "https://obet-dels-coffee.square.site/",
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "flat-white",
+   "cold-brew",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 21, 2026",
+  "checkedLabel": "Dec 27, 2026",
   "lat": 34.09618,
   "lng": -118.20741,
   "place": null,
@@ -5544,6 +5776,7 @@ window.FYR = {
   "name": "Ondo Coffee Company",
   "neighborhood": "East Hollywood",
   "city": "Los Angeles",
+  "addr": "710 N Heliotrope Dr, Los Angeles, CA 90029",
   "website": "http://ondocoffee.co/",
   "menu_url": "http://ondocoffee.co/",
   "drinks": [
@@ -5572,6 +5805,7 @@ window.FYR = {
   "name": "ONE:SCAPE",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
+  "addr": "401 S Vermont Ave #6 Los Angeles, CA 90020",
   "website": "https://www.onescapecoffee.com/",
   "menu_url": "https://www.onescapecoffee.com/flavors",
   "drinks": [
@@ -5601,6 +5835,7 @@ window.FYR = {
   "name": "Onething Coffee",
   "neighborhood": "Little Tokyo",
   "city": "Los Angeles",
+  "addr": "420E. 3rd St #107, Los Angeles, CA 90013",
   "website": "https://www.onethingcoffee.com/",
   "menu_url": "https://onethingcoffee.square.site/",
   "drinks": [
@@ -5626,6 +5861,7 @@ window.FYR = {
   "name": "Paisita Cafe",
   "neighborhood": "Venice",
   "city": "Los Angeles",
+  "addr": "2805 Abbot Kinney Blvd, Venice, CA 90291",
   "website": "https://www.paisitacafe.com",
   "menu_url": "https://www.paisitacafe.com/menu/coffee",
   "drinks": [
@@ -5655,6 +5891,7 @@ window.FYR = {
   "name": "Palm Grove Social",
   "neighborhood": "Mid-City",
   "city": "Los Angeles",
+  "addr": "1902 S. Palm Grove Ave, Los Angeles, CA",
   "website": "https://palmgrove.social/",
   "menu_url": "https://palmgrove.social/cafe/",
   "drinks": [
@@ -5683,6 +5920,7 @@ window.FYR = {
   "name": "Pantheon Coffee House",
   "neighborhood": null,
   "city": "West Hollywood",
+  "addr": "1010 N Fairfax Ave, West Hollywood",
   "website": "https://pantheoncafe.com/",
   "menu_url": "https://pantheonch.square.site/",
   "drinks": [
@@ -5712,6 +5950,7 @@ window.FYR = {
   "name": "Paper or Plastik Cafe",
   "neighborhood": "Mid-City",
   "city": "Los Angeles",
+  "addr": "5772 West Pico Boulevard, Los Angeles",
   "website": "https://paperorplastikcafe.com/",
   "menu_url": "https://paperorplastikcafe.com/menu",
   "drinks": [
@@ -5740,6 +5979,7 @@ window.FYR = {
   "name": "Picaresca Tio Pepe",
   "neighborhood": "Boyle Heights",
   "city": "Los Angeles",
+  "addr": "3578 E 8th St, Los Angeles",
   "website": "https://www.barrapicaresca.com",
   "menu_url": "https://www.barrapicaresca.com",
   "drinks": [
@@ -5769,6 +6009,7 @@ window.FYR = {
   "name": "Pillow Talk",
   "neighborhood": "South Lake Avenue",
   "city": "Pasadena",
+  "addr": "526 S Lake Ave, Pasadena, CA 91101",
   "website": "https://coffeeshoppasadena.com/",
   "menu_url": "https://www.pillowtalk-pasadena.com/s/order",
   "drinks": [
@@ -5796,6 +6037,7 @@ window.FYR = {
   "name": "Ponsonby",
   "neighborhood": "Beverly Grove",
   "city": "Los Angeles",
+  "addr": "361 N. La Cienega Blvd, Los Angeles, CA 90048",
   "website": "https://ponsonbyroadcafe.com/",
   "menu_url": "https://ponsonbyroadcafe.com/menu.pdf",
   "drinks": [
@@ -5824,6 +6066,7 @@ window.FYR = {
   "name": "Primo Passo Coffee Roasters",
   "neighborhood": "Montana Avenue",
   "city": "Santa Monica",
+  "addr": "702 Montana Avenue, Santa Monica",
   "website": "https://www.primopassocoffee.com",
   "menu_url": "https://www.primopassocoffee.com",
   "drinks": [
@@ -5849,6 +6092,7 @@ window.FYR = {
   "name": "Priscilla's Coffee",
   "neighborhood": "Toluca Lake",
   "city": "Burbank",
+  "addr": "4150 Riverside Drive, Burbank, California 91505",
   "website": "http://www.priscillascoffee.com/",
   "menu_url": "https://www.priscillascoffee.com/menu",
   "drinks": [
@@ -5877,6 +6121,7 @@ window.FYR = {
   "name": "Project Bloom Coffee",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
+  "addr": "5870 Melrose Ave Ste 6, Los Angeles",
   "website": "https://projectbloomcoffee.square.site/",
   "menu_url": "https://projectbloomcoffee.square.site/",
   "drinks": [],
@@ -5898,14 +6143,22 @@ window.FYR = {
   "name": "Quat LA",
   "neighborhood": "Glassell Park",
   "city": "Los Angeles",
+  "addr": "3030 Dolores St Glassell Park, CA 90065",
   "website": "https://www.kumquatcoffee.com/",
-  "menu_url": "https://www.kumquatcoffee.com/",
-  "drinks": [],
+  "menu_url": "https://www.kumquatcoffee.com/menu",
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "flat-white",
+   "drip"
+  ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 21, 2026",
+  "checkedLabel": "Dec 27, 2026",
   "lat": 34.12222,
   "lng": -118.2513,
   "place": null,
@@ -5919,6 +6172,7 @@ window.FYR = {
   "name": "Regent Coffee: Brew and Bottle House",
   "neighborhood": "Eagle Rock",
   "city": "Los Angeles",
+  "addr": "4682 York Blvd Unit F, Los Angeles, CA 90041",
   "website": "https://regentcoffee.com/",
   "menu_url": "https://regentcoffee.com/pages/regent-coffee-locations",
   "drinks": [],
@@ -5940,6 +6194,7 @@ window.FYR = {
   "name": "Regent Coffee: Roasters and Brew Bar",
   "neighborhood": null,
   "city": "Glendale",
+  "addr": "249 N. Brand Blvd. Glendale, CA 91203",
   "website": "https://regentcoffee.com",
   "menu_url": "https://regentcoffee.com",
   "drinks": [],
@@ -5961,6 +6216,7 @@ window.FYR = {
   "name": "Republik Coffee Lounge",
   "neighborhood": "Playhouse Village",
   "city": "Pasadena",
+  "addr": "854 E. Green St, Pasadena, CA 91101",
   "website": "https://www.republikcoffee.com",
   "menu_url": "https://republikcoffee.com/wp-content/uploads/2026/11/Republik-Pasadena-Menu-Nov-2026.pdf",
   "drinks": [
@@ -5990,6 +6246,7 @@ window.FYR = {
   "name": "Reunion & Company",
   "neighborhood": "Los Feliz",
   "city": "Los Angeles",
+  "addr": "1903 Hyperion Ave, Los Angeles, CA 90027",
   "website": "https://reunionandco.com",
   "menu_url": "https://reunionandco.com",
   "drinks": [],
@@ -6011,6 +6268,7 @@ window.FYR = {
   "name": "RNY Coffee Studio",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
+  "addr": "3829 W 6th St, Los Angeles, CA 90020",
   "website": "https://rnycoffeestudio.com",
   "menu_url": "https://order.toasttab.com/online/rny-coffee-studio-3829-west-6th-street",
   "drinks": [
@@ -6040,6 +6298,7 @@ window.FYR = {
   "name": "Rock Coffee",
   "neighborhood": "Eagle Rock",
   "city": "Los Angeles",
+  "addr": "4808 Townsend Ave, Los Angeles, CA 90041",
   "website": "https://www.rock.coffee/",
   "menu_url": "https://www.rock.coffee/",
   "drinks": [],
@@ -6061,6 +6320,7 @@ window.FYR = {
   "name": "Rocky's Brews & Treats",
   "neighborhood": null,
   "city": "Santa Monica",
+  "addr": "2811 Wilshire Blvd, Santa Monica CA",
   "website": "http://rockysbrews.com",
   "menu_url": "https://www.clover.com/online-ordering/rockysbrews",
   "drinks": [
@@ -6088,6 +6348,7 @@ window.FYR = {
   "name": "Romancing the Bean Café",
   "neighborhood": "Magnolia Park",
   "city": "Burbank",
+  "addr": "3413 W Magnolia Blvd, Burbank, CA",
   "website": "https://www.romancingthebeancafe.com/",
   "menu_url": "https://www.romancingthebeancafe.com/menu",
   "drinks": [
@@ -6117,6 +6378,7 @@ window.FYR = {
   "name": "Rosebud Coffee",
   "neighborhood": "East Pasadena",
   "city": "Pasadena",
+  "addr": "2302 East Colorado Boulevard, Pasadena, CA 91107",
   "website": "https://www.rosebudcoffee.com",
   "menu_url": "https://order.toasttab.com/online/rosebud-coffee-pasadena",
   "drinks": [
@@ -6147,6 +6409,7 @@ window.FYR = {
   "name": "Saba",
   "neighborhood": "Mar Vista",
   "city": "Los Angeles",
+  "addr": "12912 Venice BLVD Los Angeles CA 90066",
   "website": "https://sabasurf.com/",
   "menu_url": "https://sabasurf.com/",
   "drinks": [],
@@ -6168,6 +6431,7 @@ window.FYR = {
   "name": "Saint Coffee Shop",
   "neighborhood": "Studio City",
   "city": "Los Angeles",
+  "addr": "11706 Moorpark St, Studio City, CA 91604",
   "website": "https://www.saintcoffeeshop.com",
   "menu_url": "https://www.saintcoffeeshop.com/menu",
   "drinks": [
@@ -6197,6 +6461,7 @@ window.FYR = {
   "name": "Saint Maxime Coffee",
   "neighborhood": "Venice",
   "city": "Los Angeles",
+  "addr": "560 Rose Ave, Venice, CA 90291",
   "website": "https://saintmaxime.la",
   "menu_url": "https://saintmaxime.la/menu/",
   "drinks": [
@@ -6226,6 +6491,7 @@ window.FYR = {
   "name": "Sightglass Hollywood",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
+  "addr": "7051 West Willoughby Ave, Los Angeles, CA 90038",
   "website": "https://sightglasscoffee.com/pages/sightglass-hollywood",
   "menu_url": "https://sightglasscoffee.com/pages/sightglass-hollywood",
   "drinks": [
@@ -6252,6 +6518,7 @@ window.FYR = {
   "name": "Silverback Coffee of Rwanda",
   "neighborhood": "Financial District",
   "city": "Los Angeles",
+  "addr": "400 South Hope Street Los Angeles, CA 90071",
   "website": "https://silverbackcoffee.com",
   "menu_url": "https://silverbackcoffee.com",
   "drinks": [],
@@ -6273,6 +6540,7 @@ window.FYR = {
   "name": "Soro Coffee",
   "neighborhood": "Financial District",
   "city": "Los Angeles",
+  "addr": "601 Wilshire Blvd, Los Angeles, CA 90017",
   "website": "https://sorocoffee.com",
   "menu_url": "https://sorocoffee.com",
   "drinks": [
@@ -6302,6 +6570,7 @@ window.FYR = {
   "name": "South LA Cafe - King",
   "neighborhood": "Baldwin Hills/Crenshaw",
   "city": "Los Angeles",
+  "addr": "3782 W Martin Luther King Jr Blvd, Los Angeles, CA 90008",
   "website": "https://southlacafe.com/",
   "menu_url": "https://southlacafe.com/menu",
   "drinks": [
@@ -6329,6 +6598,7 @@ window.FYR = {
   "name": "Spl. Coffee",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
+  "addr": "4059 West 3rd Street Los Angeles, CA 90020",
   "website": "https://www.splcoffee.com/",
   "menu_url": "https://www.splcoffee.com/s/order",
   "drinks": [
@@ -6356,6 +6626,7 @@ window.FYR = {
   "name": "Stagger Coffee",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
+  "addr": "3069 1/2 W 8th St, Los Angeles, CA 90005",
   "website": "https://staggercoffee.com",
   "menu_url": "https://staggercoffee.com/pages/menu",
   "drinks": [
@@ -6379,6 +6650,7 @@ window.FYR = {
   "name": "Starlet Coffee",
   "neighborhood": null,
   "city": "Pasadena",
+  "addr": "473 N Fair Oaks Ave Pasadena, CA 91103",
   "website": "http://starletcoffee.square.site",
   "menu_url": "http://starletcoffee.square.site",
   "drinks": [
@@ -6402,6 +6674,7 @@ window.FYR = {
   "name": "Stella Coffee",
   "neighborhood": "Beverly Grove",
   "city": "Los Angeles",
+  "addr": "6310 San Vicente Blvd, Ste 106, Los Angeles, CA 90048",
   "website": "https://stellacoffeela.com/",
   "menu_url": "https://stellacoffeela.com/pages/menu",
   "drinks": [
@@ -6428,6 +6701,7 @@ window.FYR = {
   "name": "Stella Coffee Westwood",
   "neighborhood": "Westwood",
   "city": "Los Angeles",
+  "addr": "10990 Wilshire Blvd, Ste 180, Los Angeles, CA 90024",
   "website": "https://stellacoffeela.com/",
   "menu_url": "https://stellacoffeela.com/pages/menu",
   "drinks": [
@@ -6454,6 +6728,7 @@ window.FYR = {
   "name": "Stereoscope Coffee - Echo Park",
   "neighborhood": "Echo Park",
   "city": "Los Angeles",
+  "addr": "1501 W. Sunset Blvd. Suite B, Los Angeles, CA 90026",
   "website": "https://www.stereoscopecoffee.com/",
   "menu_url": "https://www.stereoscopecoffee.com/",
   "drinks": [],
@@ -6475,6 +6750,7 @@ window.FYR = {
   "name": "Stereoscope Coffee - Hollywood",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
+  "addr": "6677 Santa Monica Blvd. Ste 104, Los Angeles, CA 90038",
   "website": "https://www.stereoscopecoffee.com/",
   "menu_url": "https://www.stereoscopecoffee.com/",
   "drinks": [],
@@ -6496,6 +6772,7 @@ window.FYR = {
   "name": "Steve's Coffee Roaster (The Coffee Roaster)",
   "neighborhood": "Sherman Oaks",
   "city": "Los Angeles",
+  "addr": "13567 Ventura Blvd, Sherman Oaks, CA 91423",
   "website": "https://thecoffeeroaster.net",
   "menu_url": "https://thecoffeeroaster.net/menu",
   "drinks": [
@@ -6525,6 +6802,7 @@ window.FYR = {
   "name": "Sweet Corner",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
+  "addr": "5174 Melrose Ave, Los Angeles, CA 90038",
   "website": "https://thesweetcornerla.com",
   "menu_url": "https://thesweetcornerla.com",
   "drinks": [
@@ -6552,6 +6830,7 @@ window.FYR = {
   "name": "Tanner's Coffee Co.",
   "neighborhood": "Playa del Rey",
   "city": "Los Angeles",
+  "addr": "200 Culver Blvd, Playa del Rey, CA 90293",
   "website": "https://tanners.coffee/",
   "menu_url": "https://tanners.coffee/specialty-drinks",
   "drinks": [
@@ -6577,6 +6856,7 @@ window.FYR = {
   "name": "Tepito Coffee",
   "neighborhood": "Playhouse Village",
   "city": "Pasadena",
+  "addr": "Vroman's Bookstore 695 E. Colorado Blvd. Pasadena, CA 91101",
   "website": "https://tepitocoffee.com/",
   "menu_url": "https://tepitocoffee.square.site/",
   "drinks": [
@@ -6605,6 +6885,7 @@ window.FYR = {
   "name": "Thank You Coffee",
   "neighborhood": "Chinatown",
   "city": "Los Angeles",
+  "addr": "935 Mei Ling Way, Los Angeles, CA 90012",
   "website": "https://thankyoucoffee.com/",
   "menu_url": "https://thankyoucoffee.com/pages/menu",
   "drinks": [],
@@ -6626,6 +6907,7 @@ window.FYR = {
   "name": "The Boy & The Bear (The Casavieja Store)",
   "neighborhood": "Sherman Oaks",
   "city": "Los Angeles",
+  "addr": "14918 Ventura Blvd, Sherman Oaks, CA 91403",
   "website": "https://theboyandthebear.com",
   "menu_url": "https://theboyandthebear.com",
   "drinks": [],
@@ -6647,6 +6929,7 @@ window.FYR = {
   "name": "The Boy & The Bear (The Green Store)",
   "neighborhood": "Playhouse Village",
   "city": "Pasadena",
+  "addr": "951 E. Green Street, Pasadena, CA 91106",
   "website": "https://theboyandthebear.com",
   "menu_url": "https://theboyandthebear.com",
   "drinks": [],
@@ -6668,6 +6951,7 @@ window.FYR = {
   "name": "The Boy & The Bear - The Grey Store",
   "neighborhood": "Mar Vista",
   "city": "Los Angeles",
+  "addr": "12712 W. Washington Blvd, Culver City, CA 90066",
   "website": "https://theboyandthebear.com/",
   "menu_url": "https://theboyandthebear.com/",
   "drinks": [],
@@ -6689,6 +6973,7 @@ window.FYR = {
   "name": "The Boy & The Bear - The White Store",
   "neighborhood": "Westchester",
   "city": "Los Angeles",
+  "addr": "7403 La Tijera Blvd, Westchester, CA 90045",
   "website": "https://theboyandthebear.com/pages/the-white-store",
   "menu_url": "https://theboyandthebear-pickup.square.site/",
   "drinks": [
@@ -6717,6 +7002,7 @@ window.FYR = {
   "name": "The Conservatory for Coffee, Tea & Cocoa",
   "neighborhood": "Downtown Culver City",
   "city": "Culver City",
+  "addr": "10117 Washington Blvd., Culver City, CA 90232",
   "website": "https://conservatorycoffeeandtea.com/",
   "menu_url": "https://the-conservatory-107235.square.site/",
   "drinks": [
@@ -6742,6 +7028,7 @@ window.FYR = {
   "name": "The Little Marionette",
   "neighborhood": "Palms",
   "city": "Los Angeles",
+  "addr": "3570 Motor Ave, Los Angeles, CA 90034",
   "website": "https://thelittlemarionetteusa.com",
   "menu_url": "https://thelittlemarionetteusa.com",
   "drinks": [],
@@ -6763,6 +7050,7 @@ window.FYR = {
   "name": "The Moon Cafe Noho",
   "neighborhood": "NoHo Arts District",
   "city": "Los Angeles",
+  "addr": "5221 Lankershim Blvd, North Hollywood, CA 91601",
   "website": "https://www.themoonnoho.com/",
   "menu_url": "https://www.themoonnoho.com/online-ordering",
   "drinks": [
@@ -6789,6 +7077,7 @@ window.FYR = {
   "name": "The One Corner Café",
   "neighborhood": "North Hollywood",
   "city": "Los Angeles",
+  "addr": "6005 Vineland Ave UNIT 101 North Hollywood, CA 91606",
   "website": "https://onecornercafe.com",
   "menu_url": "https://onecornercafe.com/drink-menu",
   "drinks": [
@@ -6816,6 +7105,7 @@ window.FYR = {
   "name": "The Palm Coffee Bar",
   "neighborhood": "Magnolia Park",
   "city": "Burbank",
+  "addr": "2922 W Magnolia Blvd, Burbank, CA 91505",
   "website": "https://www.thepalmcoffeebar.com/",
   "menu_url": "https://www.thepalmcoffeebar.com/s/order",
   "drinks": [
@@ -6845,6 +7135,7 @@ window.FYR = {
   "name": "The Ugly Mug Coffee House",
   "neighborhood": null,
   "city": "Burbank",
+  "addr": "3112 W. Burbank Blvd Burbank, CA 91505",
   "website": "https://www.theuglymugcoffeehouseburbank.com",
   "menu_url": "https://www.theuglymugcoffeehouseburbank.com",
   "drinks": [],
@@ -6866,6 +7157,7 @@ window.FYR = {
   "name": "Three Sisters Coffee & Tea",
   "neighborhood": "Magnolia Park",
   "city": "Burbank",
+  "addr": "1706 W Magnolia Blvd, Burbank, CA 91506",
   "website": "https://www.threesisterscoffee.com/",
   "menu_url": "https://www.threesisterscoffee.com/menus/",
   "drinks": [
@@ -6895,6 +7187,7 @@ window.FYR = {
   "name": "Thunder Road Cafe",
   "neighborhood": null,
   "city": "West Hollywood",
+  "addr": "7253 Santa Monica Blvd, West Hollywood, CA 90046",
   "website": "https://www.petrolcoffee.com/pages/thunder-road-cafe",
   "menu_url": "https://www.petrolcoffee.com/pages/thunder-road-cafe",
   "drinks": [],
@@ -6916,6 +7209,7 @@ window.FYR = {
   "name": "Tiago Coffee Bar + Kitchen",
   "neighborhood": "Hollywood",
   "city": "Los Angeles",
+  "addr": "7080 Hollywood Blvd., Los Angeles, CA 90028",
   "website": "https://www.tiagocoffee.com/",
   "menu_url": "https://www.tiagocoffee.com/s/TiagoMenuMaster_6-6-25-1.pdf",
   "drinks": [
@@ -6944,6 +7238,7 @@ window.FYR = {
   "name": "Tortoni Caffe",
   "neighborhood": "Sherman Oaks",
   "city": "Los Angeles",
+  "addr": "15060 Ventura Boulevard Suite 130, Sherman Oaks, CA",
   "website": "http://tortonicaffe.com",
   "menu_url": "http://tortonicaffe.com/menu",
   "drinks": [
@@ -6973,6 +7268,7 @@ window.FYR = {
   "name": "Two Kids",
   "neighborhood": "South Pasadena",
   "city": "South Pasadena",
+  "addr": "1504 Mission St., S. Pasadena, CA 91030",
   "website": "http://twokidscoffee.com/",
   "menu_url": "https://drive.google.com/file/d/15Gcx5i3xVacbWClgul2mFo6pTqckh8Pb/view",
   "drinks": [
@@ -6997,6 +7293,7 @@ window.FYR = {
   "name": "Unincorporated Coffee Roasters #0",
   "neighborhood": "Altadena",
   "city": "Altadena",
+  "addr": "3045 Lincoln Ave., Altadena, CA 91001",
   "website": "https://unincorporated.coffee",
   "menu_url": "https://thehouse.unincorporated.coffee/",
   "drinks": [
@@ -7030,6 +7327,7 @@ window.FYR = {
   "name": "Unincorporated Coffee Roasters #7, Eagle Rock",
   "neighborhood": "Eagle Rock",
   "city": "Los Angeles",
+  "addr": "2160 Colorado Blvd., Los Angeles, CA 90041",
   "website": "https://unincorporated.coffee/",
   "menu_url": "https://thehouse.unincorporated.coffee/",
   "drinks": [
@@ -7062,6 +7360,7 @@ window.FYR = {
   "name": "UnUrban Coffee House",
   "neighborhood": "Sunset Park",
   "city": "Santa Monica",
+  "addr": "3301 Pico Blvd, Santa Monica, CA 90405",
   "website": "https://www.unurban.com",
   "menu_url": "https://www.unurban.com/menu",
   "drinks": [
@@ -7086,6 +7385,7 @@ window.FYR = {
   "name": "Upside Down LA",
   "neighborhood": "Westwood Village",
   "city": "Los Angeles",
+  "addr": "10962 Le Conte Ave, Los Angeles, CA 90024",
   "website": "https://www.upsidedown.com/",
   "menu_url": "https://www.upsidedown.com/menu",
   "drinks": [
@@ -7113,6 +7413,7 @@ window.FYR = {
   "name": "Uptown Coffee",
   "neighborhood": null,
   "city": "Glendale",
+  "addr": "1831 W Glenoaks Blvd, Glendale, CA 91201",
   "website": "https://uptown.coffee/",
   "menu_url": "https://uptown.cloveronline.com/menu/all",
   "drinks": [
@@ -7141,6 +7442,7 @@ window.FYR = {
   "name": "Urartu Coffee",
   "neighborhood": null,
   "city": "Glendale",
+  "addr": "119 N. Artsakh Ave., Glendale CA",
   "website": "http://urartucoffee.com/",
   "menu_url": "https://www.clover.com/online-ordering/urartu-cafe-glendale/",
   "drinks": [
@@ -7169,6 +7471,7 @@ window.FYR = {
   "name": "Urli Bird Coffee Co.",
   "neighborhood": "Downtown",
   "city": "Los Angeles",
+  "addr": "328 W 2nd St, Los Angeles, CA 90012",
   "website": "https://www.urlibirdcoffeeco.com/",
   "menu_url": "https://www.urlibirdcoffeeco.com/menu",
   "drinks": [],
@@ -7190,6 +7493,7 @@ window.FYR = {
   "name": "Valley Grounds Coffee",
   "neighborhood": "Sherman Oaks",
   "city": "Los Angeles",
+  "addr": "14524 Ventura Blvd, Sherman Oaks, CA",
   "website": "http://www.valleygroundscoffee.com/",
   "menu_url": "https://www.valleygroundscoffee.com/menu",
   "drinks": [
@@ -7214,6 +7518,7 @@ window.FYR = {
   "name": "Velo Coffee",
   "neighborhood": "Financial District",
   "city": "Los Angeles",
+  "addr": "735 S Figueroa St unit 113, Los Angeles, CA 90017",
   "website": "https://www.lavelocoffee.com",
   "menu_url": "https://velocoffee.square.site/s/order",
   "drinks": [
@@ -7243,6 +7548,7 @@ window.FYR = {
   "name": "Virtu Coffee",
   "neighborhood": "South Park",
   "city": "Los Angeles",
+  "addr": "1214 Flower St #101, Los Angeles, CA 90015",
   "website": "https://www.virtucoffee.com/",
   "menu_url": "https://www.virtucoffee.com/coffee",
   "drinks": [
@@ -7267,6 +7573,7 @@ window.FYR = {
   "name": "Way Home Coffee",
   "neighborhood": "Sawtelle",
   "city": "Los Angeles",
+  "addr": "11049 Santa Monica Blvd, Los Angeles, California 90025",
   "website": "https://www.wayhomecoffee.com/",
   "menu_url": "https://www.wayhomecoffee.com/",
   "drinks": [
@@ -7293,6 +7600,7 @@ window.FYR = {
   "name": "Woodcat Coffee",
   "neighborhood": "Echo Park",
   "city": "Los Angeles",
+  "addr": "1532 Sunset Blvd Los Angeles, CA",
   "website": "https://woodcatcoffee.com/",
   "menu_url": "https://woodcatcoffee.com/",
   "drinks": [],
@@ -7314,6 +7622,7 @@ window.FYR = {
   "name": "YEEMS COFFEE",
   "neighborhood": "Koreatown",
   "city": "Los Angeles",
+  "addr": "3033 W 6th St Ste 107, Los Angeles, CA 90020",
   "website": "https://www.yeemscoffee.com",
   "menu_url": "https://www.yeemscoffee.com/?location=L2QK6EQBP9QEP",
   "drinks": [
@@ -7342,6 +7651,7 @@ window.FYR = {
   "name": "Zweet Cafe",
   "neighborhood": "Eagle Rock",
   "city": "Los Angeles",
+  "addr": "4682 Eagle Rock Blvd Los Angeles, CA 90041",
   "website": "https://zweetcafela.com/",
   "menu_url": "https://zweetcafela.com/#menu",
   "drinks": [
@@ -7368,6 +7678,7 @@ window.FYR = {
   "name": "B'Lets Roastery",
   "neighborhood": null,
   "city": "South El Monte",
+  "addr": "9328 Garvey Ave B, South El Monte, CA 91733",
   "website": "https://www.bletscoffee.com",
   "menu_url": "https://blets-roastery.curated.menu/urlcode/6866e09f299d8f1fc25173ec/69211ba04ff6e3937ca55720",
   "drinks": [
@@ -7391,6 +7702,7 @@ window.FYR = {
   "name": "Caffe Luxxe",
   "neighborhood": "Culver City",
   "city": "Culver City",
+  "addr": "9718 Washington Blvd, Culver City, CA 90232",
   "website": "https://www.caffeluxxe.com",
   "menu_url": "https://www.caffeluxxe.com/pages/drink-gallery",
   "drinks": [
@@ -7418,6 +7730,7 @@ window.FYR = {
   "name": "Mobar Coffee Co.",
   "neighborhood": null,
   "city": "Montebello",
+  "addr": "2104 Montebello Town Center, Montebello, CA 90640",
   "website": "https://mobarcoffee.com",
   "menu_url": "https://mobarcoffee.square.site/",
   "drinks": [

@@ -35,6 +35,7 @@ window.FYR = {
   "name": "40 LBS Coffee Bar (2nd Avenue)",
   "neighborhood": "Downtown",
   "city": "Portland",
+  "addr": "824 SW 2nd Avenue, Portland, OR 97204",
   "website": "https://40lbscoffee.com",
   "menu_url": "https://40lbscoffee.com/wp-content/uploads/2024/06/CoffeeDrinks_ALL3s.pdf",
   "drinks": [
@@ -63,6 +64,7 @@ window.FYR = {
   "name": "40 LBS Coffee Bar (Washington)",
   "neighborhood": "Downtown",
   "city": "Portland",
+  "addr": "400 SW 6th Ave, Portland, OR 97204",
   "website": "https://40lbscoffee.com",
   "menu_url": "https://40lbscoffee.com/wp-content/uploads/2024/06/CoffeeDrinks_ALL3s.pdf",
   "drinks": [
@@ -91,6 +93,7 @@ window.FYR = {
   "name": "A Plus Coffee Company",
   "neighborhood": "Arbor Lodge",
   "city": "Portland",
+  "addr": "3233 N Lombard St. Suite B Portland, OR 97217",
   "website": "https://www.apluscoffeecompany.com/",
   "menu_url": "https://www.apluscoffeecompany.com/menu",
   "drinks": [
@@ -118,6 +121,7 @@ window.FYR = {
   "name": "Abba Coffee Roasters",
   "neighborhood": "Pearl District",
   "city": "Portland",
+  "addr": "525 NW 11th Ave. Portland, OR 97209",
   "website": "https://www.abbacoffeeroasters.com/",
   "menu_url": "https://www.abbacoffeeroasters.com/",
   "drinks": [],
@@ -139,6 +143,7 @@ window.FYR = {
   "name": "Adapt",
   "neighborhood": "Brooklyn",
   "city": "Portland",
+  "addr": "4280 SE Milwaukie Ave. Portland OR",
   "website": "https://instagram.com/adaptcafe",
   "menu_url": "https://instagram.com/adaptcafe",
   "drinks": [],
@@ -160,6 +165,7 @@ window.FYR = {
   "name": "Affogato",
   "neighborhood": "St. Johns",
   "city": "Portland",
+  "addr": "8712 N Lombard st, Portland, OR 97203",
   "website": "https://www.affogatopdx.com/",
   "menu_url": "https://www.affogatopdx.com/s/order",
   "drinks": [],
@@ -181,6 +187,7 @@ window.FYR = {
   "name": "All Your Heart Coffee",
   "neighborhood": "South Waterfront",
   "city": "Portland",
+  "addr": "3875 S Bond Avenue, Portland",
   "website": "https://allyourheartcoffee.com/",
   "menu_url": "https://allyourheartcoffee.com/pages/menu",
   "drinks": [
@@ -209,6 +216,7 @@ window.FYR = {
   "name": "Annex Coffee",
   "neighborhood": "Buckman",
   "city": "Portland",
+  "addr": "1315 SE 20th Ave, Portland OR 97214",
   "website": "https://annexcoffeepdx.com/",
   "menu_url": "https://annexcoffeepdx.com/menu",
   "drinks": [
@@ -238,6 +246,7 @@ window.FYR = {
   "name": "Autumn Coffee Roasting (Concordia)",
   "neighborhood": "Concordia",
   "city": "Portland",
+  "addr": "3286 NE Killingsworth Portland, OR 97211",
   "website": "https://autumncoffeeroasting.com/",
   "menu_url": "https://autumncoffeeroasting.com/",
   "drinks": [],
@@ -259,6 +268,7 @@ window.FYR = {
   "name": "AVA Roasteria",
   "neighborhood": "Old Town",
   "city": "Beaverton",
+  "addr": "4655 SW Hall Blvd, Beaverton, OR 97005",
   "website": "https://www.avaroasteria.com/",
   "menu_url": "https://order.toasttab.com/online/ava-roasteria-hall-new-4655-sw-hall-blvd",
   "drinks": [
@@ -286,6 +296,7 @@ window.FYR = {
   "name": "Barbur Brews LLC",
   "neighborhood": null,
   "city": "Portland",
+  "addr": "7365 SW Barbur Blvd, Portland",
   "website": "https://barburbrews.square.site/",
   "menu_url": "https://barburbrews.square.site/s/order",
   "drinks": [],
@@ -307,6 +318,7 @@ window.FYR = {
   "name": "Baristopia Coffee",
   "neighborhood": null,
   "city": "Beaverton",
+  "addr": "4000 Southwest Orbit St. #150 Beaverton, Oregon, 97005",
   "website": "https://www.baristopiacoffee.com/",
   "menu_url": "https://www.baristopiacoffee.com/menu",
   "drinks": [
@@ -335,6 +347,7 @@ window.FYR = {
   "name": "Bee Grounded Coffee Company",
   "neighborhood": null,
   "city": "Portland",
+  "addr": "17341 SE Powell Blvd Portland, OR 97236",
   "website": "https://www.beegrounded.co/",
   "menu_url": "https://www.beegrounded.co/menu",
   "drinks": [
@@ -361,6 +374,7 @@ window.FYR = {
   "name": "Bipartisan Cafe",
   "neighborhood": "Montavilla",
   "city": "Portland",
+  "addr": "7901 SE Stark St, Portland, OR 97215",
   "website": "https://bipartisancafe.com/",
   "menu_url": "https://www.clover.com/online-ordering/the-bipartisan-cafe-portland",
   "drinks": [],
@@ -382,6 +396,7 @@ window.FYR = {
   "name": "Blue Kangaroo Coffee Roasters",
   "neighborhood": "Sellwood",
   "city": "Portland",
+  "addr": "7901 SE 13th Ave Portland, Oregon 97202",
   "website": "https://www.sellwoodcoffee.com/",
   "menu_url": "https://www.sellwoodcoffee.com/s/order",
   "drinks": [
@@ -409,6 +424,7 @@ window.FYR = {
   "name": "Bold Coffee & Books",
   "neighborhood": "Goose Hollow",
   "city": "Portland",
+  "addr": "1755 SW Jefferson St, Portland",
   "website": "https://boldcoffeeandbooks.com/",
   "menu_url": "https://bold-coffee-books.square.site/",
   "drinks": [
@@ -437,6 +453,7 @@ window.FYR = {
   "name": "Brewed Awakenings - Fisher’s Landing",
   "neighborhood": "Fisher's Landing",
   "city": "Vancouver",
+  "addr": "16318 SE 12th St Vancouver, Washington 98683",
   "website": "https://brewedawakenings.us/",
   "menu_url": "https://brewedawakenings.us/menu/",
   "drinks": [
@@ -462,6 +479,7 @@ window.FYR = {
   "name": "Brewed Cafe & Pub",
   "neighborhood": "Downtown Vancouver",
   "city": "Vancouver",
+  "addr": "603 Main Street Vancouver, WA",
   "website": "https://www.brewedcafepub.com/",
   "menu_url": "https://www.brewedcafepub.com/menu",
   "drinks": [
@@ -493,6 +511,7 @@ window.FYR = {
   "name": "Cafe Cinco Siete PDX",
   "neighborhood": "Sellwood",
   "city": "Portland",
+  "addr": "8235 SE 13th Ave #2 Portland, OR 97202",
   "website": "https://www.cafecincosietepdx.com",
   "menu_url": "https://www.cafecincosietepdx.com/menu",
   "drinks": [
@@ -521,6 +540,7 @@ window.FYR = {
   "name": "Cafe Eleven",
   "neighborhood": "Woodlawn",
   "city": "Portland",
+  "addr": "435 NE Rosa Parks Way Portland, OR 97211",
   "website": "https://cafeelevenpdx.com/",
   "menu_url": "https://img1.wsimg.com/blobby/go/02a28860-3d3f-4025-9bb5-186863e76b5e/New%20menu%20copy.pdf",
   "drinks": [
@@ -548,6 +568,7 @@ window.FYR = {
   "name": "Cafe Rosetta",
   "neighborhood": "Boise",
   "city": "Portland",
+  "addr": "912 N Fremont St Portland, OR 97227",
   "website": "https://rosettapdx.com/",
   "menu_url": "https://rosettapdx.com/drinks/coffee",
   "drinks": [
@@ -574,6 +595,7 @@ window.FYR = {
   "name": "Cafe Ume",
   "neighborhood": "Hollywood",
   "city": "Portland",
+  "addr": "4242 NE Halsey St Ste A, Portland, OR 97213",
   "website": "https://cafeume.com/",
   "menu_url": "https://cafeume.square.site/",
   "drinks": [],
@@ -595,6 +617,7 @@ window.FYR = {
   "name": "Cafe Zamora",
   "neighborhood": "Creston-Kenilworth",
   "city": "Portland",
+  "addr": "3602 SE Powell Blvd, Portland, OR 97202",
   "website": "https://zamoracoffee.com/",
   "menu_url": "https://zamoracoffee.com/menu",
   "drinks": [
@@ -620,6 +643,7 @@ window.FYR = {
   "name": "Caffè Umbria - Madison Café",
   "neighborhood": "Downtown",
   "city": "Portland",
+  "addr": "710 SW Madison Street Portland, OR 97205",
   "website": "https://caffeumbria.com/",
   "menu_url": "https://caffeumbria.com/pages/our-cafes",
   "drinks": [
@@ -645,6 +669,7 @@ window.FYR = {
   "name": "Caffè Umbria - Pearl District Café",
   "neighborhood": "Pearl District",
   "city": "Portland",
+  "addr": "303 NW 12th Avenue Portland, Oregon 97209",
   "website": "https://caffeumbria.com/",
   "menu_url": "https://caffeumbria.com/pages/our-cafes",
   "drinks": [
@@ -670,6 +695,7 @@ window.FYR = {
   "name": "Capitola Coffee",
   "neighborhood": "Boise",
   "city": "Portland",
+  "addr": "4224 N Mississippi Ave, Ste 101 Portland, Oregon 97217",
   "website": "https://www.capitolacoffee.com/",
   "menu_url": "https://capitolacoffee.square.site/",
   "drinks": [
@@ -697,6 +723,7 @@ window.FYR = {
   "name": "Cariño Coffeehouse",
   "neighborhood": "Downtown Vancouver",
   "city": "Vancouver",
+  "addr": "1002 Main St, Vancouver, WA 98660",
   "website": "https://www.carinocoffeehouse.com/",
   "menu_url": "https://carino-coffeehouse.square.site/s/order",
   "drinks": [
@@ -723,6 +750,7 @@ window.FYR = {
   "name": "Carnelian Coffee",
   "neighborhood": "Mt. Scott-Arleta",
   "city": "Portland",
+  "addr": "7950 Southeast Foster Road Portland, OR 97206",
   "website": "https://www.carneliancoffee.com/",
   "menu_url": "https://www.carneliancoffee.com/menu",
   "drinks": [
@@ -750,6 +778,7 @@ window.FYR = {
   "name": "Case Study Coffee Roasters",
   "neighborhood": "Northwest",
   "city": "Portland",
+  "addr": "1400 NW 23rd Ave, Portland, OR 97210",
   "website": "https://www.casestudycoffee.com",
   "menu_url": "https://www.casestudycoffee.com/pages/locations",
   "drinks": [],
@@ -771,6 +800,7 @@ window.FYR = {
   "name": "Case Study Coffee Roasters",
   "neighborhood": "Hollywood",
   "city": "Portland",
+  "addr": "5347 NE Sandy Blvd, Portland, OR 97213",
   "website": "https://www.casestudycoffee.com/",
   "menu_url": "https://www.casestudycoffee.com/",
   "drinks": [],
@@ -792,6 +822,7 @@ window.FYR = {
   "name": "Case Study Coffee Roasters",
   "neighborhood": "Downtown",
   "city": "Portland",
+  "addr": "802 SW 10th Ave, Portland, OR 97205",
   "website": "https://www.casestudycoffee.com/",
   "menu_url": "https://www.casestudycoffee.com/",
   "drinks": [],
@@ -813,6 +844,7 @@ window.FYR = {
   "name": "Case Study Coffee Roasters (Alberta)",
   "neighborhood": "Alberta Arts District",
   "city": "Portland",
+  "addr": "1422 NE Alberta St, Portland, OR 97211",
   "website": "https://www.casestudycoffee.com",
   "menu_url": "https://www.casestudycoffee.com",
   "drinks": [],
@@ -834,6 +866,7 @@ window.FYR = {
   "name": "Cathedral Coffee",
   "neighborhood": "University Park",
   "city": "Portland",
+  "addr": "7530 N Willamette Blvd. Portland, OR 97203",
   "website": "https://cathedralcoffee.com/",
   "menu_url": "https://cathedralcoffee.com/pages/cafes",
   "drinks": [],
@@ -855,6 +888,7 @@ window.FYR = {
   "name": "Chik & Chuck’s Coffee LLC",
   "neighborhood": "Parkrose",
   "city": "Portland",
+  "addr": "10634 Ne Sandy Blvd, Portland, Oregon, 97220",
   "website": "https://chik-chucks-coffee-llc.ueniweb.com/",
   "menu_url": "https://chik-chucks-coffee-llc.ueniweb.com/services",
   "drinks": [
@@ -878,6 +912,7 @@ window.FYR = {
   "name": "Clark's Coffee",
   "neighborhood": "Sunnyside",
   "city": "Portland",
+  "addr": "3356 SE Belmont St, Portland, OR 97214",
   "website": "https://www.clarkscoffeepdx.com/",
   "menu_url": "https://www.clarkscoffeepdx.com/",
   "drinks": [],
@@ -899,6 +934,7 @@ window.FYR = {
   "name": "Coava Coffee Roasters, Cafe & Roastery (Public Brew Bar)",
   "neighborhood": "Buckman",
   "city": "Portland",
+  "addr": "1015 SE Main Street Portland, OR 97214",
   "website": "https://coavacoffee.com/",
   "menu_url": "https://coavacoffee.com/locations",
   "drinks": [
@@ -924,6 +960,7 @@ window.FYR = {
   "name": "Coava Espresso Bar",
   "neighborhood": "Hawthorne",
   "city": "Portland",
+  "addr": "2631 SE Hawthorne Blvd Portland, OR 97214",
   "website": "https://coavacoffee.com/",
   "menu_url": "https://coavacoffee.com/locations",
   "drinks": [
@@ -947,6 +984,7 @@ window.FYR = {
   "name": "COFFEE BEER",
   "neighborhood": "Creston-Kenilworth",
   "city": "Portland",
+  "addr": "4142 Southeast 42nd Avenue Portland, OR 97206",
   "website": "https://www.coffeeebeeer.com/",
   "menu_url": "https://www.coffeeebeeer.com/menus",
   "drinks": [
@@ -974,6 +1012,7 @@ window.FYR = {
   "name": "Coffee Shak",
   "neighborhood": "Cascade Park",
   "city": "Vancouver",
+  "addr": "16200 SE Cascade Park Dr. Vancouver, WA 98683",
   "website": "https://www.coffeeshak.com/",
   "menu_url": "https://coffeeshak.craverapp.com/",
   "drinks": [
@@ -998,6 +1037,7 @@ window.FYR = {
   "name": "Coffee Time",
   "neighborhood": "Northwest",
   "city": "Portland",
+  "addr": "712 NW 21st Ave Portland Oregon 97209",
   "website": "https://www.coffeetimepdx.com/",
   "menu_url": "https://www.coffeetimepdx.com/menu",
   "drinks": [
@@ -1025,6 +1065,7 @@ window.FYR = {
   "name": "Common Grounds Coffeehouse",
   "neighborhood": "Sunnyside",
   "city": "Portland",
+  "addr": "4321 SE Hawthorne Blvd Portland OR",
   "website": "https://commongroundspdx.com/",
   "menu_url": "http://www.commongroundspdx.com/images/drink-menu-800.jpg",
   "drinks": [
@@ -1051,6 +1092,7 @@ window.FYR = {
   "name": "Crema at Tabor Space",
   "neighborhood": "Mt. Tabor",
   "city": "Portland",
+  "addr": "5441 SE Belmont St, Portland, Oregon 97215",
   "website": "https://www.cremabakery.com/",
   "menu_url": "https://www.cremabakery.com/coffee-menu",
   "drinks": [
@@ -1078,6 +1120,7 @@ window.FYR = {
   "name": "Crema at the Fair-Haired Dumbell",
   "neighborhood": "Kerns",
   "city": "Portland",
+  "addr": "390 NE Couch Street, Portland, Oregon 97232",
   "website": "https://www.cremabakery.com/",
   "menu_url": "https://www.cremabakery.com/coffee-menu",
   "drinks": [
@@ -1105,6 +1148,7 @@ window.FYR = {
   "name": "Crema Coffee + Bakery",
   "neighborhood": "Kerns",
   "city": "Portland",
+  "addr": "2728 SE Ankeny Street, Portland, Oregon 97214",
   "website": "https://www.cremabakery.com/",
   "menu_url": "https://www.cremabakery.com/coffee-menu",
   "drinks": [
@@ -1132,6 +1176,7 @@ window.FYR = {
   "name": "Cunningham Coffee Roasters",
   "neighborhood": "Richmond",
   "city": "Portland",
+  "addr": "4411 SE Hawthorne Blvd, Portland Ore 97215",
   "website": "https://www.cunninghamcoffeeroasters.com/",
   "menu_url": "https://www.cunninghamcoffeeroasters.com/order",
   "drinks": [
@@ -1155,6 +1200,7 @@ window.FYR = {
   "name": "Cup As You Are",
   "neighborhood": "West Slope",
   "city": "Portland",
+  "addr": "8805 SW Canyon Lane Portland, Oregon, 97225",
   "website": "https://www.cupasyouare.com/",
   "menu_url": "https://www.cupasyouare.com/menu",
   "drinks": [
@@ -1184,6 +1230,7 @@ window.FYR = {
   "name": "Cycle Town Coffee Roasters",
   "neighborhood": "Slabtown",
   "city": "Portland",
+  "addr": "1626 NW Thurman Street Portland, OR 97209",
   "website": "https://www.cycletowncoffeeroasters.com",
   "menu_url": "http://www.cycletowncoffeeroasters.com/pages/location-page",
   "drinks": [
@@ -1210,6 +1257,7 @@ window.FYR = {
   "name": "Daydreamer Coffee & Public House",
   "neighborhood": "St. Johns",
   "city": "Portland",
+  "addr": "7315 N. Fessenden St. St. Johns, Portland Oregon",
   "website": "https://daydreamercoffeepdx.com/",
   "menu_url": "https://order.toasttab.com/online/daydreamer-coffee-7315-n-fessenden-street",
   "drinks": [
@@ -1239,6 +1287,7 @@ window.FYR = {
   "name": "Di Tazza",
   "neighborhood": null,
   "city": "Vancouver",
+  "addr": "2004 SE 192nd Ave, Vancouver, WA 98683",
   "website": "https://www.ditazza.com/",
   "menu_url": "https://www.ditazza.com/menu",
   "drinks": [
@@ -1263,6 +1312,7 @@ window.FYR = {
   "name": "Euko Coffee & Company",
   "neighborhood": "Boise",
   "city": "Portland",
+  "addr": "3290 N Vancouver Ave Portland, OR 97227",
   "website": "http://www.eukocoffeeco.com/",
   "menu_url": "http://www.eukocoffeeco.com/",
   "drinks": [],
@@ -1284,6 +1334,7 @@ window.FYR = {
   "name": "Exquisite Creatures",
   "neighborhood": "Buckman",
   "city": "Portland",
+  "addr": "537 SE Ash St #108 Portland, OR 97214",
   "website": "https://theexquisitecreatures.com/",
   "menu_url": "https://theexquisitecreatures.com/",
   "drinks": [
@@ -1311,6 +1362,7 @@ window.FYR = {
   "name": "Extracto Coffee Roasters",
   "neighborhood": "Concordia",
   "city": "Portland",
+  "addr": "2921 NE Killingsworth Street, Portland, OR 97211",
   "website": "https://extractocoffee.com/",
   "menu_url": "https://extractocoffee.com/",
   "drinks": [],
@@ -1332,6 +1384,7 @@ window.FYR = {
   "name": "FAIRLANE COFFEE",
   "neighborhood": "Westmoreland",
   "city": "Portland",
+  "addr": "6647 SE Milwaukie Ave, Portland, OR 97202",
   "website": "https://www.clover.com/online-ordering/fairlane-coffee-portland-3",
   "menu_url": "https://www.clover.com/online-ordering/fairlane-coffee-portland-3",
   "drinks": [
@@ -1362,6 +1415,7 @@ window.FYR = {
   "name": "Fehrenbacher Hof",
   "neighborhood": "Goose Hollow",
   "city": "Portland",
+  "addr": "1225 SW 19th Avenue, Portland, OR 97205",
   "website": "https://www.fehrenbacherhof.com/",
   "menu_url": "https://www.fehrenbacherhof.com/menus",
   "drinks": [
@@ -1389,6 +1443,7 @@ window.FYR = {
   "name": "Fetch Coffee Roasters",
   "neighborhood": "Sellwood-Moreland",
   "city": "Portland",
+  "addr": "1540 SE Bybee Blvd. Portland, Oregon 97202",
   "website": "https://www.fetchroasters.com/",
   "menu_url": "https://www.fetchroasters.com/",
   "drinks": [],
@@ -1410,6 +1465,7 @@ window.FYR = {
   "name": "Forte",
   "neighborhood": "Downtown",
   "city": "Portland",
+  "addr": "900 SW 5th Ave Portland, Oregon 97204",
   "website": "https://www.forteportland.com",
   "menu_url": "https://www.forteportland.com",
   "drinks": [
@@ -1433,6 +1489,7 @@ window.FYR = {
   "name": "Futura Coffee Roasters",
   "neighborhood": "Montavilla",
   "city": "Portland",
+  "addr": "7201 NE Glisan St, Portland, Oregon",
   "website": "https://futuracoffeeroasters.com",
   "menu_url": "https://cdn.shopify.com/s/files/1/0607/8074/0799/files/Futura_Menu_Glisan.pdf?v=1745527900",
   "drinks": [
@@ -1462,6 +1519,7 @@ window.FYR = {
   "name": "Futura Coffee Roasters - Arbor Lodge",
   "neighborhood": "Arbor Lodge",
   "city": "Portland",
+  "addr": "1507 N Rosa Parks Way, Portland, Oregon",
   "website": "https://futuracoffeeroasters.com/",
   "menu_url": "https://cdn.shopify.com/s/files/1/0607/8074/0799/files/Futura_Menu_Arbor.pdf",
   "drinks": [
@@ -1491,6 +1549,7 @@ window.FYR = {
   "name": "Golden Hour Coffee Co.",
   "neighborhood": "Sunnyside",
   "city": "Portland",
+  "addr": "3538 SE Hawthorne Blvd. Portland, OR 97214",
   "website": "https://www.goldenhourcoffeeco.com/",
   "menu_url": "https://www.goldenhourcoffeeco.com/menu",
   "drinks": [
@@ -1518,6 +1577,7 @@ window.FYR = {
   "name": "Good Coffee",
   "neighborhood": "Pearl District",
   "city": "Portland",
+  "addr": "1114 NW Couch St Portland, OR 97209",
   "website": "https://goodwith.us/",
   "menu_url": "https://cdn.shopify.com/s/files/1/2206/9449/files/Good-F_W-26-Page_1_-_Coffee_Seasonal.pdf?v=1792162904",
   "drinks": [
@@ -1545,6 +1605,7 @@ window.FYR = {
   "name": "Good Coffee",
   "neighborhood": "Cedar Hills",
   "city": "Beaverton",
+  "addr": "2735 SW Cedar Hills Blvd, Bldg 11, Ste 105 Beaverton, OR 97005",
   "website": "https://goodwith.us/",
   "menu_url": "https://cdn.shopify.com/s/files/1/2206/9449/files/Good-F_W-26-Page_1_-_Coffee_Seasonal.pdf?v=1792162904",
   "drinks": [
@@ -1572,6 +1633,7 @@ window.FYR = {
   "name": "Good Coffee",
   "neighborhood": "Richmond",
   "city": "Portland",
+  "addr": "4747 SE Division St Portland, OR 97206",
   "website": "https://goodwith.us/",
   "menu_url": "https://cdn.shopify.com/s/files/1/2206/9449/files/Good-F_W-26-Page_1_-_Coffee_Seasonal.pdf?v=1792162904",
   "drinks": [
@@ -1600,6 +1662,7 @@ window.FYR = {
   "name": "Good Coffee (Buckman)",
   "neighborhood": "Buckman",
   "city": "Portland",
+  "addr": "1150 SE 12th St Portland, OR 97214",
   "website": "https://goodwith.us/",
   "menu_url": "https://cdn.shopify.com/s/files/1/2206/9449/files/Good-F_W-26-Page_1_-_Coffee_Seasonal.pdf?v=1792162904",
   "drinks": [
@@ -1627,6 +1690,7 @@ window.FYR = {
   "name": "Good Coffee - Slabtown",
   "neighborhood": "Slabtown",
   "city": "Portland",
+  "addr": "2175 NW Raleigh St Portland, OR 97210",
   "website": "https://goodwith.us/",
   "menu_url": "https://cdn.shopify.com/s/files/1/2206/9449/files/Good-F_W-26-Page_1_-_Coffee_Seasonal.pdf",
   "drinks": [
@@ -1654,6 +1718,7 @@ window.FYR = {
   "name": "Great American Video & Espresso",
   "neighborhood": null,
   "city": "Milwaukie",
+  "addr": "6130 SE King Rd. Milwaukie, OR 97222",
   "website": "https://www.greatamericanvideoandespresso.com",
   "menu_url": "https://www.greatamericanvideoandespresso.com/coffee-1/",
   "drinks": [
@@ -1680,6 +1745,7 @@ window.FYR = {
   "name": "Great North Coffee",
   "neighborhood": null,
   "city": "Vancouver",
+  "addr": "602 N Devine Rd, Vancouver, WA 98661",
   "website": "https://thegreatnorthcoffee.com/",
   "menu_url": "https://thegreatnorthpdx.square.site/s/order",
   "drinks": [
@@ -1708,6 +1774,7 @@ window.FYR = {
   "name": "Green Bridge Coffee",
   "neighborhood": "Lloyd District",
   "city": "Portland",
+  "addr": "650 Northeast Holladay St. Portland, Oregon 97232; 825 NE Multnomah St. Portland, OR 97232",
   "website": "https://greenbridgecoffee.com",
   "menu_url": "https://greenbridgecoffee.com/pages/menu",
   "drinks": [
@@ -1731,6 +1798,7 @@ window.FYR = {
   "name": "Grendel's Coffee House",
   "neighborhood": "Buckman",
   "city": "Portland",
+  "addr": "729 E Burnside St #107, Portland, OR 97214",
   "website": "https://www.grendelspdx.com/",
   "menu_url": "https://www.grendelspdx.com/#food_menu",
   "drinks": [
@@ -1756,6 +1824,7 @@ window.FYR = {
   "name": "GrindHouse Coffee",
   "neighborhood": "Arbor Lodge",
   "city": "Portland",
+  "addr": "1934 N. Rosa Parks Way, Portland, OR 97217",
   "website": "https://www.originalsexycoffee.com/",
   "menu_url": "https://www.originalsexycoffee.com/grindhouse-menu",
   "drinks": [
@@ -1784,6 +1853,7 @@ window.FYR = {
   "name": "Guilder",
   "neighborhood": "Alameda",
   "city": "Portland",
+  "addr": "2393 NE Fremont St Portland, OR 97212",
   "website": "https://guildercoffee.com/",
   "menu_url": "https://cdn.shopify.com/s/files/1/0456/0771/4980/files/Guilder_Menus.pdf.pdf?v=1796747024",
   "drinks": [
@@ -1812,6 +1882,7 @@ window.FYR = {
   "name": "Guilder Coffee Co. (Cully)",
   "neighborhood": "Cully",
   "city": "Portland",
+  "addr": "7151 NE Prescott St, Portland",
   "website": "https://guildercoffee.com",
   "menu_url": "https://cdn.shopify.com/s/files/1/0456/0771/4980/files/Guilder_Menus.pdf.pdf?v=1796747024",
   "drinks": [
@@ -1840,6 +1911,7 @@ window.FYR = {
   "name": "Harder Day Coffee",
   "neighborhood": "Eliot",
   "city": "Portland",
+  "addr": "2031 NE MLK Jr Blvd Portland, OR 97212",
   "website": "https://www.harderdaycoffeecompany.com/",
   "menu_url": "https://www.harderdaycoffeecompany.com/s/HD-Cafe-Menu-Coffee-Fall-2026.pdf",
   "drinks": [
@@ -1868,6 +1940,7 @@ window.FYR = {
   "name": "Harder Day Coffee",
   "neighborhood": "Hollywood",
   "city": "Portland",
+  "addr": "4615 NE Sandy Blvd Portland, OR 97213",
   "website": "https://www.harderdaycoffeecompany.com/",
   "menu_url": "https://www.harderdaycoffeecompany.com/s/HD-Cafe-Menu-Coffee-Fall-2026.pdf",
   "drinks": [
@@ -1896,6 +1969,7 @@ window.FYR = {
   "name": "Harder Day Coffee Company",
   "neighborhood": "Sunnyside",
   "city": "Portland",
+  "addr": "3757 SE Hawthorne Blvd. Portland, OR 97214",
   "website": "https://www.harderdaycoffeecompany.com/",
   "menu_url": "https://www.toasttab.com/local/order/harder-day-coffee-company-6-hawthorne-3757-se-hawthorne-blvd",
   "drinks": [
@@ -1925,6 +1999,7 @@ window.FYR = {
   "name": "Harder Day Coffee Company (SW Macadam)",
   "neighborhood": "Johns Landing",
   "city": "Portland",
+  "addr": "5331 S Macadam Ave, Suite 122, Portland, OR 97239",
   "website": "https://www.harderdaycoffeecompany.com/",
   "menu_url": "https://www.harderdaycoffeecompany.com/s/HD-Cafe-Menu-Coffee-Fall-2026.pdf",
   "drinks": [
@@ -1953,6 +2028,7 @@ window.FYR = {
   "name": "Harder Day Coffee Company (Woodstock)",
   "neighborhood": "Woodstock",
   "city": "Portland",
+  "addr": "4229 SE Woodstock Blvd Portland, OR 97206",
   "website": "https://www.harderdaycoffeecompany.com/",
   "menu_url": "https://www.harderdaycoffeecompany.com/s/HD-Cafe-Menu-Coffee-Fall-2026.pdf",
   "drinks": [
@@ -1981,6 +2057,7 @@ window.FYR = {
   "name": "Haven Coffee Co.",
   "neighborhood": "Northwest District",
   "city": "Portland",
+  "addr": "2772 NW Thurman St, Portland, OR 97210",
   "website": "https://haven.coffee",
   "menu_url": "https://havencoffeeco.square.site/s/order",
   "drinks": [
@@ -2008,6 +2085,7 @@ window.FYR = {
   "name": "Haven Coffee Co.",
   "neighborhood": "Cedar Mill",
   "city": "Portland",
+  "addr": "800 NW Murray Blvd, Portland, OR 97229",
   "website": "https://haven.coffee",
   "menu_url": "https://havencoffeeco.square.site/s/order",
   "drinks": [],
@@ -2029,6 +2107,7 @@ window.FYR = {
   "name": "Heart Coffee Roasters (Burnside)",
   "neighborhood": "Kerns",
   "city": "Portland",
+  "addr": "2211 E Burnside St, Portland OR",
   "website": "https://www.heartroasters.com/",
   "menu_url": "https://www.heartroasters.com/",
   "drinks": [],
@@ -2050,6 +2129,7 @@ window.FYR = {
   "name": "Heart Coffee Roasters (Woodstock)",
   "neighborhood": "Woodstock",
   "city": "Portland",
+  "addr": "5181 SE Woodstock Blvd, Portland OR",
   "website": "https://www.heartroasters.com/",
   "menu_url": "https://www.heartroasters.com/",
   "drinks": [],
@@ -2071,6 +2151,7 @@ window.FYR = {
   "name": "Heretic Coffee Co.",
   "neighborhood": "Reed",
   "city": "Portland",
+  "addr": "5120 SE 28th Ave. Portland, OR 97202",
   "website": "https://hereticcoffee.com/",
   "menu_url": "https://hereticcoffee.com/",
   "drinks": [],
@@ -2092,6 +2173,7 @@ window.FYR = {
   "name": "Honey Latte Cafe",
   "neighborhood": "Buckman",
   "city": "Portland",
+  "addr": "1033 SE Main St Portland, OR 97214",
   "website": "https://www.honeylatte.cafe/",
   "menu_url": "https://honeylattecafe.square.site",
   "drinks": [],
@@ -2113,6 +2195,7 @@ window.FYR = {
   "name": "HYPNOS - Nob Hill",
   "neighborhood": "Nob Hill",
   "city": "Portland",
+  "addr": "807 NW 21st Ave. Portland, OR 97209",
   "website": "https://www.hypnos.coffee/",
   "menu_url": "https://www.hypnos.coffee/",
   "drinks": [
@@ -2142,13 +2225,14 @@ window.FYR = {
   "name": "Insomnia Coffee Co - Cedar Mill",
   "neighborhood": "Cedar Mill",
   "city": "Portland",
+  "addr": "12535 NW Cornell Rd Ste 101, Portland",
   "website": "https://insomniacoffee.co/",
   "menu_url": "https://insomnia-coffee-co.square.site/",
   "drinks": [
-   "latte",
-   "cappuccino",
    "espresso",
    "cortado",
+   "cappuccino",
+   "latte",
    "cold-brew",
    "drip"
   ],
@@ -2156,7 +2240,7 @@ window.FYR = {
   "brew_methods": [],
   "roast": null,
   "roaster": "Dapper & Wise",
-  "checkedLabel": "Dec 21, 2026",
+  "checkedLabel": "Dec 27, 2026",
   "lat": 45.56737,
   "lng": -122.80686,
   "place": null,
@@ -2170,21 +2254,22 @@ window.FYR = {
   "name": "Insomnia Coffee Co. - Murrayhill",
   "neighborhood": "Murrayhill",
   "city": "Beaverton",
+  "addr": "14723 SW Teal Blvd, Beaverton",
   "website": "https://insomniacoffee.co",
   "menu_url": "https://insomnia-coffee-co.square.site/",
   "drinks": [
-   "latte",
-   "cappuccino",
    "espresso",
-   "cold-brew",
    "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
    "drip"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Dapper & Wise",
-  "checkedLabel": "Dec 21, 2026",
+  "checkedLabel": "Dec 27, 2026",
   "lat": 45.44193,
   "lng": -122.82869,
   "place": null,
@@ -2198,6 +2283,7 @@ window.FYR = {
   "name": "J Café",
   "neighborhood": "Lloyd District",
   "city": "Portland",
+  "addr": "533 NE Holladay #101, Portland, OR 97232",
   "website": "http://www.jcafeportland.com/",
   "menu_url": "http://www.jcafeportland.com/#Drinks",
   "drinks": [
@@ -2225,6 +2311,7 @@ window.FYR = {
   "name": "Jet Black Coffee Company",
   "neighborhood": "Gateway",
   "city": "Portland",
+  "addr": "11150 NE Weidler St, Portland",
   "website": "http://www.jetblackcoffeecompany.com",
   "menu_url": "http://www.jetblackcoffeecompany.com/menu",
   "drinks": [],
@@ -2246,6 +2333,7 @@ window.FYR = {
   "name": "Jet Black Coffee Company (Concordia)",
   "neighborhood": "Concordia",
   "city": "Portland",
+  "addr": "5308 NE 30th Ave Portland, OR 97211",
   "website": "http://www.jetblackcoffeecompany.com",
   "menu_url": "http://www.jetblackcoffeecompany.com",
   "drinks": [],
@@ -2267,6 +2355,7 @@ window.FYR = {
   "name": "JoLa",
   "neighborhood": "Johns Landing",
   "city": "Portland",
+  "addr": "5915 South Corbett Avenue Portland, OR 97239",
   "website": "https://jolacafe.com/",
   "menu_url": "https://jolacafe.com/portland-jola-drink-menu",
   "drinks": [],
@@ -2288,6 +2377,7 @@ window.FYR = {
   "name": "Just Bob",
   "neighborhood": "Alberta Arts District",
   "city": "Portland",
+  "addr": "2403 NE Alberta Street Portland, OR 97211",
   "website": "https://www.justbobpdx.com/",
   "menu_url": "https://www.justbobpdx.com/menu",
   "drinks": [],
@@ -2309,6 +2399,7 @@ window.FYR = {
   "name": "Kafiex Roasters - Gastro Café",
   "neighborhood": "Vancouver Waterfront",
   "city": "Vancouver",
+  "addr": "100 Parkway Place Vancouver, WA 98660",
   "website": "https://www.kafiex.com/",
   "menu_url": "https://order.toasttab.com/online/gastrocafe",
   "drinks": [
@@ -2333,6 +2424,7 @@ window.FYR = {
   "name": "Kalesa",
   "neighborhood": "Eliot",
   "city": "Portland",
+  "addr": "722 N Page St Portland, OR 97203",
   "website": "https://kalesacoffee.com/",
   "menu_url": "https://kalesacoffee.com/",
   "drinks": [],
@@ -2354,6 +2446,7 @@ window.FYR = {
   "name": "Keeper Coffee",
   "neighborhood": "Downtown Milwaukie",
   "city": "Milwaukie",
+  "addr": "10722 SE Main St, Milwaukie, OR 97222",
   "website": "https://keepercoffee.com",
   "menu_url": "https://keepercoffee.com",
   "drinks": [],
@@ -2375,6 +2468,7 @@ window.FYR = {
   "name": "Keeper Coffee",
   "neighborhood": null,
   "city": "Portland",
+  "addr": "4515 SE 41 st Ave Portland, OR 97202",
   "website": "https://keepercoffee.com/",
   "menu_url": "https://keepercoffee.com/",
   "drinks": [],
@@ -2396,6 +2490,7 @@ window.FYR = {
   "name": "Ki Coffee",
   "neighborhood": null,
   "city": "Beaverton",
+  "addr": "4655 sw griffith dr, suite 160, Beaverton, Oregon 97005",
   "website": "https://www.kicoffeeshop.com/",
   "menu_url": "https://www.kicoffeeshop.com/",
   "drinks": [
@@ -2426,6 +2521,7 @@ window.FYR = {
   "name": "Kilo D'Cofi",
   "neighborhood": "Vernon",
   "city": "Portland",
+  "addr": "1615 NE Killingsworth St. Portland, OR 97211",
   "website": "https://www.kilodcofi.com/",
   "menu_url": "https://www.kilodcofi.com/order-now",
   "drinks": [
@@ -2454,6 +2550,7 @@ window.FYR = {
   "name": "Kilo D'Cofi",
   "neighborhood": "Downtown",
   "city": "Portland",
+  "addr": "600 SW Pine St, Portland, OR 97205",
   "website": "https://www.kilodcofi.com",
   "menu_url": "https://www.kilodcofi.com/order-now",
   "drinks": [
@@ -2479,20 +2576,22 @@ window.FYR = {
   "name": "KISS Coffee",
   "neighborhood": "Concordia",
   "city": "Portland",
+  "addr": "3016 NE Ainsworth St. Portland, 97211",
   "website": "https://www.kisscoffeepdx.com",
   "menu_url": "https://www.kisscoffeepdx.com/s/order",
   "drinks": [
+   "espresso",
+   "cappuccino",
+   "latte",
    "cold-brew",
    "drip",
-   "espresso",
-   "latte",
-   "cappuccino"
+   "decaf"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": "Seven Virtues",
-  "checkedLabel": "Dec 21, 2026",
+  "checkedLabel": "Dec 27, 2026",
   "lat": 45.5541,
   "lng": -122.63446,
   "place": null,
@@ -2506,6 +2605,7 @@ window.FYR = {
   "name": "La Floridita PDX",
   "neighborhood": "Old Town",
   "city": "Beaverton",
+  "addr": "4680 SW Watson Ave Ste B, Beaverton, OR 97005",
   "website": "https://www.lafloriditapdx.com/",
   "menu_url": "https://www.lafloriditapdx.com/menu",
   "drinks": [
@@ -2531,6 +2631,7 @@ window.FYR = {
   "name": "La Lucha Coffee",
   "neighborhood": "Buckman",
   "city": "Portland",
+  "addr": "1416 SE Stark St. Portland, OR",
   "website": "https://www.laluchacoffe.com/",
   "menu_url": "https://www.laluchacoffe.com/",
   "drinks": [],
@@ -2552,6 +2653,7 @@ window.FYR = {
   "name": "Latte Da Coffeehouse and Wine Bar",
   "neighborhood": null,
   "city": "Vancouver",
+  "addr": "205 E 39th St, Vancouver",
   "website": "https://www.lattedacoffeehouse.com/",
   "menu_url": "https://www.lattedacoffeehouse.com/",
   "drinks": [
@@ -2572,11 +2674,42 @@ window.FYR = {
   "roastsOwn": false
  },
  {
+  "id": "o263",
+  "metro": "pdx",
+  "name": "Less and More Coffee II",
+  "neighborhood": "Downtown",
+  "city": "Portland",
+  "addr": "811 SW 6th Ave, Portland, OR 97204",
+  "website": "https://www.lessandmorecoffeeii.com/s/order",
+  "menu_url": "https://www.lessandmorecoffeeii.com/s/order",
+  "drinks": [
+   "pour-over",
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
+  "visited": {},
+  "brew_methods": [],
+  "roast": null,
+  "roaster": null,
+  "checkedLabel": "Dec 27, 2026",
+  "lat": 45.51831,
+  "lng": -122.67909,
+  "place": null,
+  "rating": null,
+  "reviews": null,
+  "roastsOwn": false
+ },
+ {
   "id": "o264",
   "metro": "pdx",
   "name": "Lionheart Coffee Co.",
   "neighborhood": null,
   "city": "Beaverton",
+  "addr": "11421 SW Scholls Ferry Road Beaverton, OR 97008",
   "website": "https://www.lionheartcoffee.com",
   "menu_url": "https://order.toasttab.com/online/lionheart-coffee-company-sw-scholls-ferry-11421-sw-scholls-ferry-road",
   "drinks": [
@@ -2610,6 +2743,7 @@ window.FYR = {
   "name": "Lionheart Coffee Co.",
   "neighborhood": "Old Town",
   "city": "Beaverton",
+  "addr": "4590 SW Watson Ave Beaverton, OR 97005",
   "website": "https://lionheartcoffee.com/",
   "menu_url": "https://order.toasttab.com/online/lionheart-coffee-company-sw-watson-4590-sw-watson-ave",
   "drinks": [
@@ -2643,6 +2777,7 @@ window.FYR = {
   "name": "LoRo Coffee",
   "neighborhood": "Central Beaverton",
   "city": "Beaverton",
+  "addr": "4815 SW Lombard Ave, Beaverton",
   "website": "https://www.lorocoffee.com",
   "menu_url": "https://www.lorocoffee.com",
   "drinks": [],
@@ -2664,6 +2799,7 @@ window.FYR = {
   "name": "LoRo Coffee",
   "neighborhood": "Downtown Vancouver",
   "city": "Vancouver",
+  "addr": "801 Columbia Street, Vancouver",
   "website": "https://www.lorocoffee.com/",
   "menu_url": "https://www.lorocoffee.com/",
   "drinks": [],
@@ -2685,6 +2821,7 @@ window.FYR = {
   "name": "Madrona Hill Cafe",
   "neighborhood": "Overlook",
   "city": "Portland",
+  "addr": "5937 N Greeley Ave, Portland, OR 97217",
   "website": "https://mhcafe.square.site/",
   "menu_url": "https://mhcafe.square.site/s/order",
   "drinks": [
@@ -2712,6 +2849,7 @@ window.FYR = {
   "name": "Maplewood Coffee and Tea",
   "neighborhood": "Maplewood",
   "city": "Portland",
+  "addr": "5206 SW Custer St Portland OR 97219",
   "website": "https://maplewoodcoffeeandtea.com/",
   "menu_url": "https://maplewoodcoffeeandtea.com/menu/",
   "drinks": [
@@ -2735,6 +2873,7 @@ window.FYR = {
   "name": "Matta Cafe",
   "neighborhood": "Pearl District",
   "city": "Portland",
+  "addr": "1425 NW Flanders St, Portland",
   "website": "https://mattacafe.com/",
   "menu_url": "https://mattacafe.com/menu/",
   "drinks": [
@@ -2762,6 +2901,7 @@ window.FYR = {
   "name": "Mudd Works",
   "neighborhood": "Montavilla",
   "city": "Portland",
+  "addr": "7033 NE Glisan ST",
   "website": "https://www.muddworks.com/",
   "menu_url": "https://www.muddworks.com/",
   "drinks": [],
@@ -2783,6 +2923,7 @@ window.FYR = {
   "name": "Mutts Coffee",
   "neighborhood": "Central Beaverton",
   "city": "Beaverton",
+  "addr": "4925 SW Angel Ave, 97005",
   "website": "https://www.muttscoffee.com/",
   "menu_url": "https://www.muttscoffee.com/about/beaverton-coffeeshop-food-and-drink-menu",
   "drinks": [],
@@ -2804,6 +2945,7 @@ window.FYR = {
   "name": "Neighbour's Table",
   "neighborhood": "Kerns",
   "city": "Portland",
+  "addr": "2830 NE Flanders Street Portland, Oregon 97232",
   "website": "https://www.neighbourstable.com/",
   "menu_url": "https://www.neighbourstable.com/menu",
   "drinks": [
@@ -2831,6 +2973,7 @@ window.FYR = {
   "name": "Never Coffee",
   "neighborhood": "Downtown",
   "city": "Portland",
+  "addr": "537 SW 12th Ave Portland, OR 97205",
   "website": "https://nevercoffeelab.com/",
   "menu_url": "https://nevercoffeelab.com/pages/signature-lattes",
   "drinks": [
@@ -2854,6 +2997,7 @@ window.FYR = {
   "name": "Never Coffee (Never Belmont)",
   "neighborhood": "Sunnyside",
   "city": "Portland",
+  "addr": "4243 SE Belmont St Portland, OR 97215",
   "website": "https://nevercoffeelab.com/",
   "menu_url": "https://nevercoffeelab.com/pages/signature-lattes",
   "drinks": [
@@ -2877,6 +3021,7 @@ window.FYR = {
   "name": "Nossa Familia Coffee - Seven Corners Café",
   "neighborhood": "Ladd's Addition",
   "city": "Portland",
+  "addr": "2007 SE Division Street Portland, Oregon, 97202",
   "website": "https://www.nossacoffee.com/pages/seven-corners",
   "menu_url": "https://www.nossacoffee.com/pages/seven-corners",
   "drinks": [],
@@ -2898,6 +3043,7 @@ window.FYR = {
   "name": "Nossa Familia Coffee, Central Eastside Cafe",
   "neighborhood": "Central Eastside",
   "city": "Portland",
+  "addr": "1633 SE 3rd Ave. Portland, Oregon 97214",
   "website": "https://www.nossacoffee.com",
   "menu_url": "https://www.nossacoffee.com/pages/central-eastside",
   "drinks": [
@@ -2923,6 +3069,7 @@ window.FYR = {
   "name": "Nova Coffee",
   "neighborhood": "Kerns",
   "city": "Portland",
+  "addr": "610 NE 20th Ave, Portland, OR 97232",
   "website": "https://twostrokecoffeeco.square.site/",
   "menu_url": "https://twostrokecoffeeco.square.site/",
   "drinks": [
@@ -2951,6 +3098,7 @@ window.FYR = {
   "name": "Oblique Coffee Roasters",
   "neighborhood": "Sunnyside",
   "city": "Portland",
+  "addr": "3039 SE Stark, Portland",
   "website": "https://obliquecoffeeroasters.com/",
   "menu_url": "https://obliquecoffeeroasters.com/",
   "drinks": [],
@@ -2972,6 +3120,7 @@ window.FYR = {
   "name": "One Moto Cafe",
   "neighborhood": "Kerns",
   "city": "Portland",
+  "addr": "1642 NE Sandy Blvd, Portland, OR 97232",
   "website": "https://www.onemotopdx.com/",
   "menu_url": "https://www.onemotopdx.com/menu",
   "drinks": [],
@@ -2993,6 +3142,7 @@ window.FYR = {
   "name": "Ovation Coffee & Tea",
   "neighborhood": "South Waterfront",
   "city": "Portland",
+  "addr": "3730 S Bond Ave, Portland",
   "website": "http://ovationpdx.com",
   "menu_url": "https://ovationpdx.com/menu.html",
   "drinks": [
@@ -3021,6 +3171,7 @@ window.FYR = {
   "name": "Ovation Coffee & Tea",
   "neighborhood": "Pearl District",
   "city": "Portland",
+  "addr": "941 NW Overton Street - Portland, OR 97209",
   "website": "https://www.ovationpdx.com/",
   "menu_url": "https://www.ovationpdx.com/menu.html",
   "drinks": [
@@ -3050,6 +3201,7 @@ window.FYR = {
   "name": "Overflow Coffee",
   "neighborhood": "Multnomah Village",
   "city": "Portland",
+  "addr": "7650 SW Capitol Hwy, Portland",
   "website": "https://www.overflowcoffeepdx.com/",
   "menu_url": "https://www.overflowcoffeepdx.com/menu.html",
   "drinks": [
@@ -3078,6 +3230,7 @@ window.FYR = {
   "name": "PDX Coffee Club Hillsdale",
   "neighborhood": "Hillsdale",
   "city": "Portland",
+  "addr": "6369 SW Capitol Hwy Portland, OR 97239",
   "website": "https://www.pdxcoffeeclub.com/",
   "menu_url": "https://www.orderpdxcoffeeclub.com/",
   "drinks": [
@@ -3107,6 +3260,7 @@ window.FYR = {
   "name": "Portland Coffee Roasters (Oak Street)",
   "neighborhood": "Buckman",
   "city": "Portland",
+  "addr": "815 SE Oak St, Portland",
   "website": "https://www.portlandcoffeeroasters.com/",
   "menu_url": "https://order.toasttab.com/online/portland-roasting-coffee-oak-street-cafe",
   "drinks": [],
@@ -3128,6 +3282,7 @@ window.FYR = {
   "name": "Portland Coffee Shop",
   "neighborhood": "Hazelwood",
   "city": "Portland",
+  "addr": "530 NE 118 Portland Or 97220",
   "website": "https://www.theportlandcoffeeshop.com/",
   "menu_url": "https://www.theportlandcoffeeshop.com/menu",
   "drinks": [
@@ -3154,6 +3309,7 @@ window.FYR = {
   "name": "Portland Cà Phê",
   "neighborhood": "Eliot",
   "city": "Portland",
+  "addr": "2601 NE Martin Luther King Portland, OR 97212",
   "website": "https://www.portlandcaphe.com/",
   "menu_url": "https://www.portlandcaphe.com/",
   "drinks": [],
@@ -3175,6 +3331,7 @@ window.FYR = {
   "name": "Portland Cà Phê",
   "neighborhood": null,
   "city": "Portland",
+  "addr": "2815 SE Holgate Portland, OR 97202",
   "website": "https://www.portlandcaphe.com/",
   "menu_url": "https://www.portlandcaphe.com/",
   "drinks": [],
@@ -3196,6 +3353,7 @@ window.FYR = {
   "name": "Portland Cà Phê (NW Portland)",
   "neighborhood": "Northwest",
   "city": "Portland",
+  "addr": "1650 NW 23rd, Portland, Oregon 97210",
   "website": "https://www.portlandcaphe.com/",
   "menu_url": "https://www.portlandcaphe.com/locations-hours",
   "drinks": [],
@@ -3217,6 +3375,7 @@ window.FYR = {
   "name": "Presso Coffee Co.",
   "neighborhood": null,
   "city": "Camas",
+  "addr": "2011 SE 192nd Ave, Camas",
   "website": "https://www.pressocoffee.co/",
   "menu_url": "https://www.pressocoffee.co/s/order",
   "drinks": [
@@ -3245,6 +3404,7 @@ window.FYR = {
   "name": "Prince Coffee",
   "neighborhood": "Beaumont",
   "city": "Portland",
+  "addr": "4523 Ne Fremont St Portland, OR",
   "website": "https://princecoffee.com/",
   "menu_url": "https://princecoffee.com/pages/beaumont",
   "drinks": [
@@ -3274,6 +3434,7 @@ window.FYR = {
   "name": "Prince Coffee (Killingsworth)",
   "neighborhood": "Overlook",
   "city": "Portland",
+  "addr": "1936 N Killingsworth St Portland, OR 97217",
   "website": "https://princecoffee.com",
   "menu_url": "https://princecoffee.com/pages/killingsworth",
   "drinks": [
@@ -3303,6 +3464,7 @@ window.FYR = {
   "name": "Prince Coffee - Northwest",
   "neighborhood": "Northwest",
   "city": "Portland",
+  "addr": "915A NW 19th Ave Portland, OR 97209",
   "website": "https://princecoffee.com",
   "menu_url": "https://princecoffee.com/pages/northwest",
   "drinks": [
@@ -3332,6 +3494,7 @@ window.FYR = {
   "name": "Proud Mary Cafe - PDX",
   "neighborhood": "Alberta Arts District",
   "city": "Portland",
+  "addr": "2012 NE Alberta St, Portland, OR",
   "website": "https://proudmarycoffee.com/",
   "menu_url": "https://order.toasttab.com/online/proud-mary-cafe-portland-2012-ne-alberta-street",
   "drinks": [
@@ -3359,6 +3522,7 @@ window.FYR = {
   "name": "PUSH PULL | STARK",
   "neighborhood": "Buckman",
   "city": "Portland",
+  "addr": "821 SE Stark St Portland, OR 97214",
   "website": "https://pushxpullcoffee.com/",
   "menu_url": "https://pushxpullcoffee.com/",
   "drinks": [],
@@ -3380,6 +3544,7 @@ window.FYR = {
   "name": "PUSH PULL | VILLAGE",
   "neighborhood": "Multnomah Village",
   "city": "Portland",
+  "addr": "7737 SW Capitol Hwy Portland, OR 97219",
   "website": "https://pushxpullcoffee.com/",
   "menu_url": "https://pushxpullcoffee.com/",
   "drinks": [],
@@ -3401,6 +3566,7 @@ window.FYR = {
   "name": "Queer Plants Cafe",
   "neighborhood": "Cully",
   "city": "Portland",
+  "addr": "5027 NE 42nd Ave Portland, OR",
   "website": "https://www.queerplantscafe.com/",
   "menu_url": "https://www.queerplantscafe.com/menu",
   "drinks": [
@@ -3429,6 +3595,7 @@ window.FYR = {
   "name": "Rain or Shine Coffee House",
   "neighborhood": "Mt. Tabor",
   "city": "Portland",
+  "addr": "5941 SE Division St, Portland OR",
   "website": "https://www.rainorshinecoffee.com/",
   "menu_url": "https://www.rainorshinecoffee.com/",
   "drinks": [],
@@ -3450,6 +3617,7 @@ window.FYR = {
   "name": "red e café - coffee roasters",
   "neighborhood": "Overlook",
   "city": "Portland",
+  "addr": "1006 North Killingsworth Street Portland, Oregon 97217",
   "website": "https://theredecafe.com/",
   "menu_url": "https://theredecafe.com/",
   "drinks": [],
@@ -3471,6 +3639,7 @@ window.FYR = {
   "name": "Red Square Cafe",
   "neighborhood": "Sunnyside",
   "city": "Portland",
+  "addr": "4505 SE Belmont St Portland, OR 97215",
   "website": "https://redsquarecafe.com/",
   "menu_url": "https://redsquarecafe.com/red-square-cafe-menu",
   "drinks": [
@@ -3497,6 +3666,7 @@ window.FYR = {
   "name": "Refuge Coffee House",
   "neighborhood": "Lents",
   "city": "Portland",
+  "addr": "9217 SE Foster Rd, Portland, OR",
   "website": "https://www.refugecoffeepdx.com/",
   "menu_url": "https://order.toasttab.com/online/refuge-coffee-house-9217-southeast-foster-road",
   "drinks": [
@@ -3526,6 +3696,7 @@ window.FYR = {
   "name": "Relevant Coffee",
   "neighborhood": "Uptown Village",
   "city": "Vancouver",
+  "addr": "1703 Main St, Vancouver",
   "website": "https://relevantcoffee.square.site/",
   "menu_url": "https://relevantcoffee.square.site/s/order?location=11ea673d97fd834aa1470cc47a2aeaec",
   "drinks": [
@@ -3555,6 +3726,7 @@ window.FYR = {
   "name": "RichlandHub",
   "neighborhood": "Uptown Village",
   "city": "Vancouver",
+  "addr": "2420 Main St, Vancouver, WA 98660",
   "website": "https://richlandhub.com/",
   "menu_url": "https://richlandhub.com/pages/the-cafe",
   "drinks": [
@@ -3579,6 +3751,7 @@ window.FYR = {
   "name": "Rip City Coffee",
   "neighborhood": "Lents",
   "city": "Portland",
+  "addr": "10101 se foster rd portland OR",
   "website": "https://ripcitycoffee.square.site/",
   "menu_url": "https://ripcitycoffee.square.site/",
   "drinks": [
@@ -3604,6 +3777,7 @@ window.FYR = {
   "name": "River Maiden",
   "neighborhood": null,
   "city": "Vancouver",
+  "addr": "5301 E Mill Plain Blvd Vancouver, WA",
   "website": "https://www.rivermaiden.online/",
   "menu_url": "https://www.rivermaiden.online/",
   "drinks": [
@@ -3630,6 +3804,7 @@ window.FYR = {
   "name": "Rose City Coffee Co.",
   "neighborhood": "Brooklyn",
   "city": "Portland",
+  "addr": "3370 SE Milwaukie Ave (Brooklyn), Portland",
   "website": "https://www.rosecitycoffeecompany.com/",
   "menu_url": "https://www.rosecitycoffeecompany.com/menu.html",
   "drinks": [
@@ -3653,6 +3828,7 @@ window.FYR = {
   "name": "Roseline Coffee (Alberta)",
   "neighborhood": "Alberta Arts District",
   "city": "Portland",
+  "addr": "1725 NE Alberta Street Portland, Oregon 97211",
   "website": "https://roselinecoffee.com",
   "menu_url": "https://roselinecoffeepdx.square.site/s/order",
   "drinks": [
@@ -3678,6 +3854,7 @@ window.FYR = {
   "name": "Roseline Coffee (Davis Flagship Cafe)",
   "neighborhood": "Kerns",
   "city": "Portland",
+  "addr": "321 NE Davis St Portland, OR 97232",
   "website": "https://roselinecoffee.com/",
   "menu_url": "https://roselinecoffeepdx.square.site/",
   "drinks": [
@@ -3706,6 +3883,7 @@ window.FYR = {
   "name": "Roseline Coffee (Goat Blocks)",
   "neighborhood": "Buckman",
   "city": "Portland",
+  "addr": "1015 SE 11th Ave #100 Portland, OR 97214",
   "website": "https://roselinecoffee.com/",
   "menu_url": "https://roselinecoffeepdx.square.site/",
   "drinks": [
@@ -3734,6 +3912,7 @@ window.FYR = {
   "name": "Roseline Coffee (KOIN Tower)",
   "neighborhood": "Downtown",
   "city": "Portland",
+  "addr": "Koin Tower 222 SW Columbia St Portland, OR 97201",
   "website": "https://roselinecoffee.com",
   "menu_url": "https://roselinecoffeepdx.square.site/",
   "drinks": [],
@@ -3755,6 +3934,7 @@ window.FYR = {
   "name": "Roseline Coffee Montgomery Park",
   "neighborhood": "Northwest Industrial",
   "city": "Portland",
+  "addr": "2701 NW Vaughn St #102 Portland, OR 97210",
   "website": "https://roselinecoffee.com",
   "menu_url": "https://roselinecoffeepdx.square.site/",
   "drinks": [
@@ -3783,6 +3963,7 @@ window.FYR = {
   "name": "Salsman Coffee Roasters",
   "neighborhood": "Lower Albina",
   "city": "Portland",
+  "addr": "240 N Broadway, Portland, OR 97227",
   "website": "https://www.salsmancoffee.com/",
   "menu_url": "https://www.salsmancoffee.com/menu",
   "drinks": [
@@ -3809,6 +3990,7 @@ window.FYR = {
   "name": "Savona Coffee House",
   "neighborhood": null,
   "city": "Vancouver",
+  "addr": "1898 Southeast Columbia River Drive, Vancouver, WA 98661",
   "website": null,
   "menu_url": "https://toast.app/r/savonacoffeehouse/order",
   "drinks": [
@@ -3835,6 +4017,7 @@ window.FYR = {
   "name": "Seven Virtues Coffee Roasters at the Zipper",
   "neighborhood": "Kerns",
   "city": "Portland",
+  "addr": "2705 NE Sandy Blvd, Portland, OR 97232",
   "website": "https://sevenvirtuespdx.com",
   "menu_url": "https://seven-virtues-coffee-roasters.square.site/",
   "drinks": [
@@ -3864,6 +4047,7 @@ window.FYR = {
   "name": "Seven Virtues Coffee Roasters on Glisan",
   "neighborhood": "North Tabor",
   "city": "Portland",
+  "addr": "5936 NE Glisan St, Portland, OR 97213",
   "website": "https://sevenvirtuespdx.com",
   "menu_url": "https://seven-virtues-coffee-roasters.square.site/",
   "drinks": [
@@ -3893,6 +4077,7 @@ window.FYR = {
   "name": "Sinister Coffee and Creamery",
   "neighborhood": "Downtown",
   "city": "Portland",
+  "addr": "301 Southwest Morrison Street, Portland, OR 97204",
   "website": "https://www.sinistercoffeeandcreamery.com",
   "menu_url": "https://www.sinistercoffeeandcreamery.com",
   "drinks": [],
@@ -3914,6 +4099,7 @@ window.FYR = {
   "name": "Sisters Coffee Company - Pearl Cafe",
   "neighborhood": "Pearl District",
   "city": "Portland",
+  "addr": "1235 Northwest Marshall St, Portland, Oregon",
   "website": "https://sisterscoffee.com",
   "menu_url": "https://sisterscoffee.com/pages/pearl-cafe-portland",
   "drinks": [],
@@ -3935,6 +4121,7 @@ window.FYR = {
   "name": "Slow Haste",
   "neighborhood": "Kerns",
   "city": "Portland",
+  "addr": "2341 NE Glisan St Portland, OR 97232",
   "website": "https://www.slowhaste.coffee/",
   "menu_url": "https://cdn.prod.website-files.com/673ec575e9b3c7194d3745b9/6ae55bb74df161be73120e18_mobile%20menu%20(5).png",
   "drinks": [
@@ -3963,6 +4150,7 @@ window.FYR = {
   "name": "Slow Pour Coffee + Bar",
   "neighborhood": "Sellwood",
   "city": "Portland",
+  "addr": "7727 SE 13th Avenue Portland, OR 97202",
   "website": "https://www.slowpourcoffeebar.com/",
   "menu_url": "https://slowpourcoffeebar.com/drink-menu",
   "drinks": [
@@ -3991,6 +4179,7 @@ window.FYR = {
   "name": "Soro Soro Coffee & Dessert",
   "neighborhood": "Buckman",
   "city": "Portland",
+  "addr": "2250 E Burnside St, Portland, OR 97214",
   "website": "https://www.sorosoropdx.com/",
   "menu_url": "https://www.sorosoropdx.com/",
   "drinks": [
@@ -4017,6 +4206,7 @@ window.FYR = {
   "name": "Space Monkey Coffee",
   "neighborhood": "Mt. Scott-Arleta",
   "city": "Portland",
+  "addr": "5511 SE 72nd Ave Portland, Oregon 97206",
   "website": "https://www.spacemonkeycoffee.com/",
   "menu_url": "https://www.spacemonkeycoffee.com/s/order",
   "drinks": [
@@ -4042,6 +4232,7 @@ window.FYR = {
   "name": "Sterling Coffee Roasters",
   "neighborhood": "Northwest",
   "city": "Portland",
+  "addr": "518 NW 21st Ave, Portland",
   "website": "https://www.sterling.coffee/",
   "menu_url": "https://www.sterling.coffee/",
   "drinks": [],
@@ -4063,6 +4254,7 @@ window.FYR = {
   "name": "Symposium Coffee",
   "neighborhood": "Downtown Tigard",
   "city": "Tigard",
+  "addr": "12345 SW Main St, Tigard",
   "website": "https://www.symposiumcoffee.com",
   "menu_url": "https://www.symposiumcoffee.com/s/Symposium-Menu.pdf",
   "drinks": [
@@ -4091,6 +4283,7 @@ window.FYR = {
   "name": "Taborhood Cafe",
   "neighborhood": "Mt. Tabor",
   "city": "Portland",
+  "addr": "6049 SE Stark St, Portland, OR 97215",
   "website": "https://www.taborhoodcafe.com/",
   "menu_url": "https://www.taborhoodcafe.com/",
   "drinks": [
@@ -4116,6 +4309,7 @@ window.FYR = {
   "name": "Terrain Coffee Project",
   "neighborhood": "Downtown Vancouver",
   "city": "Vancouver",
+  "addr": "212 E. Evergreen Blvd Vancouver, WA 98660",
   "website": "https://www.terraincoffee.com/",
   "menu_url": "https://www.terraincoffee.com/",
   "drinks": [],
@@ -4137,6 +4331,7 @@ window.FYR = {
   "name": "Thatcher's Coffee",
   "neighborhood": "Grand Central",
   "city": "Vancouver",
+  "addr": "104 Grand Boulevard, Suite 100, Vancouver, WA 98661",
   "website": "https://thatchers-coffee.square.site/",
   "menu_url": "https://thatchers-coffee.square.site/s/order",
   "drinks": [
@@ -4164,6 +4359,7 @@ window.FYR = {
   "name": "The Coffee Shop",
   "neighborhood": "Raleigh Hills",
   "city": "Portland",
+  "addr": "4712 SW Scholls Ferry Rd, Portland, OR 97225",
   "website": "https://www.thecoffeeshoppdx.com/",
   "menu_url": "https://the-coffee-shop-104307.square.site",
   "drinks": [
@@ -4192,6 +4388,7 @@ window.FYR = {
   "name": "The Dragonfly Coffee House",
   "neighborhood": "Northwest District",
   "city": "Portland",
+  "addr": "2387 NW Thurman St. Portland, OR 97210",
   "website": "http://thedragonflycoffeehouse.com",
   "menu_url": "http://www.thedragonflycoffeehouse.com/menu",
   "drinks": [
@@ -4218,6 +4415,7 @@ window.FYR = {
   "name": "The Fresh Pot",
   "neighborhood": "Sunnyside",
   "city": "Portland",
+  "addr": "3729 SE Hawthorne Blvd, Portland",
   "website": "https://www.thefreshpot.com/",
   "menu_url": "https://www.thefreshpot.com/s/order",
   "drinks": [
@@ -4246,6 +4444,7 @@ window.FYR = {
   "name": "The Fresh Pot",
   "neighborhood": "Boise",
   "city": "Portland",
+  "addr": "4001 N Mississippi, Portland",
   "website": "https://www.thefreshpot.com/",
   "menu_url": "https://www.thefreshpot.com/s/order",
   "drinks": [
@@ -4274,6 +4473,7 @@ window.FYR = {
   "name": "The Great North",
   "neighborhood": "St. Johns",
   "city": "Portland",
+  "addr": "7373 N Burlington Ave Portland, OR 97203",
   "website": "https://thegreatnorthcoffee.com/",
   "menu_url": "https://thegreatnorthpdx.square.site/s/order?location=4S44X1VZKWFKB",
   "drinks": [
@@ -4302,6 +4502,7 @@ window.FYR = {
   "name": "The Great North (Coffee Shop & Roastery)",
   "neighborhood": "Alberta Arts District",
   "city": "Portland",
+  "addr": "2909 NE Alberta St Portland, OR 97211",
   "website": "https://thegreatnorthcoffee.com/",
   "menu_url": "https://thegreatnorthpdx.square.site/s/order?location=11ed9c27f67749629e7f3cecef6dbae2",
   "drinks": [
@@ -4330,6 +4531,7 @@ window.FYR = {
   "name": "The Porch",
   "neighborhood": "Foster-Powell",
   "city": "Portland",
+  "addr": "6725 SE Kelly St. Portland, Oregon",
   "website": "https://www.theporchcoffeepdx.com",
   "menu_url": "https://www.theporchcoffeepdx.com/menu",
   "drinks": [
@@ -4357,6 +4559,7 @@ window.FYR = {
   "name": "The Stacks Coffeehouse",
   "neighborhood": "Overlook",
   "city": "Portland",
+  "addr": "1831 N KILLINGSWORTH ST Unit A, Portland",
   "website": "https://thestackscoffeehouse.square.site/",
   "menu_url": "https://thestackscoffeehouse.square.site/s/order",
   "drinks": [
@@ -4385,6 +4588,7 @@ window.FYR = {
   "name": "Thornton Family Coffee Roasters",
   "neighborhood": null,
   "city": "Beaverton",
+  "addr": "12420 SW Millikan Way, Beaverton OR 97005",
   "website": "https://www.thorntoncoffee.com/",
   "menu_url": "https://www.thorntoncoffee.com/",
   "drinks": [
@@ -4409,6 +4613,7 @@ window.FYR = {
   "name": "Tiny's Coffee",
   "neighborhood": "Buckman",
   "city": "Portland",
+  "addr": "1412 SE 12th Ave, Portland, OR 97214",
   "website": "https://tinys.coffee/",
   "menu_url": "https://tinys.coffee/",
   "drinks": [
@@ -4435,6 +4640,7 @@ window.FYR = {
   "name": "TwentySix Cafe",
   "neighborhood": "Irvington",
   "city": "Portland",
+  "addr": "2723 NE 7th Ave Portland, OR 97212",
   "website": "http://www.26cafe.com/",
   "menu_url": "http://www.26cafe.com/",
   "drinks": [],
@@ -4456,6 +4662,7 @@ window.FYR = {
   "name": "Two Stroke Coffee Co.",
   "neighborhood": "St. Johns",
   "city": "Portland",
+  "addr": "8517 N Lombard St Portland, OR 97203",
   "website": "https://twostrokecoffeeco.com/",
   "menu_url": "https://twostrokecoffeeco.com/",
   "drinks": [],
@@ -4477,6 +4684,7 @@ window.FYR = {
   "name": "Universal Coffee",
   "neighborhood": null,
   "city": "Beaverton",
+  "addr": "14225 SW Allen Blvd, Suite C, Beaverton, OR 97005",
   "website": "https://universalcoffeeshopor.menufy.com/order",
   "menu_url": "https://universalcoffeeshopor.menufy.com/order",
   "drinks": [
@@ -4505,6 +4713,7 @@ window.FYR = {
   "name": "Upper Left Roasters, Ladd's Addition Cafe",
   "neighborhood": "Ladd's Addition",
   "city": "Portland",
+  "addr": "1204 SE Clay St Portland, OR 97214",
   "website": "https://upperleftroasters.com",
   "menu_url": "https://cdn.shopify.com/s/files/1/1586/3289/files/DoubleSided_LetterMenu.pdf?v=1793399368",
   "drinks": [
@@ -4534,6 +4743,7 @@ window.FYR = {
   "name": "Wallflower Coffee Company",
   "neighborhood": "Richmond",
   "city": "Portland",
+  "addr": "3158 SE Division Street, Portland",
   "website": "https://www.wallflowercoffeecompany.com/",
   "menu_url": "https://www.wallflowercoffeecompany.com/s/order",
   "drinks": [
@@ -4561,6 +4771,7 @@ window.FYR = {
   "name": "Water Avenue Coffee",
   "neighborhood": "Central Eastside",
   "city": "Portland",
+  "addr": "1028 SE Water Ave #145, Portland",
   "website": "https://wateravenuecoffee.com/",
   "menu_url": "https://wateravenuecoffee.com/",
   "drinks": [],
@@ -4582,6 +4793,7 @@ window.FYR = {
   "name": "Water Avenue Coffee (Wells Fargo Cafe)",
   "neighborhood": "Downtown",
   "city": "Portland",
+  "addr": "Wells Fargo Center Lobby, 1300 SW 5th Ave. Portland, OR 97201",
   "website": "https://wateravenuecoffee.com",
   "menu_url": "https://order.toasttab.com/online/water-avenue-coffee-downtown-1300-southwest-5th-avenue",
   "drinks": [
@@ -4610,6 +4822,7 @@ window.FYR = {
   "name": "Wild Rose Coffee",
   "neighborhood": "Downtown",
   "city": "Portland",
+  "addr": "1909 SW 6th Ave, Portland, OR 97201",
   "website": "https://www.wildrosecoffee.com/",
   "menu_url": "https://shop.joe.coffee/explore/stores/427894bf-0671-430d-bf53-aedd4dc4e98d",
   "drinks": [
@@ -4626,6 +4839,93 @@ window.FYR = {
   "checkedLabel": "Dec 21, 2026",
   "lat": 45.51031,
   "lng": -122.68372,
+  "place": null,
+  "rating": null,
+  "reviews": null,
+  "roastsOwn": false
+ },
+ {
+  "id": "o500",
+  "metro": "pdx",
+  "name": "Insomnia Coffee Co - Downtown 3rd & Main",
+  "neighborhood": null,
+  "city": "Hillsboro",
+  "addr": "317 E Main St, Hillsboro, OR 97123",
+  "website": "https://insomniacoffee.co/",
+  "menu_url": "https://insomnia-coffee-co.square.site/",
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
+  "visited": {},
+  "brew_methods": [],
+  "roast": null,
+  "roaster": null,
+  "checkedLabel": "Dec 27, 2026",
+  "lat": 45.52267,
+  "lng": -122.98579,
+  "place": null,
+  "rating": null,
+  "reviews": null,
+  "roastsOwn": false
+ },
+ {
+  "id": "o501",
+  "metro": "pdx",
+  "name": "Insomnia Coffee Co - Tanasbourne",
+  "neighborhood": null,
+  "city": "Hillsboro",
+  "addr": "9355 NE Windsor St, Hillsboro, OR 97006",
+  "website": "https://insomniacoffee.co/",
+  "menu_url": "https://insomnia-coffee-co.square.site/",
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
+  "visited": {},
+  "brew_methods": [],
+  "roast": null,
+  "roaster": null,
+  "checkedLabel": "Dec 27, 2026",
+  "lat": 45.53562,
+  "lng": -122.8834,
+  "place": null,
+  "rating": null,
+  "reviews": null,
+  "roastsOwn": false
+ },
+ {
+  "id": "o502",
+  "metro": "pdx",
+  "name": "Less and More Coffee",
+  "neighborhood": "Downtown",
+  "city": "Portland",
+  "addr": "1003 SW 5th Ave, Portland, OR 97204",
+  "website": "https://lessandmorecoffee.square.site/",
+  "menu_url": "https://lessandmorecoffee.square.site/",
+  "drinks": [
+   "espresso",
+   "cortado",
+   "cappuccino",
+   "latte",
+   "cold-brew",
+   "drip"
+  ],
+  "visited": {},
+  "brew_methods": [],
+  "roast": null,
+  "roaster": null,
+  "checkedLabel": "Dec 27, 2026",
+  "lat": 45.51676,
+  "lng": -122.67878,
   "place": null,
   "rating": null,
   "reviews": null,
