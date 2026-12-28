@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Coffee Shops | Find Your Roast</title>
+<meta name="description" content="People use Find Your Roast to find the coffee drink they want and the independent shop that makes it. See if your shop is there and add your drinks, free.">
+<link rel="canonical" href="https://findyourroast.com/shops/">
+<meta property="og:title" content="Someone nearby wants the drink you make"><meta property="og:description" content="See if your coffee shop is on Find Your Roast, and add the drinks you're known for. It's free."><meta property="og:url" content="https://findyourroast.com/shops/"><meta property="og:type" content="website"><meta property="og:site_name" content="Find Your Roast"><meta property="og:image" content="https://findyourroast.com/app/share.png">
+<meta name="theme-color" content="#ECEAE3"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="preload" as="image" href="/shops/barista-smile.jpg">
+<style>
+@font-face{font-family:"Young Serif";src:url(/fonts/YoungSerif-Regular.ttf) format("truetype");font-display:swap}@font-face{font-family:"Schibsted Grotesk";src:url(/fonts/SchibstedGrotesk.ttf) format("truetype");font-weight:400 900;font-display:swap}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:#ECEAE3;color:#1E1D1A;font:18px/1.55 "Schibsted Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.in{max-width:1120px;margin:0 auto;padding:0 max(24px,env(safe-area-inset-right)) 0 max(24px,env(safe-area-inset-left))}
+header{position:sticky;top:0;z-index:5;background:#ECEAE3F2}header .in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo{font:24px "Young Serif",serif;color:inherit;text-decoration:none;white-space:nowrap}.logo .i{position:relative}.logo .i b{position:absolute;left:50%;top:.17em;width:.2em;height:.2em;margin-left:-.1em;border-radius:50%;background:#C4462B}
+h1,h2,h3{font-family:"Young Serif",serif;font-weight:400;line-height:1.1;text-wrap:balance;margin:0}h1{font-size:clamp(40px,5.6vw,66px)}h2{font-size:clamp(31px,4vw,46px)}h3{font-size:23px;line-height:1.2}p{margin:0;max-width:58ch}
+a{color:#C4462B;text-underline-offset:3px}.go{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;background:#1E1D1A;color:#F7F6F2;font-weight:600;font-size:17px;text-decoration:none;white-space:nowrap}header .go{min-height:44px;padding:0 20px;font-size:16px}
+.red{color:#C4462B;text-decoration:underline dashed 3px;text-underline-offset:.16em}
+.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:56px;align-items:center;padding-block:36px 88px}.hero p{font-size:20px;margin-top:24px}#drink{display:block;min-height:1.2em}
+.pic{position:relative}.pic>img{display:block;width:100%;height:560px;object-fit:cover;object-position:46% 50%;border-radius:22px}.ask{position:absolute;left:20px;right:20px;bottom:20px;background:#F7F6F2;border-radius:18px;padding:22px 24px;font:29px/1.35 "Young Serif",serif}
+form{margin-top:34px}label{display:block;font-weight:700;margin-bottom:8px}input{width:100%;height:60px;border:1.5px solid #1E1D1A;border-radius:16px;background:#F7F6F2;color:inherit;font:19px "Schibsted Grotesk",sans-serif;padding:0 20px}input::placeholder{color:#6B6860}
+.hits{list-style:none;margin:10px 0 0;padding:0}.hits li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #CFCBC0}.hits div{min-width:0}.hits b{display:block;font-weight:600;line-height:1.3}.hits span{color:#5F5C55;font-size:16px}.hits a{flex:none;font-weight:600;padding:10px 0}
+.note{color:#5F5C55;font-size:16px;margin-top:12px}
+section{padding-block:88px}.card{background:#F7F6F2}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;align-items:start}.two p{margin-top:20px}
+.rows{list-style:none;margin:0;padding:0}.rows li{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid #CFCBC0;font-size:20px}.rows li:first-child{border-top:1px solid #CFCBC0}.rows span{color:#5F5C55;font-size:17px;white-space:nowrap}
+.do{list-style:none;margin:36px 0 0;padding:0}.do li{padding:20px 0;border-top:1px solid #CFCBC0}.do p{margin-top:6px;color:#4C4A44}
+.page{background:#F7F6F2;border:1px solid #CFCBC0;border-radius:22px;padding:28px;position:sticky;top:104px}.page small{color:#5F5C55;font-size:16px;display:block}.page h4{font:600 17px "Schibsted Grotesk",sans-serif;margin:24px 0 4px}.page p{margin:0 0 12px;line-height:1.4}.page em{font-style:normal;color:#5F5C55}
+.dark{background:#1E1D1A;color:#F7F6F2}.dark p{color:#DAD6CB}.dark .red{color:#F0785C}.dark .go{background:#F7F6F2;color:#1E1D1A}.dark a:not(.go){color:#F7F6F2}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:44px}.three p{margin-top:10px}
+.steps{list-style:none;padding:0;counter-reset:n}.steps li:before{counter-increment:n;content:counter(n);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#C4462B;color:#fff;font:21px "Young Serif",serif;margin-bottom:18px}
+details{border-bottom:1px solid #CFCBC0}summary{cursor:pointer;font:21px/1.3 "Young Serif",serif;padding:20px 36px 20px 0;list-style:none;position:relative}summary::-webkit-details-marker{display:none}summary:after{content:"+";position:absolute;right:4px;top:17px;font-size:25px;color:#C4462B}details[open] summary:after{content:"\2212"}details p{padding-bottom:22px}
+.last{text-align:center}.last p{margin:20px auto 32px}footer{padding:26px 0 56px;color:#5F5C55;font-size:16px}footer a{color:inherit;margin-right:20px;display:inline-block;padding:7px 0}
+:focus-visible{outline:3px solid #C4462B;outline-offset:3px}
+@media(max-width:860px){.hero,.two,.three{grid-template-columns:minmax(0,1fr)}.hero{gap:40px;padding-block:20px 64px}.pic>img{height:420px}.ask{font-size:25px;padding:18px 20px;left:14px;right:14px;bottom:14px}section{padding-block:64px}.two{gap:40px}.three{gap:32px}.page{position:static}}
+@media(max-width:420px){header .go{padding:0 15px;font-size:15px}.logo{font-size:21px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body>
+<header><div class="in"><a class="logo" href="/" aria-label="find your roast">f<span class="i">ı<b></b></span>nd your roast</a><a class="go" href="/owner/">Claim your shop</a></div></header>
+<main>
+<div class="in hero"><div>
+<h1>Someone nearby wants a <span id="drink"><span class="red" id="word">lavender latte.</span></span></h1>
+<p>Find Your Roast is a free app that shows people which independent coffee shops make the drink they want. If you make it, they should be able to find you.</p>
+<form id="f" role="search"><label for="q">See if your shop is already here</label><input id="q" type="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Your shop's name" aria-controls="hits"><ul class="hits" id="hits"></ul><p class="note" id="note" aria-live="polite">We have 2,315 local, independent shops in eight US areas. No chains.</p></form>
+</div>
+<div class="pic"><img src="/shops/barista-smile.jpg" width="800" height="533" alt="A barista laughing behind the espresso machine"><div class="ask" aria-hidden="true">I'd like a <span class="red" id="word2">lavender latte</span> near <span class="red">me</span>.</div></div></div>
+
+<section class="card"><div class="in two"><div>
+<h2>What Find Your Roast is</h2>
+<p>A free app, and a website, for finding coffee by the drink. People tell it what they want, a cortado or something with pistachio, and it shows which independent shops nearby make it, how far they are and where they are on the map.</p>
+<p>Search a map for coffee and you get every shop around, the big chains included. It won't say who makes a good cortado. Here, the drink you came up with can be the reason a stranger walks in.</p></div>
+<div><ul class="rows"><li>Chai<span>468 shops</span></li><li>Matcha<span>392 shops</span></li><li>Lavender<span>108 shops</span></li><li>Coconut<span>90 shops</span></li><li>Pumpkin<span>50 shops</span></li><li>Pistachio<span>21 shops</span></li><li>Ube<span>20 shops</span></li></ul><p class="note">How many shops have each flavor on a menu we've read. If yours isn't on your page yet, people searching for it won't see you.</p></div></div></section>
+
+<section style="padding-bottom:0"><div class="in"><h2>How to get your shop found</h2><ol class="three steps">
+<li><h3>Find your shop</h3><p>Type its name <a href="#f">at the top of this page</a>. If you're in one of our eight areas, there's a good chance it's already there.</p></li>
+<li><h3>Show us it's yours</h3><p>Sign in with an email on your shop's website and you're verified right away. No website email? We'll give you a short code for your Instagram bio.</p></li>
+<li><h3>Get it right</h3><p>Check your menu, then add your own drinks and what's in them. That's what people search for.</p></li></ol></div></section>
+<section><div class="in two"><div>
+<h2>What to put on your page</h2>
+<ul class="do">
+<li><h3>Add the drinks you're known for</h3><p>Give each one its name and what's in it. Call it Harbor Fog, and someone searching for lavender still finds it.</p></li>
+<li><h3>Put this season's drinks up</h3><p>Pick the last month you'll serve it. It comes off your page by itself.</p></li>
+<li><h3>Show the milks you carry</h3><p>Oat, almond, soy, coconut, macadamia. Sugar-free syrup too.</p></li>
+<li><h3>Fix what we got wrong</h3><p>Your menu, your photos, whose beans you pour. You know the shop better than we do.</p></li></ul>
+<p>New drinks show on your page and in search as soon as you save them.</p></div>
+<div class="page"><h3>Your Coffee Shop</h3><small>Example page</small>
+<h4>On the menu</h4><p>Espresso, Cortado, Latte, Cold brew</p>
+<h4>Signature</h4><p>Harbor Fog <em>with lavender, honey and smoked salt syrup</em></p>
+<h4>Seasonal</h4><p>Porch Swing <em>through February</em></p>
+<h4>Milks and syrup</h4><p>They have oat milk and sugar-free syrup.</p>
+<small>From the shop</small></div></div></section>
+
+<section class="dark"><div class="in two"><div><h2>It's free, and the closest shop comes first</h2></div><div><p style="margin-top:6px">Claiming your page costs nothing. Neither does adding your drinks and photos. People see the closest shops first, and nobody can pay to move up.</p><p style="margin-top:28px"><a class="go" href="/owner/">Claim your shop</a></p></div></div></section>
+
+<section><div class="in"><h2>We're new. Come and shape it.</h2><p style="margin-top:20px">The app came out in December 2026. If you join now, what you ask for can still change how it works.</p>
+<div class="three"><div><h3>Tell us what's missing</h3><p>What would make this worth opening on a slow Tuesday? Write to <a href="mailto:roast@owdiscovery.com?subject=From%20a%20coffee%20shop">roast@owdiscovery.com</a>.</p></div>
+<div><h3>Bring your regulars</h3><p>They can mark that they've been to your shop, say what they had, and recommend the drink a newcomer should order.</p></div>
+<div><h3>Post what you're making</h3><p>Tag <a href="https://www.instagram.com/findyourroast/">@findyourroast</a> when a new drink goes on the board. We'd love to see it.</p></div></div></div></section>
+
+<section class="card"><div class="in two"><h2>What owners ask</h2><div>
+<details><summary>Where did you get my drinks?</summary><p>From your own menu or your menu on Google Maps. Your page names the source. Once you've claimed the shop, you can change them.</p></details>
+<details><summary>My shop isn't there. Can you add it?</summary><p>If you're independent, yes. Send the name, the city and a link to your menu to <a href="mailto:roast@owdiscovery.com?subject=Add%20my%20coffee%20shop">roast@owdiscovery.com</a>.</p></details>
+<details><summary>Which areas do you cover?</summary><p>So far we've read menus around Atlanta, Los Angeles, Miami, New York, Pittsburgh, Portland, San Francisco and Seattle. If you're somewhere else, write to us and tell us where.</p></details></div></div></section>
+
+<section class="last"><div class="in"><h2>Which drink should people come to you for?</h2><p>Put it on your page. Someone nearby may already be looking for it.</p><a class="go" href="/owner/">Claim your shop</a></div></section>
+</main>
+<footer><div class="in"><a href="/">Find a coffee</a><a href="/app/">Get the app</a><a href="/coffee-shops/">Coffee shops by city</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/support/">Support</a></div></footer>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},D=['iced pistachio latte','cortado','honey oat latte','pour-over','lavender latte'],i=0;
+// The drink changes once through the list and stops where it began.
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){var t=setInterval(function(){var d=D[i++];$('word').textContent=d+'.';$('word2').textContent=d;if(i===D.length)clearInterval(t)},2200)}
+var q=$('q'),hits=$('hits'),note=$('note'),first=note.textContent,wait,turn=0;
+function row(s){var li=document.createElement('li'),d=document.createElement('div'),b=document.createElement('b'),p=document.createElement('span'),a=document.createElement('a');
+ b.textContent=s.name;p.textContent=[s.neighborhood,s.city].filter(function(x,n,l){return x&&l.indexOf(x)===n}).join(', ');a.textContent='Claim it';a.href='/owner?shop='+encodeURIComponent(s.id);a.setAttribute('aria-label','Claim '+s.name+(p.textContent?', '+p.textContent:''));d.append(b,p);li.append(d,a);return li}
+function look(){var v=q.value.trim(),me=++turn;if(v.length<2){hits.replaceChildren();note.textContent=first;return}
+ fetch('https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-account',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({mode:'shops_search',q:v})}).then(function(r){return r.json()}).then(function(j){if(me!==turn)return;
+  var l=(j.shops||[]).filter(function(s){return s&&s.id&&s.name}).slice(0,5);hits.replaceChildren.apply(hits,l.map(row));
+  note.textContent=l.length?(l.length===1?"That's you? Your page is up. Claim it and add your drinks.":'Pick yours, claim it and add your drinks.'):"We don't have that one yet. If you're independent, send the name, the city and your menu to roast@owdiscovery.com and we'll add you."}).catch(function(){if(me===turn){hits.replaceChildren();note.textContent="The search didn't answer. Try again in a moment."}})}
+q.addEventListener('input',function(){clearTimeout(wait);wait=setTimeout(look,300)});$('f').addEventListener('submit',function(e){e.preventDefault();clearTimeout(wait);look()});
+})();
+</script>
+</body></html>
