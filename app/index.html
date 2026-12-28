@@ -18,6 +18,9 @@ var STORE='https://apps.apple.com/app/find-your-roast/id6851740931',PLAY='';
 var from=location.hash.slice(1).toLowerCase();
 if(/^[a-z0-9-]{1,30}$/.test(from))STORE+='?pt=130053786&ct='+from+'&mt=8';
 var ua=navigator.userAgent,android=/Android/i.test(ua),ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+/* Our own count: one more open for this link today. Nothing about the person is sent or kept. */
+function count(step){if(navigator.webdriver)return;try{navigator.sendBeacon('https://jhuuvdzdtfbkyhvjrpmd.supabase.co/functions/v1/fyr-intel',JSON.stringify({mode:'link',link:/^[a-z0-9-]{1,30}$/.test(from)?from:'none',page:'app',phone:ios?'iphone':'',step:step}))}catch(e){}}
+count('open');if(ios)count('store');
 if(ios)location.replace(STORE);else if(android)location.replace(PLAY||'/');
 document.documentElement.className=ios||android?'phone':'computer';
 </script>
@@ -51,6 +54,6 @@ a.plain{color:#1E1D1A}
 <p class="computer-only" style="margin:20px 0 0"><a class="plain" href="/">Or use it in your browser</a></p>
 </div>
 </main>
-<script>document.querySelector('.store a[href*="apps.apple.com"]').href=STORE;</script>
+<script>(function(a){a.href=STORE;a.addEventListener('click',function(){if(!ios)count('store')})})(document.querySelector('.store a[href*="apps.apple.com"]'));</script>
 </body>
 </html>
