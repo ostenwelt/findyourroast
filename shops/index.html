@@ -86,7 +86,7 @@ details{border-bottom:1px solid #CFCBC0}summary{cursor:pointer;font:21px/1.3 "Yo
 <footer><div class="in"><a href="/">Find a coffee</a><a href="/app/">Get the app</a><a href="/coffee-shops/">Coffee shops by city</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/support/">Support</a></div></footer>
 <script>
 (function(){
-var $=function(i){return document.getElementById(i)},D=['iced pistachio latte','cortado','honey oat latte','pour-over','lavender latte'],i=0;
+var $=function(i){return document.getElementById(i)},D=['pistachio latte','cortado','honey oat latte','pour-over','lavender latte'],i=0;
 // The drink changes once through the list and stops where it began.
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches){var t=setInterval(function(){var d=D[i++];$('word').textContent=d+'.';$('word2').textContent=d;if(i===D.length)clearInterval(t)},2200)}
 var q=$('q'),hits=$('hits'),note=$('note'),first=note.textContent,wait,turn=0;
