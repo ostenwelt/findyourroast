@@ -36,7 +36,7 @@
 <form class="imf" id="pf" novalidate>
 <fieldset><legend>Report a problem</legend>
 <label class="ck"><input type="radio" name="topic" value="broken">Something isn't working</label>
-<label class="ck"><input type="radio" name="topic" value="shop">A shop's details are wrong</label>
+<label class="ck"><input type="radio" name="topic" value="shop">A coffee shop: add, fix or remove one</label>
 <label class="ck"><input type="radio" name="topic" value="person">A person or a post</label>
 <label class="ck"><input type="radio" name="topic" value="account">My account or privacy</label>
 <label class="ck"><input type="radio" name="topic" value="intimate">An intimate image</label>
@@ -50,7 +50,6 @@
 </div>
 <p class="formmsg" role="status" id="pm"></p>
 </form>
-<p>Form not working? Write to <a href="mailto:roast@owdiscovery.com">roast@owdiscovery.com</a>.</p>
 <p>To remove an intimate image, use <a href="../intimate-images/">this form</a>.</p>
 </main>
 <script>
@@ -62,6 +61,9 @@
     show();
   };
   function show() { em.hidden = !f.elements.reply.checked; if (b.textContent !== "Try again") b.textContent = "Send"; }
+  var WHY = { add: ["shop", "Please add this shop.\n\nName: \nCity: \nLink to the menu: "], remove: ["shop", "Please take this shop off.\n\nShop and city: \nMy role there: "], shop: ["shop", "Shop and city: \nWhat's wrong: "],
+    copyright: ["other", "This uses my work without permission.\n\nWhat it is: \nWhere it is on the site: \nWhy it's mine: \nMy name: "], privacy: ["account", "My request: "], idea: ["other", "I run a coffee shop. What's missing: "] }, w = WHY[new URLSearchParams(location.search).get("about")];
+  if (w) { f.querySelector("[value=" + w[0] + "]").checked = true; f.elements.message.value = w[1]; f.elements.reply.checked = true; show(); }
   addEventListener("pageshow", function () { if (v("topic") === "intimate") f.querySelector("[value=intimate]").checked = false; show(); });
   f.onsubmit = function (e) {
     e.preventDefault(); if (busy) return;
