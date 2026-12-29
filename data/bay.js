@@ -618,7 +618,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Chai Frappe",
+   "Chai Shake",
+   "Espresso Shake"
+  ]
  },
  {
   "id": "b73",
@@ -760,7 +765,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Ube Latte",
+   "Ube Matcha"
+  ]
  },
  {
   "id": "b89",
@@ -789,7 +798,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Cacophony",
+   "Caramelatte",
+   "Cubano Capp"
+  ]
  },
  {
   "id": "b93",
@@ -912,7 +926,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Almond Joy Latte",
+   "Black Forest Mocha",
+   "Caramel Iced Latte"
+  ]
  },
  {
   "id": "b115",
@@ -1982,7 +2001,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Algerian Mazagran",
+   "Banana Cream Latte",
+   "Brown Sugar Cold Brew"
+  ]
  },
  {
   "id": "b402",
@@ -2320,7 +2344,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Horchata Cold Brew",
+   "Horchata Latte",
+   "Mexican Mocha"
+  ]
  },
  {
   "id": "b486",
@@ -2632,7 +2661,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Earl Grey Latte",
+   "French Lavender Latte",
+   "Peanut Butter Latte"
+  ]
  },
  {
   "id": "b521",
@@ -3398,7 +3432,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Mexican Mocha",
+   "Zebra Mocha"
+  ]
  },
  {
   "id": "b626",
@@ -4476,7 +4514,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Berry Pistachio Latte",
+   "Black Forest Latte",
+   "Golden Latte"
+  ]
  },
  {
   "id": "b785",
@@ -4751,7 +4794,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Caramel Macchiato",
+   "Jays Iced Latte",
+   "Milky Way Mocha"
+  ]
  },
  {
   "id": "b835",
@@ -5052,7 +5100,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Biscoff Latte",
+   "Cinnamon Latte",
+   "Dubai Latte"
+  ]
  },
  {
   "id": "b882",
@@ -5157,7 +5210,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Horchata Latte",
+   "Mazapán Latte",
+   "Mexican Hot Chocolate"
+  ]
  },
  {
   "id": "b901",
@@ -5649,7 +5707,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Earl Grey Latte",
+   "Hibiscus Lemonade",
+   "Honey Latte"
+  ]
  },
  {
   "id": "b973",
@@ -5710,7 +5773,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Ginger Latte",
+   "Lavender Latte",
+   "Matcha Dream"
+  ]
  },
  {
   "id": "b981",
@@ -7326,7 +7394,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Banana Milk Coffee",
+   "Blue Butterfly Pea Flowers",
+   "Blue Lychee"
+  ]
  },
  {
   "id": "b1215",
@@ -8633,7 +8706,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Charcoal Latte",
+   "Cliffside",
+   "Dirty Pumpkin Chai Latte"
+  ]
  },
  {
   "id": "b1401",
@@ -9112,7 +9190,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Honey Badger Latte",
+   "Lavender Latte"
+  ]
  },
  {
   "id": "b1431",
@@ -9388,7 +9470,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Beet+Goji Latte",
+   "Colombiano",
+   "Donut Milk"
+  ]
  },
  {
   "id": "b1491",

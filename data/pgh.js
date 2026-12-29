@@ -265,7 +265,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Honeybee Latte",
+   "Love You A Latte",
+   "Peach Mango Refresher"
+  ]
  },
  {
   "id": "p18",
@@ -1036,7 +1041,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Applesauce Chai"
+  ]
  },
  {
   "id": "p56",
@@ -2026,7 +2034,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Spiced Vienna"
+  ]
  },
  {
   "id": "p105",

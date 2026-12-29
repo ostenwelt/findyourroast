@@ -1500,7 +1500,7 @@ window.FYR = {
   "name": "Myth & Legend Coffee",
   "neighborhood": "Cumming City Center",
   "city": "Cumming",
-  "addr": "431 Vision Dr Suite F101A,, Cumming, GA 30040",
+  "addr": "431 Vision Dr Suite F101A, Cumming, GA 30040",
   "website": "https://mythandlegend.coffee",
   "menu_url": "https://mythandlegend.toast.site/order/myth-legend-cumming-431-vision-dr-suite-f101a",
   "drinks": [
@@ -1529,7 +1529,7 @@ window.FYR = {
   "name": "Myth & Legend Coffee",
   "neighborhood": "Evoq Town Flats",
   "city": "Johns Creek",
-  "addr": "1900 Everly Ln, , Johns Creek, GA 30097",
+  "addr": "1900 Everly Ln, Johns Creek, GA 30097",
   "website": "https://mythandlegend.coffee",
   "menu_url": "https://mythandlegend.toast.site/order/myth-legend-johns-creek-1900-everly-lane",
   "drinks": [
@@ -49515,6 +49515,33 @@ window.FYR = {
   "roastsOwn": false
  },
  {
+  "id": "u1",
+  "metro": "us",
+  "name": "Myth & Legend Coffee Clarkesville",
+  "neighborhood": null,
+  "city": "Clarkesville",
+  "addr": "1084 Hollywood Hwy, Clarkesville, GA 30523",
+  "website": "https://www.mythandlegend.coffee/pages/clarkesville",
+  "menu_url": "https://www.mythandlegend.coffee/pages/clarkesville",
+  "drinks": [
+   "pour-over",
+   "espresso",
+   "latte",
+   "cold-brew"
+  ],
+  "visited": {},
+  "brew_methods": [],
+  "roast": null,
+  "roaster": "Because Coffee",
+  "checkedLabel": "Dec 29, 2026",
+  "lat": 34.6235,
+  "lng": -83.4977,
+  "place": null,
+  "rating": null,
+  "reviews": null,
+  "roastsOwn": false
+ },
+ {
   "id": "b2",
   "metro": "bay",
   "name": "1 Oz Coffee",
@@ -49649,6 +49676,30 @@ window.FYR = {
   "rating": null,
   "reviews": null,
   "roastsOwn": true
+ },
+ {
+  "id": "u2",
+  "metro": "us",
+  "name": "Myth & Legend Coffee St. Augustine",
+  "neighborhood": null,
+  "city": "St. Augustine",
+  "addr": "88 Charlotte St, St. Augustine, FL 32084",
+  "website": "https://www.mythandlegend.coffee/pages/st-augustine-fl",
+  "menu_url": "https://www.mythandlegend.coffee/pages/st-augustine-fl",
+  "drinks": [
+   "espresso"
+  ],
+  "visited": {},
+  "brew_methods": [],
+  "roast": null,
+  "roaster": null,
+  "checkedLabel": "Dec 29, 2026",
+  "lat": 29.89408,
+  "lng": -81.31173,
+  "place": null,
+  "rating": null,
+  "reviews": null,
+  "roastsOwn": false
  },
  {
   "id": "b3",

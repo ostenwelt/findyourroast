@@ -91,7 +91,12 @@ window.FYR = {
   "place": "places/ChIJewYKHLYG9YgRwdsZ6B19_a4",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Cake in a Cup",
+   "Fade to Black",
+   "Fog Lifter"
+  ]
  },
  {
   "id": "r2",
@@ -387,7 +392,12 @@ window.FYR = {
   "place": "places/ChIJ42f6OcsP9YgRKgWhS9P-xSw",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Andy’s Mint Matcha",
+   "Black Sesame Latte",
+   "Fireside Chai"
+  ]
  },
  {
   "id": "r12",
@@ -496,7 +506,12 @@ window.FYR = {
   "place": "places/ChIJv7ytaAAJ9YgRAe5TNfDtYGM",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Coconut Ube",
+   "Hi-Five",
+   "Korean Palmer"
+  ]
  },
  {
   "id": "r16",
@@ -590,7 +605,10 @@ window.FYR = {
   "place": "places/ChIJj19CjQQH9YgRSusW5DgFPhU",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Chocolate Chai"
+  ]
  },
  {
   "id": "r20",
@@ -1175,7 +1193,12 @@ window.FYR = {
   "place": "places/ChIJW4UxMCh9X4gRsCdux2ZKFZ4",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Ghost Cider",
+   "Lavender Vanilla Latte",
+   "Nitro Oat Lav Latte"
+  ]
  },
  {
   "id": "r46",
@@ -1205,7 +1228,12 @@ window.FYR = {
   "place": "places/ChIJxcJCHi4L9YgRS3JJyrVlxH0",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Ghost Cider",
+   "Lavender Vanilla Latte",
+   "Nitro Oat Lav Latte"
+  ]
  },
  {
   "id": "r47",
@@ -1526,7 +1554,11 @@ window.FYR = {
   "place": "places/ChIJYXiqMDqh9YgRiHXhekcEOuY",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Honey Lavender Latte",
+   "The House Latte"
+  ]
  },
  {
   "id": "r60",
@@ -1534,7 +1566,7 @@ window.FYR = {
   "name": "Myth & Legend Coffee",
   "neighborhood": "Cumming City Center",
   "city": "Cumming",
-  "addr": "431 Vision Dr Suite F101A,, Cumming, GA 30040",
+  "addr": "431 Vision Dr Suite F101A, Cumming, GA 30040",
   "website": "https://mythandlegend.coffee",
   "menu_url": "https://mythandlegend.toast.site/order/myth-legend-cumming-431-vision-dr-suite-f101a",
   "drinks": [
@@ -1563,7 +1595,7 @@ window.FYR = {
   "name": "Myth & Legend Coffee",
   "neighborhood": "Evoq Town Flats",
   "city": "Johns Creek",
-  "addr": "1900 Everly Ln, , Johns Creek, GA 30097",
+  "addr": "1900 Everly Ln, Johns Creek, GA 30097",
   "website": "https://mythandlegend.coffee",
   "menu_url": "https://mythandlegend.toast.site/order/myth-legend-johns-creek-1900-everly-lane",
   "drinks": [
@@ -1765,7 +1797,11 @@ window.FYR = {
   "place": "places/ChIJR0xo8AIN9YgRKYQH_Ue7uK8",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Chocolate Affogato",
+   "House Mochaccino"
+  ]
  },
  {
   "id": "r69",
@@ -1959,7 +1995,12 @@ window.FYR = {
   "place": "places/ChIJm0FGOfZt9YgReaBktgMPa70",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Caramel Vibes",
+   "Guava Goodness",
+   "Honey Nut"
+  ]
  },
  {
   "id": "r76",
@@ -1989,7 +2030,12 @@ window.FYR = {
   "place": "places/ChIJNaZOyk1l9YgRhgOBTpQ9y2Q",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Caramel Vibes",
+   "Daymaker",
+   "Guava Goodness"
+  ]
  },
  {
   "id": "r77",
@@ -2412,7 +2458,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Gingerbread Cappuccino"
+  ]
  },
  {
   "id": "r93",
@@ -2497,7 +2546,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Butterscotch Cream Latte",
+   "Caramel Peanut Cream Latte",
+   "Maple Cinnamon Latte"
+  ]
  },
  {
   "id": "r96",
@@ -2910,7 +2964,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Boba Affogato",
+   "Burnt Sugar Latte",
+   "Caramel Macchiato"
+  ]
  },
  {
   "id": "r111",
@@ -4298,7 +4357,12 @@ window.FYR = {
   "mapId": "places/ChIJ9c_pfAAF9YgRwtp-Psvxmnk",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Cake in a Cup",
+   "Fade to Black",
+   "Fog Lifter"
+  ]
  },
  {
   "id": "r165",
@@ -4459,7 +4523,12 @@ window.FYR = {
   "mapId": "places/ChIJ721mea0F9YgRprcP8IRu09U",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Andy’s Mint Matcha",
+   "Black Sesame Latte",
+   "Fireside Chai"
+  ]
  },
  {
   "id": "r170",
@@ -4825,7 +4894,12 @@ window.FYR = {
   "mapId": "places/ChIJgUV9cycE9YgRtXaezVpdIMQ",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Cake in a Cup",
+   "Fade to Black",
+   "Fog Lifter"
+  ]
  },
  {
   "id": "r183",
@@ -5060,7 +5134,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Lavender Lemonade"
+  ]
  },
  {
   "id": "r191",
@@ -5292,7 +5369,12 @@ window.FYR = {
   "mapId": "places/ChIJWTGUwM8H9YgRpg7-fUaVBVg",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Andy’s Mint Matcha",
+   "Black Sesame Latte",
+   "Fireside Chai"
+  ]
  },
  {
   "id": "r200",
@@ -5715,7 +5797,12 @@ window.FYR = {
   "mapId": "places/ChIJGSaUlawH9YgRq35Cf2s2jiY",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Caramel Latte",
+   "Frappe Caramel",
+   "Frappe Mocha"
+  ]
  },
  {
   "id": "r216",
@@ -5737,7 +5824,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Caramel Latte",
+   "Frappe Caramel",
+   "Frappe Mocha"
+  ]
  },
  {
   "id": "r217",
@@ -6470,7 +6562,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Blood Orange",
+   "Coconut Ginger",
+   "Cucumber Mint"
+  ]
  },
  {
   "id": "r244",
@@ -6499,7 +6596,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Bon Bon",
+   "Caramel High Rise",
+   "Green Tea - Monade"
+  ]
  },
  {
   "id": "r245",
@@ -6660,7 +6762,12 @@ window.FYR = {
   "mapId": "places/ChIJdS62ALRl9YgRTxy8OQ-pUVs",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Amalfi Coast",
+   "Caramel Dolce Drip",
+   "Cinnamon"
+  ]
  },
  {
   "id": "r251",
@@ -7296,7 +7403,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Blue Raspberry Creme",
+   "CampFire Creek",
+   "Cherry Creme"
+  ]
  },
  {
   "id": "r276",
@@ -8375,7 +8487,12 @@ window.FYR = {
   "place": "places/ChIJt4W32fZ19YgRyaAEoIE8zE8",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Amalfi Coast",
+   "Caramel Dolce Drip",
+   "Cinnamon"
+  ]
  },
  {
   "id": "r326",
@@ -8808,7 +8925,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Caramel Macchiato",
+   "Chaider",
+   "Crackaccino"
+  ]
  },
  {
   "id": "r354",
@@ -8961,7 +9083,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "The Charlie Brown",
+   "The Creeper Trail",
+   "The Gold Rush"
+  ]
  },
  {
   "id": "r365",

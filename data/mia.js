@@ -153,7 +153,12 @@ window.FYR = {
   "place": "places/ChIJ0_slWdcB2YgR0q2Z5TV3z6M",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Bee Hive Latte",
+   "Dirty Loud Chai",
+   "Dirty Matcha Latte"
+  ]
  },
  {
   "id": "m6",
@@ -338,7 +343,10 @@ window.FYR = {
   "place": "places/ChIJkdAHU7YD2YgRl2falf3ISD8",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Strawberry Lemonade"
+  ]
  },
  {
   "id": "m14",
@@ -1142,7 +1150,11 @@ window.FYR = {
   "place": "places/ChIJ543487_92IgRCAK3IuJ3KIE",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Frozen Coffee Horchata",
+   "Nitro White"
+  ]
  },
  {
   "id": "m49",
@@ -1236,7 +1248,10 @@ window.FYR = {
   "place": "places/ChIJhbEepZ4B2YgRQyz9Zev4e0M",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Caramel Macchiato"
+  ]
  },
  {
   "id": "m53",
@@ -1795,7 +1810,12 @@ window.FYR = {
   "place": "places/ChIJdfePHea32YgRoWtWZXn5p5E",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Berry Me",
+   "Cloud Nine",
+   "Kyoto Fizz"
+  ]
  },
  {
   "id": "m78",
@@ -1817,7 +1837,12 @@ window.FYR = {
   "place": "places/ChIJnd6-23PH2YgR7jkJxJiwdnY",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Berry Me",
+   "Cloud Nine",
+   "Fredo Cappuccino"
+  ]
  },
  {
   "id": "m79",
@@ -1841,7 +1866,12 @@ window.FYR = {
   "place": "places/ChIJvTPlBGu32YgReIX1PlIuIVw",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Golden Turmeric Latte",
+   "Honey Tahini Latte",
+   "House Latte"
+  ]
  },
  {
   "id": "m80",
@@ -2963,7 +2993,10 @@ window.FYR = {
   "place": "places/ChIJg0-92zIJ2YgROYoOWwQtxVc",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Shakerato"
+  ]
  },
  {
   "id": "m124",
@@ -3209,7 +3242,10 @@ window.FYR = {
   "place": "places/ChIJX4liOjW42YgR2cY4TxNPePk",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Cafe Bombon"
+  ]
  },
  {
   "id": "m134",
@@ -3231,7 +3267,12 @@ window.FYR = {
   "place": "places/ChIJYTgCS1yn2YgRRNLlif4RPsY",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Aloha Latte",
+   "Honey Kora",
+   "Kongo Matcha"
+  ]
  },
  {
   "id": "m135",
@@ -3347,7 +3388,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Chai Spice Latte",
+   "Lavender Latte"
+  ]
  },
  {
   "id": "m142",
@@ -3542,7 +3587,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Cafe Nana",
+   "My Good Girl",
+   "Nana Matcha"
+  ]
  },
  {
   "id": "m153",
@@ -3569,7 +3619,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Bombón",
+   "Whipped Coffee"
+  ]
  },
  {
   "id": "m154",

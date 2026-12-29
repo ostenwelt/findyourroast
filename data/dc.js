@@ -140,7 +140,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Carmel Macchiato",
+   "Espresso Con Panna"
+  ]
  },
  {
   "id": "w22",
@@ -168,7 +172,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Carmel Macchiato",
+   "Espresso Con Panna"
+  ]
  },
  {
   "id": "w23",
@@ -308,7 +316,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Caramel Macchiato"
+  ]
  },
  {
   "id": "w44",
@@ -336,7 +347,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Hot Mulled Cider"
+  ]
  },
  {
   "id": "w47",
@@ -973,7 +987,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Golden Hour Latte",
+   "High Res Chai",
+   "Meccah Matcha"
+  ]
  },
  {
   "id": "w108",
@@ -1393,7 +1412,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Draft Latte"
+  ]
  },
  {
   "id": "w145",
@@ -1421,7 +1443,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Shakerato"
+  ]
  },
  {
   "id": "w146",
@@ -1766,7 +1791,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Oregon Chai"
+  ]
  },
  {
   "id": "w184",
@@ -1946,7 +1974,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Black Sesame",
+   "Iced Banana Spice Matcha"
+  ]
  },
  {
   "id": "w197",
@@ -3003,7 +3035,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Arnold Palmer",
+   "Golden Milk Latte"
+  ]
  },
  {
   "id": "w273",
@@ -3064,7 +3100,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Horchata",
+   "Peppermint Mocha",
+   "Pumpkin Spice Latte"
+  ]
  },
  {
   "id": "w276",

@@ -78,7 +78,12 @@ window.FYR = {
   "place": "places/ChIJK_HS3zFFwokRbUEeAtuFIvY",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Caramel Frappuccino",
+   "Caramel Hot Chocolate",
+   "Caramel Latte"
+  ]
  },
  {
   "id": "n3",
@@ -398,7 +403,12 @@ window.FYR = {
   "place": "places/ChIJX47aWG1ZwokRIjKlhi5fcGI",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Chaga-cino",
+   "Cocoa Chai",
+   "Dragon Fruit"
+  ]
  },
  {
   "id": "n17",
@@ -884,7 +894,10 @@ window.FYR = {
   "place": "places/ChIJ8eUFKhdawokRFjMYpdzFwVk",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Peppermint Mocha Latte"
+  ]
  },
  {
   "id": "n39",
@@ -2664,7 +2677,11 @@ window.FYR = {
   "place": "places/ChIJQRDysMdbwokRO-teYvnLeRc",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Hot Cider",
+   "Turmeric Latte"
+  ]
  },
  {
   "id": "n112",
@@ -4818,7 +4835,11 @@ window.FYR = {
   "place": "places/ChIJKYbKCABZwokRt6RlaEpSEP4",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "American Hot Chocolate",
+   "Italian Hot Chocolate"
+  ]
  },
  {
   "id": "n199",
@@ -4847,7 +4868,11 @@ window.FYR = {
   "place": "places/ChIJ3bA3T-lZwokR2roK8nLThdQ",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "American Hot Chocolate",
+   "Italian Hot Chocolate"
+  ]
  },
  {
   "id": "n200",
@@ -4876,7 +4901,11 @@ window.FYR = {
   "place": "places/ChIJnZwDZgBZwokR5taSCQbkdZw",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "American Hot Chocolate",
+   "Italian Hot Chocolate"
+  ]
  },
  {
   "id": "n201",
@@ -4905,7 +4934,11 @@ window.FYR = {
   "place": "places/ChIJZWiYSgBZwokRpCh9j27sNK4",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "American Hot Chocolate",
+   "Italian Hot Chocolate"
+  ]
  },
  {
   "id": "n202",
@@ -4934,7 +4967,11 @@ window.FYR = {
   "place": "places/ChIJWXJM5vhZwokRwiUqBiRXp1k",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "American Hot Chocolate",
+   "Italian Hot Chocolate"
+  ]
  },
  {
   "id": "n203",
@@ -5749,7 +5786,10 @@ window.FYR = {
   "place": "places/ChIJUa1JEP5ZwokRC0EORUPEuis",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "New Orleans Brew"
+  ]
  },
  {
   "id": "n238",
@@ -5773,7 +5813,10 @@ window.FYR = {
   "place": "places/ChIJqXLv5p1ZwokRAHipADHGFpo",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "New Orleans Brew"
+  ]
  },
  {
   "id": "n239",
@@ -6196,7 +6239,11 @@ window.FYR = {
   "place": "places/ChIJ8aqrBDtbwokRXxc1stzf8js",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Golden Turmeric",
+   "Sticky Masala Chai Latte"
+  ]
  },
  {
   "id": "n255",
@@ -7115,7 +7162,12 @@ window.FYR = {
   "place": "places/ChIJZ_N4ZshfwokRPqKR0n74J8E",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Oat Banana Latte",
+   "Pistachio Latte",
+   "Rose Matcha Latte"
+  ]
  },
  {
   "id": "n293",
@@ -8180,7 +8232,10 @@ window.FYR = {
   "place": "places/ChIJRTfffVZYwokR0qbeb5E0T64",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Shakerato"
+  ]
  },
  {
   "id": "n338",
@@ -10253,7 +10308,12 @@ window.FYR = {
   "place": "places/ChIJ26SJkm1ZwokRXoohm-Cx3a8",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Matcha Lemonade",
+   "Spiced Maple Latte",
+   "Strawberry Lemonade"
+  ]
  },
  {
   "id": "n424",
@@ -10811,7 +10871,10 @@ window.FYR = {
   "place": "places/ChIJN_uyy55bwokRzVyFQ6MUTZs",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Lunar Lemonade"
+  ]
  },
  {
   "id": "n449",
@@ -11131,7 +11194,11 @@ window.FYR = {
   "place": "places/ChIJMznhLt9ZwokREJt8CB0FTdA",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Rose Matcha Latte",
+   "Vanilla Rose Matcha Latte"
+  ]
  },
  {
   "id": "n462",
@@ -11902,7 +11969,10 @@ window.FYR = {
   "place": "places/ChIJfzFqxVFYwokRKyAbRK6Nhqw",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Turmeric Wellness Latte"
+  ]
  },
  {
   "id": "n496",
@@ -12325,7 +12395,10 @@ window.FYR = {
   "place": "places/ChIJJx-OrnpfwokRkL4FUtTiOUM",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Freddo Mocha"
+  ]
  },
  {
   "id": "n514",
@@ -12354,7 +12427,10 @@ window.FYR = {
   "place": "places/ChIJhb9kNgBfwokR6uR2Gc8OrxU",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Freddo Mocha"
+  ]
  },
  {
   "id": "n515",
@@ -13312,7 +13388,10 @@ window.FYR = {
   "mapId": "places/ChIJn8SyIOj2wokR0u6xD2PQKrE",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Peppermint Mocha Latte"
+  ]
  },
  {
   "id": "n557",
@@ -13560,7 +13639,12 @@ window.FYR = {
   "mapId": "places/ChIJORjF-9hZwokRNWeyK9oKXD4",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Cherry Pie Matcha",
+   "Golden Turmeric Latte",
+   "Iced Coconut Water Matcha"
+  ]
  },
  {
   "id": "n576",
@@ -13590,7 +13674,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Cherry Pie Matcha",
+   "Golden Turmeric Latte",
+   "Iced Coconut Water Matcha"
+  ]
  },
  {
   "id": "n577",
@@ -13984,7 +14073,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Lavender Latte",
+   "Melon Mojito",
+   "Scoby Kokum Sour"
+  ]
  },
  {
   "id": "n594",
@@ -14223,7 +14317,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Mojito"
+  ]
  },
  {
   "id": "n608",
@@ -14839,7 +14936,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Hangover Helper",
+   "Peanut Butter Latte",
+   "Peppermint Mocha"
+  ]
  },
  {
   "id": "n656",
@@ -15094,7 +15196,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Cloud Cap",
+   "Goat's Milk Caramel Latte",
+   "Honey Citron Tea"
+  ]
  },
  {
   "id": "n667",
@@ -15673,7 +15780,11 @@ window.FYR = {
   "mapId": "places/ChIJXWk4h4NZwokRX89_Qlwh0z0",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Rose Matcha Latte",
+   "Vanilla Rose Matcha Latte"
+  ]
  },
  {
   "id": "n692",
@@ -15704,7 +15815,12 @@ window.FYR = {
   "mapId": "places/ChIJMVLvHgBZwokRmQMTMwPeC-8",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "A Five, Six, Lemon-Eight",
+   "Rose Matcha Latte",
+   "Sauté Cabriole Latte"
+  ]
  },
  {
   "id": "n693",
@@ -16197,7 +16313,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Freddo Mocha"
+  ]
  },
  {
   "id": "n710",
@@ -16249,7 +16368,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Golden Turmeric",
+   "Sticky Masala Chai Latte"
+  ]
  },
  {
   "id": "n712",
@@ -16279,7 +16402,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Golden Turmeric",
+   "Sticky Masala Chai Latte"
+  ]
  }
 ]
 };

@@ -1162,7 +1162,12 @@ window.FYR = {
   "mapId": "places/ChIJ5YYmNgChlVQRtvrG3avdDmg",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Agua Fresca",
+   "Caramel Sutra",
+   "Honey Vanilla Latte"
+  ]
  },
  {
   "id": "o136",
@@ -1191,7 +1196,12 @@ window.FYR = {
   "mapId": "places/ChIJA4Ts4G-nlVQRjvOrG1UHN-k",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Agua Fresca",
+   "Caramel Sutra",
+   "Honey Vanilla Latte"
+  ]
  },
  {
   "id": "o137",
@@ -1220,7 +1230,12 @@ window.FYR = {
   "mapId": "places/ChIJe-4D-b6glVQROt7bLVi4Vwg",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Agua Fresca",
+   "Caramel Sutra",
+   "Honey Vanilla Latte"
+  ]
  },
  {
   "id": "o139",
@@ -1274,7 +1289,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Caramel Mocha",
+   "Creamy Vanilla",
+   "Hazelnut White Chocolate"
+  ]
  },
  {
   "id": "o143",
@@ -2981,7 +3001,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Golden Latte"
+  ]
  },
  {
   "id": "o279",
@@ -3009,7 +3032,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Horchata"
+  ]
  },
  {
   "id": "o294",
@@ -3168,7 +3194,12 @@ window.FYR = {
   "mapId": "places/ChIJoYseqDGhlVQRdMTg-jiaxIE",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Bee Sting Latte",
+   "Espresso con Panna",
+   "Mocha Fogo"
+  ]
  },
  {
   "id": "o311",
@@ -4013,7 +4044,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Golden Chai",
+   "Hemp Chai"
+  ]
  },
  {
   "id": "o385",
@@ -4312,7 +4347,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Daydreamy Latte",
+   "Frosted Cortado",
+   "Golden Milk Latte"
+  ]
  },
  {
   "id": "o410",
@@ -4375,7 +4415,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Black Scottie Chai Latte",
+   "Honey Oat Latte",
+   "Lavender Matcha Latte"
+  ]
  },
  {
   "id": "o415",
