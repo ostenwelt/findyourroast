@@ -97,7 +97,12 @@ window.FYR = {
   "place": "places/ChIJM7unR-a52YgRC_4Yj9In6YE",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Blue Raspberry Lemonade",
+   "Holy Mochaccino",
+   "Lavender Matcha Latte"
+  ]
  },
  {
   "id": "m4",
@@ -609,7 +614,12 @@ window.FYR = {
   "place": "places/ChIJ21tvJAi32YgR7A7VaWpfe_8",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Cafe Bon Bon",
+   "Caramel Flan Latte",
+   "Classic Cortadito"
+  ]
  },
  {
   "id": "m26",
@@ -635,7 +645,12 @@ window.FYR = {
   "place": "places/ChIJTdOGjnG12YgRptC7MlaGTvY",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Cafe Bon Bon",
+   "Caramel Flan Latte",
+   "Classic Cortadito"
+  ]
  },
  {
   "id": "m27",
@@ -661,7 +676,12 @@ window.FYR = {
   "place": "places/ChIJe-WGpz212YgR9ajVnuVa4FY",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Cafe Bon Bon",
+   "Caramel Flan Latte",
+   "Classic Cortadito"
+  ]
  },
  {
   "id": "m28",
@@ -946,7 +966,12 @@ window.FYR = {
   "place": "places/ChIJUdlFO9e32YgR5UFVeIEv64U",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Arabian Dreams Affogato",
+   "Blueberry Matcha",
+   "Cafe Bombon"
+  ]
  },
  {
   "id": "m41",
@@ -1062,7 +1087,12 @@ window.FYR = {
   "place": "places/ChIJ5adRA5gH2YgRTsbbinhanqU",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Matcha Green Frappe",
+   "Mocha Cookie Frappe",
+   "Spiced Chai Frappe"
+  ]
  },
  {
   "id": "m47",
@@ -1740,7 +1770,10 @@ window.FYR = {
   "place": "places/ChIJC0Wl_qe32YgRsBh8j3fDJ10",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Fredo Cappuccino"
+  ]
  },
  {
   "id": "m77",
@@ -1864,7 +1897,12 @@ window.FYR = {
   "place": "places/ChIJRQHxxKyt2YgRGjBIgdGRAQU",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Hot Golden Coffee",
+   "Neverland Hot Chocolate",
+   "Neverland Iced Coffee"
+  ]
  },
  {
   "id": "m82",
@@ -1921,7 +1959,12 @@ window.FYR = {
   "place": "places/ChIJS4SMbcAB2YgRbS9IFUXVA3A",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Cafe de Olla",
+   "Cafe Xolo",
+   "Cebada Latte"
+  ]
  },
  {
   "id": "m84",
@@ -1949,7 +1992,12 @@ window.FYR = {
   "place": "places/ChIJrzShwdMB2YgRo43yuTps5xQ",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Blue Geisha",
+   "Chaga Latte",
+   "Golden Cardamom"
+  ]
  },
  {
   "id": "m85",
@@ -2277,7 +2325,12 @@ window.FYR = {
   "place": "places/ChIJyQtixmOh2YgR4ZgeqrVei2g",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Bom-Bom",
+   "Caramel Oreo",
+   "Coquito"
+  ]
  },
  {
   "id": "m99",
@@ -2553,7 +2606,12 @@ window.FYR = {
   "place": "places/ChIJ5zPbPHC12YgR7COpy51Ac-M",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Banana Baby",
+   "Blueberry Mint Lemonade",
+   "Cinnamon Toast Crunch"
+  ]
  },
  {
   "id": "m111",
@@ -2716,7 +2774,10 @@ window.FYR = {
   "place": "places/ChIJY9FCVQAB2YgROXSeU9Kb0wY",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Spicy Chai Tea"
+  ]
  },
  {
   "id": "m118",
@@ -2749,7 +2810,12 @@ window.FYR = {
   "place": "places/ChIJN6B_28MB2YgRZNhm_V_uacM",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Ginger Aid",
+   "Horchata",
+   "Iced Horchata Latte"
+  ]
  },
  {
   "id": "m119",
@@ -2806,7 +2872,12 @@ window.FYR = {
   "place": "places/ChIJdZpJHcip2YgRkj6gjJu4_-M",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Iced Coconut Caramel Latte",
+   "Iced Coconut Matcha Latte",
+   "Iced Coconut Mocha Latte"
+  ]
  },
  {
   "id": "m121",
@@ -3221,7 +3292,11 @@ window.FYR = {
   "place": "places/ChIJwZMnsji32YgRqwXnEPLhJb8",
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Iced Pink Latte",
+   "Pink Cortado"
+  ]
  },
  {
   "id": "m137",
@@ -3299,7 +3374,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Cocoa Amor",
+   "El Cubano",
+   "Honey Matcha"
+  ]
  },
  {
   "id": "m144",
@@ -3327,7 +3407,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Cappuccino Bonbon",
+   "Dulce de Leche Cold Brew",
+   "Golden Hazel Espresso"
+  ]
  },
  {
   "id": "m146",
@@ -3402,7 +3487,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Crème Brûlée Latte"
+  ]
  },
  {
   "id": "m150",

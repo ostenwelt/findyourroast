@@ -51,7 +51,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Blueberry Iced Matcha",
+   "Chai Karak",
+   "Honey Vanilla Oat Latte"
+  ]
  },
  {
   "id": "p5",
@@ -79,7 +84,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Oatmeal Latte",
+   "Sunchai"
+  ]
  },
  {
   "id": "p7",
@@ -223,7 +232,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Brown Sugar Milk Tea",
+   "Cherry Blossom Matcha",
+   "Classic Milk Tea"
+  ]
  },
  {
   "id": "p17",
@@ -839,7 +853,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Blended Iced Coffee",
+   "Coconut Honey Latte",
+   "Coffee Divvyccino"
+  ]
  },
  {
   "id": "p48",
@@ -911,7 +930,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Berlin Hot Chocolate",
+   "Espresso Con Panna Ginger",
+   "Espresso Romano"
+  ]
  },
  {
   "id": "p51",
@@ -1042,7 +1066,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Bio-Diesel",
+   "Car-A-Van Latte",
+   "Chai Charger"
+  ]
  },
  {
   "id": "p57",
@@ -1131,7 +1160,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Arlington Steamer",
+   "Honey Cinnamon Steamer",
+   "Kiddie Steamer"
+  ]
  },
  {
   "id": "p62",
@@ -1182,7 +1216,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Café Caramel",
+   "Pumpkin Spiced Latte"
+  ]
  },
  {
   "id": "p64",
@@ -1476,7 +1514,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Elderflower Hot Cocoa"
+  ]
  },
  {
   "id": "p79",
@@ -1706,7 +1747,12 @@ window.FYR = {
   "mapId": "places/ChIJ5_3M_njzNIgRVK0QsnBaUMQ",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Frozen Lemonade",
+   "Passionfruit Mango",
+   "Peach Tea"
+  ]
  },
  {
   "id": "p91",
@@ -1735,7 +1781,12 @@ window.FYR = {
   "mapId": "places/ChIJw4d5rmXxNIgRqJ_xpRn_0Oo",
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Blueberry Lemonade",
+   "Dragonfruit Bubbly",
+   "Lavender Lemonade"
+  ]
  },
  {
   "id": "p92",
@@ -1833,7 +1884,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Vanilla Espresso Coke"
+  ]
  },
  {
   "id": "p98",
@@ -1915,7 +1969,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Aerocano",
+   "AmeriCola",
+   "Pandan Matcha Latte"
+  ]
  },
  {
   "id": "p102",
@@ -1997,7 +2056,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Wunderbar Mocha"
+  ]
  },
  {
   "id": "p106",
@@ -2240,7 +2302,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Apple-achia Latte",
+   "Banana Bread Latte",
+   "Candy Cane Cold Brew"
+  ]
  },
  {
   "id": "p117",

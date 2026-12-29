@@ -55,7 +55,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Cartagena Cold Brew",
+   "Colombian Coffee Lemonade",
+   "Hawaii Cold Brew"
+  ]
  },
  {
   "id": "w7",
@@ -195,7 +200,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Baklava Latte",
+   "Campfire Latte",
+   "Frenchman Latte"
+  ]
  },
  {
   "id": "w27",
@@ -248,7 +258,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Cold Brew Float",
+   "Ginger Espresso Soda"
+  ]
  },
  {
   "id": "w34",
@@ -355,7 +369,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Honey Cinnamon Latte",
+   "MochAmouri",
+   "Turmeric Ginger Latte"
+  ]
  },
  {
   "id": "w49",
@@ -409,7 +428,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Gentian Matchado"
+  ]
  },
  {
   "id": "w60",
@@ -530,7 +552,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Aztec Mocha",
+   "Disco Matcha Latte",
+   "Morning Buzz"
+  ]
  },
  {
   "id": "w71",
@@ -560,7 +587,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Aztec Mocha",
+   "Disco Matcha Latte",
+   "Morning Buzz"
+  ]
  },
  {
   "id": "w72",
@@ -590,7 +622,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Aztec Mocha",
+   "Disco Matcha Latte",
+   "Morning Buzz"
+  ]
  },
  {
   "id": "w75",
@@ -643,7 +680,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Pumpkin Cream Cold Brew"
+  ]
  },
  {
   "id": "w78",
@@ -740,7 +780,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Amaretto Latte",
+   "Coconut Mocha",
+   "Dirty Hippie"
+  ]
  },
  {
   "id": "w93",
@@ -770,7 +815,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Dubai Chocolate Latte",
+   "Dulce de Leche",
+   "Matcha Einspanner"
+  ]
  },
  {
   "id": "w94",
@@ -820,7 +870,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Butterscotch Latte",
+   "Cinnamon Bun Latte",
+   "Maple Latte"
+  ]
  },
  {
   "id": "w98",
@@ -845,7 +900,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Aren Latte",
+   "Kopi Susu Latte",
+   "Oat Pandan Cold Brew"
+  ]
  },
  {
   "id": "w99",
@@ -1242,7 +1302,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Coconut Cloud",
+   "Cold Brew Horchata Latte",
+   "Happy Cloud"
+  ]
  },
  {
   "id": "w138",
@@ -1297,7 +1362,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Jasmine Zest Iced Latte"
+  ]
  },
  {
   "id": "w144",
@@ -1620,7 +1688,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Dirty Frochata",
+   "Dirty Horchata"
+  ]
  },
  {
   "id": "w171",
@@ -1901,7 +1973,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Biscoff Latte",
+   "Brown Sugar C.S.E",
+   "Cardamom Latte"
+  ]
  },
  {
   "id": "w200",
@@ -1961,7 +2038,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "American Breakfast",
+   "Banana Milk Latte",
+   "Strawberry Milk Latte"
+  ]
  },
  {
   "id": "w202",
@@ -2145,7 +2227,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Prim's Signature Latte"
+  ]
  },
  {
   "id": "w218",
@@ -2172,7 +2257,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Pistachio Latte"
+  ]
  },
  {
   "id": "w221",
@@ -2203,7 +2291,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Bee's Knees"
+  ]
  },
  {
   "id": "w222",
@@ -2308,7 +2399,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Brazilian Velvet Latte",
+   "Cold Reserve",
+   "Dolce Tiramisu Latte"
+  ]
  },
  {
   "id": "w229",
@@ -2332,7 +2428,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Coconut Cloud Matcha",
+   "Mangococo Pandan Latte",
+   "ThaiThai Matcha"
+  ]
  },
  {
   "id": "w231",
@@ -2392,7 +2493,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Brown Sugar Bliss",
+   "Caramel No. 7",
+   "Sweet Cream Latte"
+  ]
  },
  {
   "id": "w234",
@@ -2781,7 +2887,10 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Nitro Latte"
+  ]
  },
  {
   "id": "w264",
@@ -2922,7 +3031,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Iced Pistachio Latte",
+   "Pistachio Latte"
+  ]
  },
  {
   "id": "w274",
@@ -3003,7 +3116,11 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": false
+  "roastsOwn": false,
+  "own": [
+   "Mocha or Timgad",
+   "Special Mocha"
+  ]
  },
  {
   "id": "w280",
@@ -3210,7 +3327,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Apprentice Latte",
+   "Baby Yoda",
+   "Campfire Latte"
+  ]
  },
  {
   "id": "w299",
@@ -3243,7 +3365,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Apprentice Latte",
+   "Baby Yoda",
+   "Campfire Latte"
+  ]
  },
  {
   "id": "w300",
@@ -3276,7 +3403,12 @@ window.FYR = {
   "place": null,
   "rating": null,
   "reviews": null,
-  "roastsOwn": true
+  "roastsOwn": true,
+  "own": [
+   "Apprentice Latte",
+   "Baby Yoda",
+   "Campfire Latte"
+  ]
  },
  {
   "id": "w304",
