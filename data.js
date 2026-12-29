@@ -4554,13 +4554,15 @@ window.FYR = {
    "espresso",
    "cortado",
    "cappuccino",
-   "flat-white"
+   "flat-white",
+   "latte",
+   "pour-over"
   ],
   "visited": {},
   "brew_methods": [],
   "roast": null,
   "roaster": null,
-  "checkedLabel": "Dec 15, 2026",
+  "checkedLabel": "Dec 29, 2026",
   "lat": 33.77376,
   "lng": -84.35639,
   "place": null,
