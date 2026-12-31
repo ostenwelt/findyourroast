@@ -8325,5 +8325,430 @@ window.FYRmetros = [
     1
    ]
   }
+ },
+ {
+  "id": "cle",
+  "name": "Cleveland",
+  "label": "Cleveland and Akron",
+  "short": "Cleveland",
+  "region": "Ohio",
+  "country": "US",
+  "near": 3,
+  "live": true,
+  "bbox": [
+   40.98,
+   -82.36,
+   41.87,
+   -81.0
+  ],
+  "main": "Cleveland",
+  "aliases": [
+   "cle",
+   "the land",
+   "northeast ohio",
+   "greater cleveland",
+   "cleveland oh",
+   "cleveland, oh",
+   "cleveland ohio",
+   "akron area"
+  ],
+  "cities": {
+   "Cleveland": [
+    41.499,
+    -81.694
+   ],
+   "Akron": [
+    41.076,
+    -81.519
+   ],
+   "Amherst": [
+    41.398,
+    -82.224
+   ],
+   "Aurora": [
+    41.317,
+    -81.35
+   ],
+   "Avon": [
+    41.461,
+    -82.018
+   ],
+   "Avon Lake": [
+    41.494,
+    -82.018
+   ],
+   "Barberton": [
+    41.014,
+    -81.608
+   ],
+   "Bay Village": [
+    41.485,
+    -81.926
+   ],
+   "Beachwood": [
+    41.465,
+    -81.505
+   ],
+   "Bedford Heights": [
+    41.423,
+    -81.512
+   ],
+   "Berea": [
+    41.368,
+    -81.853
+   ],
+   "Brecksville": [
+    41.321,
+    -81.627
+   ],
+   "Broadview Heights": [
+    41.313,
+    -81.676
+   ],
+   "Brook Park": [
+    41.405,
+    -81.804
+   ],
+   "Brunswick": [
+    41.239,
+    -81.829
+   ],
+   "Chagrin Falls": [
+    41.426,
+    -81.372
+   ],
+   "Chardon": [
+    41.583,
+    -81.213
+   ],
+   "Chesterland": [
+    41.525,
+    -81.34
+   ],
+   "Cleveland Heights": [
+    41.507,
+    -81.574
+   ],
+   "Cuyahoga Falls": [
+    41.135,
+    -81.491
+   ],
+   "Eastlake": [
+    41.642,
+    -81.439
+   ],
+   "Elyria": [
+    41.383,
+    -82.107
+   ],
+   "Fairlawn": [
+    41.131,
+    -81.613
+   ],
+   "Fairview Park": [
+    41.458,
+    -81.851
+   ],
+   "Garfield Heights": [
+    41.409,
+    -81.598
+   ],
+   "Grafton": [
+    41.277,
+    -82.063
+   ],
+   "Hudson": [
+    41.24,
+    -81.44
+   ],
+   "Independence": [
+    41.395,
+    -81.645
+   ],
+   "Kent": [
+    41.153,
+    -81.357
+   ],
+   "LaGrange": [
+    41.246,
+    -82.118
+   ],
+   "Lakewood, OH": [
+    41.479,
+    -81.801
+   ],
+   "Lorain": [
+    41.451,
+    -82.179
+   ],
+   "Lyndhurst": [
+    41.503,
+    -81.498
+   ],
+   "Macedonia": [
+    41.314,
+    -81.511
+   ],
+   "Mantua": [
+    41.245,
+    -81.181
+   ],
+   "Mayfield Heights": [
+    41.521,
+    -81.44
+   ],
+   "Medina": [
+    41.138,
+    -81.863
+   ],
+   "Mentor": [
+    41.67,
+    -81.336
+   ],
+   "Middleburg Heights": [
+    41.374,
+    -81.805
+   ],
+   "Middlefield": [
+    41.462,
+    -81.074
+   ],
+   "North Olmsted": [
+    41.419,
+    -81.906
+   ],
+   "North Ridgeville": [
+    41.394,
+    -81.992
+   ],
+   "North Royalton": [
+    41.321,
+    -81.724
+   ],
+   "Northfield, OH": [
+    41.325,
+    -81.528
+   ],
+   "Oberlin": [
+    41.291,
+    -82.22
+   ],
+   "Painesville": [
+    41.718,
+    -81.248
+   ],
+   "Parma": [
+    41.379,
+    -81.735
+   ],
+   "Parma Heights": [
+    41.386,
+    -81.77
+   ],
+   "Ravenna": [
+    41.158,
+    -81.242
+   ],
+   "Richfield": [
+    41.24,
+    -81.637
+   ],
+   "Rocky River": [
+    41.48,
+    -81.839
+   ],
+   "Seville": [
+    41.03,
+    -81.864
+   ],
+   "Shaker Heights": [
+    41.467,
+    -81.537
+   ],
+   "Sheffield Village": [
+    41.425,
+    -82.08
+   ],
+   "Solon": [
+    41.387,
+    -81.44
+   ],
+   "South Euclid": [
+    41.518,
+    -81.518
+   ],
+   "Stow, OH": [
+    41.166,
+    -81.439
+   ],
+   "Streetsboro": [
+    41.241,
+    -81.347
+   ],
+   "Strongsville": [
+    41.314,
+    -81.833
+   ],
+   "Tallmadge": [
+    41.102,
+    -81.441
+   ],
+   "Twinsburg": [
+    41.311,
+    -81.442
+   ],
+   "Wadsworth, OH": [
+    41.041,
+    -81.729
+   ],
+   "Wellington": [
+    41.162,
+    -82.218
+   ],
+   "Westlake, OH": [
+    41.462,
+    -81.951
+   ],
+   "Wickliffe": [
+    41.611,
+    -81.468
+   ],
+   "Willoughby": [
+    41.629,
+    -81.429
+   ],
+   "Willowick": [
+    41.642,
+    -81.458
+   ],
+   "Woodmere": [
+    41.463,
+    -81.479
+   ],
+   "Gates Mills": [
+    41.52,
+    -81.404
+   ],
+   "Norton": [
+    41.028,
+    -81.638
+   ],
+   "Garrettsville": [
+    41.284,
+    -81.097
+   ],
+   "Fairport Harbor": [
+    41.755,
+    -81.277
+   ],
+   "New Franklin": [
+    40.981,
+    -81.537
+   ],
+   "Euclid": [
+    41.609,
+    -81.528
+   ],
+   "Madison": [
+    41.772,
+    -81.048
+   ],
+   "Peninsula": [
+    41.241,
+    -81.55
+   ],
+   "Olmsted Township": [
+    41.372,
+    -81.943
+   ]
+  },
+  "file": "data/cle.js",
+  "hoods": {
+   "Birdtown": [
+    41.47661,
+    -81.77625,
+    1
+   ],
+   "Collinwood": [
+    41.57117,
+    -81.57147,
+    1
+   ],
+   "Coventry": [
+    41.51081,
+    -81.57985,
+    1
+   ],
+   "Detroit-Shoreway": [
+    41.48558,
+    -81.7236,
+    2
+   ],
+   "Downtown Cleveland": [
+    41.49951,
+    -81.69503,
+    3
+   ],
+   "Edgewater, Cleveland": [
+    41.47485,
+    -81.76556,
+    1
+   ],
+   "Ellet": [
+    41.04547,
+    -81.43739,
+    1
+   ],
+   "Gordon Square": [
+    41.48294,
+    -81.73504,
+    1
+   ],
+   "Larchmere": [
+    41.4878,
+    -81.59444,
+    1
+   ],
+   "Little Italy, Cleveland": [
+    41.50401,
+    -81.60057,
+    1
+   ],
+   "Ohio City": [
+    41.48679,
+    -81.71076,
+    5
+   ],
+   "Old Brooklyn": [
+    41.44117,
+    -81.70492,
+    1
+   ],
+   "Portage Lakes": [
+    41.00613,
+    -81.55627,
+    1
+   ],
+   "Tremont": [
+    41.47877,
+    -81.68587,
+    4
+   ],
+   "University Circle": [
+    41.50864,
+    -81.61316,
+    2
+   ],
+   "Warehouse District, Cleveland": [
+    41.49992,
+    -81.70347,
+    1
+   ],
+   "West Park": [
+    41.45522,
+    -81.80984,
+    1
+   ]
+  }
  }
 ];
