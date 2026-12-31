@@ -6614,5 +6614,678 @@ window.FYRmetros = [
     1
    ]
   }
+ },
+ {
+  "id": "orl",
+  "name": "Orlando",
+  "label": "Orlando and Central Florida",
+  "short": "Orlando",
+  "region": "Florida",
+  "country": "US",
+  "near": 3,
+  "live": true,
+  "bbox": [
+   28.05,
+   -81.85,
+   29.1,
+   -80.95
+  ],
+  "main": "Orlando",
+  "aliases": [
+   "orl",
+   "orlando fl",
+   "central florida",
+   "the city beautiful",
+   "metro orlando"
+  ],
+  "cities": {
+   "Orlando": [
+    28.538,
+    -81.379
+   ],
+   "Altamonte Springs": [
+    28.666,
+    -81.39
+   ],
+   "Apopka": [
+    28.673,
+    -81.505
+   ],
+   "Auburndale": [
+    28.062,
+    -81.789
+   ],
+   "Casselberry": [
+    28.653,
+    -81.33
+   ],
+   "Celebration": [
+    28.329,
+    -81.541
+   ],
+   "Clermont": [
+    28.546,
+    -81.729
+   ],
+   "Davenport": [
+    28.259,
+    -81.643
+   ],
+   "DeBary": [
+    28.892,
+    -81.307
+   ],
+   "DeLand": [
+    29.028,
+    -81.303
+   ],
+   "Deltona": [
+    28.903,
+    -81.228
+   ],
+   "Eustis": [
+    28.851,
+    -81.685
+   ],
+   "Haines City": [
+    28.108,
+    -81.626
+   ],
+   "Kissimmee": [
+    28.329,
+    -81.449
+   ],
+   "Lake Alfred": [
+    28.092,
+    -81.73
+   ],
+   "Lake Buena Vista": [
+    28.371,
+    -81.548
+   ],
+   "Lake Mary": [
+    28.757,
+    -81.356
+   ],
+   "Leesburg, FL": [
+    28.825,
+    -81.784
+   ],
+   "Longwood": [
+    28.697,
+    -81.346
+   ],
+   "Maitland": [
+    28.632,
+    -81.391
+   ],
+   "Minneola": [
+    28.584,
+    -81.748
+   ],
+   "Mount Dora": [
+    28.8,
+    -81.645
+   ],
+   "New Smyrna Beach": [
+    29.024,
+    -80.975
+   ],
+   "Oakland, FL": [
+    28.555,
+    -81.628
+   ],
+   "Ocoee": [
+    28.551,
+    -81.54
+   ],
+   "Orange City": [
+    28.917,
+    -81.293
+   ],
+   "Oviedo": [
+    28.655,
+    -81.209
+   ],
+   "Polk City": [
+    28.18,
+    -81.818
+   ],
+   "Sanford": [
+    28.806,
+    -81.28
+   ],
+   "Sorrento": [
+    28.808,
+    -81.553
+   ],
+   "St. Cloud": [
+    28.247,
+    -81.283
+   ],
+   "Tavares": [
+    28.801,
+    -81.729
+   ],
+   "Windermere": [
+    28.479,
+    -81.562
+   ],
+   "Winter Garden": [
+    28.55,
+    -81.588
+   ],
+   "Winter Park": [
+    28.597,
+    -81.352
+   ],
+   "Winter Springs": [
+    28.688,
+    -81.264
+   ]
+  },
+  "file": "data/orl.js",
+  "hoods": {
+   "Audubon Park": [
+    28.56815,
+    -81.3453,
+    3
+   ],
+   "Baldwin Park": [
+    28.56714,
+    -81.32755,
+    1
+   ],
+   "College Park, Orlando": [
+    28.57297,
+    -81.38931,
+    1
+   ],
+   "Downtown Clermont": [
+    28.5564,
+    -81.76802,
+    2
+   ],
+   "Downtown DeLand": [
+    29.02814,
+    -81.30296,
+    1
+   ],
+   "Downtown Orlando": [
+    28.54475,
+    -81.37765,
+    2
+   ],
+   "Downtown Winter Garden": [
+    28.56565,
+    -81.58691,
+    2
+   ],
+   "Hamlin": [
+    28.47397,
+    -81.62572,
+    1
+   ],
+   "Lake Nona": [
+    28.43174,
+    -81.25697,
+    2
+   ],
+   "MetroWest": [
+    28.51787,
+    -81.48208,
+    1
+   ],
+   "Milk District": [
+    28.54925,
+    -81.35218,
+    1
+   ],
+   "Mills 50": [
+    28.55498,
+    -81.36478,
+    5
+   ],
+   "Pine Castle": [
+    28.45142,
+    -81.3851,
+    1
+   ]
+  }
+ },
+ {
+  "id": "nol",
+  "name": "New Orleans",
+  "label": "New Orleans and the Northshore",
+  "short": "New Orleans",
+  "region": "Louisiana",
+  "country": "US",
+  "near": 3,
+  "live": true,
+  "bbox": [
+   29.7,
+   -90.55,
+   30.6,
+   -89.65
+  ],
+  "main": "New Orleans",
+  "aliases": [
+   "nola",
+   "new orleans la",
+   "the big easy",
+   "big easy",
+   "crescent city",
+   "northshore"
+  ],
+  "cities": {
+   "New Orleans": [
+    29.951,
+    -90.072
+   ],
+   "Abita Springs": [
+    30.478,
+    -90.038
+   ],
+   "Arabi": [
+    29.955,
+    -90.003
+   ],
+   "Belle Chasse": [
+    29.856,
+    -89.992
+   ],
+   "Chalmette": [
+    29.952,
+    -89.971
+   ],
+   "Covington, LA": [
+    30.467,
+    -90.096
+   ],
+   "Destrehan": [
+    29.962,
+    -90.377
+   ],
+   "Folsom": [
+    30.559,
+    -90.151
+   ],
+   "Gretna": [
+    29.913,
+    -90.042
+   ],
+   "Hammond, LA": [
+    30.501,
+    -90.461
+   ],
+   "Harahan": [
+    29.965,
+    -90.198
+   ],
+   "Harvey, LA": [
+    29.89,
+    -90.06
+   ],
+   "Jefferson": [
+    29.959,
+    -90.172
+   ],
+   "Kenner": [
+    30.005,
+    -90.251
+   ],
+   "LaPlace": [
+    30.079,
+    -90.49
+   ],
+   "Lacombe": [
+    30.328,
+    -89.93
+   ],
+   "Luling": [
+    29.911,
+    -90.361
+   ],
+   "Madisonville": [
+    30.409,
+    -90.16
+   ],
+   "Mandeville": [
+    30.382,
+    -90.074
+   ],
+   "Marrero": [
+    29.883,
+    -90.099
+   ],
+   "Metairie": [
+    30.004,
+    -90.166
+   ],
+   "Pearl River": [
+    30.362,
+    -89.754
+   ],
+   "Ponchatoula": [
+    30.442,
+    -90.455
+   ],
+   "River Ridge": [
+    29.961,
+    -90.216
+   ],
+   "Slidell": [
+    30.284,
+    -89.771
+   ],
+   "St. Rose": [
+    29.959,
+    -90.309
+   ]
+  },
+  "file": "data/nol.js",
+  "hoods": {
+   "Algiers": [
+    29.95161,
+    -90.05398,
+    1
+   ],
+   "Broadmoor": [
+    29.94434,
+    -90.10782,
+    2
+   ],
+   "Bywater": [
+    29.96275,
+    -90.04434,
+    2
+   ],
+   "Central Business District": [
+    29.95005,
+    -90.07124,
+    2
+   ],
+   "City Park": [
+    29.98595,
+    -90.09427,
+    2
+   ],
+   "Esplanade Ridge": [
+    29.97544,
+    -90.07849,
+    1
+   ],
+   "French Quarter": [
+    29.95848,
+    -90.06368,
+    7
+   ],
+   "Freret": [
+    29.93508,
+    -90.10478,
+    1
+   ],
+   "Garden District": [
+    29.92482,
+    -90.0851,
+    2
+   ],
+   "Irish Channel": [
+    29.9231,
+    -90.0877,
+    1
+   ],
+   "Lakeview, New Orleans": [
+    30.00451,
+    -90.10882,
+    2
+   ],
+   "Lower Garden District": [
+    29.93536,
+    -90.07453,
+    6
+   ],
+   "Marigny": [
+    29.9661,
+    -90.05137,
+    2
+   ],
+   "Mid-City": [
+    29.97338,
+    -90.09561,
+    7
+   ],
+   "Old Metairie": [
+    29.98025,
+    -90.1269,
+    1
+   ],
+   "Riverwalk": [
+    29.94677,
+    -90.06205,
+    1
+   ],
+   "Seventh Ward": [
+    29.97364,
+    -90.07419,
+    2
+   ],
+   "St. Claude": [
+    29.96613,
+    -90.03803,
+    1
+   ],
+   "St. Roch": [
+    29.96976,
+    -90.05241,
+    1
+   ],
+   "Tremé": [
+    29.96538,
+    -90.06957,
+    1
+   ],
+   "Uptown, New Orleans": [
+    29.92764,
+    -90.1054,
+    11
+   ],
+   "Warehouse District": [
+    29.94481,
+    -90.07264,
+    2
+   ]
+  }
+ },
+ {
+  "id": "sat",
+  "name": "San Antonio",
+  "label": "San Antonio and the Hill Country",
+  "short": "San Antonio",
+  "region": "Texas",
+  "country": "US",
+  "near": 3,
+  "live": true,
+  "bbox": [
+   29.15,
+   -98.95,
+   29.95,
+   -97.9
+  ],
+  "main": "San Antonio",
+  "aliases": [
+   "satx",
+   "san antonio tx",
+   "alamo city",
+   "san antonio texas"
+  ],
+  "cities": {
+   "San Antonio": [
+    29.424,
+    -98.494
+   ],
+   "Alamo Heights": [
+    29.485,
+    -98.466
+   ],
+   "Boerne": [
+    29.781,
+    -98.728
+   ],
+   "Bulverde": [
+    29.751,
+    -98.44
+   ],
+   "Canyon Lake": [
+    29.849,
+    -98.219
+   ],
+   "Castle Hills": [
+    29.535,
+    -98.523
+   ],
+   "Castroville": [
+    29.356,
+    -98.876
+   ],
+   "Cibolo": [
+    29.571,
+    -98.227
+   ],
+   "Converse": [
+    29.519,
+    -98.316
+   ],
+   "Devine": [
+    29.151,
+    -98.921
+   ],
+   "Fair Oaks Ranch": [
+    29.73,
+    -98.642
+   ],
+   "Floresville": [
+    29.245,
+    -98.266
+   ],
+   "Helotes": [
+    29.577,
+    -98.688
+   ],
+   "Leon Valley": [
+    29.498,
+    -98.623
+   ],
+   "Live Oak": [
+    29.561,
+    -98.335
+   ],
+   "Lytle": [
+    29.231,
+    -98.791
+   ],
+   "Marion": [
+    29.57,
+    -98.15
+   ],
+   "McQueeney": [
+    29.593,
+    -98.041
+   ],
+   "New Braunfels": [
+    29.707,
+    -98.123
+   ],
+   "San Marcos": [
+    29.884,
+    -97.941
+   ],
+   "Schertz": [
+    29.594,
+    -98.268
+   ],
+   "Seguin": [
+    29.572,
+    -97.965
+   ],
+   "Selma": [
+    29.578,
+    -98.315
+   ],
+   "Shavano Park": [
+    29.598,
+    -98.563
+   ],
+   "Spring Branch": [
+    29.819,
+    -98.41
+   ],
+   "Universal City": [
+    29.553,
+    -98.311
+   ],
+   "Windcrest": [
+    29.511,
+    -98.383
+   ]
+  },
+  "file": "data/sat.js",
+  "hoods": {
+   "Alamo Heights, San Antonio": [
+    29.5064,
+    -98.46701,
+    1
+   ],
+   "Alta Vista": [
+    29.44998,
+    -98.49971,
+    1
+   ],
+   "Beacon Hill, San Antonio": [
+    29.45613,
+    -98.50997,
+    2
+   ],
+   "Downtown San Antonio": [
+    29.42798,
+    -98.49011,
+    2
+   ],
+   "Gruene": [
+    29.73508,
+    -98.10271,
+    2
+   ],
+   "Hemisfair": [
+    29.4187,
+    -98.48707,
+    1
+   ],
+   "King William": [
+    29.41716,
+    -98.49009,
+    1
+   ],
+   "Olmos Park": [
+    29.46861,
+    -98.49143,
+    2
+   ],
+   "Pearl": [
+    29.44213,
+    -98.4794,
+    1
+   ],
+   "Southtown": [
+    29.40751,
+    -98.48869,
+    3
+   ],
+   "Terrell Heights": [
+    29.49171,
+    -98.45583,
+    1
+   ]
+  }
  }
 ];
