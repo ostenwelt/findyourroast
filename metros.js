@@ -3224,7 +3224,6 @@ window.FYRmetros = [
    "sf",
    "san fran",
    "sanfran",
-   "frisco",
    "bay area",
    "the bay area",
    "san francisco bay area",
