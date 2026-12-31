@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.OstenWelt.FindYourRoast",
+      "sha256_cert_fingerprints": ["B6:C1:A5:5D:47:F7:50:BF:CF:73:ED:01:32:03:DC:DC:D0:AA:48:7F:33:F1:27:AD:37:01:DB:97:A1:03:40:20"]
+    }
+  }
+]
