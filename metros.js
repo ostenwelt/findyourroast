@@ -6380,5 +6380,239 @@ window.FYRmetros = [
     1
    ]
   }
+ },
+ {
+  "id": "bhm",
+  "name": "Birmingham",
+  "label": "Greater Birmingham and Tuscaloosa",
+  "short": "Birmingham",
+  "region": "Alabama",
+  "country": "US",
+  "near": 3,
+  "live": true,
+  "bbox": [
+   32.95,
+   -87.85,
+   34.25,
+   -86.15
+  ],
+  "main": "Birmingham",
+  "aliases": [
+   "bham",
+   "greater birmingham",
+   "birmingham al",
+   "birmingham, al",
+   "tuscaloosa area"
+  ],
+  "cities": {
+   "Birmingham": [
+    33.519,
+    -86.81
+   ],
+   "Calera": [
+    33.132,
+    -86.753
+   ],
+   "Center Point": [
+    33.63,
+    -86.685
+   ],
+   "Columbiana": [
+    33.179,
+    -86.609
+   ],
+   "Cropwell": [
+    33.503,
+    -86.313
+   ],
+   "Cullman": [
+    34.176,
+    -86.847
+   ],
+   "Dora": [
+    33.75,
+    -87.059
+   ],
+   "Gardendale": [
+    33.651,
+    -86.822
+   ],
+   "Homewood, AL": [
+    33.469,
+    -86.795
+   ],
+   "Hoover": [
+    33.38,
+    -86.815
+   ],
+   "Morris": [
+    33.745,
+    -86.813
+   ],
+   "Mountain Brook": [
+    33.486,
+    -86.772
+   ],
+   "Pelham": [
+    33.316,
+    -86.807
+   ],
+   "Pinson": [
+    33.693,
+    -86.658
+   ],
+   "Springville": [
+    33.775,
+    -86.471
+   ],
+   "Sylacauga": [
+    33.169,
+    -86.251
+   ],
+   "Tuscaloosa": [
+    33.208,
+    -87.546
+   ],
+   "Vestavia Hills": [
+    33.448,
+    -86.736
+   ],
+   "Warrior": [
+    33.812,
+    -86.822
+   ],
+   "Winfield": [
+    33.928,
+    -87.818
+   ]
+  },
+  "file": "data/bhm.js",
+  "hoods": {
+   "Avondale, Birmingham": [
+    33.52322,
+    -86.77555,
+    1
+   ],
+   "Bluff Park": [
+    33.41407,
+    -86.84409,
+    1
+   ],
+   "Brookwood Village": [
+    33.46772,
+    -86.77542,
+    1
+   ],
+   "Cahaba Heights": [
+    33.46104,
+    -86.73387,
+    1
+   ],
+   "Crestline Village": [
+    33.50324,
+    -86.75647,
+    1
+   ],
+   "Crestwood, Birmingham": [
+    33.5292,
+    -86.74789,
+    1
+   ],
+   "Downtown Birmingham": [
+    33.51698,
+    -86.80512,
+    8
+   ],
+   "Downtown Tuscaloosa": [
+    33.20821,
+    -87.56474,
+    1
+   ],
+   "Dunnavant Valley": [
+    33.40816,
+    -86.63124,
+    1
+   ],
+   "Edgewood": [
+    33.47382,
+    -86.80885,
+    1
+   ],
+   "Five Points South": [
+    33.50041,
+    -86.79619,
+    2
+   ],
+   "Highland Park, Birmingham": [
+    33.50638,
+    -86.78113,
+    1
+   ],
+   "Lakeview, Birmingham": [
+    33.51453,
+    -86.79383,
+    1
+   ],
+   "Meadow Brook": [
+    33.41157,
+    -86.67577,
+    1
+   ],
+   "Mountain Brook Village": [
+    33.48408,
+    -86.77355,
+    2
+   ],
+   "Parkside": [
+    33.5063,
+    -86.81569,
+    1
+   ],
+   "Patchwork Farms": [
+    33.42923,
+    -86.73613,
+    1
+   ],
+   "Pepper Place": [
+    33.51661,
+    -86.79066,
+    1
+   ],
+   "Railroad Park": [
+    33.5098,
+    -86.80793,
+    1
+   ],
+   "Riverfront": [
+    33.21296,
+    -87.57116,
+    1
+   ],
+   "Stadium Trace": [
+    33.35346,
+    -86.8477,
+    1
+   ],
+   "Towncenter": [
+    33.23301,
+    -87.53667,
+    1
+   ],
+   "Townes of North River": [
+    33.26939,
+    -87.51808,
+    1
+   ],
+   "Uptown, Birmingham": [
+    33.5256,
+    -86.8085,
+    1
+   ],
+   "Woodlawn, Birmingham": [
+    33.53684,
+    -86.75744,
+    1
+   ]
+  }
  }
 ];
