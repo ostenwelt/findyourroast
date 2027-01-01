@@ -110454,6 +110454,33 @@ window.FYR = {
   "roastsOwn": false
  },
  {
+  "id": "g724",
+  "metro": "hou",
+  "name": "Yemex Bakehouse & Specialty Coffee",
+  "neighborhood": "",
+  "city": "Houston",
+  "addr": "18006 Park Row Blvd, Suite 100, Houston, TX 77084",
+  "website": "https://yemex.com/",
+  "menu_url": "https://yemex.com/assets/drink_menu.pdf",
+  "drinks": [
+   "latte",
+   "flat-white",
+   "cappuccino",
+   "cortado"
+  ],
+  "visited": {},
+  "brew_methods": [],
+  "roast": null,
+  "roaster": null,
+  "checkedLabel": "Jan 1, 2027",
+  "lat": 29.78952,
+  "lng": -95.6895,
+  "place": null,
+  "rating": null,
+  "reviews": null,
+  "roastsOwn": false
+ },
+ {
   "id": "b728",
   "metro": "bay",
   "name": "Hasta Muerte Coffee",
