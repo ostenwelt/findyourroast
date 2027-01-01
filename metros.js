@@ -8750,5 +8750,1335 @@ window.FYRmetros = [
     1
    ]
   }
+ },
+ {
+  "id": "tpa",
+  "name": "Tampa",
+  "label": "Tampa Bay",
+  "short": "Tampa",
+  "region": "Florida",
+  "country": "US",
+  "near": 3,
+  "live": true,
+  "bbox": [
+   27.6,
+   -82.95,
+   29.1,
+   -81.5
+  ],
+  "main": "Tampa",
+  "aliases": [
+   "tampa bay",
+   "tampa fl",
+   "tampa, fl",
+   "tampa florida",
+   "st pete",
+   "saint pete",
+   "st. pete",
+   "pinellas",
+   "pinellas county",
+   "hillsborough",
+   "hillsborough county",
+   "bay area florida"
+  ],
+  "cities": {
+   "Tampa": [
+    27.951,
+    -82.457
+   ],
+   "Apollo Beach": [
+    27.772,
+    -82.393
+   ],
+   "Bartow": [
+    27.897,
+    -81.843
+   ],
+   "Belleair Bluffs": [
+    27.918,
+    -82.816
+   ],
+   "Brandon": [
+    27.934,
+    -82.311
+   ],
+   "Brooksville": [
+    28.542,
+    -82.405
+   ],
+   "Bushnell": [
+    28.668,
+    -82.138
+   ],
+   "Clearwater": [
+    27.965,
+    -82.747
+   ],
+   "Clearwater Beach": [
+    27.978,
+    -82.827
+   ],
+   "Crystal River": [
+    28.899,
+    -82.593
+   ],
+   "Dade City": [
+    28.364,
+    -82.188
+   ],
+   "Dunedin": [
+    28.014,
+    -82.785
+   ],
+   "Gibsonton": [
+    27.793,
+    -82.374
+   ],
+   "Gulfport": [
+    27.748,
+    -82.708
+   ],
+   "Holiday": [
+    28.191,
+    -82.74
+   ],
+   "Homosassa": [
+    28.789,
+    -82.575
+   ],
+   "Hudson, FL": [
+    28.34,
+    -82.669
+   ],
+   "Indian Rocks Beach": [
+    27.896,
+    -82.848
+   ],
+   "Inverness": [
+    28.841,
+    -82.341
+   ],
+   "Kenneth City": [
+    27.82,
+    -82.716
+   ],
+   "Lake Wales": [
+    27.903,
+    -81.589
+   ],
+   "Lakeland": [
+    28.03,
+    -81.958
+   ],
+   "Land O' Lakes": [
+    28.219,
+    -82.473
+   ],
+   "Largo": [
+    27.893,
+    -82.764
+   ],
+   "Lecanto": [
+    28.863,
+    -82.485
+   ],
+   "Leesburg, FL": [
+    28.811,
+    -81.877
+   ],
+   "Lithia": [
+    27.853,
+    -82.202
+   ],
+   "Lutz": [
+    28.185,
+    -82.448
+   ],
+   "Madeira Beach": [
+    27.789,
+    -82.786
+   ],
+   "New Port Richey": [
+    28.244,
+    -82.697
+   ],
+   "Odessa": [
+    28.188,
+    -82.586
+   ],
+   "Oldsmar": [
+    28.041,
+    -82.667
+   ],
+   "Palm Harbor": [
+    28.079,
+    -82.74
+   ],
+   "Pinellas Park": [
+    27.839,
+    -82.696
+   ],
+   "Plant City": [
+    28.014,
+    -82.123
+   ],
+   "Port Richey": [
+    28.295,
+    -82.705
+   ],
+   "Riverview": [
+    27.854,
+    -82.329
+   ],
+   "Ruskin": [
+    27.705,
+    -82.432
+   ],
+   "Safety Harbor": [
+    27.991,
+    -82.693
+   ],
+   "San Antonio, FL": [
+    28.333,
+    -82.274
+   ],
+   "Seminole": [
+    27.847,
+    -82.787
+   ],
+   "South Pasadena, FL": [
+    27.758,
+    -82.735
+   ],
+   "Spring Hill": [
+    28.476,
+    -82.546
+   ],
+   "St. Pete Beach": [
+    27.733,
+    -82.743
+   ],
+   "St. Petersburg": [
+    27.774,
+    -82.648
+   ],
+   "Sun City Center": [
+    27.714,
+    -82.375
+   ],
+   "Tarpon Springs": [
+    28.147,
+    -82.756
+   ],
+   "Temple Terrace": [
+    28.053,
+    -82.393
+   ],
+   "The Villages": [
+    28.917,
+    -81.991
+   ],
+   "Treasure Island": [
+    27.771,
+    -82.771
+   ],
+   "Trinity": [
+    28.188,
+    -82.664
+   ],
+   "Valrico": [
+    27.895,
+    -82.244
+   ],
+   "Wesley Chapel": [
+    28.224,
+    -82.351
+   ],
+   "Wildwood": [
+    28.859,
+    -82.041
+   ],
+   "Wimauma": [
+    27.715,
+    -82.329
+   ],
+   "Winter Haven": [
+    28.01,
+    -81.729
+   ],
+   "Zephyrhills": [
+    28.234,
+    -82.187
+   ],
+   "Fruitland Park": [
+    28.858,
+    -81.913
+   ],
+   "Hernando Beach": [
+    28.489,
+    -82.65
+   ],
+   "Indian Shores": [
+    27.847,
+    -82.843
+   ]
+  },
+  "file": "data/tpa.js",
+  "hoods": {
+   "Channel District": [
+    27.94376,
+    -82.44671,
+    1
+   ],
+   "Davis Islands": [
+    27.92706,
+    -82.45378,
+    1
+   ],
+   "Dixieland": [
+    28.03562,
+    -81.95805,
+    1
+   ],
+   "Hyde Park, Tampa": [
+    27.93836,
+    -82.47278,
+    2
+   ],
+   "Seminole Heights": [
+    27.99404,
+    -82.45826,
+    3
+   ],
+   "SoHo, Tampa": [
+    27.93424,
+    -82.48298,
+    1
+   ],
+   "Tampa Heights": [
+    27.96746,
+    -82.45957,
+    1
+   ],
+   "Westchase, Tampa": [
+    28.04406,
+    -82.59714,
+    1
+   ],
+   "Ybor City": [
+    27.95768,
+    -82.44032,
+    4
+   ]
+  }
+ },
+ {
+  "id": "swf",
+  "name": "Naples",
+  "label": "Naples, Fort Myers and Sarasota",
+  "short": "Naples",
+  "region": "Florida",
+  "country": "US",
+  "near": 3,
+  "live": true,
+  "bbox": [
+   25.7,
+   -82.85,
+   27.6,
+   -81.1
+  ],
+  "main": "Naples",
+  "aliases": [
+   "southwest florida",
+   "southwest fl",
+   "swfl",
+   "naples fl",
+   "naples, fl",
+   "naples florida",
+   "fort myers fl",
+   "ft myers",
+   "sarasota fl",
+   "gulf coast florida",
+   "paradise coast"
+  ],
+  "cities": {
+   "Naples": [
+    26.142,
+    -81.795
+   ],
+   "Anna Maria": [
+    27.529,
+    -82.734
+   ],
+   "Arcadia, FL": [
+    27.212,
+    -81.862
+   ],
+   "Avon Park": [
+    27.588,
+    -81.514
+   ],
+   "Bonita Springs": [
+    26.332,
+    -81.78
+   ],
+   "Bradenton": [
+    27.465,
+    -82.572
+   ],
+   "Bradenton Beach": [
+    27.472,
+    -82.7
+   ],
+   "Cape Coral": [
+    26.632,
+    -81.949
+   ],
+   "Ellenton": [
+    27.532,
+    -82.5
+   ],
+   "Englewood, FL": [
+    26.955,
+    -82.353
+   ],
+   "Estero": [
+    26.432,
+    -81.787
+   ],
+   "Fort Myers": [
+    26.557,
+    -81.868
+   ],
+   "Fort Myers Beach": [
+    26.451,
+    -81.949
+   ],
+   "Holmes Beach": [
+    27.506,
+    -82.715
+   ],
+   "Immokalee": [
+    26.411,
+    -81.435
+   ],
+   "LaBelle": [
+    26.761,
+    -81.445
+   ],
+   "Lake Placid": [
+    27.298,
+    -81.364
+   ],
+   "Lakewood Ranch": [
+    27.413,
+    -82.437
+   ],
+   "Lehigh Acres": [
+    26.617,
+    -81.669
+   ],
+   "Longboat Key": [
+    27.405,
+    -82.653
+   ],
+   "Marco Island": [
+    25.954,
+    -81.727
+   ],
+   "Nokomis": [
+    27.138,
+    -82.458
+   ],
+   "North Fort Myers": [
+    26.674,
+    -81.902
+   ],
+   "North Port": [
+    27.052,
+    -82.213
+   ],
+   "Osprey": [
+    27.187,
+    -82.485
+   ],
+   "Palmetto": [
+    27.521,
+    -82.573
+   ],
+   "Parrish": [
+    27.545,
+    -82.442
+   ],
+   "Port Charlotte": [
+    27.01,
+    -82.123
+   ],
+   "Punta Gorda": [
+    26.934,
+    -82.049
+   ],
+   "Sanibel": [
+    26.44,
+    -82.067
+   ],
+   "Sarasota": [
+    27.336,
+    -82.53
+   ],
+   "Sebring": [
+    27.495,
+    -81.441
+   ],
+   "Siesta Key": [
+    27.277,
+    -82.564
+   ],
+   "St. James City": [
+    26.559,
+    -82.097
+   ],
+   "Venice, FL": [
+    27.093,
+    -82.42
+   ],
+   "Wauchula": [
+    27.547,
+    -81.812
+   ]
+  },
+  "file": "data/swf.js",
+  "hoods": {
+   "Pinecraft": [
+    27.32255,
+    -82.50221,
+    1
+   ],
+   "Siesta Key, Sarasota": [
+    27.26293,
+    -82.54916,
+    2
+   ],
+   "St. Armands Circle": [
+    27.31717,
+    -82.57672,
+    1
+   ]
+  }
+ },
+ {
+  "id": "jax",
+  "name": "Jacksonville",
+  "label": "Jacksonville, Gainesville and Daytona",
+  "short": "Jacksonville",
+  "region": "Florida",
+  "country": "US",
+  "near": 3,
+  "live": true,
+  "bbox": [
+   28.95,
+   -83.3,
+   30.85,
+   -80.85
+  ],
+  "main": "Jacksonville",
+  "aliases": [
+   "jax",
+   "duval",
+   "northeast florida",
+   "north florida",
+   "first coast",
+   "jacksonville fl",
+   "jacksonville, fl",
+   "jacksonville florida",
+   "daytona",
+   "st aug"
+  ],
+  "cities": {
+   "Jacksonville": [
+    30.332,
+    -81.656
+   ],
+   "Alachua": [
+    29.794,
+    -82.496
+   ],
+   "Atlantic Beach": [
+    30.325,
+    -81.408
+   ],
+   "Belleview": [
+    29.059,
+    -82.057
+   ],
+   "Callahan": [
+    30.565,
+    -81.829
+   ],
+   "Cedar Key": [
+    29.136,
+    -83.033
+   ],
+   "Daytona Beach": [
+    29.21,
+    -81.029
+   ],
+   "Daytona Beach Shores": [
+    29.159,
+    -80.974
+   ],
+   "Dunnellon": [
+    29.05,
+    -82.457
+   ],
+   "Edgewater, FL": [
+    28.992,
+    -80.907
+   ],
+   "Fernandina Beach": [
+    30.64,
+    -81.459
+   ],
+   "Flagler Beach": [
+    29.478,
+    -81.129
+   ],
+   "Fleming Island": [
+    30.102,
+    -81.711
+   ],
+   "Gainesville, FL": [
+    29.652,
+    -82.357
+   ],
+   "Green Cove Springs": [
+    29.997,
+    -81.681
+   ],
+   "High Springs": [
+    29.826,
+    -82.597
+   ],
+   "Holly Hill": [
+    29.237,
+    -81.042
+   ],
+   "Jacksonville Beach": [
+    30.287,
+    -81.392
+   ],
+   "Keystone Heights": [
+    29.786,
+    -82.031
+   ],
+   "Lady Lake": [
+    28.957,
+    -81.961
+   ],
+   "Lake City": [
+    30.178,
+    -82.661
+   ],
+   "Macclenny": [
+    30.279,
+    -82.122
+   ],
+   "Micanopy": [
+    29.505,
+    -82.279
+   ],
+   "Middleburg": [
+    30.089,
+    -81.864
+   ],
+   "Neptune Beach": [
+    30.324,
+    -81.397
+   ],
+   "New Smyrna Beach, FL": [
+    29.031,
+    -80.912
+   ],
+   "Newberry": [
+    29.646,
+    -82.605
+   ],
+   "Ocala": [
+    29.175,
+    -82.153
+   ],
+   "Orange Park": [
+    30.171,
+    -81.735
+   ],
+   "Ormond Beach": [
+    29.282,
+    -81.068
+   ],
+   "Palatka": [
+    29.647,
+    -81.643
+   ],
+   "Palm Coast": [
+    29.552,
+    -81.215
+   ],
+   "Ponte Vedra Beach": [
+    30.204,
+    -81.384
+   ],
+   "Port Orange": [
+    29.13,
+    -81.024
+   ],
+   "South Daytona": [
+    29.171,
+    -81.004
+   ],
+   "St. Augustine": [
+    29.892,
+    -81.318
+   ],
+   "St. Augustine Beach": [
+    29.842,
+    -81.271
+   ],
+   "St. Johns, FL": [
+    30.101,
+    -81.529
+   ],
+   "Starke": [
+    29.942,
+    -82.111
+   ],
+   "Williston": [
+    29.387,
+    -82.448
+   ],
+   "Yulee": [
+    30.63,
+    -81.581
+   ],
+   "Bunnell": [
+    29.475,
+    -81.244
+   ],
+   "Crescent City": [
+    29.441,
+    -81.537
+   ],
+   "Fruit Cove": [
+    30.126,
+    -81.626
+   ],
+   "Glen St. Mary": [
+    30.278,
+    -82.158
+   ],
+   "Hastings": [
+    29.717,
+    -81.508
+   ],
+   "Hilliard": [
+    30.69,
+    -81.917
+   ],
+   "Marineland": [
+    29.672,
+    -81.214
+   ],
+   "Pierson": [
+    29.236,
+    -81.462
+   ],
+   "San Mateo": [
+    29.599,
+    -81.595
+   ],
+   "The Villages": [
+    28.952,
+    -81.96
+   ]
+  },
+  "file": "data/jax.js",
+  "hoods": {
+   "5 Points": [
+    30.31361,
+    -81.68355,
+    1
+   ],
+   "Arlington, Jacksonville": [
+    30.33755,
+    -81.60209,
+    1
+   ],
+   "Avondale, Jacksonville": [
+    30.28962,
+    -81.71387,
+    1
+   ],
+   "Baymeadows": [
+    30.21999,
+    -81.55446,
+    1
+   ],
+   "Brooklyn, Jacksonville": [
+    30.32299,
+    -81.67287,
+    1
+   ],
+   "Downtown Jacksonville": [
+    30.32929,
+    -81.6585,
+    1
+   ],
+   "Mandarin": [
+    30.14915,
+    -81.63407,
+    1
+   ],
+   "Murray Hill, Jacksonville": [
+    30.30845,
+    -81.71413,
+    1
+   ],
+   "Riverside, Jacksonville": [
+    30.31604,
+    -81.69311,
+    3
+   ],
+   "Springfield, Jacksonville": [
+    30.34199,
+    -81.65412,
+    1
+   ]
+  }
+ },
+ {
+  "id": "pns",
+  "name": "Pensacola",
+  "label": "Pensacola, Destin and Tallahassee",
+  "short": "Pensacola",
+  "region": "Florida",
+  "country": "US",
+  "near": 3,
+  "live": true,
+  "bbox": [
+   29.4,
+   -87.65,
+   31.05,
+   -82.8
+  ],
+  "main": "Pensacola",
+  "aliases": [
+   "florida panhandle",
+   "the panhandle",
+   "panhandle",
+   "emerald coast",
+   "30a",
+   "pensacola fl",
+   "pensacola, fl",
+   "pensacola florida",
+   "destin fl",
+   "northwest florida",
+   "pcb",
+   "tally"
+  ],
+  "cities": {
+   "Pensacola": [
+    30.421,
+    -87.217
+   ],
+   "Apalachicola": [
+    29.727,
+    -84.984
+   ],
+   "Cantonment": [
+    30.611,
+    -87.322
+   ],
+   "Carrabelle": [
+    29.851,
+    -84.662
+   ],
+   "Chiefland": [
+    29.485,
+    -82.86
+   ],
+   "Chipley": [
+    30.78,
+    -85.539
+   ],
+   "Crawfordville": [
+    30.193,
+    -84.373
+   ],
+   "Crestview": [
+    30.759,
+    -86.566
+   ],
+   "DeFuniak Springs": [
+    30.721,
+    -86.122
+   ],
+   "Destin": [
+    30.39,
+    -86.467
+   ],
+   "Eastpoint": [
+    29.723,
+    -84.882
+   ],
+   "Eglin AFB": [
+    30.484,
+    -86.544
+   ],
+   "Fort Walton Beach": [
+    30.433,
+    -86.623
+   ],
+   "Freeport, FL": [
+    30.496,
+    -86.155
+   ],
+   "Gulf Breeze": [
+    30.367,
+    -87.142
+   ],
+   "Havana": [
+    30.625,
+    -84.416
+   ],
+   "Inlet Beach": [
+    30.281,
+    -86.017
+   ],
+   "Jay": [
+    30.951,
+    -87.152
+   ],
+   "Live Oak, FL": [
+    30.296,
+    -82.983
+   ],
+   "Lynn Haven": [
+    30.235,
+    -85.65
+   ],
+   "Madison, FL": [
+    30.469,
+    -83.413
+   ],
+   "Marianna": [
+    30.77,
+    -85.202
+   ],
+   "Mary Esther": [
+    30.417,
+    -86.659
+   ],
+   "Mayo": [
+    30.053,
+    -83.176
+   ],
+   "Mexico Beach": [
+    29.948,
+    -85.417
+   ],
+   "Milton, FL": [
+    30.624,
+    -87.056
+   ],
+   "Miramar Beach": [
+    30.378,
+    -86.351
+   ],
+   "Monticello": [
+    30.546,
+    -83.87
+   ],
+   "Navarre": [
+    30.402,
+    -86.869
+   ],
+   "Niceville": [
+    30.518,
+    -86.471
+   ],
+   "Old Town, FL": [
+    29.6,
+    -82.982
+   ],
+   "Pace": [
+    30.604,
+    -87.158
+   ],
+   "Panama City": [
+    30.168,
+    -85.66
+   ],
+   "Panama City Beach": [
+    30.212,
+    -85.863
+   ],
+   "Pensacola Beach": [
+    30.335,
+    -87.137
+   ],
+   "Perry": [
+    30.116,
+    -83.582
+   ],
+   "Port St. Joe": [
+    29.815,
+    -85.306
+   ],
+   "Quincy, FL": [
+    30.588,
+    -84.575
+   ],
+   "Santa Rosa Beach": [
+    30.34,
+    -86.166
+   ],
+   "Steinhatchee": [
+    29.673,
+    -83.383
+   ],
+   "Tallahassee": [
+    30.448,
+    -84.281
+   ],
+   "Valparaiso": [
+    30.508,
+    -86.495
+   ],
+   "Wewahitchka": [
+    30.112,
+    -85.2
+   ],
+   "Blountstown": [
+    30.45,
+    -85.053
+   ],
+   "Bonifay": [
+    30.788,
+    -85.673
+   ],
+   "Rosemary Beach": [
+    30.281,
+    -86.016
+   ],
+   "Shalimar": [
+    30.446,
+    -86.579
+   ],
+   "St. George Island": [
+    29.664,
+    -84.861
+   ]
+  },
+  "file": "data/pns.js",
+  "hoods": {
+   "Midtown, Tallahassee": [
+    30.45512,
+    -84.27759,
+    1
+   ],
+   "Seagrove": [
+    30.31204,
+    -86.09974,
+    1
+   ],
+   "Seaside": [
+    30.32041,
+    -86.13833,
+    1
+   ],
+   "St. Andrews": [
+    30.16734,
+    -85.70219,
+    1
+   ]
+  }
+ },
+ {
+  "id": "pbi",
+  "name": "West Palm Beach",
+  "label": "the Palm Beaches and the Space Coast",
+  "short": "West Palm Beach",
+  "region": "Florida",
+  "country": "US",
+  "near": 3,
+  "live": true,
+  "bbox": [
+   26.34,
+   -81.5,
+   28.95,
+   -79.95
+  ],
+  "main": "West Palm Beach",
+  "aliases": [
+   "palm beach county",
+   "the palm beaches",
+   "palm beaches",
+   "treasure coast",
+   "space coast",
+   "west palm",
+   "wpb",
+   "brevard",
+   "brevard county",
+   "west palm beach fl"
+  ],
+  "cities": {
+   "West Palm Beach": [
+    26.715,
+    -80.053
+   ],
+   "Belle Glade": [
+    26.683,
+    -80.672
+   ],
+   "Boca Raton": [
+    26.367,
+    -80.09
+   ],
+   "Boynton Beach": [
+    26.528,
+    -80.09
+   ],
+   "Cape Canaveral": [
+    28.378,
+    -80.606
+   ],
+   "Clewiston": [
+    26.754,
+    -80.935
+   ],
+   "Cocoa": [
+    28.356,
+    -80.745
+   ],
+   "Cocoa Beach": [
+    28.333,
+    -80.61
+   ],
+   "Delray Beach": [
+    26.461,
+    -80.071
+   ],
+   "Fort Pierce": [
+    27.447,
+    -80.335
+   ],
+   "Greenacres": [
+    26.618,
+    -80.144
+   ],
+   "Hobe Sound": [
+    27.065,
+    -80.144
+   ],
+   "Indialantic": [
+    28.095,
+    -80.569
+   ],
+   "Indian Harbour Beach": [
+    28.151,
+    -80.597
+   ],
+   "Jensen Beach": [
+    27.244,
+    -80.236
+   ],
+   "Juno Beach": [
+    26.883,
+    -80.057
+   ],
+   "Jupiter": [
+    26.934,
+    -80.102
+   ],
+   "Lake Park": [
+    26.799,
+    -80.07
+   ],
+   "Lake Worth Beach": [
+    26.616,
+    -80.09
+   ],
+   "Lantana": [
+    26.585,
+    -80.052
+   ],
+   "Loxahatchee": [
+    26.75,
+    -80.308
+   ],
+   "Melbourne": [
+    28.121,
+    -80.661
+   ],
+   "Melbourne Beach": [
+    28.069,
+    -80.559
+   ],
+   "Merritt Island": [
+    28.364,
+    -80.701
+   ],
+   "North Palm Beach": [
+    26.844,
+    -80.059
+   ],
+   "Okeechobee": [
+    27.243,
+    -80.83
+   ],
+   "Palm Bay": [
+    28.03,
+    -80.648
+   ],
+   "Palm Beach": [
+    26.701,
+    -80.038
+   ],
+   "Palm Beach Gardens": [
+    26.84,
+    -80.096
+   ],
+   "Palm City": [
+    27.17,
+    -80.292
+   ],
+   "Palm Springs": [
+    26.629,
+    -80.09
+   ],
+   "Port Canaveral": [
+    28.41,
+    -80.617
+   ],
+   "Port St. Lucie": [
+    27.277,
+    -80.372
+   ],
+   "Riviera Beach": [
+    26.783,
+    -80.072
+   ],
+   "Rockledge": [
+    28.322,
+    -80.726
+   ],
+   "Royal Palm Beach": [
+    26.696,
+    -80.203
+   ],
+   "Satellite Beach": [
+    28.175,
+    -80.593
+   ],
+   "Sebastian": [
+    27.809,
+    -80.469
+   ],
+   "Stuart": [
+    27.191,
+    -80.241
+   ],
+   "Tequesta": [
+    26.958,
+    -80.086
+   ],
+   "Titusville": [
+    28.586,
+    -80.818
+   ],
+   "Vero Beach": [
+    27.64,
+    -80.396
+   ],
+   "Wellington, FL": [
+    26.65,
+    -80.208
+   ],
+   "West Melbourne": [
+    28.039,
+    -80.666
+   ]
+  },
+  "file": "data/pbi.js",
+  "hoods": {
+   "Eau Gallie": [
+    28.12994,
+    -80.62698,
+    1
+   ],
+   "Mizner Park": [
+    26.35561,
+    -80.08572,
+    1
+   ],
+   "Port Salerno": [
+    27.14435,
+    -80.19493,
+    1
+   ]
+  }
+ },
+ {
+  "id": "key",
+  "name": "Key West",
+  "label": "the Florida Keys",
+  "short": "Key West",
+  "region": "Florida",
+  "country": "US",
+  "near": 3,
+  "live": true,
+  "bbox": [
+   24.4,
+   -82.3,
+   25.4,
+   -80.15
+  ],
+  "main": "Key West",
+  "aliases": [
+   "florida keys",
+   "the keys",
+   "the florida keys",
+   "keys",
+   "key west fl",
+   "key west, fl",
+   "conch republic"
+  ],
+  "cities": {
+   "Key West": [
+    24.555,
+    -81.78
+   ],
+   "Islamorada": [
+    24.917,
+    -80.636
+   ],
+   "Key Largo": [
+    25.094,
+    -80.441
+   ],
+   "Marathon": [
+    24.723,
+    -81.053
+   ],
+   "Tavernier": [
+    25.006,
+    -80.524
+   ],
+   "Cudjoe Key": [
+    24.663,
+    -81.477
+   ]
+  },
+  "file": "data/key.js",
+  "hoods": {}
  }
 ];
